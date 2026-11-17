@@ -9,11 +9,12 @@ Tutorial and Test, with explanations in Bengali and English.
 - **Backend:** .NET 10 microservices orchestrated with .NET Aspire
   - `Identity` · `Content` · `Assessment` · `Learning` · `Media` · `Notification`
   - Each service owns its PostgreSQL database; services exchange events over RabbitMQ
+    using [Wolverine](https://wolverinefx.net) with a durable outbox and inbox
   - A YARP **gateway** is the only entry point; it routes `/api/{service}/…`
 - **Frontend:** Angular in an Nx workspace (`web/`)
   - `learner` app (SSR) and `admin` app
   - shared libraries: `@deutsch-shikhi/shared/ui`, `@deutsch-shikhi/shared/api`
-- **Infrastructure (local, via Aspire):** PostgreSQL, Redis, RabbitMQ, MinIO
+- **Infrastructure (local, via Aspire):** PostgreSQL, Redis, RabbitMQ, Azurite (Azure Blob emulator)
 
 ```
 src/
@@ -22,7 +23,8 @@ src/
   building-blocks/   Common (API conventions) + Contracts (integration events)
   services/<Name>/   DeutschShikhi.<Name>.Api + DeutschShikhi.<Name>.Tests
 web/                 Nx workspace: apps/learner, apps/admin, libs/shared/*
-content-samples/     sample A1 vocabulary + JSON schema for imports
+content-samples/     A1/A2 vocabulary + JSON schema; the Content service imports it
+tools/vocab-scraper/ builds the vocabulary from our word lists and Wiktionary
 ```
 
 ## Prerequisites
@@ -47,11 +49,19 @@ container, log and trace. The apps run on:
 Both home pages show a **System status** card that calls every service
 through the gateway.
 
+In Development the Content service imports `content-samples/vocabulary` on startup
+(words keep their ids across imports). The learner app reads vocabulary from
+`/api/content/levels/{level}/vocabulary`; when it runs without the backend it
+falls back to the bundled copy in `web/apps/learner/public/data/vocabulary`.
+
 ## Test
 
 ```bash
 dotnet test DeutschShikhi.slnx
 ```
+
+The service tests start PostgreSQL and Redis containers, so the container runtime
+must be running.
 
 ```bash
 cd web && npx nx run-many -t lint test build
@@ -61,4 +71,5 @@ cd web && npx nx run-many -t lint test build
 
 - Service endpoints live under `/api/{service}/…`; `GET /api/{service}/info` reports name and version
 - Package versions are managed centrally in `Directory.Packages.props`
-- Integration events derive from `IntegrationEvent` in `DeutschShikhi.Contracts` and are named in the past tense
+- Integration events derive from `IntegrationEvent` in `DeutschShikhi.Contracts` and are named in the past tense;
+  each event has its own fan-out exchange (`Exchanges` in Contracts) and every consumer binds its own queue

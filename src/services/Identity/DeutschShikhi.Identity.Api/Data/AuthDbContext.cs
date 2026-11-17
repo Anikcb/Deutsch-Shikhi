@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
+using Wolverine.EntityFrameworkCore;
 
 namespace DeutschShikhi.Identity.Api.Data;
 
@@ -9,6 +10,8 @@ namespace DeutschShikhi.Identity.Api.Data;
 public sealed class AuthDbContext(DbContextOptions<AuthDbContext> options)
     : IdentityDbContext<AppUser, IdentityRole<Guid>, Guid>(options)
 {
+    public const string WolverineSchema = "wolverine";
+
     public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
 
     protected override void OnModelCreating(ModelBuilder builder)
@@ -30,6 +33,14 @@ public sealed class AuthDbContext(DbContextOptions<AuthDbContext> options)
             token.HasIndex(t => t.FamilyId);
             token.HasOne<AppUser>().WithMany().HasForeignKey(t => t.UserId).OnDelete(DeleteBehavior.Cascade);
         });
+
+        // Wolverine's outbox tables, so an event is saved in the same transaction as the data.
+        // Wolverine creates these tables itself at startup, so migrations leave them out.
+        builder.MapWolverineEnvelopeStorage(WolverineSchema);
+        foreach (var entity in builder.Model.GetEntityTypes().Where(e => e.GetSchema() == WolverineSchema))
+        {
+            builder.Entity(entity.ClrType).ToTable(t => t.ExcludeFromMigrations());
+        }
 
         // Fixed ids and stamps keep the seed stable, so migrations don't rewrite it each time.
         builder.Entity<IdentityRole<Guid>>().HasData(

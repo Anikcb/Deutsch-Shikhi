@@ -24,8 +24,11 @@ var blobs = builder.AddAzureStorage("storage")
 
 // ---------- Services (one database each) ----------
 var identity = AddService<Projects.DeutschShikhi_Identity_Api>(ServiceNames.Identity);
+// In Development the Content service imports content-samples/vocabulary on startup.
 var content = AddService<Projects.DeutschShikhi_Content_Api>(ServiceNames.Content)
-    .WithReference(redis).WaitFor(redis);
+    .WithReference(redis).WaitFor(redis)
+    .WithEnvironment("Content__SeedDirectory",
+        Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "../../../content-samples/vocabulary")));
 var assessment = AddService<Projects.DeutschShikhi_Assessment_Api>(ServiceNames.Assessment);
 var learning = AddService<Projects.DeutschShikhi_Learning_Api>(ServiceNames.Learning);
 var media = AddService<Projects.DeutschShikhi_Media_Api>(ServiceNames.Media)

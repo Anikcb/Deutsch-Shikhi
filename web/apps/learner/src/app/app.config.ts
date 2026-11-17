@@ -14,6 +14,7 @@ import {
   withInMemoryScrolling,
 } from '@angular/router';
 import { appRoutes } from './app.routes';
+import { offlineVocabularyInterceptor } from './data/vocabulary';
 import {
   provideClientHydration,
   withEventReplay,
@@ -31,7 +32,7 @@ export const appConfig: ApplicationConfig = {
         anchorScrolling: 'enabled',
       }),
     ),
-    provideHttpClient(withFetch(), withInterceptors([authInterceptor])),
+    provideHttpClient(withFetch(), withInterceptors([authInterceptor, offlineVocabularyInterceptor])),
     provideAuth(),
   ],
 };

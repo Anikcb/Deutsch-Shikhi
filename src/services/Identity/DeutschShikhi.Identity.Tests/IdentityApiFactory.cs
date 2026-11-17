@@ -1,6 +1,8 @@
 using DeutschShikhi.Common;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.AspNetCore.TestHost;
+using Wolverine;
 using Testcontainers.PostgreSql;
 
 namespace DeutschShikhi.Identity.Tests;
@@ -27,6 +29,10 @@ public sealed class IdentityApiFactory : WebApplicationFactory<Program>, IAsyncL
         builder.UseSetting(
             "ConnectionStrings:" + ServiceNames.Database(ServiceNames.Identity),
             database.GetConnectionString());
+
+        // No RabbitMQ in tests: Wolverine still stores and tracks outgoing messages, but does not send them.
+        builder.UseSetting("ConnectionStrings:messaging", "amqp://guest:guest@localhost:5672");
+        builder.ConfigureTestServices(services => services.DisableAllExternalWolverineTransports());
     }
 
     /// <summary>A client that leaves cookies alone, so tests can send exactly the cookie they mean to.</summary>

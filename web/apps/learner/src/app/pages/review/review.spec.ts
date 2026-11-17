@@ -46,7 +46,7 @@ describe('Review', () => {
     const fixture = TestBed.createComponent(Review);
     TestBed.tick();
     TestBed.inject(HttpTestingController)
-      .expectOne('/data/vocabulary/A1.json')
+      .expectOne('/api/content/levels/A1/vocabulary')
       .flush(WORDS);
     await fixture.whenStable();
     return { fixture, el: fixture.nativeElement as HTMLElement };

@@ -1,9 +1,11 @@
 using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;
+using DeutschShikhi.Contracts.Identity;
 using DeutschShikhi.Identity.Api.Auth;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.IdentityModel.JsonWebTokens;
+using Wolverine.Tracking;
 
 namespace DeutschShikhi.Identity.Tests;
 
@@ -31,6 +33,36 @@ public sealed class AuthEndpointsTests(IdentityApiFactory factory) : IClassFixtu
         Assert.Contains("httponly", cookie, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("samesite=strict", cookie, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("path=/api/identity/auth", cookie, StringComparison.OrdinalIgnoreCase);
+    }
+
+    [Fact]
+    public async Task Register_publishes_UserRegistered_for_other_services()
+    {
+        var request = AuthApi.NewLearner();
+        HttpResponseMessage? response = null;
+
+        var session = await factory.Services.TrackActivity()
+            .Timeout(TimeSpan.FromSeconds(30))
+            .ExecuteAndWaitAsync((Func<Wolverine.IMessageContext, Task>)(async _ => response = await client.RegisterAsync(request)));
+
+        var registered = session.Sent.SingleMessage<UserRegistered>();
+        var body = await response!.Content.ReadFromJsonAsync<AuthResponse>();
+        Assert.Equal(body!.User.Id, registered.UserId);
+        Assert.Equal(request.Email, registered.Email);
+        Assert.Equal("bn", registered.PreferredLanguage);
+    }
+
+    [Fact]
+    public async Task A_rejected_registration_publishes_nothing()
+    {
+        var email = AuthApi.NewEmail();
+        await client.RegisterAsync(AuthApi.NewLearner(email));
+
+        var session = await factory.Services.TrackActivity()
+            .Timeout(TimeSpan.FromSeconds(10))
+            .ExecuteAndWaitAsync((Func<Wolverine.IMessageContext, Task>)(_ => client.RegisterAsync(AuthApi.NewLearner(email))));
+
+        Assert.Empty(session.Sent.MessagesOf<UserRegistered>());
     }
 
     [Fact]

@@ -15,18 +15,14 @@
     }
   </div>
   <nav class="seg" aria-label="Level">
+    @for (code of levelCodes; track code) {
     <a
-      [routerLink]="['/levels', 'A1', 'vocabulary']"
+      [routerLink]="['/levels', code, 'vocabulary']"
       routerLinkActive
       ariaCurrentWhenActive="page"
-      >A1 · 296</a
+      >{{ code }}@if (levelCount(code); as count) { · {{ count }} }</a
     >
-    <a
-      [routerLink]="['/levels', 'A2', 'vocabulary']"
-      routerLinkActive
-      ariaCurrentWhenActive="page"
-      >A2 · 249</a
-    >
+    }
   </nav>
 </div>
 

@@ -1,4 +1,6 @@
 using DeutschShikhi.Common;
+using DeutschShikhi.Contracts;
+using DeutschShikhi.Contracts.Identity;
 using DeutschShikhi.Identity.Api.Auth;
 using DeutschShikhi.Identity.Api.Data;
 using DeutschShikhi.Identity.Api.Tokens;
@@ -7,12 +9,32 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Options;
+using Wolverine;
+using Wolverine.EntityFrameworkCore;
+using Wolverine.Postgresql;
+using Wolverine.RabbitMQ;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
 builder.AddApiDefaults();
-builder.AddNpgsqlDbContext<AuthDbContext>(ServiceNames.Database(ServiceNames.Identity));
+var databaseName = ServiceNames.Database(ServiceNames.Identity);
+
+// No automatic retries: Wolverine's outbox opens its own transaction, which retrying
+// strategies do not allow.
+builder.AddNpgsqlDbContext<AuthDbContext>(databaseName, settings => settings.DisableRetry = true);
+
+// Events go out through RabbitMQ with a durable outbox: they are stored in Postgres in the
+// same transaction as the account and delivered (with retries) once the transaction commits.
+builder.Host.UseWolverine(options =>
+{
+    options.PersistMessagesWithPostgresql(
+        builder.Configuration.GetConnectionString(databaseName)!, AuthDbContext.WolverineSchema);
+    options.UseEntityFrameworkCoreTransactions();
+    options.UseRabbitMq(new Uri(builder.Configuration.GetConnectionString("messaging")!)).AutoProvision();
+    options.PublishMessage<UserRegistered>().ToRabbitExchange(Exchanges.UserRegistered);
+    options.Policies.UseDurableOutboxOnAllSendingEndpoints();
+});
 
 builder.Services.AddValidation();
 builder.Services.TryAddSingleton(TimeProvider.System);

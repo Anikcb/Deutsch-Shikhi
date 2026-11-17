@@ -50,7 +50,7 @@ describe('Articles', () => {
     const fixture = TestBed.createComponent(Articles);
     TestBed.tick();
     TestBed.inject(HttpTestingController)
-      .expectOne('/data/vocabulary/A1.json')
+      .expectOne('/api/content/levels/A1/vocabulary')
       .flush([noun('Wohnung', 'die')]);
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;

@@ -1,14 +1,49 @@
 using DeutschShikhi.Common;
+using DeutschShikhi.Content.Api.Data;
+using DeutschShikhi.Content.Api.Vocabulary;
+using Microsoft.AspNetCore.OutputCaching;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
 builder.AddApiDefaults();
-builder.AddNpgsqlDataSource(ServiceNames.Database(ServiceNames.Content));
+builder.AddNpgsqlDbContext<ContentDbContext>(ServiceNames.Database(ServiceNames.Content));
+
+// Vocabulary is the same for every learner, so responses are cached in Redis and shared
+// by all Content instances. Each import clears the cache.
+builder.AddRedisOutputCache("redis");
+builder.Services.AddOutputCache(options =>
+    options.AddPolicy(PublicContentCachePolicy.Name, new PublicContentCachePolicy()));
+builder.Services.AddResponseCompression(options => options.EnableForHttps = true);
+
+builder.Services.TryAddSingleton(TimeProvider.System);
+builder.Services.AddScoped<VocabularyImporter>();
 
 var app = builder.Build();
 
+if (app.Environment.IsDevelopment())
+{
+    // Development only: production applies migrations and imports content as deployment steps.
+    await using var scope = app.Services.CreateAsyncScope();
+    await scope.ServiceProvider.GetRequiredService<ContentDbContext>().Database.MigrateAsync();
+
+    var seedDirectory = app.Configuration["Content:SeedDirectory"];
+    if (!string.IsNullOrWhiteSpace(seedDirectory))
+    {
+        await scope.ServiceProvider.GetRequiredService<VocabularyImporter>()
+            .ImportAsync(seedDirectory, CancellationToken.None);
+        await scope.ServiceProvider.GetRequiredService<IOutputCacheStore>()
+            .EvictByTagAsync(PublicContentCachePolicy.Tag, CancellationToken.None);
+    }
+}
+
+app.UseResponseCompression();
 app.UseApiDefaults(ServiceNames.Content);
+app.UseOutputCache();
+
+app.MapVocabularyEndpoints();
 app.MapDefaultEndpoints();
 
-app.Run();
+await app.RunAsync();

@@ -2,7 +2,11 @@ using System.Security.Claims;
 using DeutschShikhi.Identity.Api.Data;
 using DeutschShikhi.Identity.Api.Tokens;
 using Microsoft.AspNetCore.Http.HttpResults;
+using DeutschShikhi.Contracts.Identity;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
+using Wolverine.EntityFrameworkCore;
 using Microsoft.AspNetCore.Mvc;
 using JwtClaims = Microsoft.IdentityModel.JsonWebTokens.JwtRegisteredClaimNames;
 
@@ -44,6 +48,8 @@ public static class AuthEndpoints
     private static async Task<Results<Created<AuthResponse>, ValidationProblem, Conflict<ProblemDetails>>> Register(
         RegisterRequest request,
         UserManager<AppUser> users,
+        IUserStore<AppUser> userStore,
+        IDbContextOutbox<AuthDbContext> outbox,
         AccessTokenIssuer accessTokens,
         RefreshTokenStore refreshTokens,
         TimeProvider time,
@@ -63,25 +69,34 @@ public static class AuthEndpoints
             CreatedAt = time.GetUtcNow(),
         };
 
+        // The account, its role and the UserRegistered event are saved together below, so the
+        // Identity store (the same scoped instance UserManager uses) must not save on its own.
+        if (userStore is UserStore<AppUser, IdentityRole<Guid>, AuthDbContext, Guid> store)
+        {
+            store.AutoSaveChanges = false;
+        }
+
         var created = await users.CreateAsync(user, request.Password);
         if (!created.Succeeded)
         {
-            if (created.Errors.Any(e => e.Code is "DuplicateEmail" or "DuplicateUserName"))
-            {
-                return TypedResults.Conflict(new ProblemDetails
-                {
-                    Title = "Email already registered",
-                    Detail = "An account with this email already exists. Log in instead.",
-                    Status = StatusCodes.Status409Conflict,
-                });
-            }
-
-            return TypedResults.ValidationProblem(ToValidationErrors(created.Errors));
+            return created.Errors.Any(e => e.Code is "DuplicateEmail" or "DuplicateUserName")
+                ? EmailTaken()
+                : TypedResults.ValidationProblem(ToValidationErrors(created.Errors));
         }
 
         await users.AddToRoleAsync(user, RoleNames.Learner);
+        await outbox.PublishAsync(new UserRegistered(user.Id, email, user.DisplayName, user.PreferredLanguage));
 
-        // TODO(messaging): publish UserRegistered once the messaging library is chosen.
+        try
+        {
+            await outbox.SaveChangesAndFlushMessagesAsync(cancellationToken);
+        }
+        catch (DbUpdateException)
+        {
+            // Two registrations with the same email at the same moment: the unique index decides.
+            return EmailTaken();
+        }
+
         var response = await SignInAsync(user, users, accessTokens, refreshTokens, http, cancellationToken);
         return TypedResults.Created("/api/identity/me", response);
     }
@@ -214,6 +229,13 @@ public static class AuthEndpoints
                 : e.Code.Contains("Email", StringComparison.Ordinal) || e.Code.Contains("UserName", StringComparison.Ordinal) ? "email"
                 : string.Empty)
             .ToDictionary(g => g.Key, g => g.Select(e => e.Description).ToArray());
+
+    private static Conflict<ProblemDetails> EmailTaken() => TypedResults.Conflict(new ProblemDetails
+    {
+        Title = "Email already registered",
+        Detail = "An account with this email already exists. Log in instead.",
+        Status = StatusCodes.Status409Conflict,
+    });
 
     private static ProblemHttpResult WrongCredentials() => TypedResults.Problem(
         title: "Log-in failed",

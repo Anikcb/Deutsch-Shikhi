@@ -80,7 +80,11 @@ describe('VocabularyPage', () => {
     await harness.navigateByUrl(url, VocabularyPage);
     http = TestBed.inject(HttpTestingController);
     const level = url.split('/')[2].split('?')[0].toUpperCase();
-    const request = http.expectOne(`/data/vocabulary/${level}.json`);
+    http.expectOne('/api/content/levels').flush([
+      { code: 'A1', entries: 3, topics: [] },
+      { code: 'A2', entries: 2, topics: [] },
+    ]);
+    const request = http.expectOne(`/api/content/levels/${level}/vocabulary`);
     if (data) {
       request.flush(data);
     } else {
@@ -112,6 +116,15 @@ describe('VocabularyPage', () => {
     expect(cards()[0].textContent).toContain('বাড়ি');
     expect(cards()[1].textContent).toContain('plural only');
     expect(el().querySelector('h1')?.textContent).toContain('A1 Vocabulary');
+  });
+
+  it('shows the word count of each level from the Content service', async () => {
+    await open('/levels/A1/vocabulary', WORDS);
+
+    const levelLinks = Array.from(el().querySelectorAll('nav.seg a')).map((a) =>
+      a.textContent?.replace(/\s+/g, ' ').trim(),
+    );
+    expect(levelLinks).toEqual(['A1 · 3', 'A2 · 2']);
   });
 
   it('searches German, Bengali and English', async () => {
