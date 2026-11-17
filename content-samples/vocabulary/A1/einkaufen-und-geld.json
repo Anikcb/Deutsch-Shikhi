@@ -1,0 +1,1514 @@
+[
+  {
+    "word": "Geld",
+    "article": "das",
+    "plural": "Gelder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "টাকা, অর্থ",
+      "en": "money"
+    },
+    "examples": [
+      {
+        "de": "Ich habe das ganze Geld auf die Bank gebracht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Euro",
+    "article": "der",
+    "plural": "Euros",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ইউরো (মুদ্রা)",
+      "en": "euro (currency)"
+    },
+    "examples": [
+      {
+        "de": "100 Eurocent haben denselben Wert wie ein Euro."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Euro",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Markt",
+    "article": "der",
+    "plural": "Märkte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বাজার",
+      "en": "market"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Markt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Laden",
+    "article": "der",
+    "plural": "Läden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "দোকান",
+      "en": "shop"
+    },
+    "examples": [
+      {
+        "de": "Beiderseits der Hauptstraße gibt es viele Läden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Laden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Supermarkt",
+    "article": "der",
+    "plural": "Supermärkte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সুপারমার্কেট",
+      "en": "supermarket"
+    },
+    "examples": [
+      {
+        "de": "Jeden Samstag kaufe ich meine Lebensmittel im Supermarkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Supermarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bank",
+    "article": "die",
+    "plural": "Banken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ব্যাংক; বেঞ্চ",
+      "en": "bank; bench"
+    },
+    "examples": [
+      {
+        "de": "Sollen wir uns auf diese Bank setzen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Rechnung",
+    "article": "die",
+    "plural": "Rechnungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিল",
+      "en": "bill"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rechnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Trinkgeld",
+    "article": "das",
+    "plural": "Trinkgelder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বকশিশ",
+      "en": "tip"
+    },
+    "examples": [
+      {
+        "de": "Der hilfsbereite Kellner erhielt ein großzügiges Trinkgeld."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trinkgeld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Preis",
+    "article": "der",
+    "plural": "Preise",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "দাম",
+      "en": "price"
+    },
+    "examples": [
+      {
+        "de": "Der Preis von Wertpapieren wird als Kurs bezeichnet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Preis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rabatt",
+    "article": "der",
+    "plural": "Rabatte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "মূল্যছাড়",
+      "en": "discount"
+    },
+    "examples": [
+      {
+        "de": "Auf die Hose gibt es zehn Prozent Rabatt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rabatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Qualität",
+    "article": "die",
+    "plural": "Qualitäten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "মান",
+      "en": "quality"
+    },
+    "examples": [
+      {
+        "de": "Der Stoff mit der gröberen Qualität gefällt mir besser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Qualit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verkäufer",
+    "article": "der",
+    "plural": "Verkäufer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিক্রেতা (পুরুষ)",
+      "en": "shop assistant, salesperson (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Verkäufer wusste schon, warum er den Wagen loswerden wollte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verk%C3%A4ufer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verkäuferin",
+    "article": "die",
+    "plural": "Verkäuferinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিক্রেতা (নারী)",
+      "en": "shop assistant, salesperson (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Verkäuferin wusste schon, warum sie den Wagen loswerden wollte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verk%C3%A4uferin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Öffnungszeit",
+    "article": "die",
+    "plural": "Öffnungszeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "খোলার সময়",
+      "en": "opening hours"
+    },
+    "examples": [
+      {
+        "de": "Die Öffnungszeiten der Geschäfte könnten flexibler gestaltet werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%96ffnungszeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Karte",
+    "article": "die",
+    "plural": "Karten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "কার্ড; টিকিট; মানচিত্র",
+      "en": "card; ticket; map"
+    },
+    "examples": [
+      {
+        "de": "Leg eine Karte ins Buch hinein, wo du aufhörst zu lesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Karte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "billig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সস্তা",
+      "en": "cheap"
+    },
+    "examples": [
+      {
+        "de": "Es ist nur billig, so zu entscheiden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/billig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "teuer",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "দামি",
+      "en": "expensive"
+    },
+    "examples": [
+      {
+        "de": "Er hat ihr einen sehr teuren Ring geschenkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/teuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verkaufen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিক্রি করা",
+      "en": "to sell"
+    },
+    "examples": [
+      {
+        "de": "Ich verkaufe mein Auto."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verkaufe",
+        "du": "verkaufst",
+        "er": "verkauft",
+        "wir": "verkaufen",
+        "ihr": "verkauft",
+        "sie": "verkaufen"
+      },
+      "praeteritum": "verkaufte",
+      "partizip2": "verkauft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verkaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Marke",
+    "article": "die",
+    "plural": "Marken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ব্র্যান্ড",
+      "en": "brand"
+    },
+    "examples": [
+      {
+        "de": "Rinder werden mit Ohrenmarken versehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Marke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geöffnet haben",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "খোলা থাকা",
+      "en": "to be open (shop, office)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geschlossen haben",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বন্ধ থাকা",
+      "en": "to be closed (shop, office)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschäft",
+    "article": "das",
+    "plural": "Geschäfte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "দোকান; ব্যবসা",
+      "en": "shop, store; business"
+    },
+    "examples": [
+      {
+        "de": "Claas und Saxbert machen schon seit 20 Jahren miteinander Geschäfte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kunde",
+    "article": "der",
+    "plural": "Kunden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ক্রেতা, গ্রাহক (পুরুষ)",
+      "en": "customer (male)"
+    },
+    "examples": [
+      {
+        "de": "Du musst zu Kunden immer nett sein, auch wenn du sie nicht ausstehen kannst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kundin",
+    "article": "die",
+    "plural": "Kundinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ক্রেতা, গ্রাহক (নারী)",
+      "en": "customer (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie ist schon lange Kundin bei uns."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kundin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zurückgeben",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ফেরত দেওয়া",
+      "en": "to give back, to return"
+    },
+    "examples": [
+      {
+        "de": "Petra hat sich von Sybille 30 Euro geliehen, aber das Geld nie zurückgegeben."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zurück",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gebe zurück",
+        "du": "gibst zurück",
+        "er": "gibt zurück",
+        "wir": "geben zurück",
+        "ihr": "gebt zurück",
+        "sie": "geben zurück"
+      },
+      "praeteritum": "gab zurück",
+      "partizip2": "zurückgegeben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zur%C3%BCckgeben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lebensmittel",
+    "article": "das",
+    "plural": "Lebensmittel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "খাদ্যদ্রব্য, মুদি সামগ্রী",
+      "en": "food, groceries"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lebensmittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umsonst",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিনামূল্যে; বৃথা",
+      "en": "free (of charge); in vain"
+    },
+    "examples": [
+      {
+        "de": "Kinder dürfen umsonst mitfahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umsonst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pfund",
+    "article": "das",
+    "plural": "Pfunde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "পাউন্ড (৫০০ গ্রাম)",
+      "en": "pound (500 g)"
+    },
+    "examples": [
+      {
+        "de": "Meine Oma sollte damals ein halbes Pfund Butter kaufen, und das war Luxus!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pfund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gramm",
+    "article": "das",
+    "plural": "Gramme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "গ্রাম",
+      "en": "gram"
+    },
+    "examples": [
+      {
+        "de": "Mit Sport kann man die überschüssigen Gramme des Winters loswerden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gramm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kilo",
+    "article": "das",
+    "plural": "Kilo",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "কেজি",
+      "en": "kilo"
+    },
+    "examples": [
+      {
+        "de": "Dieser Gegenstand wiegt knapp ein Kilo."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kilo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bäckerei",
+    "article": "die",
+    "plural": "Bäckereien",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বেকারি",
+      "en": "bakery"
+    },
+    "examples": [
+      {
+        "de": "Wo ist die nächste Bäckerei in diesem Ort?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dose",
+    "article": "die",
+    "plural": "Dosen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "কৌটা, টিন",
+      "en": "tin, can"
+    },
+    "examples": [
+      {
+        "de": "Als die Dose herunter fiel, sprang der Deckel auf und der Inhalt fiel heraus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Liter",
+    "article": "der",
+    "plural": "Liter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "লিটার",
+      "en": "litre"
+    },
+    "examples": [
+      {
+        "de": "Das Auto hat einen Hubraum von 2,6 Litern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Liter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Menge",
+    "article": "die",
+    "plural": "Mengen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "পরিমাণ",
+      "en": "amount, quantity"
+    },
+    "examples": [
+      {
+        "de": "Das Medikament ist nur in kleinen Mengen einzunehmen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Menge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Metzgerei",
+    "article": "die",
+    "plural": "Metzgereien",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "মাংসের দোকান",
+      "en": "butcher's shop"
+    },
+    "examples": [
+      {
+        "de": "Fleisch und Wurst kauft man am besten in der Metzgerei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Metzgerei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Packung",
+    "article": "die",
+    "plural": "Packungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "প্যাকেট",
+      "en": "packet, pack"
+    },
+    "examples": [
+      {
+        "de": "Die Packungen aus Papier sammeln wir in diesem Container."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Packung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stück",
+    "article": "das",
+    "plural": "Stücke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "টুকরা",
+      "en": "piece"
+    },
+    "examples": [
+      {
+        "de": "Brich mir bitte ein Stück Brot ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/St%C3%BCck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich hätte gern …",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আমি … নিতে চাই",
+      "en": "I would like …"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Darf es sonst noch was sein?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আর কিছু লাগবে?",
+      "en": "would you like anything else?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das macht dann …",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "তাহলে মোট … হলো",
+      "en": "that comes to …"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haben Sie sonst noch einen Wunsch?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আপনার আর কিছু লাগবে?",
+      "en": "would you like anything else?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tüte",
+    "article": "die",
+    "plural": "Tüten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ব্যাগ, ঠোঙা",
+      "en": "bag (plastic or paper)"
+    },
+    "examples": [
+      {
+        "de": "Ich habe vom Markt eine Tüte Pflaumen mitgebracht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%BCte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was darf es sein?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "কী দেব আপনাকে?",
+      "en": "what would you like?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was hätten Sie gern?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আপনি কী নিতে চান?",
+      "en": "what would you like?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was kann ich für Sie tun?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আপনার জন্য কী করতে পারি?",
+      "en": "what can I do for you?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zurückbekommen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ফেরত পাওয়া",
+      "en": "to get back"
+    },
+    "examples": [
+      {
+        "de": "Er hatte das Buch seiner Freundin geliehen, aber nie wieder zurückbekommen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zurück",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bekomme zurück",
+        "du": "bekommst zurück",
+        "er": "bekommt zurück",
+        "wir": "bekommen zurück",
+        "ihr": "bekommt zurück",
+        "sie": "bekommen zurück"
+      },
+      "praeteritum": "bekam zurück",
+      "partizip2": "zurückbekommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zur%C3%BCckbekommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Angebot sein",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ছাড়ে পাওয়া যাওয়া",
+      "en": "to be on offer"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "günstig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সস্তা, সাশ্রয়ী",
+      "en": "inexpensive, good value"
+    },
+    "examples": [
+      {
+        "de": "Diese Äpfel sind heute besonders günstig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/g%C3%BCnstig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Discounter",
+    "article": "der",
+    "plural": "Discounter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "কম দামের সুপারমার্কেট",
+      "en": "discount store"
+    },
+    "examples": [
+      {
+        "de": "Aldi und Kik sind Discounter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Discounter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Produkt",
+    "article": "das",
+    "plural": "Produkte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "পণ্য",
+      "en": "product"
+    },
+    "examples": [
+      {
+        "de": "Dieser Drucker ist unser neuestes Produkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Produkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sie wünschen?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আপনার কী লাগবে?",
+      "en": "can I help you?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie teuer sind die Tomaten?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "টমেটোর দাম কত?",
+      "en": "how much are the tomatoes?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wochenmarkt",
+    "article": "der",
+    "plural": "Wochenmärkte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সাপ্তাহিক বাজার, হাট",
+      "en": "weekly market"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wochenmarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Portemonnaie",
+    "article": "das",
+    "plural": "Portemonnaies",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "মানিব্যাগ",
+      "en": "wallet, purse"
+    },
+    "examples": [
+      {
+        "de": "Kannst Du mir zehn Euro leihen? Ich habe mein Portemonnaie daheim liegenlassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Portemonnaie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrradgeschäft",
+    "article": "das",
+    "plural": "Fahrradgeschäfte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সাইকেলের দোকান",
+      "en": "bicycle shop"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kosten",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "দাম হওয়া",
+      "en": "to cost"
+    },
+    "examples": [
+      {
+        "de": "Diese Vase hat ihn sehr viel Geld gekostet."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "koste",
+        "du": "kostest",
+        "er": "kostet",
+        "wir": "kosten",
+        "ihr": "kostet",
+        "sie": "kosten"
+      },
+      "praeteritum": "kostete",
+      "partizip2": "gekostet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kosten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonst noch etwas?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "আর কিছু?",
+      "en": "anything else?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Korb",
+    "article": "der",
+    "plural": "Körbe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ঝুড়ি",
+      "en": "basket"
+    },
+    "examples": [
+      {
+        "de": "Sie brachten ihrer Großmutter einen Korb voll leuchtend roter Äpfel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Korb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Quittung",
+    "article": "die",
+    "plural": "Quittungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "রসিদ",
+      "en": "receipt"
+    },
+    "examples": [
+      {
+        "de": "Die Quittungen sollte man für spätere Garantieansprüche sorgfältig aufbewahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Quittung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "EC-Karte",
+    "article": "die",
+    "plural": "EC-Karten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ডেবিট কার্ড",
+      "en": "debit card"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreditkarte",
+    "article": "die",
+    "plural": "Kreditkarten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ক্রেডিট কার্ড",
+      "en": "credit card"
+    },
+    "examples": [
+      {
+        "de": "Er bezahlte die Rechnung für das Dinner mit Kreditkarte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreditkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bargeld",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "নগদ টাকা",
+      "en": "cash"
+    },
+    "examples": [
+      {
+        "de": "Tut mir leid, ich habe kein Bargeld im Haus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bargeld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geldautomat",
+    "article": "der",
+    "plural": "Geldautomaten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "এটিএম মেশিন",
+      "en": "cash machine, ATM"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geldautomat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bankkarte",
+    "article": "die",
+    "plural": "Bankkarten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ব্যাংক কার্ড",
+      "en": "bank card"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bankkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "PIN",
+    "article": "die",
+    "plural": "PINs",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "পিন নম্বর",
+      "en": "PIN"
+    },
+    "examples": [
+      {
+        "de": "Für Online-Banking benötigt man eine PIN."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/PIN",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betrag",
+    "article": "der",
+    "plural": "Beträge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "টাকার অঙ্ক",
+      "en": "amount, sum"
+    },
+    "examples": [
+      {
+        "de": "Aus dem Gewicht kann man dann den Betrag an Kupfer errechnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterschrift",
+    "article": "die",
+    "plural": "Unterschriften",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "স্বাক্ষর",
+      "en": "signature"
+    },
+    "examples": [
+      {
+        "de": "Mit seiner Unterschrift bestätigte er den Kreditvertrag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterschrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

@@ -95,26 +95,6 @@
     ]
   },
   {
-    "word": "Vertrag",
-    "article": "der",
-    "plural": "Verträge",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Arbeit und Beruf",
-    "meanings": {
-      "bn": "চুক্তি",
-      "en": "agreement, contract"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Vertrag",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Besprechung",
     "article": "die",
     "plural": "Besprechungen",
@@ -173,31 +153,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Praktikum",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Ausbildung",
-    "article": "die",
-    "plural": "Ausbildungen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Arbeit und Beruf",
-    "meanings": {
-      "bn": "বৃত্তিমূলক প্রশিক্ষণ",
-      "en": "vocational training, apprenticeship"
-    },
-    "examples": [
-      {
-        "de": "Die Ausbildung schließt mit einer staatlichen Prüfung ab."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Ausbildung",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -380,42 +335,6 @@
     ]
   },
   {
-    "word": "unterschreiben",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Arbeit und Beruf",
-    "meanings": {
-      "bn": "সই করা",
-      "en": "sign"
-    },
-    "examples": [
-      {
-        "de": "Ich habe den Vertrag jetzt unterschrieben."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "unterschreibe",
-        "du": "unterschreibst",
-        "er": "unterschreibt",
-        "wir": "unterschreiben",
-        "ihr": "unterschreibt",
-        "sie": "unterschreiben"
-      },
-      "praeteritum": "unterschrieb",
-      "partizip2": "unterschrieben"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/unterschreiben",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "arbeitslos",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -455,6 +374,1679 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/selbstst%C3%A4ndig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitserlaubnis",
+    "article": "die",
+    "plural": "Arbeitserlaubnisse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজের অনুমতি",
+      "en": "work permit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitserlaubnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erfolg",
+    "article": "der",
+    "plural": "Erfolge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সাফল্য",
+      "en": "success"
+    },
+    "examples": [
+      {
+        "de": "Ich habe versucht es zu reparieren – leider ohne Erfolg."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erfolg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erfolgreich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সফল",
+      "en": "successful"
+    },
+    "examples": [
+      {
+        "de": "Die Fußballmannschaft hatte ein erfolgreiches Spiel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erfolgreich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Firma",
+    "article": "die",
+    "plural": "Firmen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কোম্পানি, প্রতিষ্ঠান",
+      "en": "company, firm"
+    },
+    "examples": [
+      {
+        "de": "Der Rechtsformzusatz ist Bestandteil der Firma."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Firma",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ziel",
+    "article": "das",
+    "plural": "Ziele",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "লক্ষ্য; গন্তব্য",
+      "en": "goal, aim; destination"
+    },
+    "examples": [
+      {
+        "de": "Unser gemeinsames Ziel ist die Verbesserung der Lebensqualität."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ziel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vereinbaren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ঠিক করা, সম্মত হওয়া",
+      "en": "to arrange, to agree on"
+    },
+    "examples": [
+      {
+        "de": "Das genaue Vorgehen in diesem Projekt muss erst noch vereinbart werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vereinbare",
+        "du": "vereinbarst",
+        "er": "vereinbart",
+        "wir": "vereinbaren",
+        "ihr": "vereinbart",
+        "sie": "vereinbaren"
+      },
+      "praeteritum": "vereinbarte",
+      "partizip2": "vereinbart"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vereinbaren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorgesetzte",
+    "article": "der",
+    "plural": "Vorgesetzten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ঊর্ধ্বতন কর্মকর্তা",
+      "en": "superior, boss (der/die Vorgesetzte)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Altenpfleger",
+    "article": "der",
+    "plural": "Altenpfleger",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বৃদ্ধদের সেবাকর্মী",
+      "en": "care worker for the elderly (male)"
+    },
+    "examples": [
+      {
+        "de": "Ohne Altenpfleger kommt er nicht mehr zurecht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Altenpfleger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Altenpflegerin",
+    "article": "die",
+    "plural": "Altenpflegerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বৃদ্ধদের সেবাকর্মী (নারী)",
+      "en": "care worker for the elderly (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie hat eine Ausbildung zur Altenpflegerin gemacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Altenpflegerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschäftsreise",
+    "article": "die",
+    "plural": "Geschäftsreisen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিসের কাজে ভ্রমণ",
+      "en": "business trip"
+    },
+    "examples": [
+      {
+        "de": "Der Chef ging wegen einigen Angelegenheiten auf eine Geschäftsreise."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ftsreise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufgabe",
+    "article": "die",
+    "plural": "Aufgaben",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দায়িত্ব; অনুশীলনী",
+      "en": "task; exercise"
+    },
+    "examples": [
+      {
+        "de": "Meine vordringlichste Aufgabe ist es jetzt, mich um die Kinder zu kümmern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufgabe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ehrenamtlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্বেচ্ছাসেবী",
+      "en": "voluntary, unpaid"
+    },
+    "examples": [
+      {
+        "de": "Er arbeitete ehrenamtlich bei einer Hilfsorganisation."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ehrenamtlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Projekt",
+    "article": "das",
+    "plural": "Projekte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রকল্প",
+      "en": "project"
+    },
+    "examples": [
+      {
+        "de": "Ein solch großes Projekt sollte professionell betreut werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Projekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zu tun haben",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজ থাকা",
+      "en": "to be busy, to have things to do"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Absage",
+    "article": "die",
+    "plural": "Absagen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বাতিল; প্রত্যাখ্যান",
+      "en": "cancellation; rejection"
+    },
+    "examples": [
+      {
+        "de": "Zu unserer geplanten Reise muss ich dir leider eine Absage erteilen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Absage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorstellungsgespräch",
+    "article": "das",
+    "plural": "Vorstellungsgespräche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরির সাক্ষাৎকার",
+      "en": "job interview"
+    },
+    "examples": [
+      {
+        "de": "Am Montag habe ich ein Vorstellungsgespräch bei einer ansässigen Firma."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorstellungsgespr%C3%A4ch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zusage",
+    "article": "die",
+    "plural": "Zusagen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সম্মতি",
+      "en": "acceptance, confirmation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zusage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chance",
+    "article": "die",
+    "plural": "Chancen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সুযোগ",
+      "en": "chance, opportunity"
+    },
+    "examples": [
+      {
+        "de": "Du bekommst eine Chance."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chance",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gründen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রতিষ্ঠা করা",
+      "en": "to found, to set up"
+    },
+    "examples": [
+      {
+        "de": "Wir wollen einen neuen Verein gründen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gründe",
+        "du": "gründest",
+        "er": "gründet",
+        "wir": "gründen",
+        "ihr": "gründet",
+        "sie": "gründen"
+      },
+      "praeteritum": "gründete",
+      "partizip2": "gegründet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gr%C3%BCnden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ehrenamt",
+    "article": "das",
+    "plural": "Ehrenämter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্বেচ্ছাসেবী কাজ",
+      "en": "voluntary work"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ehrenamt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "übernehmen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দায়িত্ব নেওয়া",
+      "en": "to take over; to take on"
+    },
+    "examples": [
+      {
+        "de": "Ich übernehme diese Arbeit gerne."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "übernehme",
+        "du": "übernimmst",
+        "er": "übernimmt",
+        "wir": "übernehmen",
+        "ihr": "übernehmt",
+        "sie": "übernehmen"
+      },
+      "praeteritum": "übernahm",
+      "partizip2": "übernommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCbernehmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beschäftigt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ব্যস্ত",
+      "en": "busy"
+    },
+    "examples": [
+      {
+        "de": "Ich bin momentan sehr beschäftigt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besch%C3%A4ftigt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reparatur",
+    "article": "die",
+    "plural": "Reparaturen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মেরামত",
+      "en": "repair"
+    },
+    "examples": [
+      {
+        "de": "Dieses Fahrrad hat aber dringend eine Reparatur nötig!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reparatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Techniker",
+    "article": "der",
+    "plural": "Techniker",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "টেকনিশিয়ান",
+      "en": "technician (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Techniker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betrieb",
+    "article": "der",
+    "plural": "Betriebe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রতিষ্ঠান",
+      "en": "business, company"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Jahrmarkt herrscht reger Betrieb."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betrieb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachtschicht",
+    "article": "die",
+    "plural": "Nachtschichten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "রাতের শিফট",
+      "en": "night shift"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachtschicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eine Ausbildung machen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশাগত প্রশিক্ষণ নেওয়া",
+      "en": "to do vocational training"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Direktor",
+    "article": "der",
+    "plural": "Direktoren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পরিচালক",
+      "en": "director, head (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Direktor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Karriere",
+    "article": "die",
+    "plural": "Karrieren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশাজীবন, ক্যারিয়ার",
+      "en": "career"
+    },
+    "examples": [
+      {
+        "de": "Eine große Karriere ist ihm leider nicht gelungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Karriere",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "motivieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অনুপ্রাণিত করা",
+      "en": "to motivate"
+    },
+    "examples": [
+      {
+        "de": "Wir sollen die Arbeitnehmer mehr motivieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "motiviere",
+        "du": "motivierst",
+        "er": "motiviert",
+        "wir": "motivieren",
+        "ihr": "motiviert",
+        "sie": "motivieren"
+      },
+      "praeteritum": "motivierte",
+      "partizip2": "motiviert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/motivieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Angestellte",
+    "article": "der",
+    "plural": "Angestellten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কর্মচারী",
+      "en": "employee (der/die Angestellte)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dolmetscher",
+    "article": "der",
+    "plural": "Dolmetscher",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দোভাষী",
+      "en": "interpreter (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dolmetscher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entwickeln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "উন্নয়ন করা",
+      "en": "to develop"
+    },
+    "examples": [
+      {
+        "de": "Wir müssen dafür ein neues Konzept entwickeln."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entwickle",
+        "du": "entwickelst",
+        "er": "entwickelt",
+        "wir": "entwickeln",
+        "ihr": "entwickelt",
+        "sie": "entwickeln"
+      },
+      "praeteritum": "entwickelte",
+      "partizip2": "entwickelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entwickeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschäftsführer",
+    "article": "der",
+    "plural": "Geschäftsführer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ব্যবস্থাপনা পরিচালক",
+      "en": "managing director (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ftsf%C3%BChrer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handwerk",
+    "article": "das",
+    "plural": "Handwerke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কারিগরি পেশা",
+      "en": "craft, trade"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handwerk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Journalist",
+    "article": "der",
+    "plural": "Journalisten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সাংবাদিক",
+      "en": "journalist (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Minister empfing die Journalisten zu einer Presseerklärung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Journalist",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitgeber",
+    "article": "der",
+    "plural": "Arbeitgeber",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "নিয়োগকর্তা",
+      "en": "employer"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitgeber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitsplatz",
+    "article": "der",
+    "plural": "Arbeitsplätze",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কর্মস্থল; চাকরি",
+      "en": "workplace; job"
+    },
+    "examples": [
+      {
+        "de": "Mein Arbeitsplatz ist dahinten, neben Hans."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitsplatz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Berufserfahrung",
+    "article": "die",
+    "plural": "Berufserfahrungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজের অভিজ্ঞতা",
+      "en": "work experience"
+    },
+    "examples": [
+      {
+        "de": "Vom Bewerber wird einschlägige Berufserfahrung im Pipelinebau verlangt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Berufserfahrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fähigkeit",
+    "article": "die",
+    "plural": "Fähigkeiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দক্ষতা",
+      "en": "ability, skill"
+    },
+    "examples": [
+      {
+        "de": "Im Berufsleben muss man über bestimmte Fähigkeiten verfügen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/F%C3%A4higkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "motiviert",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অনুপ্রাণিত",
+      "en": "motivated"
+    },
+    "examples": [
+      {
+        "de": "Er war sehr motiviert, den Wettkampf zu gewinnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/motiviert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schicht",
+    "article": "die",
+    "plural": "Schichten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "শিফট",
+      "en": "shift"
+    },
+    "examples": [
+      {
+        "de": "In diesem Bereich liegen einige Schichten Lehm und Eisenerz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schreiner",
+    "article": "der",
+    "plural": "Schreiner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাঠমিস্ত্রি",
+      "en": "carpenter (male)"
+    },
+    "examples": [
+      {
+        "de": "Den Schrank haben wir uns vom Schreiner machen lassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schreiner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stellenanzeige",
+    "article": "die",
+    "plural": "Stellenanzeigen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরির বিজ্ঞাপন",
+      "en": "job advertisement"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stellenanzeige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tätigkeit",
+    "article": "die",
+    "plural": "Tätigkeiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজ, কার্যক্রম",
+      "en": "activity, work"
+    },
+    "examples": [
+      {
+        "de": "Ihr Tag ist mit den verschiedensten Tätigkeiten ausgefüllt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%A4tigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "teamfähig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দলে কাজ করতে সক্ষম",
+      "en": "good at teamwork"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/teamf%C3%A4hig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teilzeit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "খণ্ডকালীন",
+      "en": "part-time"
+    },
+    "examples": [
+      {
+        "de": "Viele Leute arbeiten nur Teilzeit und verdienen daher auch nicht voll."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teilzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Vollzeit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পূর্ণকালীন",
+      "en": "full-time"
+    },
+    "examples": [
+      {
+        "de": "Viele Ärztinnen bleiben auch als Mütter Vollzeit berufstätig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vollzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitnehmer",
+    "article": "der",
+    "plural": "Arbeitnehmer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কর্মচারী",
+      "en": "employee (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Aufschwung ist da – doch die Masse der Arbeitnehmer hat davon wenig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitnehmer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "befristet",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "নির্দিষ্ট মেয়াদের",
+      "en": "fixed-term"
+    },
+    "examples": [
+      {
+        "de": "Der Mietvertrag ist auf drei Jahre befristet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/befristet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewerber",
+    "article": "der",
+    "plural": "Bewerber",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আবেদনকারী",
+      "en": "applicant (male)"
+    },
+    "examples": [
+      {
+        "de": "Wer nur Bewerber ist, weiß noch nicht, ob seine Bewerbung Erfolg haben wird."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewerber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewerberin",
+    "article": "die",
+    "plural": "Bewerberinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আবেদনকারী (নারী)",
+      "en": "applicant (female)"
+    },
+    "examples": [
+      {
+        "de": "Wer nur Bewerberin ist, weiß noch nicht, ob ihre Bewerbung Erfolg haben wird."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewerberin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einstellen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "নিয়োগ দেওয়া",
+      "en": "to employ, to hire"
+    },
+    "examples": [
+      {
+        "de": "Die Firma stellte letztes Jahr 10 weitere Sachbearbeiter ein."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stelle ein",
+        "du": "stellst ein",
+        "er": "stellt ein",
+        "wir": "stellen ein",
+        "ihr": "stellt ein",
+        "sie": "stellen ein"
+      },
+      "praeteritum": "stellte ein",
+      "partizip2": "eingestellt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einstellen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lehre",
+    "article": "die",
+    "plural": "Lehren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "শিক্ষানবিশি",
+      "en": "apprenticeship"
+    },
+    "examples": [
+      {
+        "de": "Die Lehre der Astrophysik ist ein Wissenszweig mit Zukunft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lehre",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lohn",
+    "article": "der",
+    "plural": "Löhne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মজুরি",
+      "en": "wage"
+    },
+    "examples": [
+      {
+        "de": "Die Gewerkschaften fordern höhere Löhne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lohn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Personalchef",
+    "article": "der",
+    "plural": "Personalchefs",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মানবসম্পদ প্রধান",
+      "en": "head of HR (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Personalchef",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sozialversicherung",
+    "article": "die",
+    "plural": "Sozialversicherungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সামাজিক বিমা",
+      "en": "social insurance"
+    },
+    "examples": [
+      {
+        "de": "Die Beiträge zur Sozialversicherung sind erneut gestiegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sozialversicherung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bruttogehalt",
+    "article": "das",
+    "plural": "Bruttogehälter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মোট বেতন (কর কাটার আগে)",
+      "en": "gross salary"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nettogehalt",
+    "article": "das",
+    "plural": "Nettogehälter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "নিট বেতন (কর কাটার পর)",
+      "en": "net salary"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Messe",
+    "article": "die",
+    "plural": "Messen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বাণিজ্য মেলা; গির্জার প্রার্থনা",
+      "en": "trade fair; mass (church)"
+    },
+    "examples": [
+      {
+        "de": "Die Messe beginnt um 10:00 Uhr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Messe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wissenschaftler",
+    "article": "der",
+    "plural": "Wissenschaftler",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বিজ্ঞানী",
+      "en": "scientist (male)"
+    },
+    "examples": [
+      {
+        "de": "Ratlos saß der Wissenschaftler über seinen Nachschlagewerken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wissenschaftler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Praktikant",
+    "article": "der",
+    "plural": "Praktikanten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ইন্টার্ন",
+      "en": "intern (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Praktikant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Praktikantin",
+    "article": "die",
+    "plural": "Praktikantinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ইন্টার্ন (নারী)",
+      "en": "intern (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Praktikantin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auftrag",
+    "article": "der",
+    "plural": "Aufträge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দায়িত্ব, অর্ডার",
+      "en": "order, assignment"
+    },
+    "examples": [
+      {
+        "de": "Ich hole im Auftrag meiner Eltern das Paket ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auftrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "produzieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "উৎপাদন করা",
+      "en": "to produce"
+    },
+    "examples": [
+      {
+        "de": "Die Fabrik produziert Reifen für Baumaschinen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "produziere",
+        "du": "produzierst",
+        "er": "produziert",
+        "wir": "produzieren",
+        "ihr": "produziert",
+        "sie": "produzieren"
+      },
+      "praeteritum": "produzierte",
+      "partizip2": "produziert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/produzieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Technik",
+    "article": "die",
+    "plural": "Techniken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রযুক্তি; কৌশল",
+      "en": "technology; technique"
+    },
+    "examples": [
+      {
+        "de": "Zum Malen eines Gemäldes bedarf es verschiedenster Techniken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Technik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Roboter",
+    "article": "der",
+    "plural": "Roboter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "রোবট",
+      "en": "robot"
+    },
+    "examples": [
+      {
+        "de": "Durch Roboter wurden viele Arbeitskräfte ersetzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Roboter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "herstellen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "তৈরি করা",
+      "en": "to produce, to make"
+    },
+    "examples": [
+      {
+        "de": "Feuerzeuge stellen wir nicht mehr her."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "her",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stelle her",
+        "du": "stellst her",
+        "er": "stellt her",
+        "wir": "stellen her",
+        "ihr": "stellt her",
+        "sie": "stellen her"
+      },
+      "praeteritum": "stellte her",
+      "partizip2": "hergestellt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/herstellen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Maschine",
+    "article": "die",
+    "plural": "Maschinen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "যন্ত্র",
+      "en": "machine"
+    },
+    "examples": [
+      {
+        "de": "Die Maschinen liefen auf Hochtouren, um die Stückkosten niedrig zu halten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Maschine",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

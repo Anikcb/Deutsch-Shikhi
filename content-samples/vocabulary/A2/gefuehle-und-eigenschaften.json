@@ -1,51 +1,5 @@
 [
   {
-    "word": "freundlich",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "বন্ধুসুলভ",
-      "en": "friendly"
-    },
-    "examples": [
-      {
-        "de": "Der Verkäufer ist freundlich."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/freundlich",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "nett",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "ভালো, সদয়",
-      "en": "nice, kind"
-    },
-    "examples": [
-      {
-        "de": "Die Tochter des neuen Nachbars ist ein nettes Mädchen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/nett",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "lustig",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -161,52 +115,6 @@
     ]
   },
   {
-    "word": "ruhig",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "শান্ত",
-      "en": "quiet, calm"
-    },
-    "examples": [
-      {
-        "de": "Wir verleben einen ruhigen Nachmittag."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/ruhig",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "laut",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "জোরে, উচ্চস্বরে",
-      "en": "loud"
-    },
-    "examples": [
-      {
-        "de": "Dreh bitte mal das Radio lauter!"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/laut",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "höflich",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -241,75 +149,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/ehrlich",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "interessant",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "আকর্ষণীয়",
-      "en": "interesting"
-    },
-    "examples": [
-      {
-        "de": "Indien ist ein sehr interessantes Land."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/interessant",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "langweilig",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "বিরক্তিকর",
-      "en": "boring, dull"
-    },
-    "examples": [
-      {
-        "de": "Das ist ein langweiliges Buch."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/langweilig",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "wichtig",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "গুরুত্বপূর্ণ",
-      "en": "important"
-    },
-    "examples": [
-      {
-        "de": "Es ist ihm wichtig, dass du es weißt."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/wichtig",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -363,98 +202,6 @@
     ]
   },
   {
-    "word": "bequem",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "আরামদায়ক",
-      "en": "comfortable, comfy"
-    },
-    "examples": [
-      {
-        "de": "Das Sofa ist sehr bequem."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/bequem",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "sauber",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "পরিষ্কার",
-      "en": "clean"
-    },
-    "examples": [
-      {
-        "de": "Das Hemd ist sauber."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/sauber",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schmutzig",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "নোংরা",
-      "en": "dirty, filthy"
-    },
-    "examples": [
-      {
-        "de": "Die Tischdecke war schmutzig."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schmutzig",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "frei",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Gefühle und Eigenschaften",
-    "meanings": {
-      "bn": "মুক্ত, খালি",
-      "en": "free"
-    },
-    "examples": [
-      {
-        "de": "Ich bin ein freier Mann und mache, was ich machen kann."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/frei",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "besetzt",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -496,22 +243,35 @@
     ]
   },
   {
-    "word": "spät",
+    "word": "Interesse an etwas haben",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কোনো কিছুতে আগ্রহ থাকা",
+      "en": "to be interested in something"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fremd",
     "partOfSpeech": "adjective",
     "level": "A2",
     "topic": "Gefühle und Eigenschaften",
     "meanings": {
-      "bn": "দেরিতে",
-      "en": "late, tardy"
+      "bn": "বিদেশি; অপরিচিত",
+      "en": "foreign; unfamiliar"
     },
     "examples": [
       {
-        "de": "Wir feierten bis in die späte Nacht."
+        "de": "Das war mir bisher fremd."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "url": "https://de.wiktionary.org/wiki/fremd",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -519,23 +279,3429 @@
     ]
   },
   {
-    "word": "früh",
-    "partOfSpeech": "adjective",
+    "word": "weinen",
+    "partOfSpeech": "verb",
     "level": "A2",
     "topic": "Gefühle und Eigenschaften",
     "meanings": {
-      "bn": "তাড়াতাড়ি, ভোরে",
-      "en": "early"
+      "bn": "কাঁদা",
+      "en": "to cry"
     },
     "examples": [
       {
-        "de": "Nach der sehr langen Feier gingen die Gäste erst am frühen Morgen."
+        "de": "Hast du schon wieder die ganze Nacht lang geweint?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "weine",
+        "du": "weinst",
+        "er": "weint",
+        "wir": "weinen",
+        "ihr": "weint",
+        "sie": "weinen"
+      },
+      "praeteritum": "weinte",
+      "partizip2": "geweint"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Angst haben",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভয় পাওয়া",
+      "en": "to be afraid"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meinung",
+    "article": "die",
+    "plural": "Meinungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মতামত",
+      "en": "opinion"
+    },
+    "examples": [
+      {
+        "de": "Theodor vertritt seine Meinung ziemlich hart."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "url": "https://de.wiktionary.org/wiki/Meinung",
       "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sorge",
+    "article": "die",
+    "plural": "Sorgen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুশ্চিন্তা",
+      "en": "worry"
+    },
+    "examples": [
+      {
+        "de": "Mach Dir bloß keine Sorgen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sorge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "witzig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মজার",
+      "en": "funny"
+    },
+    "examples": [
+      {
+        "de": "Mein Bruder ist sehr witzig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/witzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dankbar",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কৃতজ্ঞ",
+      "en": "grateful"
+    },
+    "examples": [
+      {
+        "de": "Ich bin sehr dankbar, dass mir meine Kollegin diese Aufgabe abgenommen hat."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dankbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erleichtert",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "স্বস্তি পাওয়া",
+      "en": "relieved"
+    },
+    "examples": [
+      {
+        "de": "Nach seiner letzten Prüfung war Thomas in einer sehr erleichterten Stimmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erleichtert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geizig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কৃপণ",
+      "en": "stingy, mean"
+    },
+    "examples": [
+      {
+        "de": "Er ist nicht geizig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geizig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sauer",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "টক; রাগান্বিত",
+      "en": "sour; annoyed"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sauer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wütend",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ক্রুদ্ধ",
+      "en": "angry, furious"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/w%C3%BCtend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "meinen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বোঝানো; মনে করা",
+      "en": "to mean; to think"
+    },
+    "examples": [
+      {
+        "de": "Ich meine, dass das anders war."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "meine",
+        "du": "meinst",
+        "er": "meint",
+        "wir": "meinen",
+        "ihr": "meint",
+        "sie": "meinen"
+      },
+      "praeteritum": "meinte",
+      "partizip2": "gemeint"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/meinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erinnerung",
+    "article": "die",
+    "plural": "Erinnerungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "স্মৃতি; স্মরণ করিয়ে দেওয়া",
+      "en": "memory; reminder"
+    },
+    "examples": [
+      {
+        "de": "Mein Vater wird langsam alt, seine Erinnerung lässt ihn immer öfter im Stich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erinnerung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "streng",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কড়া",
+      "en": "strict"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/streng",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bart",
+    "article": "der",
+    "plural": "Bärte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দাড়ি",
+      "en": "beard"
+    },
+    "examples": [
+      {
+        "de": "Ich lasse mir einen Bart stehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bart",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blond",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সোনালি চুলের",
+      "en": "blond"
+    },
+    "examples": [
+      {
+        "de": "In Nordeuropa gibt es viele Menschen mit blonden Haaren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blond",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lächeln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মুচকি হাসা",
+      "en": "to smile"
+    },
+    "examples": [
+      {
+        "de": "Anna lächelte nur, als sie seine Worte hörte."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lächele",
+        "du": "lächelst",
+        "er": "lächelt",
+        "wir": "lächeln",
+        "ihr": "lächelt",
+        "sie": "lächeln"
+      },
+      "praeteritum": "lächelte",
+      "partizip2": "gelächelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/l%C3%A4cheln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "offen",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "খোলা; খোলামেলা",
+      "en": "open"
+    },
+    "examples": [
+      {
+        "de": "Durch ein offenes Fenster konnten die Diebe leicht in die Wohnung eindringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/offen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tolerant",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সহনশীল",
+      "en": "tolerant"
+    },
+    "examples": [
+      {
+        "de": "Ich schätze ihn, weil er so tolerant ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tolerant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausgezeichnet",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চমৎকার",
+      "en": "excellent"
+    },
+    "examples": [
+      {
+        "de": "Alle mit dem Sportabzeichen ausgezeichneten Sportler sind zum Empfang geladen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausgezeichnet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einsam",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নিঃসঙ্গ",
+      "en": "lonely"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Tod seiner Frau fühlte er sich sehr einsam und verlassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leer",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "খালি",
+      "en": "empty"
+    },
+    "examples": [
+      {
+        "de": "Die Flasche ist leer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich bedanken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ধন্যবাদ জানানো",
+      "en": "to say thank you"
+    },
+    "examples": [
+      {
+        "de": "Ich möchte mich bei Ihnen für Ihre große Hilfe bedanken."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bedanke mich",
+        "du": "bedankst dich",
+        "er": "bedankt sich",
+        "wir": "bedanken uns",
+        "ihr": "bedankt euch",
+        "sie": "bedanken sich"
+      },
+      "praeteritum": "bedankte",
+      "partizip2": "bedankt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bedanken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich beschweren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অভিযোগ করা",
+      "en": "to complain"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beschwere mich",
+        "du": "beschwerst dich",
+        "er": "beschwert sich",
+        "wir": "beschweren uns",
+        "ihr": "beschwert euch",
+        "sie": "beschweren sich"
+      },
+      "praeteritum": "beschwerte",
+      "partizip2": "beschwert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beschweren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rücksicht nehmen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অন্যের কথা বিবেচনা করা",
+      "en": "to be considerate"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unhöflich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অভদ্র",
+      "en": "impolite"
+    },
+    "examples": [
+      {
+        "de": "Er ist ein sehr unhöflicher Junge und missachtet stets die Bedürfnisse anderer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unh%C3%B6flich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "die Nerven verlieren",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মাথা গরম করে ফেলা",
+      "en": "to lose one's temper"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "freiwillig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "স্বেচ্ছায়",
+      "en": "voluntary"
+    },
+    "examples": [
+      {
+        "de": "Insbesondere in der Weihnachtszeit gibt es viele freiwillige Spenden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/freiwillig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besondere",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিশেষ",
+      "en": "special (besonderer, besondere, besonderes)"
+    },
+    "examples": [
+      {
+        "de": "Wir verkaufen besondere Kerzen für besondere Anlässe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besondere",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "praktisch",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কাজের, সুবিধাজনক",
+      "en": "practical, handy"
+    },
+    "examples": [
+      {
+        "de": "Was für ein praktischer Dosenöffner, für den benötigt man ja nur eine Hand!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/praktisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "angenehm",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মনোরম",
+      "en": "pleasant"
+    },
+    "examples": [
+      {
+        "de": "Ist die Temperatur des Wassers so angenehm?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/angenehm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erholsam",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিশ্রামময়",
+      "en": "relaxing, restful"
+    },
+    "examples": [
+      {
+        "de": "Ich wünsche dir erholsame Ferien."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erholsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stressig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চাপপূর্ণ",
+      "en": "stressful"
+    },
+    "examples": [
+      {
+        "de": "Die Autofahrt ist stressig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stressig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sicher sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নিশ্চিত হওয়া",
+      "en": "to be sure"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vermuten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অনুমান করা",
+      "en": "to suppose, to guess"
+    },
+    "examples": [
+      {
+        "de": "Ich vermute mal, dass er Recht hat."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vermute",
+        "du": "vermutest",
+        "er": "vermutet",
+        "wir": "vermuten",
+        "ihr": "vermutet",
+        "sie": "vermuten"
+      },
+      "praeteritum": "vermutete",
+      "partizip2": "vermutet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vermuten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "niedrig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নিচু, কম",
+      "en": "low"
+    },
+    "examples": [
+      {
+        "de": "Es war ein niedriger Gang, durch den wir letztlich ans Tageslicht krochen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/niedrig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wünschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কামনা করা",
+      "en": "to wish"
+    },
+    "examples": [
+      {
+        "de": "Sie wünscht sich ein Kind."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wünsche",
+        "du": "wünschst",
+        "er": "wünscht",
+        "wir": "wünschen",
+        "ihr": "wünscht",
+        "sie": "wünschen"
+      },
+      "praeteritum": "wünschte",
+      "partizip2": "gewünscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/w%C3%BCnschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich aufregen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রেগে যাওয়া, উত্তেজিত হওয়া",
+      "en": "to get upset"
+    },
+    "examples": [
+      {
+        "de": "Lass sie in Ruhe! Du regst sie nur unnötig auf!"
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rege mich auf",
+        "du": "regst dich auf",
+        "er": "regt sich auf",
+        "wir": "regen uns auf",
+        "ihr": "regt euch auf",
+        "sie": "regen sich auf"
+      },
+      "praeteritum": "regte auf",
+      "partizip2": "aufgeregt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufregen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überzeugen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রাজি করানো",
+      "en": "to convince"
+    },
+    "examples": [
+      {
+        "de": "Erst nach Vorlage der Beweise konnte ich ihn überzeugen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überzeuge",
+        "du": "überzeugst",
+        "er": "überzeugt",
+        "wir": "überzeugen",
+        "ihr": "überzeugt",
+        "sie": "überzeugen"
+      },
+      "praeteritum": "überzeugte",
+      "partizip2": "überzeugt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberzeugen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wunderschön",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অপূর্ব সুন্দর",
+      "en": "beautiful, wonderful"
+    },
+    "examples": [
+      {
+        "de": "Ein wunderschöner Sonnenuntergang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wundersch%C3%B6n",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich ärgern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্ত হওয়া",
+      "en": "to be annoyed"
+    },
+    "examples": [
+      {
+        "de": "Ich ärgerte ihn ein bisschen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ärgere mich",
+        "du": "ärgerst dich",
+        "er": "ärgert sich",
+        "wir": "ärgern uns",
+        "ihr": "ärgert euch",
+        "sie": "ärgern sich"
+      },
+      "praeteritum": "ärgerte",
+      "partizip2": "geärgert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%A4rgern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufgeregt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "উত্তেজিত",
+      "en": "excited, nervous"
+    },
+    "examples": [
+      {
+        "de": "Die aufgeregten Schüler brachten bei der Prüfung kaum ein Wort heraus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufgeregt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "enttäuscht",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "হতাশ",
+      "en": "disappointed"
+    },
+    "examples": [
+      {
+        "de": "Er machte ein sehr enttäuschtes Gesicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entt%C3%A4uscht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gefühl",
+    "article": "das",
+    "plural": "Gefühle",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অনুভূতি",
+      "en": "feeling"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gef%C3%BChl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "genervt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্ত",
+      "en": "annoyed"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/genervt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "glücklich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সুখী",
+      "en": "happy"
+    },
+    "examples": [
+      {
+        "de": "In Erzählungen enden die meisten Abenteuer glücklich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gl%C3%BCcklich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "So ein Mist!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ধুর!",
+      "en": "damn!, what a nuisance!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pech",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুর্ভাগ্য",
+      "en": "bad luck"
+    },
+    "examples": [
+      {
+        "de": "Pech ist eine schwarze klebrige Masse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pech",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "schade",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আফসোস",
+      "en": "a pity"
+    },
+    "examples": [
+      {
+        "de": "Schade, dass du nicht kommen kannst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schade",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich trauen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সাহস করা",
+      "en": "to dare"
+    },
+    "examples": [
+      {
+        "de": "Er traute den Bremsen nicht mehr und fuhr das Auto in die Werkstatt."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "traue mich",
+        "du": "traust dich",
+        "er": "traut sich",
+        "wir": "trauen uns",
+        "ihr": "traut euch",
+        "sie": "trauen sich"
+      },
+      "praeteritum": "traute",
+      "partizip2": "getraut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überrascht",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অবাক",
+      "en": "surprised"
+    },
+    "examples": [
+      {
+        "de": "War Egon wirklich so überrascht, als ich in Berlin plötzlich vor ihm stand?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberrascht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unfreundlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রূঢ়",
+      "en": "unfriendly"
+    },
+    "examples": [
+      {
+        "de": "Musst du so unfreundlich sein? Du hättest auch mal Danke sagen können."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unfreundlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das meinen Sie nicht ernst!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আপনি নিশ্চয়ই মজা করছেন!",
+      "en": "you can't be serious!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das sehe ich auch so.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমিও তাই মনে করি",
+      "en": "I agree"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das sehe ich nicht so.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমি তা মনে করি না",
+      "en": "I don't agree"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich bin anderer Meinung.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমার মত ভিন্ন",
+      "en": "I disagree"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "recht haben",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ঠিক বলা",
+      "en": "to be right"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich wundern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অবাক হওয়া",
+      "en": "to be surprised"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wundere mich",
+        "du": "wunderst dich",
+        "er": "wundert sich",
+        "wir": "wundern uns",
+        "ihr": "wundert euch",
+        "sie": "wundern sich"
+      },
+      "praeteritum": "wunderte",
+      "partizip2": "gewundert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wundern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geheimnis",
+    "article": "das",
+    "plural": "Geheimnisse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "গোপন কথা",
+      "en": "secret"
+    },
+    "examples": [
+      {
+        "de": "Diese kleine Episode bleibt auf ewig unser Geheimnis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geheimnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lügen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মিথ্যা বলা",
+      "en": "to lie"
+    },
+    "examples": [
+      {
+        "de": "Ich will ja nicht lügen, aber 200 Leute waren bestimmt da."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lüge",
+        "du": "lügst",
+        "er": "lügt",
+        "wir": "lügen",
+        "ihr": "lügt",
+        "sie": "lügen"
+      },
+      "praeteritum": "log",
+      "partizip2": "gelogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/l%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "versprechen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "প্রতিজ্ঞা করা",
+      "en": "to promise"
+    },
+    "examples": [
+      {
+        "de": "Versprich mir, dass du aufpasst!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verspreche",
+        "du": "versprichst",
+        "er": "verspricht",
+        "wir": "versprechen",
+        "ihr": "versprecht",
+        "sie": "versprechen"
+      },
+      "praeteritum": "versprach",
+      "partizip2": "versprochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/versprechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vertrauen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিশ্বাস করা",
+      "en": "to trust"
+    },
+    "examples": [
+      {
+        "de": "Ich vertraue auf deine guten Fahrkünste."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vertraue",
+        "du": "vertraust",
+        "er": "vertraut",
+        "wir": "vertrauen",
+        "ihr": "vertraut",
+        "sie": "vertrauen"
+      },
+      "praeteritum": "vertraute",
+      "partizip2": "vertraut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vertrauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertrauen",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আস্থা",
+      "en": "trust"
+    },
+    "examples": [
+      {
+        "de": "Er genießt mein vollstes Vertrauen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertrauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Interesse",
+    "article": "das",
+    "plural": "Interessen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আগ্রহ",
+      "en": "interest"
+    },
+    "examples": [
+      {
+        "de": "Sie hat großes Interesse an diesem Thema."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Interesse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beruhigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "শান্ত করা",
+      "en": "to calm (down)"
+    },
+    "examples": [
+      {
+        "de": "Die Mutter konnte das weinende Kind schnell wieder beruhigen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beruhige",
+        "du": "beruhigst",
+        "er": "beruhigt",
+        "wir": "beruhigen",
+        "ihr": "beruhigt",
+        "sie": "beruhigen"
+      },
+      "praeteritum": "beruhigte",
+      "partizip2": "beruhigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beruhigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Respekt",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সম্মান",
+      "en": "respect"
+    },
+    "examples": [
+      {
+        "de": "Ich habe Respekt vor meinen Eltern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Respekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich Sorgen machen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুশ্চিন্তা করা",
+      "en": "to worry"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das ist mir egal.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমার কিছু যায় আসে না",
+      "en": "I don't care"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leidenschaft",
+    "article": "die",
+    "plural": "Leidenschaften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "প্রবল আগ্রহ",
+      "en": "passion"
+    },
+    "examples": [
+      {
+        "de": "Sie besitzt eine Leidenschaft für Musik."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leidenschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aktiv",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সক্রিয়",
+      "en": "active"
+    },
+    "examples": [
+      {
+        "de": "Er ist sehr aktiv, was seine Hobbys betrifft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aktiv",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frisur",
+    "article": "die",
+    "plural": "Frisuren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চুলের স্টাইল",
+      "en": "hairstyle"
+    },
+    "examples": [
+      {
+        "de": "Wie findest du meine neue Frisur?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frisur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unzufrieden",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অসন্তুষ্ট",
+      "en": "dissatisfied"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unzufrieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wunsch",
+    "article": "der",
+    "plural": "Wünsche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ইচ্ছা",
+      "en": "wish"
+    },
+    "examples": [
+      {
+        "de": "Hast du noch einen Wunsch?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wunsch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Humor",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রসবোধ",
+      "en": "humour"
+    },
+    "examples": [
+      {
+        "de": "Trotz der Krankheit hat er seinen Humor nicht verloren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Humor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Das freut mich sehr.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমি খুব খুশি হলাম",
+      "en": "I'm very pleased"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wunderbar",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চমৎকার",
+      "en": "wonderful"
+    },
+    "examples": [
+      {
+        "de": "Obwohl alle Tiere männlich waren, vermehrten sie sich auf wunderbare Weise."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wunderbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "flexibel",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নমনীয়",
+      "en": "flexible"
+    },
+    "examples": [
+      {
+        "de": "Das Material ist für unsere Zwecke nicht flexibel genug."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/flexibel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kritisieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সমালোচনা করা",
+      "en": "to criticise"
+    },
+    "examples": [
+      {
+        "de": "Die Fachpresse kritisierte die Opernaufführung."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kritisiere",
+        "du": "kritisierst",
+        "er": "kritisiert",
+        "wir": "kritisieren",
+        "ihr": "kritisiert",
+        "sie": "kritisieren"
+      },
+      "praeteritum": "kritisierte",
+      "partizip2": "kritisiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kritisieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neugierig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কৌতূহলী",
+      "en": "curious"
+    },
+    "examples": [
+      {
+        "de": "Sag es mir endlich, du hast mich neugierig gemacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neugierig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sensibel",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সংবেদনশীল",
+      "en": "sensitive"
+    },
+    "examples": [
+      {
+        "de": "Diese Stelle des menschlichen Körpers ist äußerst sensibel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sensibel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nervig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্তিকর",
+      "en": "annoying"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nervig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "charmant",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মনোমুগ্ধকর",
+      "en": "charming"
+    },
+    "examples": [
+      {
+        "de": "Sie war heute wieder besonders charmant."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/charmant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "danken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ধন্যবাদ দেওয়া",
+      "en": "to thank"
+    },
+    "examples": [
+      {
+        "de": "Marie dankte Familie Lehmann für ihre Gastfreundschaft."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "danke",
+        "du": "dankst",
+        "er": "dankt",
+        "wir": "danken",
+        "ihr": "dankt",
+        "sie": "danken"
+      },
+      "praeteritum": "dankte",
+      "partizip2": "gedankt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wahrheit",
+    "article": "die",
+    "plural": "Wahrheiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সত্য",
+      "en": "truth"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wahrheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zuverlässig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নির্ভরযোগ্য",
+      "en": "reliable"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuverl%C3%A4ssig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Laune",
+    "article": "die",
+    "plural": "Launen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মেজাজ",
+      "en": "mood"
+    },
+    "examples": [
+      {
+        "de": "Ich habe schlechte Laune."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Laune",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "positiv",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ইতিবাচক",
+      "en": "positive"
+    },
+    "examples": [
+      {
+        "de": "Der Bewerber machte einen positiven Eindruck."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/positiv",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schätzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মূল্য দেওয়া; অনুমান করা",
+      "en": "to value; to estimate"
+    },
+    "examples": [
+      {
+        "de": "Er schätzte ihr Alter auf 21 Jahre."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schätze",
+        "du": "schätzt",
+        "er": "schätzt",
+        "wir": "schätzen",
+        "ihr": "schätzt",
+        "sie": "schätzen"
+      },
+      "praeteritum": "schätzte",
+      "partizip2": "geschätzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%A4tzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vergesslich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভুলোমনা",
+      "en": "forgetful"
+    },
+    "examples": [
+      {
+        "de": "Der ältere Herr ist ein wenig vergesslich geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vergesslich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verlassen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নির্ভর করা",
+      "en": "to rely (on)"
+    },
+    "examples": [
+      {
+        "de": "Er verließ das Haus wie jeden Werktag um sieben Uhr."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verlasse mich",
+        "du": "verlässt dich",
+        "er": "verlässt sich",
+        "wir": "verlassen uns",
+        "ihr": "verlasst euch",
+        "sie": "verlassen sich"
+      },
+      "praeteritum": "verließ",
+      "partizip2": "verlassen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verlassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Argument",
+    "article": "das",
+    "plural": "Argumente",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "যুক্তি",
+      "en": "argument (reason)"
+    },
+    "examples": [
+      {
+        "de": "Sein Argument war sehr leicht zu widerlegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Argument",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nerven",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্ত করা",
+      "en": "to annoy"
+    },
+    "examples": [
+      {
+        "de": "Kinder können ihre Eltern manchmal ganz schön nerven."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nerve",
+        "du": "nervst",
+        "er": "nervt",
+        "wir": "nerven",
+        "ihr": "nervt",
+        "sie": "nerven"
+      },
+      "praeteritum": "nervte",
+      "partizip2": "genervt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nerven",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein schlechtes Gewissen haben",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অপরাধবোধ হওয়া",
+      "en": "to feel guilty"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wahnsinnig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "পাগলাটে; ভীষণ",
+      "en": "crazy; (adv.) incredibly"
+    },
+    "examples": [
+      {
+        "de": "Er führte sich auf wie wahnsinnig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wahnsinnig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ärger",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ঝামেলা; বিরক্তি",
+      "en": "trouble; annoyance"
+    },
+    "examples": [
+      {
+        "de": "Als ihm der Zug vor der Nase wegfuhr, spürte er den Ärger in sich aufsteigen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%84rger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umständlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ঝামেলাপূর্ণ",
+      "en": "complicated, awkward"
+    },
+    "examples": [
+      {
+        "de": "Die Aufgabe wurde sehr umständlich gelöst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umst%C3%A4ndlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unglaublich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অবিশ্বাস্য",
+      "en": "incredible"
+    },
+    "examples": [
+      {
+        "de": "Er erzählt gerne unglaubliche Geschichten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unglaublich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erwarten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "প্রত্যাশা করা",
+      "en": "to expect"
+    },
+    "examples": [
+      {
+        "de": "Ich erwarte dich dann um 11 Uhr zum Brunch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erwarte",
+        "du": "erwartest",
+        "er": "erwartet",
+        "wir": "erwarten",
+        "ihr": "erwartet",
+        "sie": "erwarten"
+      },
+      "praeteritum": "erwartete",
+      "partizip2": "erwartet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erwarten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "respektieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সম্মান করা",
+      "en": "to respect"
+    },
+    "examples": [
+      {
+        "de": "Ich respektiere deine Autorität."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "respektiere",
+        "du": "respektierst",
+        "er": "respektiert",
+        "wir": "respektieren",
+        "ihr": "respektiert",
+        "sie": "respektieren"
+      },
+      "praeteritum": "respektierte",
+      "partizip2": "respektiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/respektieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "böse",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রাগান্বিত; খারাপ",
+      "en": "angry; bad, evil"
+    },
+    "examples": [
+      {
+        "de": "Er ist ein durch und durch böser Mensch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/b%C3%B6se",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stolz sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "গর্বিত হওয়া",
+      "en": "to be proud"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Höflichkeit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভদ্রতা",
+      "en": "politeness"
+    },
+    "examples": [
+      {
+        "de": "Etwas mehr Höflichkeit wäre durchaus angebracht!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%B6flichkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "persönlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ব্যক্তিগত; সরাসরি",
+      "en": "personal; in person"
+    },
+    "examples": [
+      {
+        "de": "Ich habe eine persönliche Einladung vom Direktor bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pers%C3%B6nlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schwäche",
+    "article": "die",
+    "plural": "Schwächen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুর্বলতা",
+      "en": "weakness"
+    },
+    "examples": [
+      {
+        "de": "Mich überkam plötzlich eine unerklärliche Schwäche in den Beinen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schw%C3%A4che",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selbstbewusst",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আত্মবিশ্বাসী",
+      "en": "self-confident"
+    },
+    "examples": [
+      {
+        "de": "Selbstbewusstes Auftreten ist das A und O in der Geschäftswelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selbstbewusst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stärke",
+    "article": "die",
+    "plural": "Stärken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "শক্তি, দক্ষতা",
+      "en": "strength"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/St%C3%A4rke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "begeistern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মুগ্ধ করা",
+      "en": "to inspire, to thrill"
+    },
+    "examples": [
+      {
+        "de": "Deine Ruhe und Gelassenheit im Umgang mit Kindern begeistert mich."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "begeistere",
+        "du": "begeisterst",
+        "er": "begeistert",
+        "wir": "begeistern",
+        "ihr": "begeistert",
+        "sie": "begeistern"
+      },
+      "praeteritum": "begeisterte",
+      "partizip2": "begeistert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/begeistern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "prima",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দারুণ",
+      "en": "great"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/prima",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beeindruckend",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চিত্তাকর্ষক",
+      "en": "impressive"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beeindruckend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "froh",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আনন্দিত",
+      "en": "glad"
+    },
+    "examples": [
+      {
+        "de": "Frohe Gesichter machen zufrieden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/froh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verhalten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আচরণ করা",
+      "en": "to behave"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verhalte mich",
+        "du": "verhältst dich",
+        "er": "verhält sich",
+        "wir": "verhalten uns",
+        "ihr": "verhaltet euch",
+        "sie": "verhalten sich"
+      },
+      "praeteritum": "verhielt",
+      "partizip2": "verhalten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verhalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "brav",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বাধ্য, লক্ষ্মী",
+      "en": "good, well-behaved"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/brav",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "herzlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আন্তরিক",
+      "en": "warm, cordial"
+    },
+    "examples": [
+      {
+        "de": "Sie wurde am Bahnhof von der Tante herzlich empfangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/herzlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blöd",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বোকা",
+      "en": "stupid"
+    },
+    "examples": [
+      {
+        "de": "Du bist so blöd, du verstehst nichts, was man dir erklärt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bl%C3%B6d",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stimmung",
+    "article": "die",
+    "plural": "Stimmungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মেজাজ, পরিবেশ",
+      "en": "mood, atmosphere"
+    },
+    "examples": [
+      {
+        "de": "Er ist in einer guten Stimmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stimmung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aussehen",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "চেহারা",
+      "en": "appearance"
+    },
+    "examples": [
+      {
+        "de": "Sein Aussehen schreckt die meisten Leute ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aussehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Emotion",
+    "article": "die",
+    "plural": "Emotionen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আবেগ",
+      "en": "emotion"
+    },
+    "examples": [
+      {
+        "de": "Emotionen sind das Fenster zur Seele."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Emotion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ernst",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "গম্ভীর",
+      "en": "serious"
+    },
+    "examples": [
+      {
+        "de": "»Benimm dich jetzt!«, wiederholte sie ein wenig lauter und ernster."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ernst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "komisch",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মজার; অদ্ভুত",
+      "en": "funny; strange"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/komisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "romantisch",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রোমান্টিক",
+      "en": "romantic"
+    },
+    "examples": [
+      {
+        "de": "Mein Freund ist sehr romantisch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/romantisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schicksal",
+    "article": "das",
+    "plural": "Schicksale",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভাগ্য",
+      "en": "fate"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schicksal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tragisch",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুঃখজনক",
+      "en": "tragic"
+    },
+    "examples": [
+      {
+        "de": "Das ist ein sehr tragisches Ereignis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tragisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erschöpft",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ক্লান্ত-শ্রান্ত",
+      "en": "exhausted"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Fußballspiel gingen die Spieler erschöpft in die Kabinen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ersch%C3%B6pft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gespannt sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "কৌতূহল নিয়ে অপেক্ষা করা",
+      "en": "to be eager to know, to look forward (to)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich langweilen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "একঘেয়ে লাগা",
+      "en": "to be bored"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "langweile mich",
+        "du": "langweilst dich",
+        "er": "langweilt sich",
+        "wir": "langweilen uns",
+        "ihr": "langweilt euch",
+        "sie": "langweilen sich"
+      },
+      "praeteritum": "langweilte",
+      "partizip2": "gelangweilt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langweilen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich ekeln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ঘেন্না লাগা",
+      "en": "to be disgusted"
+    },
+    "examples": [
+      {
+        "de": "Ich ekel mich davor, den Regenwurm an den Angelhaken zu hängen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ekle mich",
+        "du": "ekelst dich",
+        "er": "ekelt sich",
+        "wir": "ekeln uns",
+        "ihr": "ekelt euch",
+        "sie": "ekeln sich"
+      },
+      "praeteritum": "ekelte",
+      "partizip2": "geekelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ekeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eklig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিশ্রী, ঘৃণ্য",
+      "en": "disgusting"
+    },
+    "examples": [
+      {
+        "de": "In dem Raum herrschte ein überaus ekliger Geruch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/eklig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fröhlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "প্রফুল্ল",
+      "en": "cheerful"
+    },
+    "examples": [
+      {
+        "de": "Es ist eine fröhliche Gesellschaft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fr%C3%B6hlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lieb",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "প্রিয়; মিষ্টি স্বভাবের",
+      "en": "kind, dear"
+    },
+    "examples": [
+      {
+        "de": "Das ist lieb von dir."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lieb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mein Gott!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "হায় খোদা!",
+      "en": "oh my God!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unglücklich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অসুখী",
+      "en": "unhappy"
+    },
+    "examples": [
+      {
+        "de": "Sie ist ganz unglücklich, weil ihre Katze eingegangen ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ungl%C3%BCcklich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ärgerlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্তিকর; বিরক্ত",
+      "en": "annoying; annoyed"
+    },
+    "examples": [
+      {
+        "de": "Es ist sehr ärgerlich, dass ich mein Handy heute nicht bei mir habe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%A4rgerlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich erschrecken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভয় পেয়ে যাওয়া",
+      "en": "to get a fright"
+    },
+    "examples": [
+      {
+        "de": "Peter hat Simone mit seiner Fahrweise erschreckt."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erschrecke mich",
+        "du": "erschreckst dich",
+        "er": "erschreckt sich",
+        "wir": "erschrecken uns",
+        "ihr": "erschreckt euch",
+        "sie": "erschrecken sich"
+      },
+      "praeteritum": "erschreckte",
+      "partizip2": "erschreckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erschrecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freude",
+    "article": "die",
+    "plural": "Freuden",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আনন্দ",
+      "en": "joy"
+    },
+    "examples": [
+      {
+        "de": "Die Freude war groß, als der Onkel endlich da war."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freude",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich fürchten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভয় পাওয়া",
+      "en": "to be afraid"
+    },
+    "examples": [
+      {
+        "de": "Der Tapfre fürchtet weder Tod noch Teufel."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fürchte mich",
+        "du": "fürchtest dich",
+        "er": "fürchtet sich",
+        "wir": "fürchten uns",
+        "ihr": "fürchtet euch",
+        "sie": "fürchten sich"
+      },
+      "praeteritum": "fürchtete",
+      "partizip2": "gefürchtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%BCrchten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "negativ",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নেতিবাচক",
+      "en": "negative"
+    },
+    "examples": [
+      {
+        "de": "Das wird sich negativ auf ihre Zukunft auswirken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/negativ",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verhalten",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আচরণ",
+      "en": "behaviour"
+    },
+    "examples": [
+      {
+        "de": "Mit deinem jetzigen Verhalten wirst du keinen Erfolg haben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verhalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Wut",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "রাগ",
+      "en": "rage, anger"
+    },
+    "examples": [
+      {
+        "de": "Voller Wut schrie sie ihn an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ahnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আঁচ করা",
+      "en": "to suspect, to have an idea"
+    },
+    "examples": [
+      {
+        "de": "Ich ahne Böses."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ahne",
+        "du": "ahnst",
+        "er": "ahnt",
+        "wir": "ahnen",
+        "ihr": "ahnt",
+        "sie": "ahnen"
+      },
+      "praeteritum": "ahnte",
+      "partizip2": "geahnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ahnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beleidigt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "অপমানিত",
+      "en": "offended"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beleidigt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das darf doch nicht wahr sein!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "এটা সত্যি হতে পারে না!",
+      "en": "I don't believe it!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "meiner Meinung nach",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আমার মতে",
+      "en": "in my opinion"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schuld sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দোষী হওয়া",
+      "en": "to be to blame"
     },
     "needsReview": [
       "meanings.bn"

@@ -1,0 +1,1545 @@
+[
+  {
+    "word": "Arbeit",
+    "article": "die",
+    "plural": "Arbeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজ, চাকরি",
+      "en": "work, job"
+    },
+    "examples": [
+      {
+        "de": "Seine Arbeit macht ihm Spaß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bürostuhl",
+    "article": "der",
+    "plural": "Bürostühle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিসের চেয়ার",
+      "en": "office chair"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCrostuhl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittagspause",
+    "article": "die",
+    "plural": "Mittagspausen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "দুপুরের বিরতি",
+      "en": "lunch break"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittagspause",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frühdienst",
+    "article": "der",
+    "plural": "Frühdienste",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সকালের শিফট",
+      "en": "early shift"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChdienst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teilzeitstelle",
+    "article": "die",
+    "plural": "Teilzeitstellen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "খণ্ডকালীন চাকরি",
+      "en": "part-time job"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teilzeitstelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vollzeitstelle",
+    "article": "die",
+    "plural": "Vollzeitstellen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পূর্ণকালীন চাকরি",
+      "en": "full-time job"
+    },
+    "examples": [
+      {
+        "de": "Ich suche eine Vollzeitstelle."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vollzeitstelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewerbungsgespräch",
+    "article": "das",
+    "plural": "Bewerbungsgespräche",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরির সাক্ষাৎকার",
+      "en": "job interview"
+    },
+    "examples": [
+      {
+        "de": "Er war vor seinem Bewerbungsgespräch sehr aufgeregt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewerbungsgespr%C3%A4ch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beruf",
+    "article": "der",
+    "plural": "Berufe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশা",
+      "en": "occupation, profession"
+    },
+    "examples": [
+      {
+        "de": "Ich bin Bergmann von Beruf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beruf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ingenieur",
+    "article": "der",
+    "plural": "Ingenieure",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রকৌশলী (পুরুষ)",
+      "en": "engineer (male)"
+    },
+    "examples": [
+      {
+        "de": "Der japanische Ingenieur entwickelt ein neues Telefon."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ingenieur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ingenieurin",
+    "article": "die",
+    "plural": "Ingenieurinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রকৌশলী (নারী)",
+      "en": "engineer (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ingenieurin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Elektriker",
+    "article": "der",
+    "plural": "Elektriker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ইলেকট্রিশিয়ান (পুরুষ)",
+      "en": "electrician (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Elektriker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Elektrikerin",
+    "article": "die",
+    "plural": "Elektrikerinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ইলেকট্রিশিয়ান (নারী)",
+      "en": "electrician (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Elektrikerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anwalt",
+    "article": "der",
+    "plural": "Anwälte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আইনজীবী (পুরুষ)",
+      "en": "lawyer (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Angeklagte wird durch seinen Anwalt entlastet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anwalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anwältin",
+    "article": "die",
+    "plural": "Anwältinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আইনজীবী (নারী)",
+      "en": "lawyer (female)"
+    },
+    "examples": [
+      {
+        "de": "Dem Angeklagten wurde eine Anwältin als Pflichtverteidigerin beigeordnet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anw%C3%A4ltin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitszeit",
+    "article": "die",
+    "plural": "Arbeitszeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজের সময়",
+      "en": "working hours"
+    },
+    "examples": [
+      {
+        "de": "Meine Arbeitszeit übersteigt das gesetzlich festgelegte Maximum bei Weitem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitszeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "von Beruf",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশায়",
+      "en": "by profession"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beruflich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশাগত; কাজের সূত্রে",
+      "en": "professional; for work"
+    },
+    "examples": [
+      {
+        "de": "Was machen Sie beruflich?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beruflich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chef",
+    "article": "der",
+    "plural": "Chefs",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বস (পুরুষ)",
+      "en": "boss (male)"
+    },
+    "examples": [
+      {
+        "de": "Ihr Chef ist ein sehr umgänglicher Mensch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chef",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chefin",
+    "article": "die",
+    "plural": "Chefinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বস (নারী)",
+      "en": "boss (female)"
+    },
+    "examples": [
+      {
+        "de": "Ihre Chefin ist sehr umgänglich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chefin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fabrik",
+    "article": "die",
+    "plural": "Fabriken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কারখানা",
+      "en": "factory"
+    },
+    "examples": [
+      {
+        "de": "In dieser Fabrik arbeitete schon mein Vater."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fabrik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "freihaben",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ছুটি থাকা",
+      "en": "to have time off"
+    },
+    "verb": {
+      "separablePrefix": "frei",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "habe frei",
+        "du": "hast frei",
+        "er": "hat frei",
+        "wir": "haben frei",
+        "ihr": "habt frei",
+        "sie": "haben frei"
+      },
+      "praeteritum": "hatte frei",
+      "partizip2": "freigehabt"
+    },
+    "needsReview": [
+      "verb",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Friseur",
+    "article": "der",
+    "plural": "Friseure",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "নাপিত, হেয়ারড্রেসার",
+      "en": "hairdresser (male)"
+    },
+    "examples": [
+      {
+        "de": "Gehst du auch immer zum selben Friseur?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Friseur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Friseursalon",
+    "article": "der",
+    "plural": "Friseursalons",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সেলুন",
+      "en": "hair salon"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Friseursalon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Informatiker",
+    "article": "der",
+    "plural": "Informatiker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কম্পিউটার বিজ্ঞানী (পুরুষ)",
+      "en": "computer scientist (male)"
+    },
+    "examples": [
+      {
+        "de": "Die Suchmaschine Google wurde von zwei Informatikern entwickelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Informatiker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Koch",
+    "article": "der",
+    "plural": "Köche",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বাবুর্চি, রাঁধুনি (পুরুষ)",
+      "en": "cook, chef (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Koch gab sich viel Mühe mit der Zubereitung der Speisen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Koch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Köchin",
+    "article": "die",
+    "plural": "Köchinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "রাঁধুনি (নারী)",
+      "en": "cook, chef (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Neureichs haben sogar eine eigene Köchin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%B6chin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kollege",
+    "article": "der",
+    "plural": "Kollegen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সহকর্মী (পুরুষ)",
+      "en": "colleague (male)"
+    },
+    "examples": [
+      {
+        "de": "Frag doch mal deine Kollegen, ob sie zum Grillabend kommen wollen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kollege",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Werkstatt",
+    "article": "die",
+    "plural": "Werkstätten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মেরামতের কারখানা, ওয়ার্কশপ",
+      "en": "workshop; (car) garage"
+    },
+    "examples": [
+      {
+        "de": "In unserer Werkstatt sind auch Schraubenzieher aller Größen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Werkstatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "organisieren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আয়োজন করা",
+      "en": "to organise"
+    },
+    "examples": [
+      {
+        "de": "Zur Vorbereitung organisiert er die notwendigen Hilfsmittel."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "organisiere",
+        "du": "organisierst",
+        "er": "organisiert",
+        "wir": "organisieren",
+        "ihr": "organisiert",
+        "sie": "organisieren"
+      },
+      "praeteritum": "organisierte",
+      "partizip2": "organisiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/organisieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertrag",
+    "article": "der",
+    "plural": "Verträge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চুক্তি",
+      "en": "contract"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unterschreiben",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সই করা, স্বাক্ষর করা",
+      "en": "to sign"
+    },
+    "examples": [
+      {
+        "de": "Ich habe den Vertrag jetzt unterschrieben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "unterschreibe",
+        "du": "unterschreibst",
+        "er": "unterschreibt",
+        "wir": "unterschreiben",
+        "ihr": "unterschreibt",
+        "sie": "unterschreiben"
+      },
+      "praeteritum": "unterschrieb",
+      "partizip2": "unterschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unterschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reparieren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মেরামত করা",
+      "en": "to repair"
+    },
+    "examples": [
+      {
+        "de": "Er reparierte die Tür."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "repariere",
+        "du": "reparierst",
+        "er": "repariert",
+        "wir": "reparieren",
+        "ihr": "repariert",
+        "sie": "reparieren"
+      },
+      "praeteritum": "reparierte",
+      "partizip2": "repariert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reparieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitstreffen",
+    "article": "das",
+    "plural": "Arbeitstreffen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজের মিটিং",
+      "en": "work meeting"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitstreffen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Büroarbeit",
+    "article": "die",
+    "plural": "Büroarbeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিসের কাজ",
+      "en": "office work"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCroarbeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erzieher",
+    "article": "der",
+    "plural": "Erzieher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কিন্ডারগার্টেনের শিক্ষক, শিশু পরিচর্যাকারী",
+      "en": "nursery teacher (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erzieher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mitarbeiter",
+    "article": "der",
+    "plural": "Mitarbeiter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কর্মী, কর্মচারী",
+      "en": "employee, staff member (male)"
+    },
+    "examples": [
+      {
+        "de": "Die Firma hat zwölf Mitarbeiter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mitarbeiter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sekretär",
+    "article": "der",
+    "plural": "Sekretäre",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সচিব, সেক্রেটারি",
+      "en": "secretary (male)"
+    },
+    "examples": [
+      {
+        "de": "Mein Sekretär nimmt jeden Tag 100 Anrufe entgegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sekret%C3%A4r",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Traumberuf",
+    "article": "der",
+    "plural": "Traumberufe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্বপ্নের পেশা",
+      "en": "dream job"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Traumberuf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besprechungsraum",
+    "article": "der",
+    "plural": "Besprechungsräume",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মিটিং রুম",
+      "en": "meeting room"
+    },
+    "examples": [
+      {
+        "de": "Im Besprechungsraum funktioniert die Klimaanlage derzeit leider nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besprechungsraum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kantine",
+    "article": "die",
+    "plural": "Kantinen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ক্যান্টিন",
+      "en": "canteen"
+    },
+    "examples": [
+      {
+        "de": "Mittags ging ich in die Kantine zum Essen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kantine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konferenzraum",
+    "article": "der",
+    "plural": "Konferenzräume",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সম্মেলন কক্ষ",
+      "en": "conference room"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konferenzraum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Büroraum",
+    "article": "der",
+    "plural": "Büroräume",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিস কক্ষ",
+      "en": "office room"
+    },
+    "examples": [
+      {
+        "de": "In meinem Büroraum stapeln sich die Akten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCroraum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Empfang",
+    "article": "der",
+    "plural": "Empfänge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অভ্যর্থনা, রিসেপশন",
+      "en": "reception"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Empfang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sekretariat",
+    "article": "das",
+    "plural": "Sekretariate",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিস, দপ্তর",
+      "en": "(administrative) office"
+    },
+    "examples": [
+      {
+        "de": "Das Sekretariat der Schule ist von 9 bis 15 Uhr geöffnet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sekretariat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Architekt",
+    "article": "der",
+    "plural": "Architekten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্থপতি",
+      "en": "architect (male)"
+    },
+    "examples": [
+      {
+        "de": "Beim Bau eines Hauses in Deutschland ist immer ein Architekt beteiligt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Architekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Designer",
+    "article": "der",
+    "plural": "Designer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ডিজাইনার",
+      "en": "designer (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Designer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fotograf",
+    "article": "der",
+    "plural": "Fotografen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ফটোগ্রাফার, আলোকচিত্রী",
+      "en": "photographer (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fotograf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Locher",
+    "article": "der",
+    "plural": "Locher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাগজ ফুটো করার যন্ত্র",
+      "en": "hole punch"
+    },
+    "examples": [
+      {
+        "de": "Steckt man zu viele Blätter zugleich in den Locher, ist das Lochen sehr mühsam."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Locher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stempel",
+    "article": "der",
+    "plural": "Stempel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সিল",
+      "en": "(rubber) stamp"
+    },
+    "examples": [
+      {
+        "de": "In der Bastelstunde haben wir uns aus Kartoffeln Stempel gefertigt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stempel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tacker",
+    "article": "der",
+    "plural": "Tacker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্ট্যাপলার",
+      "en": "stapler"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tacker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bauer",
+    "article": "der",
+    "plural": "Bauern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কৃষক",
+      "en": "farmer (male)"
+    },
+    "examples": [
+      {
+        "de": "Mein Vater war Bauer, er hat nun aber seinen Hof verkauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bauer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bäuerin",
+    "article": "die",
+    "plural": "Bäuerinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কৃষাণী",
+      "en": "farmer (female)"
+    },
+    "examples": [
+      {
+        "de": "Jeden Herbst fängt die Bäuerin an mit Kartoffellesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4uerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unternehmen",
+    "article": "das",
+    "plural": "Unternehmen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "প্রতিষ্ঠান, কোম্পানি",
+      "en": "company, enterprise"
+    },
+    "examples": [
+      {
+        "de": "Ich leite ein Unternehmen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unternehmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "berufstätig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরিজীবী",
+      "en": "working, employed"
+    },
+    "examples": [
+      {
+        "de": "Seitdem sein Sohn in den Kindergarten geht, ist er wieder halbtags berufstätig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/berufst%C3%A4tig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausbildung",
+    "article": "die",
+    "plural": "Ausbildungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পেশাগত প্রশিক্ষণ",
+      "en": "vocational training (Ausbildung)"
+    },
+    "examples": [
+      {
+        "de": "Die Ausbildung schließt mit einer staatlichen Prüfung ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auszubildende",
+    "article": "der",
+    "plural": "Auszubildenden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "শিক্ষানবিশ, প্রশিক্ষণার্থী",
+      "en": "trainee, apprentice (der/die Auszubildende)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bäcker",
+    "article": "der",
+    "plural": "Bäcker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "রুটি প্রস্তুতকারক (পুরুষ)",
+      "en": "baker (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Bäcker backt Brot und Semmeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4cker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bäckerin",
+    "article": "die",
+    "plural": "Bäckerinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "রুটি প্রস্তুতকারক (নারী)",
+      "en": "baker (female)"
+    },
+    "examples": [
+      {
+        "de": "Als Bäckerin muss sie früh aufstehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Büro",
+    "article": "das",
+    "plural": "Büros",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অফিস",
+      "en": "office"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pilot",
+    "article": "der",
+    "plural": "Piloten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পাইলট (পুরুষ)",
+      "en": "pilot (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Pilot kündigte Turbulenzen während des Fluges an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pilot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pilotin",
+    "article": "die",
+    "plural": "Pilotinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পাইলট (নারী)",
+      "en": "pilot (female)"
+    },
+    "examples": [
+      {
+        "de": "Pilotinnen üben einen sehr verantwortungsvollen Beruf aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pilotin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taxifahrer",
+    "article": "der",
+    "plural": "Taxifahrer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ট্যাক্সিচালক",
+      "en": "taxi driver (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Taxifahrer war seinem Fahrgast beim Einsteigen behilflich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taxifahrer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Er ist Taxifahrer.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সে একজন ট্যাক্সিচালক",
+      "en": "he is a taxi driver"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sie ist Taxifahrerin.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সে একজন ট্যাক্সিচালক (নারী)",
+      "en": "she is a taxi driver"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Polizist",
+    "article": "der",
+    "plural": "Polizisten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পুলিশ সদস্য (পুরুষ)",
+      "en": "police officer (male)"
+    },
+    "examples": [
+      {
+        "de": "Die Polizisten verhafteten 21 gewalttätige Demonstranten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Polizist",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Polizistin",
+    "article": "die",
+    "plural": "Polizistinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "পুলিশ সদস্য (নারী)",
+      "en": "police officer (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Polizistin verhaftete den Dieb und führte ihn ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Polizistin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

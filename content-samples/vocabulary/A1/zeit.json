@@ -88,6 +88,81 @@
     }
   },
   {
+    "word": "Stunde",
+    "article": "die",
+    "plural": "Stunden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ঘণ্টা; ক্লাস",
+      "en": "hour; lesson"
+    },
+    "examples": [
+      {
+        "de": "Eine Stunde hat 60 Minuten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Minute",
+    "article": "die",
+    "plural": "Minuten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "মিনিট",
+      "en": "minute"
+    },
+    "examples": [
+      {
+        "de": "Ich werde in fünf Minuten zurück sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Minute",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sekunde",
+    "article": "die",
+    "plural": "Sekunden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সেকেন্ড",
+      "en": "second"
+    },
+    "examples": [
+      {
+        "de": "Eine Minute hat 60 Sekunden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sekunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
     "word": "Morgen",
     "article": "der",
     "plural": "Morgen",
@@ -101,31 +176,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Morgen",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Mittag",
-    "article": "der",
-    "plural": "Mittage",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Zeit",
-    "meanings": {
-      "bn": "দুপুর",
-      "en": "noon, midday"
-    },
-    "examples": [
-      {
-        "de": "Eines Mittags stand er am Zaun."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Mittag",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -180,24 +230,24 @@
     }
   },
   {
-    "word": "Stunde",
-    "article": "die",
-    "plural": "Stunden",
+    "word": "Frühling",
+    "article": "der",
+    "plural": "Frühlinge",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "ঘণ্টা",
-      "en": "hour"
+      "bn": "বসন্তকাল",
+      "en": "spring"
     },
     "examples": [
       {
-        "de": "Eine Stunde hat 60 Minuten."
+        "de": "Im Frühling blüht die Natur auf."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Stunde",
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChling",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -205,24 +255,19 @@
     ]
   },
   {
-    "word": "Minute",
-    "article": "die",
-    "plural": "Minuten",
+    "word": "Sommer",
+    "article": "der",
+    "plural": "Sommer",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "মিনিট",
-      "en": "minute"
+      "bn": "গ্রীষ্মকাল",
+      "en": "summer"
     },
-    "examples": [
-      {
-        "de": "Ich werde in fünf Minuten zurück sein."
-      }
-    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Minute",
+      "url": "https://de.wiktionary.org/wiki/Sommer",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -230,24 +275,24 @@
     ]
   },
   {
-    "word": "Uhr",
-    "article": "die",
-    "plural": "Uhren",
+    "word": "Herbst",
+    "article": "der",
+    "plural": "Herbste",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "ঘড়ি",
-      "en": "clock, watch"
+      "bn": "শরৎকাল",
+      "en": "autumn"
     },
     "examples": [
       {
-        "de": "Ach du Schreck, meine Uhr ist stehen geblieben."
+        "de": "Im Herbst sammeln die Kinder Kastanien."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Uhr",
+      "url": "https://de.wiktionary.org/wiki/Herbst",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -255,24 +300,24 @@
     ]
   },
   {
-    "word": "Wochenende",
-    "article": "das",
-    "plural": "Wochenenden",
+    "word": "Winter",
+    "article": "der",
+    "plural": "Winter",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "সপ্তাহান্ত",
-      "en": "weekend"
+      "bn": "শীতকাল",
+      "en": "winter"
     },
     "examples": [
       {
-        "de": "Kommst du am Wochenende mit ins Kino?"
+        "de": "Im Winter ist es kalt, es liegt oft Schnee."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Wochenende",
+      "url": "https://de.wiktionary.org/wiki/Winter",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -444,44 +489,46 @@
     ]
   },
   {
-    "word": "Geburtstag",
+    "word": "Januar",
     "article": "der",
-    "plural": "Geburtstage",
+    "plural": "Januare",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "জন্মদিন",
-      "en": "birthday, day of birth"
+      "bn": "জানুয়ারি",
+      "en": "January"
     },
+    "examples": [
+      {
+        "de": "Der Januar ist der erste Monat im Jahr."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Geburtstag",
+      "url": "https://de.wiktionary.org/wiki/Januar",
       "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
+    }
   },
   {
-    "word": "Termin",
+    "word": "Februar",
     "article": "der",
-    "plural": "Termine",
+    "plural": "Februare",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়",
-      "en": "appointment"
+      "bn": "ফেব্রুয়ারি",
+      "en": "February"
     },
     "examples": [
       {
-        "de": "Der Termin für die Tagung ist der 31. Oktober."
+        "de": "Der Februar folgt auf den Januar."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Termin",
+      "url": "https://de.wiktionary.org/wiki/Februar",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -489,22 +536,24 @@
     ]
   },
   {
-    "word": "heute",
-    "partOfSpeech": "adverb",
+    "word": "März",
+    "article": "der",
+    "plural": "Märze",
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "আজ",
-      "en": "today"
+      "bn": "মার্চ",
+      "en": "March"
     },
     "examples": [
       {
-        "de": "Heute gab es mal wieder ganz schönes Wetter."
+        "de": "Der März folgt auf den Februar."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/heute",
+      "url": "https://de.wiktionary.org/wiki/M%C3%A4rz",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -512,22 +561,24 @@
     ]
   },
   {
-    "word": "morgen",
-    "partOfSpeech": "adverb",
+    "word": "April",
+    "article": "der",
+    "plural": "Aprile",
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "আগামীকাল",
-      "en": "tomorrow"
+      "bn": "এপ্রিল",
+      "en": "April"
     },
     "examples": [
       {
-        "de": "Wir gehen morgen ins Kino."
+        "de": "Der April folgt auf den März."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/morgen",
+      "url": "https://de.wiktionary.org/wiki/April",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -535,22 +586,68 @@
     ]
   },
   {
-    "word": "gestern",
-    "partOfSpeech": "adverb",
+    "word": "Mai",
+    "article": "der",
+    "plural": "Maie",
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "গতকাল",
-      "en": "yesterday"
+      "bn": "মে",
+      "en": "May"
     },
     "examples": [
       {
-        "de": "Wir haben gestern eine Fahrradtour gemacht."
+        "de": "Der Mai folgt auf den April."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gestern",
+      "url": "https://de.wiktionary.org/wiki/Mai",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Juni",
+    "article": "der",
+    "plural": "Junis",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "জুন",
+      "en": "June"
+    },
+    "examples": [
+      {
+        "de": "Der Juni folgt auf den Mai."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Juni",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Juli",
+    "article": "der",
+    "plural": "Julis",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "জুলাই",
+      "en": "July"
+    },
+    "examples": [
+      {
+        "de": "Der Juli folgt auf den Juni."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Juli",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -558,22 +655,24 @@
     ]
   },
   {
-    "word": "jetzt",
-    "partOfSpeech": "adverb",
+    "word": "August",
+    "article": "der",
+    "plural": "Auguste",
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "এখন",
-      "en": "now, right now"
+      "bn": "আগস্ট",
+      "en": "August"
     },
     "examples": [
       {
-        "de": "Ich habe jetzt keine Zeit."
+        "de": "Der August folgt auf den Juli."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/jetzt",
+      "url": "https://de.wiktionary.org/wiki/August",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -581,22 +680,186 @@
     ]
   },
   {
-    "word": "später",
-    "partOfSpeech": "adverb",
+    "word": "September",
+    "article": "der",
+    "plural": "September",
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "পরে",
-      "en": "later"
+      "bn": "সেপ্টেম্বর",
+      "en": "September"
     },
     "examples": [
       {
-        "de": "Ich habe heute später Feierabend."
+        "de": "Der September folgt auf den August."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/sp%C3%A4ter",
+      "url": "https://de.wiktionary.org/wiki/September",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Oktober",
+    "article": "der",
+    "plural": "Oktober",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "অক্টোবর",
+      "en": "October"
+    },
+    "examples": [
+      {
+        "de": "Der Oktober folgt auf den September."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Oktober",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "November",
+    "article": "der",
+    "plural": "November",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "নভেম্বর",
+      "en": "November"
+    },
+    "examples": [
+      {
+        "de": "Der November folgt auf den Oktober."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/November",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dezember",
+    "article": "der",
+    "plural": "Dezember",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ডিসেম্বর",
+      "en": "December"
+    },
+    "examples": [
+      {
+        "de": "Der Dezember folgt auf den November."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dezember",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Uhr",
+    "article": "die",
+    "plural": "Uhren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ঘড়ি; ...টা (সময় বলতে)",
+      "en": "clock, watch; o'clock"
+    },
+    "examples": [
+      {
+        "de": "Ach du Schreck, meine Uhr ist stehen geblieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Uhr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feiertag",
+    "article": "der",
+    "plural": "Feiertage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সরকারি ছুটির দিন",
+      "en": "public holiday"
+    },
+    "examples": [
+      {
+        "de": "Heiligabend ist ein christlicher Feiertag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feiertag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wochenende",
+    "article": "das",
+    "plural": "Wochenenden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সপ্তাহান্ত",
+      "en": "weekend"
+    },
+    "examples": [
+      {
+        "de": "Kommst du am Wochenende mit ins Kino?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wochenende",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "oft",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "প্রায়ই",
+      "en": "often"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oft",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -609,7 +872,7 @@
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "শিগগির",
+      "bn": "শীঘ্রই",
       "en": "soon"
     },
     "examples": [
@@ -650,17 +913,144 @@
     ]
   },
   {
-    "word": "oft",
+    "word": "Termin",
+    "article": "der",
+    "plural": "Termine",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়",
+      "en": "appointment"
+    },
+    "examples": [
+      {
+        "de": "Der Termin für die Tagung ist der 31. Oktober."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Termin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "halb",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "অর্ধেক, আধা",
+      "en": "half"
+    },
+    "examples": [
+      {
+        "de": "Er verbringt den halben Tag vor dem Computer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/halb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "morgen",
     "partOfSpeech": "adverb",
     "level": "A1",
     "topic": "Zeit",
     "meanings": {
-      "bn": "প্রায়ই",
-      "en": "often, frequently"
+      "bn": "আগামীকাল",
+      "en": "tomorrow"
     },
+    "examples": [
+      {
+        "de": "Wir gehen morgen ins Kino."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/oft",
+      "url": "https://de.wiktionary.org/wiki/morgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "um",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "-টায়; চারপাশে",
+      "en": "at (a time); around"
+    },
+    "examples": [
+      {
+        "de": "Die Mutter hat ihre Kinder um sich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/um",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie spät ist es?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কয়টা বাজে?",
+      "en": "what time is it?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie viel Uhr ist es?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কয়টা বাজে?",
+      "en": "what time is it?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jahreszeit",
+    "article": "die",
+    "plural": "Jahreszeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ঋতু",
+      "en": "season"
+    },
+    "examples": [
+      {
+        "de": "Die vier Jahreszeiten sind Frühling, Sommer, Herbst und Winter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jahreszeit",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -691,6 +1081,78 @@
     ]
   },
   {
+    "word": "fast immer",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "প্রায় সবসময়",
+      "en": "almost always"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "normalerweise",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সাধারণত",
+      "en": "normally, usually"
+    },
+    "examples": [
+      {
+        "de": "Gewalt lehne ich normalerweise ab, aber ein Überfall ist eine Ausnahmesituation."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/normalerweise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jeden Tag",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "প্রতিদিন",
+      "en": "every day"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "meistens",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "বেশিরভাগ সময়",
+      "en": "mostly, most of the time"
+    },
+    "examples": [
+      {
+        "de": "Nachts schlafe ich meistens."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/meistens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
     "word": "nie",
     "partOfSpeech": "adverb",
     "level": "A1",
@@ -707,6 +1169,813 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/nie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vormittag",
+    "article": "der",
+    "plural": "Vormittage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দুপুরের আগের সময়",
+      "en": "morning (before noon)"
+    },
+    "examples": [
+      {
+        "de": "Ruf am besten am späten Vormittag an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vormittag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachmittag",
+    "article": "der",
+    "plural": "Nachmittage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "বিকেল",
+      "en": "afternoon"
+    },
+    "examples": [
+      {
+        "de": "Unser Flug startet am Nachmittag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachmittag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittag",
+    "article": "der",
+    "plural": "Mittage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দুপুর",
+      "en": "midday, noon"
+    },
+    "examples": [
+      {
+        "de": "Eines Mittags stand er am Zaun."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spät",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দেরি",
+      "en": "late"
+    },
+    "examples": [
+      {
+        "de": "Wir feierten bis in die späte Nacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeit",
+    "article": "die",
+    "plural": "Zeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সময়; কাল (ব্যাকরণ)",
+      "en": "time; tense (grammar)"
+    },
+    "examples": [
+      {
+        "de": "Wie schnell die Zeit vergeht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "früh",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সকাল সকাল, তাড়াতাড়ি",
+      "en": "early"
+    },
+    "examples": [
+      {
+        "de": "Nach der sehr langen Feier gingen die Gäste erst am frühen Morgen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeit haben",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সময় থাকা",
+      "en": "to have time"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ab",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "থেকে (শুরু করে)",
+      "en": "from (… on)"
+    },
+    "examples": [
+      {
+        "de": "Der Zug fährt erst ab Stuttgart."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ab",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ab wann",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কখন থেকে?",
+      "en": "from when?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dreiviertelstunde",
+    "article": "die",
+    "plural": "Dreiviertelstunden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পৌনে এক ঘণ্টা",
+      "en": "three quarters of an hour"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dreiviertelstunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "halbe Stunde",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আধা ঘণ্টা",
+      "en": "half an hour"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kurz nach",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "একটু পরে",
+      "en": "shortly after"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kurz vor",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "একটু আগে",
+      "en": "shortly before"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Viertel nach",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সোয়া (…টা বেজে ১৫ মিনিট)",
+      "en": "quarter past"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Viertel vor",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পৌনে",
+      "en": "quarter to"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "übermorgen",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পরশু",
+      "en": "the day after tomorrow"
+    },
+    "examples": [
+      {
+        "de": "Übermorgen werden wir in Urlaub fahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCbermorgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Datum",
+    "article": "das",
+    "plural": "Daten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "তারিখ",
+      "en": "date (calendar)"
+    },
+    "examples": [
+      {
+        "de": "Welches Datum haben wir heute?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Datum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Der Wievielte ist heute?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আজ কত তারিখ?",
+      "en": "what's the date today?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heute ist der …",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আজ … তারিখ",
+      "en": "today is the … (date)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mittags",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দুপুরে",
+      "en": "at noon"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen mittags immer früh essen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mittags",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "morgens",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সকালে",
+      "en": "in the morning"
+    },
+    "examples": [
+      {
+        "de": "Morgens gehe ich immer zuerst Brötchen kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/morgens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorgestern",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "গত পরশু",
+      "en": "the day before yesterday"
+    },
+    "examples": [
+      {
+        "de": "Vorgestern hätte ich fast einen schlimmen Autounfall verursacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorgestern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vormittags",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দুপুরের আগে",
+      "en": "in the morning (before noon)"
+    },
+    "examples": [
+      {
+        "de": "Vormittags gehe ich gerne einkaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vormittags",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nächste",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পরের, আগামী",
+      "en": "next (nächster, nächste, nächstes)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "den ganzen Tag",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সারা দিন",
+      "en": "all day long"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein paar Tage",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কয়েক দিন",
+      "en": "a few days"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "später",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পরে",
+      "en": "later"
+    },
+    "examples": [
+      {
+        "de": "Ich habe heute später Feierabend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4ter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ende",
+    "article": "das",
+    "plural": "Enden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "শেষ",
+      "en": "end"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ende",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dauern",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সময় লাগা",
+      "en": "to last, to take (time)"
+    },
+    "examples": [
+      {
+        "de": "Eine Massage dauert 45 Minuten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "dauere",
+        "du": "dauerst",
+        "er": "dauert",
+        "wir": "dauern",
+        "ihr": "dauert",
+        "sie": "dauern"
+      },
+      "praeteritum": "dauerte",
+      "partizip2": "gedauert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dauern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wie lange",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কতক্ষণ",
+      "en": "how long"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "endlich",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "অবশেষে",
+      "en": "finally, at last"
+    },
+    "examples": [
+      {
+        "de": "Nach vielen Jahren des Wartens war es endlich soweit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/endlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "häufig",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "প্রায়ই",
+      "en": "often, frequently"
+    },
+    "examples": [
+      {
+        "de": "Häufig ändern auch Spaßvögel hier Texte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%A4ufig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "niemals",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কখনোই না",
+      "en": "never"
+    },
+    "examples": [
+      {
+        "de": "Ich werde das niemals akzeptieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/niemals",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nie mehr",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আর কখনো না",
+      "en": "never again"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "regelmäßig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "নিয়মিত",
+      "en": "regular, regularly"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/regelm%C3%A4%C3%9Fig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ständig",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সারাক্ষণ",
+      "en": "constantly"
+    },
+    "examples": [
+      {
+        "de": "Das ist mein ständiger Wohnsitz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/st%C3%A4ndig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gerade",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "এইমাত্র; সোজা",
+      "en": "just now; straight"
+    },
+    "examples": [
+      {
+        "de": "Ich bin gerade erst gekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gerade",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Es ist 09:00 Uhr.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "এখন সকাল ৯টা বাজে",
+      "en": "it's 9 o'clock"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heute",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আজ",
+      "en": "today"
+    },
+    "examples": [
+      {
+        "de": "Heute gab es mal wieder ganz schönes Wetter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heute",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jetzt",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "এখন",
+      "en": "now"
+    },
+    "examples": [
+      {
+        "de": "Ich habe jetzt keine Zeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jetzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kalender",
+    "article": "der",
+    "plural": "Kalender",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ক্যালেন্ডার",
+      "en": "calendar"
+    },
+    "examples": [
+      {
+        "de": "Ich muss den Termin in meinen Kalender eintragen, sonst vergesse ich ihn."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kalender",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

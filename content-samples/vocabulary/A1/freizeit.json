@@ -1,48 +1,23 @@
 [
   {
-    "word": "Freizeit",
-    "article": "die",
-    "plural": "Freizeiten",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Freizeit",
-    "meanings": {
-      "bn": "অবসর সময়",
-      "en": "free time"
-    },
-    "examples": [
-      {
-        "de": "Zeitung lesen kannst du in deiner Freizeit."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Freizeit",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Hobby",
+    "word": "Museum",
     "article": "das",
-    "plural": "Hobbys",
+    "plural": "Museen",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Freizeit",
     "meanings": {
-      "bn": "শখ",
-      "en": "hobby"
+      "bn": "জাদুঘর",
+      "en": "museum"
     },
     "examples": [
       {
-        "de": "In der Pension kann er endlich seinen Hobbys nachgehen."
+        "de": "Ein Besuch des Museums lohnt sich immer."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Hobby",
+      "url": "https://de.wiktionary.org/wiki/Museum",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -50,91 +25,24 @@
     ]
   },
   {
-    "word": "Sport",
-    "article": "der",
-    "plural": "Sporte",
+    "word": "Theater",
+    "article": "das",
+    "plural": "Theater",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Freizeit",
     "meanings": {
-      "bn": "খেলাধুলা",
-      "en": "sport, sports"
+      "bn": "থিয়েটার, নাট্যশালা",
+      "en": "theatre"
     },
     "examples": [
       {
-        "de": "Viel Sport fördert die Gesundheit."
+        "de": "Das Theater wird renoviert."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Sport",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Fußball",
-    "article": "der",
-    "plural": "Fußbälle",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Freizeit",
-    "meanings": {
-      "bn": "ফুটবল",
-      "en": "football, soccer"
-    },
-    "examples": [
-      {
-        "de": "Er spielt für sein Leben gern Fußball."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fball",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Musik",
-    "article": "die",
-    "plural": "Musiken",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Freizeit",
-    "meanings": {
-      "bn": "সংগীত, গান",
-      "en": "music"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Musik",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Film",
-    "article": "der",
-    "plural": "Filme",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Freizeit",
-    "meanings": {
-      "bn": "সিনেমা, চলচ্চিত্র",
-      "en": "film, movie"
-    },
-    "examples": [
-      {
-        "de": "Auf der Straße war ein Film von Öl, der mich von der Straße abbrachte."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Film",
+      "url": "https://de.wiktionary.org/wiki/Theater",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -167,6 +75,170 @@
     ]
   },
   {
+    "word": "Musik",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "গান, সংগীত",
+      "en": "music"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Musik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Lied",
+    "article": "das",
+    "plural": "Lieder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "গান",
+      "en": "song"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lied",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Film",
+    "article": "der",
+    "plural": "Filme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ছবি, সিনেমা",
+      "en": "film, movie"
+    },
+    "examples": [
+      {
+        "de": "Auf der Straße war ein Film von Öl, der mich von der Straße abbrachte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Film",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Foto",
+    "article": "das",
+    "plural": "Fotos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ছবি, ফটো",
+      "en": "photo"
+    },
+    "examples": [
+      {
+        "de": "Fotos helfen gegen das Vergessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Foto",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kamera",
+    "article": "die",
+    "plural": "Kameras",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ক্যামেরা",
+      "en": "camera"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir eine neue Kamera gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kamera",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sport",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "খেলাধুলা, ব্যায়াম",
+      "en": "sport"
+    },
+    "examples": [
+      {
+        "de": "Viel Sport fördert die Gesundheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sport",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Fußball",
+    "article": "der",
+    "plural": "Fußbälle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ফুটবল",
+      "en": "football"
+    },
+    "examples": [
+      {
+        "de": "Er spielt für sein Leben gern Fußball."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fball",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
     "word": "Party",
     "article": "die",
     "plural": "Partys",
@@ -187,25 +259,320 @@
     ]
   },
   {
-    "word": "Spiel",
-    "article": "das",
-    "plural": "Spiele",
+    "word": "Einladung",
+    "article": "die",
+    "plural": "Einladungen",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Freizeit",
     "meanings": {
-      "bn": "খেলা",
-      "en": "game"
+      "bn": "দাওয়াত, নিমন্ত্রণ",
+      "en": "invitation"
     },
     "examples": [
       {
-        "de": "Wir dachten uns immer neue Spiele aus."
+        "de": "Ich schreibe die Einladungen für meine Geburtstagsfeier."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Spiel",
+      "url": "https://de.wiktionary.org/wiki/Einladung",
       "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschenk",
+    "article": "das",
+    "plural": "Geschenke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "উপহার",
+      "en": "present, gift"
+    },
+    "examples": [
+      {
+        "de": "Das Auto war ein Geschenk meiner Eltern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschenk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geburtstag",
+    "article": "der",
+    "plural": "Geburtstage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "জন্মদিন",
+      "en": "birthday"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geburtstag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hochzeit",
+    "article": "die",
+    "plural": "Hochzeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "বিয়ে",
+      "en": "wedding"
+    },
+    "examples": [
+      {
+        "de": "Die Hubers feiern nächsten Sonntag Hochzeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hochzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fest",
+    "article": "das",
+    "plural": "Feste",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "উৎসব",
+      "en": "festival, celebration"
+    },
+    "examples": [
+      {
+        "de": "Wir feiern heute ein Fest."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Volleyballtraining",
+    "article": "das",
+    "plural": "Volleyballtrainings",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ভলিবল অনুশীলন",
+      "en": "volleyball training"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Training",
+    "article": "das",
+    "plural": "Trainings",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "অনুশীলন, প্রশিক্ষণ",
+      "en": "training"
+    },
+    "examples": [
+      {
+        "de": "Leistungssportler benötigen viel Training."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Training",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ski fahren",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "স্কি করা",
+      "en": "to ski"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "grillen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "গ্রিল করা, বারবিকিউ করা",
+      "en": "to grill, to barbecue"
+    },
+    "examples": [
+      {
+        "de": "Bei diesem Sommerwetter sollten wir grillen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "grille",
+        "du": "grillst",
+        "er": "grillt",
+        "wir": "grillen",
+        "ihr": "grillt",
+        "sie": "grillen"
+      },
+      "praeteritum": "grillte",
+      "partizip2": "gegrillt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/grillen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spaziergang",
+    "article": "der",
+    "plural": "Spaziergänge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "হাঁটাহাঁটি",
+      "en": "walk, stroll"
+    },
+    "examples": [
+      {
+        "de": "Viele Menschen machen am Sonntag einen Spaziergang mit ihrer Familie."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spaziergang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Radtour",
+    "article": "die",
+    "plural": "Radtouren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সাইকেলে ভ্রমণ",
+      "en": "bike tour"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radtour",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flöte",
+    "article": "die",
+    "plural": "Flöten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "বাঁশি",
+      "en": "flute"
+    },
+    "examples": [
+      {
+        "de": "Sie spielt Flöte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fl%C3%B6te",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrrad fahren",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সাইকেল চালানো",
+      "en": "to ride a bike"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ins Kino gehen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সিনেমা দেখতে যাওয়া",
+      "en": "to go to the cinema"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ins Theater gehen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "থিয়েটারে যাওয়া",
+      "en": "to go to the theatre"
     },
     "needsReview": [
       "meanings.bn"
@@ -218,7 +585,7 @@
     "topic": "Freizeit",
     "meanings": {
       "bn": "সাঁতার কাটা",
-      "en": "swim"
+      "en": "to swim"
     },
     "verb": {
       "auxiliary": "sein",
@@ -243,35 +610,19 @@
     ]
   },
   {
-    "word": "tanzen",
-    "partOfSpeech": "verb",
+    "word": "Tennis",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Freizeit",
     "meanings": {
-      "bn": "নাচা",
-      "en": "dance"
-    },
-    "examples": [
-      {
-        "de": "Sie tanzt wunderschön."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "tanze",
-        "du": "tanzt",
-        "er": "tanzt",
-        "wir": "tanzen",
-        "ihr": "tanzt",
-        "sie": "tanzen"
-      },
-      "praeteritum": "tanzte",
-      "partizip2": "getanzt"
+      "bn": "টেনিস",
+      "en": "tennis"
     },
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/tanzen",
+      "url": "https://de.wiktionary.org/wiki/Tennis",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -279,30 +630,646 @@
     ]
   },
   {
-    "word": "singen",
+    "word": "Schwimmbad",
+    "article": "das",
+    "plural": "Schwimmbäder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সুইমিং পুল",
+      "en": "swimming pool"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schwimmbad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich habe Lust.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "আমার ইচ্ছা করছে",
+      "en": "I feel like it, I'd like to"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich habe keine Lust.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "আমার ইচ্ছা করছে না",
+      "en": "I don't feel like it"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zoo",
+    "article": "der",
+    "plural": "Zoos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "চিড়িয়াখানা",
+      "en": "zoo"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe heute mit meinen Kindern in den Zoo."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zoo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spaß haben",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "মজা করা",
+      "en": "to have fun"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Treffen",
+    "article": "das",
+    "plural": "Treffen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সাক্ষাৎ, মিটিং",
+      "en": "meeting"
+    },
+    "examples": [
+      {
+        "de": "Sie organisierten das Treffen sich um die Angelegenheit zu besprechen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Treffen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fitnessstudio",
+    "article": "das",
+    "plural": "Fitnessstudios",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "জিম",
+      "en": "gym"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Weihnachtsessen nahm er sich fest vor ins Fitnessstudio zu gehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fitnessstudio",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schenken",
     "partOfSpeech": "verb",
     "level": "A1",
     "topic": "Freizeit",
     "meanings": {
-      "bn": "গান গাওয়া",
-      "en": "sing"
+      "bn": "উপহার দেওয়া",
+      "en": "to give (as a present)"
+    },
+    "examples": [
+      {
+        "de": "Sie schenkte ihm zum Geburtstag ein Buch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schenke",
+        "du": "schenkst",
+        "er": "schenkt",
+        "wir": "schenken",
+        "ihr": "schenkt",
+        "sie": "schenken"
+      },
+      "praeteritum": "schenkte",
+      "partizip2": "geschenkt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schenken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besuch",
+    "article": "der",
+    "plural": "Besuche",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "বেড়াতে আসা; অতিথি",
+      "en": "visit; visitor(s)"
+    },
+    "examples": [
+      {
+        "de": "Wir werden Euch einen Besuch abstatten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besuch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freizeit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "অবসর সময়",
+      "en": "free time"
+    },
+    "examples": [
+      {
+        "de": "Zeitung lesen kannst du in deiner Freizeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freizeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "joggen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "জগিং করা",
+      "en": "to jog"
+    },
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "jogge",
+        "du": "joggst",
+        "er": "joggt",
+        "wir": "joggen",
+        "ihr": "joggt",
+        "sie": "joggen"
+      },
+      "praeteritum": "joggte",
+      "partizip2": "gejoggt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/joggen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "angeln",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "বড়শি দিয়ে মাছ ধরা",
+      "en": "to fish (with a rod)"
     },
     "verb": {
       "auxiliary": "haben",
       "praesens": {
-        "ich": "singe",
-        "du": "singst",
-        "er": "singt",
-        "wir": "singen",
-        "ihr": "singt",
-        "sie": "singen"
+        "ich": "angle",
+        "du": "angelst",
+        "er": "angelt",
+        "wir": "angeln",
+        "ihr": "angelt",
+        "sie": "angeln"
       },
-      "praeteritum": "sang",
-      "partizip2": "gesungen"
+      "praeteritum": "angelte",
+      "partizip2": "geangelt"
     },
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/singen",
+      "url": "https://de.wiktionary.org/wiki/angeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ball",
+    "article": "der",
+    "plural": "Bälle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "বল",
+      "en": "ball"
+    },
+    "examples": [
+      {
+        "de": "Sie spielten mit dem Ball."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ball",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fotografieren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ছবি তোলা",
+      "en": "to take photos (of)"
+    },
+    "examples": [
+      {
+        "de": "Ich fotografierte mich selbst mit angeschaltetem Blitzlicht."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fotografiere",
+        "du": "fotografierst",
+        "er": "fotografiert",
+        "wir": "fotografieren",
+        "ihr": "fotografiert",
+        "sie": "fotografieren"
+      },
+      "praeteritum": "fotografierte",
+      "partizip2": "fotografiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fotografieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spaß machen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "মজা লাগা",
+      "en": "to be fun"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spazieren gehen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "হাঁটতে যাওয়া",
+      "en": "to go for a walk"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sport treiben",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "খেলাধুলা বা ব্যায়াম করা",
+      "en": "to do sport"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wandern",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "প্রকৃতিতে লম্বা হাঁটা",
+      "en": "to hike"
+    },
+    "examples": [
+      {
+        "de": "Mein Großvater ist als Geselle nach Magdeburg gewandert."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wandere",
+        "du": "wanderst",
+        "er": "wandert",
+        "wir": "wandern",
+        "ihr": "wandert",
+        "sie": "wandern"
+      },
+      "praeteritum": "wanderte",
+      "partizip2": "gewandert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wandern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Yoga",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "যোগব্যায়াম",
+      "en": "yoga"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Yoga",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Märchen",
+    "article": "das",
+    "plural": "Märchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "রূপকথা",
+      "en": "fairy tale"
+    },
+    "examples": [
+      {
+        "de": "Dornröschen war auch ein schönes Märchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%A4rchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wanderung",
+    "article": "die",
+    "plural": "Wanderungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "পায়ে হেঁটে দীর্ঘ ভ্রমণ",
+      "en": "hike"
+    },
+    "examples": [
+      {
+        "de": "Morgen machen wir eine Wanderung durch die Elbmarsch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wanderung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Überraschung",
+    "article": "die",
+    "plural": "Überraschungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "চমক, বিস্ময়",
+      "en": "surprise"
+    },
+    "examples": [
+      {
+        "de": "Nach dieser unerwartet guten Rede machte sich große Überraschung breit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cberraschung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gitarre",
+    "article": "die",
+    "plural": "Gitarren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "গিটার",
+      "en": "guitar"
+    },
+    "examples": [
+      {
+        "de": "An einem Lagerfeuer darf die Gitarre nicht fehlen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gitarre",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hobby",
+    "article": "das",
+    "plural": "Hobbys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "শখ",
+      "en": "hobby"
+    },
+    "examples": [
+      {
+        "de": "In der Pension kann er endlich seinen Hobbys nachgehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hobby",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konzert",
+    "article": "das",
+    "plural": "Konzerte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "কনসার্ট",
+      "en": "concert"
+    },
+    "examples": [
+      {
+        "de": "Paul geht regelmäßig zu Konzerten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konzert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kultur",
+    "article": "die",
+    "plural": "Kulturen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সংস্কৃতি",
+      "en": "culture"
+    },
+    "examples": [
+      {
+        "de": "Was ist nicht alles Kultur?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kultur",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "feiern",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "উদযাপন করা",
+      "en": "to celebrate"
+    },
+    "examples": [
+      {
+        "de": "Ich wurde befördert! Es darf gefeiert werden!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "feiere",
+        "du": "feierst",
+        "er": "feiert",
+        "wir": "feiern",
+        "ihr": "feiert",
+        "sie": "feiern"
+      },
+      "praeteritum": "feierte",
+      "partizip2": "gefeiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/feiern",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

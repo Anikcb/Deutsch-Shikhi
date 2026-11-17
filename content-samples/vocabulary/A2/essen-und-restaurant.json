@@ -1,100 +1,5 @@
 [
   {
-    "word": "Speisekarte",
-    "article": "die",
-    "plural": "Speisekarten",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "খাবারের তালিকা, মেনু",
-      "en": "menu"
-    },
-    "examples": [
-      {
-        "de": "Auf der Speisekarte der Pizzeria standen gerade mal 9 verschiedene Pizzen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Speisekarte",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Rechnung",
-    "article": "die",
-    "plural": "Rechnungen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "বিল",
-      "en": "bill"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Rechnung",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Kellner",
-    "article": "der",
-    "plural": "Kellner",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "ওয়েটার",
-      "en": "waiter"
-    },
-    "examples": [
-      {
-        "de": "Der Kellner hat heute aber viel zu tun."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Kellner",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Getränk",
-    "article": "das",
-    "plural": "Getränke",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "পানীয়",
-      "en": "drink"
-    },
-    "examples": [
-      {
-        "de": "Welches Getränk möchten Sie zum Essen?"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Getr%C3%A4nk",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Nachtisch",
     "article": "der",
     "plural": "Nachtische",
@@ -113,367 +18,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Nachtisch",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Gabel",
-    "article": "die",
-    "plural": "Gabeln",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "কাঁটাচামচ",
-      "en": "fork"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Gabel",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Messer",
-    "article": "das",
-    "plural": "Messer",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "ছুরি",
-      "en": "knife"
-    },
-    "examples": [
-      {
-        "de": "Das Messer hat eine scharfe Klinge."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Messer",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Löffel",
-    "article": "der",
-    "plural": "Löffel",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "চামচ",
-      "en": "spoon"
-    },
-    "examples": [
-      {
-        "de": "Er hat die Suppe mit dem Löffel gegessen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/L%C3%B6ffel",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Teller",
-    "article": "der",
-    "plural": "Teller",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "প্লেট, থালা",
-      "en": "plate"
-    },
-    "examples": [
-      {
-        "de": "Er füllte sich einen riesigen Berg auf den Teller."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Teller",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Glas",
-    "article": "das",
-    "plural": "Gläser",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "গ্লাস",
-      "en": "glass"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Glas",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Tasse",
-    "article": "die",
-    "plural": "Tassen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "কাপ",
-      "en": "cup"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Tasse",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Rezept",
-    "article": "das",
-    "plural": "Rezepte",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "রান্নার প্রণালী, রেসিপি",
-      "en": "recipe"
-    },
-    "examples": [
-      {
-        "de": "Ich werde diesmal nicht nach Rezept kochen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Rezept",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Zwiebel",
-    "article": "die",
-    "plural": "Zwiebeln",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "পেঁয়াজ",
-      "en": "onion"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Zwiebel",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Knoblauch",
-    "article": "der",
-    "plural": null,
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "রসুন",
-      "en": "garlic"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Knoblauch",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Pfeffer",
-    "article": "der",
-    "plural": "Pfeffer",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "গোলমরিচ",
-      "en": "pepper"
-    },
-    "examples": [
-      {
-        "de": "Pfeffer sind fast überall in den Tropen verbreitet."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Pfeffer",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Öl",
-    "article": "das",
-    "plural": "Öle",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "তেল",
-      "en": "oil"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/%C3%96l",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Nudel",
-    "article": "die",
-    "plural": "Nudeln",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "নুডলস, পাস্তা",
-      "en": "noodle, pasta"
-    },
-    "examples": [
-      {
-        "de": "Die längste Nudel der Welt war 180 Meter lang."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Nudel",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Hähnchen",
-    "article": "das",
-    "plural": "Hähnchen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "মুরগি",
-      "en": "chicken"
-    },
-    "examples": [
-      {
-        "de": "Während der BSE-Krise haben die Leute mehr Hähnchen gegessen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/H%C3%A4hnchen",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "bestellen",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "অর্ডার করা",
-      "en": "order"
-    },
-    "examples": [
-      {
-        "de": "Ich habe mir eben eine Pizza bestellt."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "bestelle",
-        "du": "bestellst",
-        "er": "bestellt",
-        "wir": "bestellen",
-        "ihr": "bestellt",
-        "sie": "bestellen"
-      },
-      "praeteritum": "bestellte",
-      "partizip2": "bestellt"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/bestellen",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schmecken",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "স্বাদ লাগা",
-      "en": "taste"
-    },
-    "examples": [
-      {
-        "de": "Seit dem Schlag auf den Kopf kann sie nicht mehr schmecken."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "schmecke",
-        "du": "schmeckst",
-        "er": "schmeckt",
-        "wir": "schmecken",
-        "ihr": "schmeckt",
-        "sie": "schmecken"
-      },
-      "praeteritum": "schmeckte",
-      "partizip2": "geschmeckt"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schmecken",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -512,66 +56,6 @@
     ]
   },
   {
-    "word": "backen",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "সেঁকা, বেক করা",
-      "en": "bake"
-    },
-    "examples": [
-      {
-        "de": "Ich backe gerade Brot."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "backe",
-        "du": "bäckst",
-        "er": "bäckt",
-        "wir": "backen",
-        "ihr": "backt",
-        "sie": "backen"
-      },
-      "praeteritum": "backte",
-      "partizip2": "gebacken"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/backen",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn",
-      "verb"
-    ]
-  },
-  {
-    "word": "lecker",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "সুস্বাদু",
-      "en": "delicious, tasty, yummy"
-    },
-    "examples": [
-      {
-        "de": "Schmeckt es dir? Ja, danke, es ist sehr lecker!"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/lecker",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "scharf",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -595,29 +79,6 @@
     ]
   },
   {
-    "word": "süß",
-    "partOfSpeech": "adjective",
-    "level": "A2",
-    "topic": "Essen und Restaurant",
-    "meanings": {
-      "bn": "মিষ্টি",
-      "en": "sweet"
-    },
-    "examples": [
-      {
-        "de": "Honig ist süß."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/s%C3%BC%C3%9F",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "satt",
     "partOfSpeech": "adjective",
     "level": "A2",
@@ -634,6 +95,965 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/satt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alkoholfrei",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "অ্যালকোহলমুক্ত",
+      "en": "alcohol-free"
+    },
+    "examples": [
+      {
+        "de": "Auf dieser Party werden nur alkoholfreie Getränke angeboten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/alkoholfrei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bohne",
+    "article": "die",
+    "plural": "Bohnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "শিম",
+      "en": "bean"
+    },
+    "examples": [
+      {
+        "de": "Die ostasiatische Sojabohne hat große Bedeutung für die Welternährung gewonnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bohne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erdbeere",
+    "article": "die",
+    "plural": "Erdbeeren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "স্ট্রবেরি",
+      "en": "strawberry"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erdbeere",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frucht",
+    "article": "die",
+    "plural": "Früchte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ফল",
+      "en": "fruit"
+    },
+    "examples": [
+      {
+        "de": "Die Frucht dient der Ausbreitung durch sexuelle Vermehrung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frucht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kneipe",
+    "article": "die",
+    "plural": "Kneipen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "পানশালা",
+      "en": "pub"
+    },
+    "examples": [
+      {
+        "de": "Wir treffen uns in der Kneipe und trinken Bier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kneipe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Linse",
+    "article": "die",
+    "plural": "Linsen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "মসুর ডাল; লেন্স",
+      "en": "lentil; lens"
+    },
+    "examples": [
+      {
+        "de": "Linsen sind sehr alte Kulturpflanzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Linse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mahlzeit",
+    "article": "die",
+    "plural": "Mahlzeiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "এক বেলার খাবার",
+      "en": "meal"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mahlzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nuss",
+    "article": "die",
+    "plural": "Nüsse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "বাদাম",
+      "en": "nut"
+    },
+    "examples": [
+      {
+        "de": "Alle Nüsse haben eine harte Schale."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nuss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schüssel",
+    "article": "die",
+    "plural": "Schüsseln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "বাটি",
+      "en": "bowl"
+    },
+    "examples": [
+      {
+        "de": "Hol doch mal die Schüssel aus dem Schrank."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sch%C3%BCssel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Serviette",
+    "article": "die",
+    "plural": "Servietten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ন্যাপকিন",
+      "en": "napkin"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Serviette",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Snack",
+    "article": "der",
+    "plural": "Snacks",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "হালকা খাবার",
+      "en": "snack"
+    },
+    "examples": [
+      {
+        "de": "Die Snacks sind in der Pause genau richtig gewesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Snack",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spinat",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "পালং শাক",
+      "en": "spinach"
+    },
+    "examples": [
+      {
+        "de": "Spinat ist reich an Vitamin A und C sowie an Mineralstoffen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spinat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "den Tisch decken",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "টেবিলে খাবারের আয়োজন করা",
+      "en": "to set the table"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Appetit",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "রুচি, খিদে",
+      "en": "appetite"
+    },
+    "examples": [
+      {
+        "de": "Ich habe gerade keinen Appetit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Appetit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dessert",
+    "article": "das",
+    "plural": "Desserts",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ডেজার্ট, মিষ্টান্ন",
+      "en": "dessert"
+    },
+    "examples": [
+      {
+        "de": "Und zum Dessert gibt es frische Erdbeeren mit Schlagsahne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dessert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hauptspeise",
+    "article": "die",
+    "plural": "Hauptspeisen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "প্রধান খাবার",
+      "en": "main course"
+    },
+    "examples": [
+      {
+        "de": "Als Hauptspeise gibt es Schweinebraten mit Knödeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hauptspeise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Honig",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "মধু",
+      "en": "honey"
+    },
+    "examples": [
+      {
+        "de": "Beim Schleudern wird der Honig durch die Fliehkräfte aus den Waben gepresst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Honig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Lamm",
+    "article": "das",
+    "plural": "Lämmer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ভেড়ার বাচ্চা; ভেড়ার মাংস",
+      "en": "lamb"
+    },
+    "examples": [
+      {
+        "de": "Die Lämmer tobten auf der Weide."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lamm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mango",
+    "article": "die",
+    "plural": "Mangos",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "আম",
+      "en": "mango"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mango",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachspeise",
+    "article": "die",
+    "plural": "Nachspeisen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "মিষ্টান্ন",
+      "en": "dessert"
+    },
+    "examples": [
+      {
+        "de": "Was nimmst du als Nachspeise?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachspeise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Portion",
+    "article": "die",
+    "plural": "Portionen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "পরিবেশনের পরিমাণ",
+      "en": "portion"
+    },
+    "examples": [
+      {
+        "de": "Wir geben ihnen große Portionen mit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Portion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schweinefleisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "শূকরের মাংস",
+      "en": "pork"
+    },
+    "examples": [
+      {
+        "de": "Der Islam untersagt das Essen von Schweinefleisch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schweinefleisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vegan",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ভেগান",
+      "en": "vegan"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vegan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorspeise",
+    "article": "die",
+    "plural": "Vorspeisen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "প্রথম পদ (স্টার্টার)",
+      "en": "starter"
+    },
+    "examples": [
+      {
+        "de": "Als Vorspeise gibt es heute Tomatensuppe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorspeise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bitter",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "তেতো",
+      "en": "bitter"
+    },
+    "examples": [
+      {
+        "de": "Mandeln schmecken bitter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bitter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brezel",
+    "article": "die",
+    "plural": "Brezeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ব্রেৎসেল (জার্মান রুটি)",
+      "en": "pretzel"
+    },
+    "examples": [
+      {
+        "de": "Das alte Zunftzeichen der Bäcker ist die Brezel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brezel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das geht aufs Haus!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "এটা আমাদের পক্ষ থেকে, বিনামূল্যে!",
+      "en": "it's on the house!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haben Sie schon gewählt?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "আপনি কি অর্ডার ঠিক করেছেন?",
+      "en": "are you ready to order?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hat es Ihnen geschmeckt?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "খাবার কেমন লাগল?",
+      "en": "did you enjoy your meal?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommt sofort.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "এখনই আনছি",
+      "en": "coming right up"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konditorei",
+    "article": "die",
+    "plural": "Konditoreien",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "কেক-পেস্ট্রির দোকান",
+      "en": "cake shop"
+    },
+    "examples": [
+      {
+        "de": "Ich geh' mal schnell in die Konditorei nebenan und kaufe Törtchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konditorei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "salzig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "নোনতা",
+      "en": "salty"
+    },
+    "examples": [
+      {
+        "de": "Ich esse gerne salziges Gebäck."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/salzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sekt",
+    "article": "der",
+    "plural": "Sekte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "স্পার্কলিং ওয়াইন",
+      "en": "sparkling wine"
+    },
+    "examples": [
+      {
+        "de": "Eine Flasche Sekt und zwei Gläser bitte!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zubereiten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "(খাবার) তৈরি করা",
+      "en": "to prepare (food)"
+    },
+    "examples": [
+      {
+        "de": "Schatz, ich habe uns eine Mahlzeit zubereitet."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bereite zu",
+        "du": "bereitest zu",
+        "er": "bereitet zu",
+        "wir": "bereiten zu",
+        "ihr": "bereitet zu",
+        "sie": "bereiten zu"
+      },
+      "praeteritum": "bereitete zu",
+      "partizip2": "zubereitet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zubereiten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bedienen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "পরিবেশন করা, সেবা দেওয়া",
+      "en": "to serve (customers)"
+    },
+    "examples": [
+      {
+        "de": "Der Kaufmann bedient diesen Kunden freundlich."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bediene",
+        "du": "bedienst",
+        "er": "bedient",
+        "wir": "bedienen",
+        "ihr": "bedient",
+        "sie": "bedienen"
+      },
+      "praeteritum": "bediente",
+      "partizip2": "bedient"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bedienen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "köstlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "অত্যন্ত সুস্বাদু",
+      "en": "delicious"
+    },
+    "examples": [
+      {
+        "de": "Das Essen ist köstlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%B6stlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pikant",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ঝাল, মসলাদার",
+      "en": "spicy, savoury"
+    },
+    "examples": [
+      {
+        "de": "Rinder-Curry ist eine pikante Speise aus Fernost."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pikant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kürbis",
+    "article": "der",
+    "plural": "Kürbisse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "মিষ্টিকুমড়া",
+      "en": "pumpkin"
+    },
+    "examples": [
+      {
+        "de": "Wir bauen hier Kürbisse an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BCrbis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aubergine",
+    "article": "die",
+    "plural": "Auberginen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "বেগুন",
+      "en": "aubergine"
+    },
+    "examples": [
+      {
+        "de": "Auberginen müssen kräftig gedüngt werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aubergine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Veganer",
+    "article": "der",
+    "plural": "Veganer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ভেগান ব্যক্তি",
+      "en": "vegan (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Veganer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kühlen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": {
+      "bn": "ঠান্ডা করা",
+      "en": "to chill, to cool"
+    },
+    "examples": [
+      {
+        "de": "Wir sollten die Getränke kühlen, damit wir nicht warme Limonade trinken müssen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kühle",
+        "du": "kühlst",
+        "er": "kühlt",
+        "wir": "kühlen",
+        "ihr": "kühlt",
+        "sie": "kühlen"
+      },
+      "praeteritum": "kühlte",
+      "partizip2": "gekühlt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BChlen",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

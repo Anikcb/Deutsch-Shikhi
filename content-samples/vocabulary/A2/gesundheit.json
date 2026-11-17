@@ -1,130 +1,5 @@
 [
   {
-    "word": "Krankheit",
-    "article": "die",
-    "plural": "Krankheiten",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "অসুখ, রোগ",
-      "en": "illness, sickness, disease"
-    },
-    "examples": [
-      {
-        "de": "Diese Krankheit wird auch vorübergehen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Krankheit",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Schmerz",
-    "article": "der",
-    "plural": "Schmerzen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "ব্যথা",
-      "en": "pain"
-    },
-    "examples": [
-      {
-        "de": "Der Täter fügte seinem Opfer mit einem Stock erhebliche Schmerzen zu."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Schmerz",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Fieber",
-    "article": "das",
-    "plural": "Fieber",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "জ্বর",
-      "en": "fever"
-    },
-    "examples": [
-      {
-        "de": "Er lag mit 40 (Grad) Fieber im Bett."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Fieber",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Erkältung",
-    "article": "die",
-    "plural": "Erkältungen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "সর্দি",
-      "en": "cold"
-    },
-    "examples": [
-      {
-        "de": "Als er abends im T-Shirt nach Hause kam, holte er sich eine Erkältung."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Erk%C3%A4ltung",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Husten",
-    "article": "der",
-    "plural": "Husten",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "কাশি",
-      "en": "cough"
-    },
-    "examples": [
-      {
-        "de": "Sein Husten wurde immer schlimmer."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Husten",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Grippe",
     "article": "die",
     "plural": "Grippen",
@@ -175,31 +50,6 @@
     ]
   },
   {
-    "word": "Versicherung",
-    "article": "die",
-    "plural": "Versicherungen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "বিমা",
-      "en": "insurance"
-    },
-    "examples": [
-      {
-        "de": "Ich habe eine Versicherung gegen Diebstahl abgeschlossen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Versicherung",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Zahn",
     "article": "der",
     "plural": "Zähne",
@@ -220,81 +70,6 @@
       "url": "https://de.wiktionary.org/wiki/Zahn",
       "license": "CC BY-SA 4.0"
     }
-  },
-  {
-    "word": "Zahnarzt",
-    "article": "der",
-    "plural": "Zahnärzte",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "দাঁতের ডাক্তার",
-      "en": "dentist"
-    },
-    "examples": [
-      {
-        "de": "Wer geht schon gerne zum Zahnarzt?"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Zahnarzt",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Rücken",
-    "article": "der",
-    "plural": "Rücken",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "পিঠ",
-      "en": "back"
-    },
-    "examples": [
-      {
-        "de": "Du schnarchst, wenn du auf dem Rücken schläfst."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/R%C3%BCcken",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Hals",
-    "article": "der",
-    "plural": "Hälse",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Gesundheit",
-    "meanings": {
-      "bn": "গলা",
-      "en": "neck"
-    },
-    "examples": [
-      {
-        "de": "Sie reckte den Hals, um zu sehen, was vor sich ging."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Hals",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
   },
   {
     "word": "Herz",
@@ -556,6 +331,713 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/gef%C3%A4hrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beschwerden",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শারীরিক সমস্যা",
+      "en": "complaints, ailments"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hörgerät",
+    "article": "das",
+    "plural": "Hörgeräte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শ্রবণযন্ত্র",
+      "en": "hearing aid"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%B6rger%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein Medikament nehmen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ওষুধ খাওয়া",
+      "en": "to take medicine"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflegedienst",
+    "article": "der",
+    "plural": "Pflegedienste",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বাড়িতে সেবা দেওয়ার প্রতিষ্ঠান",
+      "en": "home care service"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflegeheim",
+    "article": "das",
+    "plural": "Pflegeheime",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "নার্সিং হোম",
+      "en": "nursing home"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflegeheim",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pflegen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সেবা করা, যত্ন নেওয়া",
+      "en": "to care for, to nurse"
+    },
+    "examples": [
+      {
+        "de": "Er pflegt seine Tante, die seit Weihnachten bei ihm wohnt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "pflege",
+        "du": "pflegst",
+        "er": "pflegt",
+        "wir": "pflegen",
+        "ihr": "pflegt",
+        "sie": "pflegen"
+      },
+      "praeteritum": "pflegte",
+      "partizip2": "gepflegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pflegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rollstuhl",
+    "article": "der",
+    "plural": "Rollstühle",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হুইলচেয়ার",
+      "en": "wheelchair"
+    },
+    "examples": [
+      {
+        "de": "Der Rollstuhl ermöglicht es diesen Menschen, weiterhin mobil zu sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rollstuhl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Altenheim",
+    "article": "das",
+    "plural": "Altenheime",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বৃদ্ধাশ্রম",
+      "en": "old people's home"
+    },
+    "examples": [
+      {
+        "de": "Sonntags besuchen wir meist Uroma im Altenheim."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Altenheim",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwanger",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "গর্ভবতী",
+      "en": "pregnant"
+    },
+    "examples": [
+      {
+        "de": "Ich bin schwanger, sagte Sandra und schaute ihren Freund frohgelaunt an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwanger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wiegen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ওজন করা; ওজন হওয়া",
+      "en": "to weigh"
+    },
+    "examples": [
+      {
+        "de": "Ich wiege mich täglich."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wiege",
+        "du": "wiegst",
+        "er": "wiegt",
+        "wir": "wiegen",
+        "ihr": "wiegt",
+        "sie": "wiegen"
+      },
+      "praeteritum": "wog",
+      "partizip2": "gewogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wiegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonnencreme",
+    "article": "die",
+    "plural": "Sonnencremes",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সানস্ক্রিন",
+      "en": "sun cream"
+    },
+    "examples": [
+      {
+        "de": "Du brauchst Sonnencreme, um deine Haut zu schützen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonnencreme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schaden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্ষতি করা",
+      "en": "to harm"
+    },
+    "examples": [
+      {
+        "de": "Mit seinem Verhalten will er niemandem schaden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schade",
+        "du": "schadest",
+        "er": "schadet",
+        "wir": "schaden",
+        "ihr": "schadet",
+        "sie": "schaden"
+      },
+      "praeteritum": "schadete",
+      "partizip2": "geschadet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schaden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Magen",
+    "article": "der",
+    "plural": "Mägen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পাকস্থলী",
+      "en": "stomach"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir gestern gründlich den Magen verdorben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Magen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blind",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অন্ধ",
+      "en": "blind"
+    },
+    "examples": [
+      {
+        "de": "Er ist seit dem Unfall blind."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blind",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kraft",
+    "article": "die",
+    "plural": "Kräfte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শক্তি",
+      "en": "strength"
+    },
+    "examples": [
+      {
+        "de": "Die Einheit der Kraft wurde nach Isaac Newton benannt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kraft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausrutschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পিছলে পড়া",
+      "en": "to slip"
+    },
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "rutsche aus",
+        "du": "rutschst aus",
+        "er": "rutscht aus",
+        "wir": "rutschen aus",
+        "ihr": "rutscht aus",
+        "sie": "rutschen aus"
+      },
+      "praeteritum": "rutschte aus",
+      "partizip2": "ausgerutscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausrutschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "brechen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ভাঙা",
+      "en": "to break"
+    },
+    "examples": [
+      {
+        "de": "Er brach das Brot und verteilte es unter den Armen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "breche",
+        "du": "brichst",
+        "er": "bricht",
+        "wir": "brechen",
+        "ihr": "brecht",
+        "sie": "brechen"
+      },
+      "praeteritum": "brach",
+      "partizip2": "gebrochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/brechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Salbe",
+    "article": "die",
+    "plural": "Salben",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মলম",
+      "en": "ointment"
+    },
+    "examples": [
+      {
+        "de": "Der Arzt hat mir für meinen Hautausschlag eine Salbe verschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Salbe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stolpern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হোঁচট খাওয়া",
+      "en": "to trip"
+    },
+    "examples": [
+      {
+        "de": "Er ging auf dem Bürgersteig, stolperte und fiel hin."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "stolpere",
+        "du": "stolperst",
+        "er": "stolpert",
+        "wir": "stolpern",
+        "ihr": "stolpert",
+        "sie": "stolpern"
+      },
+      "praeteritum": "stolperte",
+      "partizip2": "gestolpert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stolpern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stürzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পড়ে যাওয়া",
+      "en": "to fall (heavily)"
+    },
+    "examples": [
+      {
+        "de": "Hilfe, ich stürze!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "stürze",
+        "du": "stürzt",
+        "er": "stürzt",
+        "wir": "stürzen",
+        "ihr": "stürzt",
+        "sie": "stürzen"
+      },
+      "praeteritum": "stürzte",
+      "partizip2": "gestürzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/st%C3%BCrzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verband",
+    "article": "der",
+    "plural": "Verbände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ব্যান্ডেজ",
+      "en": "bandage"
+    },
+    "examples": [
+      {
+        "de": "Die Verbände haben ihre Lobby in Berlin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verband",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verbrennen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পুড়ে যাওয়া",
+      "en": "to burn oneself"
+    },
+    "examples": [
+      {
+        "de": "Er hat alle Reste des Mülls verbrannt, um keine Entsorgungskosten zu bezahlen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "verbrenne mich",
+        "du": "verbrennst dich",
+        "er": "verbrennt sich",
+        "wir": "verbrennen uns",
+        "ihr": "verbrennt euch",
+        "sie": "verbrennen sich"
+      },
+      "praeteritum": "verbrannte",
+      "partizip2": "verbrannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verbrennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "versichert",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিমাকৃত",
+      "en": "insured"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/versichert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Untersuchung",
+    "article": "die",
+    "plural": "Untersuchungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "(চিকিৎসা) পরীক্ষা",
+      "en": "examination (medical)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Untersuchung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frauenarzt",
+    "article": "der",
+    "plural": "Frauenärzte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্ত্রীরোগ বিশেষজ্ঞ",
+      "en": "gynaecologist (male)"
+    },
+    "examples": [
+      {
+        "de": "Weil ihre Regel ausblieb, ging sie zum Frauenarzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frauenarzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gesicht",
+    "article": "das",
+    "plural": "Gesichter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মুখ",
+      "en": "face"
+    },
+    "examples": [
+      {
+        "de": "Er fuhr sich mit den Händen durchs Gesicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Operation",
+    "article": "die",
+    "plural": "Operationen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অস্ত্রোপচার",
+      "en": "operation"
+    },
+    "examples": [
+      {
+        "de": "Die Operation ist gut verlaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Operation",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

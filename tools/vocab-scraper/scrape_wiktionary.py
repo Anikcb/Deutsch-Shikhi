@@ -9,9 +9,11 @@ de.wiktionary.org through the MediaWiki API, and extracts:
   * English and Bengali translations of the first meaning
   * one short example sentence
 
-Curated values in ``curated_<level>.json`` (Bengali meanings, example sentences)
-fill gaps or replace Wiktionary values. Bengali meanings that did not come from
-Wiktionary are listed in ``needsReview`` so an editor can check them.
+The headwords come from ``<level>_words.txt`` (word, part of speech, topic, English,
+Bengali, noun gender) or, for older levels, ``<level>_headwords.json``. Curated values in
+``curated_<level>.json`` (example sentences, corrected articles or verb forms) fill gaps or
+replace Wiktionary values. Words without a usable Wiktionary page, and all phrases, are
+built from our own data. Everything we wrote ourselves is listed in ``needsReview``.
 
 Wiktionary content is licensed CC BY-SA 4.0; every entry records its source URL.
 
@@ -27,6 +29,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -35,7 +38,7 @@ API = "https://de.wiktionary.org/w/api.php"
 PAGE_URL = "https://de.wiktionary.org/wiki/"
 USER_AGENT = "DeutschShikhi-vocab-scraper/0.1 (educational language-learning project)"
 BATCH_SIZE = 50
-PAUSE_SECONDS = 1.0
+PAUSE_SECONDS = 3.0
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
@@ -47,8 +50,14 @@ WORTART = {
     "adjective": {"Adjektiv"},
     "adverb": {"Adverb", "Temporaladverb", "Lokaladverb", "Gradpartikel", "Modaladverb"},
     "conjunction": {"Subjunktion", "Konjunktion", "Konjunktionaladverb"},
-    "other": {"Interjektion", "Grußformel", "Antwortpartikel", "Partikel", "Adverb"},
+    "preposition": {"Präposition"},
+    "pronoun": {"Personalpronomen", "Possessivpronomen", "Demonstrativpronomen", "Indefinitpronomen",
+                "Interrogativpronomen", "Relativpronomen", "Pronomen"},
+    "other": {"Interjektion", "Grußformel", "Antwortpartikel", "Partikel", "Adverb", "Numerale",
+              "Kardinalzahl", "Kontraktion", "Interrogativadverb"},
 }
+POS_CODES = {"n": "noun", "v": "verb", "adj": "adjective", "adv": "adverb", "prep": "preposition",
+             "pron": "pronoun", "conj": "conjunction", "ph": "phrase", "o": "other"}
 REFLEXIVE = {"ich": "mich", "du": "dich", "er": "sich", "wir": "uns", "ihr": "euch", "sie": "sich"}
 GENUS = {"m": "der", "f": "die", "n": "das"}
 PERSONS = ["ich", "du", "er", "wir", "ihr", "sie"]
@@ -89,8 +98,7 @@ def fetch_wikitext(titles: list[str]) -> dict[str, str]:
         request = urllib.request.Request(
             f"{API}?{urllib.parse.urlencode(params)}", headers={"User-Agent": USER_AGENT}
         )
-        with urllib.request.urlopen(request, timeout=60) as response:
-            data = json.load(response)
+        data = open_with_retry(request)
         for page in data["query"]["pages"]:
             if page.get("missing"):
                 continue
@@ -100,6 +108,21 @@ def fetch_wikitext(titles: list[str]) -> dict[str, str]:
         print(f"  fetched {start + len(batch)}/{len(missing)} pages", file=sys.stderr)
         time.sleep(PAUSE_SECONDS)
     return result
+
+
+def open_with_retry(request: urllib.request.Request, attempts: int = 6) -> dict:
+    """GET JSON, waiting and retrying when Wiktionary asks us to slow down (HTTP 429/503)."""
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 503) or attempt == attempts - 1:
+                raise
+            wait = int(error.headers.get("Retry-After") or 0) or 15 * 2**attempt
+            print(f"  rate limited, waiting {wait}s", file=sys.stderr)
+            time.sleep(wait)
+    raise RuntimeError("unreachable")
 
 
 # --------------------------------------------------------------------------- parsing
@@ -120,7 +143,7 @@ def word_class_section(section: str, pos: str) -> str:
         if wanted & set(re.findall(r"\{\{Wortart\|([^|}]+)", header)):
             return part
     # Small function words carry many labels (Partikel, Indefinitpronomen, ...): take the first.
-    if pos in ("adverb", "conjunction", "other") and parts:
+    if pos in ("adverb", "conjunction", "other", "preposition", "pronoun") and parts:
         return parts[0]
     return ""
 
@@ -315,7 +338,80 @@ def slug(topic: str) -> str:
     return topic.lower().translate(table)
 
 
-def apply_curated(entry: dict, curated: dict) -> None:
+def fallback_entry(word: str, pos: str, topic: str, level: str, extra: dict) -> tuple[dict | None, list[str], str]:
+    """An entry built only from our own data, for phrases and words Wiktionary cannot supply.
+
+    Returns (entry, fields to review, problem)."""
+    entry: dict = {"word": word}
+    review = []
+    if pos == "noun":
+        own = extra.get("noun", {})
+        if own.get("article") not in GENUS.values():
+            return None, [], "no article"
+        entry["article"] = own["article"]
+        plural = own.get("plural", "")
+        if plural == "pl":
+            entry.update(plural=None, pluralOnly=True)
+        elif plural == "-":
+            entry["plural"] = None
+        elif plural:
+            entry["plural"] = plural
+        review += ["article", "plural"]
+    if pos == "verb":
+        verb = extra.get("verb", {})
+        if not all(key in verb for key in ("auxiliary", "praesens", "praeteritum", "partizip2")):
+            return None, [], "verb forms unknown"
+        entry["verb"] = dict(verb)
+        review.append("verb")
+    entry.update(partOfSpeech=pos, level=level, topic=topic, meanings={})
+    return entry, review, ""
+
+
+def noun_differences(entry: dict, extra: dict) -> list[str]:
+    """Where Wiktionary's article or plural differs from the one in our word list."""
+    own = extra.get("noun")
+    if not own or entry.get("partOfSpeech") != "noun":
+        return []
+    notes = []
+    if own.get("article") and own["article"] != entry.get("article"):
+        notes.append(f"article: list {own['article']}, Wiktionary {entry.get('article')}")
+    wiki_plural = "pl" if entry.get("pluralOnly") else ("-" if entry.get("plural") is None else entry.get("plural"))
+    if own.get("plural") and own["plural"] != wiki_plural:
+        notes.append(f"plural: list {own['plural']}, Wiktionary {wiki_plural}")
+    return notes
+
+
+def load_word_list(path: Path) -> tuple[list[tuple[str, str, str]], dict, list[str]]:
+    """Read ``<level>_words.txt``: ``pos | word | topic | English | Bengali [| article | plural]``.
+
+    Returns the wanted (word, pos, topic) triples, our values per word, and the topic order."""
+    topics: dict[str, str] = {}
+    wanted = []
+    values: dict[str, dict] = {}
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if line.startswith("# topic "):
+            code, _, name = line[len("# topic "):].partition("=")
+            topics[code.strip()] = name.strip()
+            continue
+        if not line.strip() or line.startswith("#"):
+            continue
+        fields = [field.strip() for field in line.split("|")]
+        if len(fields) not in (5, 7) or fields[0] not in POS_CODES or fields[2] not in topics:
+            raise SystemExit(f"{path.name}:{number}: cannot read {line!r}")
+        code, word, topic, english, bengali = fields[:5]
+        pos = POS_CODES[code]
+        if word in values:
+            raise SystemExit(f"{path.name}:{number}: {word!r} is listed twice")
+        wanted.append((word, pos, topics[topic]))
+        values[word] = {"bn": bengali, "en": english}
+        if pos == "noun":
+            if len(fields) != 7:
+                raise SystemExit(f"{path.name}:{number}: nouns need an article and a plural column")
+            values[word]["noun"] = {"article": fields[5], "plural": fields[6]}
+    return wanted, values, list(topics.values())
+
+
+def apply_curated(entry: dict, curated: dict, review: list[str] | None = None) -> None:
     """Fill or replace values with curated ones and list what we changed in ``needsReview``.
 
     Supported keys: bn, en, article, plural (null = no plural), verb (forms to replace),
@@ -323,7 +419,7 @@ def apply_curated(entry: dict, curated: dict) -> None:
     English glosses are corrected silently; everything else is flagged for an editor.
     """
     extra = curated.get(entry["word"], {})
-    review = []
+    review = list(review or [])
     if "bn" in extra and entry["meanings"].get("bn") != extra["bn"]:
         entry["meanings"]["bn"] = extra["bn"]
         review.append("meanings.bn")
@@ -333,7 +429,7 @@ def apply_curated(entry: dict, curated: dict) -> None:
         if key in extra and entry.get(key) != extra[key]:
             entry[key] = extra[key]
             review.append(key)
-    if "verb" in extra and "verb" in entry:
+    if "verb" in extra and "verb" in entry and "verb" not in review:
         entry["verb"].update(extra["verb"])
         review.append("verb")
     if "examples" in extra:
@@ -359,30 +455,51 @@ def main() -> int:
     args = parser.parse_args()
     level = args.level.upper()
 
-    headwords = json.loads((HERE / f"{level.lower()}_headwords.json").read_text(encoding="utf-8"))
     curated_path = HERE / f"curated_{level.lower()}.json"
     curated = json.loads(curated_path.read_text(encoding="utf-8")) if curated_path.exists() else {}
     curated.pop("_comment", None)
 
-    wanted = [
-        (word, pos, topic)
-        for topic, groups in headwords.items()
-        if not topic.startswith("_")
-        for pos, words in groups.items()
-        for word in words
-    ]
+    word_list = HERE / f"{level.lower()}_words.txt"
+    topic_order: list[str] = []
+    if word_list.exists():
+        wanted, values, topic_order = load_word_list(word_list)
+        for word, own in values.items():
+            curated[word] = {**curated.get(word, {}), **own}
+    else:
+        headwords = json.loads((HERE / f"{level.lower()}_headwords.json").read_text(encoding="utf-8"))
+        wanted = [
+            (word, pos, topic)
+            for topic, groups in headwords.items()
+            if not topic.startswith("_")
+            for pos, words in groups.items()
+            for word in words
+        ]
     print(f"{level}: {len(wanted)} headwords", file=sys.stderr)
-    pages = fetch_wikitext(sorted({lookup_title(w) for w, _, _ in wanted}))
+    pages = fetch_wikitext(sorted({lookup_title(w) for w, pos, _ in wanted if pos != "phrase"}))
 
-    by_topic: dict[str, list[dict]] = {}
+    by_topic: dict[str, list[dict]] = {topic: [] for topic in topic_order}
     problems = []
+    notes = []
+    built_ourselves = 0
     for word, pos, topic in wanted:
-        text = pages.get(lookup_title(word))
+        extra = curated.get(word, {})
+        text = pages.get(lookup_title(word)) if pos != "phrase" else None
         entry, problem = parse_entry(word, pos, topic, level, text) if text else (None, "page missing")
+        review: list[str] = []
+        if entry:
+            notes += [f"{word}: {note}" for note in noun_differences(entry, extra)]
+        elif word_list.exists():
+            entry, review, fallback_problem = fallback_entry(word, pos, topic, level, extra)
+            if entry:
+                built_ourselves += 1
+                if pos != "phrase":
+                    notes.append(f"{word} ({pos}): {problem}, built from our list")
+            else:
+                problem = f"{problem}; {fallback_problem}"
         if not entry:
             problems.append(f"{word} ({pos}): {problem}")
             continue
-        apply_curated(entry, curated)
+        apply_curated(entry, curated, review)
         if "bn" not in entry["meanings"]:
             problems.append(f"{word} ({pos}): no Bengali meaning")
             continue
@@ -392,6 +509,7 @@ def main() -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("*.json"):
         old.unlink()
+    by_topic = {topic: entries for topic, entries in by_topic.items() if entries}
     for topic, entries in by_topic.items():
         path = out_dir / f"{slug(topic)}.json"
         path.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -402,6 +520,8 @@ def main() -> int:
     web_file.write_text(json.dumps(combined, ensure_ascii=False) + "\n", encoding="utf-8")
 
     curated_bn = sum(1 for e in combined if "meanings.bn" in e.get("needsReview", []))
+    print(f"{built_ourselves} entries built from our own list (phrases and words without a usable page).",
+          file=sys.stderr)
     flagged = sum(1 for e in combined if "needsReview" in e)
     print(
         f"\nWrote {len(combined)} entries in {len(by_topic)} topics: "
@@ -409,6 +529,10 @@ def main() -> int:
         f"{flagged} entries flagged for review.",
         file=sys.stderr,
     )
+    if notes:
+        print(f"Notes ({len(notes)}):", file=sys.stderr)
+        for note in notes:
+            print(f"  - {note}", file=sys.stderr)
     if problems:
         print(f"Skipped {len(problems)}:", file=sys.stderr)
         for problem in problems:

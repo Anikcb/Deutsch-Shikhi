@@ -1,0 +1,896 @@
+[
+  {
+    "word": "erwachsen",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রাপ্তবয়স্ক",
+      "en": "grown-up, adult"
+    },
+    "examples": [
+      {
+        "de": "Ich wollte eigentlich nie erwachsen sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erwachsen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Single",
+    "article": "der",
+    "plural": "Singles",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "একা থাকা মানুষ",
+      "en": "single (person)"
+    },
+    "examples": [
+      {
+        "de": "Du hast einen Freund? Du hast es gut. Ich bin noch Single."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Single",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rentner",
+    "article": "der",
+    "plural": "Rentner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অবসরপ্রাপ্ত ব্যক্তি",
+      "en": "pensioner (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rentner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rentnerin",
+    "article": "die",
+    "plural": "Rentnerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অবসরপ্রাপ্ত (নারী)",
+      "en": "pensioner (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie genießt ihr Leben als Rentnerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rentnerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich streiten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ঝগড়া করা",
+      "en": "to argue, to quarrel"
+    },
+    "examples": [
+      {
+        "de": "Seine Eltern streiten sich jeden Tag über unwichtige Dinge."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "streite mich",
+        "du": "streitest dich",
+        "er": "streitet sich",
+        "wir": "streiten uns",
+        "ihr": "streitet euch",
+        "sie": "streiten sich"
+      },
+      "praeteritum": "stritt",
+      "partizip2": "gestritten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/streiten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alleinerziehend",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "একা সন্তান লালনপালনকারী",
+      "en": "single (parent)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/alleinerziehend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betreuen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "দেখাশোনা করা",
+      "en": "to look after"
+    },
+    "examples": [
+      {
+        "de": "Nicht jeder kann seine pflegebedürftigen Angehörigen zu Hause betreuen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "betreue",
+        "du": "betreust",
+        "er": "betreut",
+        "wir": "betreuen",
+        "ihr": "betreut",
+        "sie": "betreuen"
+      },
+      "praeteritum": "betreute",
+      "partizip2": "betreut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betreuen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betreuung",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "দেখাশোনা",
+      "en": "care, supervision"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betreuung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "ein Kind bekommen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সন্তান জন্ম দেওয়া",
+      "en": "to have a baby"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erziehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "(সন্তান) লালনপালন করা",
+      "en": "to bring up (children)"
+    },
+    "examples": [
+      {
+        "de": "Wer hat denn dich erzogen?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erziehe",
+        "du": "erziehst",
+        "er": "erzieht",
+        "wir": "erziehen",
+        "ihr": "erzieht",
+        "sie": "erziehen"
+      },
+      "praeteritum": "erzog",
+      "partizip2": "erzogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kindertagesstätte",
+    "article": "die",
+    "plural": "Kindertagesstätten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "শিশু দিবাযত্ন কেন্দ্র",
+      "en": "day nursery (Kita)"
+    },
+    "examples": [
+      {
+        "de": "Natürlich gibt es in Japan auch Kindertagesstätten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kindertagesst%C3%A4tte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tagesmutter",
+    "article": "die",
+    "plural": "Tagesmütter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বাসায় শিশু দেখাশোনাকারী",
+      "en": "childminder"
+    },
+    "examples": [
+      {
+        "de": "Heute macht die Tagesmutter mit ihren Kindern ein Ausflug in den Zoo."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tagesmutter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verwandt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আত্মীয়",
+      "en": "related"
+    },
+    "examples": [
+      {
+        "de": "Wir haben dieselbe Urgroßmutter: Also sind wir miteinander verwandt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verwandt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Senior",
+    "article": "der",
+    "plural": "Senioren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রবীণ ব্যক্তি",
+      "en": "senior citizen (male)"
+    },
+    "examples": [
+      {
+        "de": "Im Bus habe ich mich mit zwei Senioren unterhalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Senior",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erwachsene",
+    "article": "der",
+    "plural": "Erwachsenen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রাপ্তবয়স্ক ব্যক্তি",
+      "en": "adult (der/die Erwachsene)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "küssen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "চুমু খাওয়া",
+      "en": "to kiss"
+    },
+    "examples": [
+      {
+        "de": "Sie küssten sich innig."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "küsse",
+        "du": "küsst",
+        "er": "küsst",
+        "wir": "küssen",
+        "ihr": "küsst",
+        "sie": "küssen"
+      },
+      "praeteritum": "küsste",
+      "partizip2": "geküsst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BCssen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umarmen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "জড়িয়ে ধরা",
+      "en": "to hug"
+    },
+    "examples": [
+      {
+        "de": "Ich könnte die ganze Welt umarmen!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "umarme",
+        "du": "umarmst",
+        "er": "umarmt",
+        "wir": "umarmen",
+        "ihr": "umarmt",
+        "sie": "umarmen"
+      },
+      "praeteritum": "umarmte",
+      "partizip2": "umarmt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umarmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jugendliche",
+    "article": "der",
+    "plural": "Jugendlichen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কিশোর-কিশোরী",
+      "en": "young person (der/die Jugendliche)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Partner",
+    "article": "der",
+    "plural": "Partner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সঙ্গী",
+      "en": "partner (male)"
+    },
+    "examples": [
+      {
+        "de": "Sterbehilfe Trauerhuber – ihr Partner für Bestattungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Partner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Partnerin",
+    "article": "die",
+    "plural": "Partnerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সঙ্গিনী",
+      "en": "partner (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie betreibt ihr Geschäft gemeinsam mit einer Partnerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Partnerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beziehung",
+    "article": "die",
+    "plural": "Beziehungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সম্পর্ক",
+      "en": "relationship"
+    },
+    "examples": [
+      {
+        "de": "Er hat eine gestörte Beziehung zu seinem Vater."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beziehung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ehe",
+    "article": "die",
+    "plural": "Ehen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিবাহ",
+      "en": "marriage"
+    },
+    "examples": [
+      {
+        "de": "Die Ehe wurde geschieden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ehe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ehefrau",
+    "article": "die",
+    "plural": "Ehefrauen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "স্ত্রী",
+      "en": "wife"
+    },
+    "examples": [
+      {
+        "de": "Meine Ehefrau fragt sich immer, warum sie mich geheiratet hat."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ehefrau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ehemann",
+    "article": "der",
+    "plural": "Ehemänner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "স্বামী",
+      "en": "husband"
+    },
+    "examples": [
+      {
+        "de": "Sie hat letzten Sonntag meinen Freund geheiratet, jetzt ist er ihr Ehemann."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ehemann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freundschaft",
+    "article": "die",
+    "plural": "Freundschaften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বন্ধুত্ব",
+      "en": "friendship"
+    },
+    "examples": [
+      {
+        "de": "Die beiden verbindet eine langjährige Freundschaft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freundschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gemeinsam",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "একসাথে, যৌথ",
+      "en": "together, joint"
+    },
+    "examples": [
+      {
+        "de": "Die beiden Länder verfolgen gemeinsame Interessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gemeinsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ring",
+    "article": "der",
+    "plural": "Ringe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আংটি",
+      "en": "ring"
+    },
+    "examples": [
+      {
+        "de": "Als Zeichen ihrer Verlobung trug sie seinen Ring am Finger."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ring",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich trennen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আলাদা হয়ে যাওয়া",
+      "en": "to separate, to split up"
+    },
+    "examples": [
+      {
+        "de": "Der Türsteher musste die beiden Streithähne trennen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trenne mich",
+        "du": "trennst dich",
+        "er": "trennt sich",
+        "wir": "trennen uns",
+        "ihr": "trennt euch",
+        "sie": "trennen sich"
+      },
+      "praeteritum": "trennte",
+      "partizip2": "getrennt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verlieben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রেমে পড়া",
+      "en": "to fall in love"
+    },
+    "examples": [
+      {
+        "de": "Er hat sich Hals über Kopf in sie verliebt."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verliebe mich",
+        "du": "verliebst dich",
+        "er": "verliebt sich",
+        "wir": "verlieben uns",
+        "ihr": "verliebt euch",
+        "sie": "verlieben sich"
+      },
+      "praeteritum": "verliebte",
+      "partizip2": "verliebt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verlieben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verliebt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রেমে মগ্ন",
+      "en": "in love"
+    },
+    "examples": [
+      {
+        "de": "Ich bin in dich verliebt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verliebt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verlobt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বাগদত্ত",
+      "en": "engaged"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geburt",
+    "article": "die",
+    "plural": "Geburten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "জন্ম",
+      "en": "birth"
+    },
+    "examples": [
+      {
+        "de": "Mit der Geburt beginnt ein Leben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geburt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Liebe",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ভালোবাসা",
+      "en": "love"
+    },
+    "examples": [
+      {
+        "de": "Die Liebe überwindet alle Grenzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Liebe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "sich versöhnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "মিটমাট করা",
+      "en": "to make up, to reconcile"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "versöhne mich",
+        "du": "versöhnst dich",
+        "er": "versöhnt sich",
+        "wir": "versöhnen uns",
+        "ihr": "versöhnt euch",
+        "sie": "versöhnen sich"
+      },
+      "praeteritum": "versöhnte",
+      "partizip2": "versöhnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vers%C3%B6hnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kuss",
+    "article": "der",
+    "plural": "Küsse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "চুমু",
+      "en": "kiss"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kuss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

@@ -1,92 +1,5 @@
 [
   {
-    "word": "zuerst",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "প্রথমে",
-      "en": "first"
-    },
-    "examples": [
-      {
-        "de": "Die Erdbeertörtchen waren zuerst alle."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/zuerst",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "danach",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "তারপর",
-      "en": "afterwards"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/danach",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "dann",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "তখন, তারপর",
-      "en": "then"
-    },
-    "examples": [
-      {
-        "de": "Wir kommen heute etwas später, dann wird es draußen schon dunkel sein."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/dann",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "endlich",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "অবশেষে",
-      "en": "finally"
-    },
-    "examples": [
-      {
-        "de": "Nach vielen Jahren des Wartens war es endlich soweit."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/endlich",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "plötzlich",
     "partOfSpeech": "adverb",
     "level": "A2",
@@ -110,70 +23,6 @@
     ]
   },
   {
-    "word": "schon",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "ইতিমধ্যে",
-      "en": "already"
-    },
-    "examples": [
-      {
-        "de": "Er konnte schon mit 5 Jahren lesen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schon",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "noch",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "এখনো",
-      "en": "still, yet"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/noch",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "wieder",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "আবার",
-      "en": "again"
-    },
-    "examples": [
-      {
-        "de": "Wieder stehst du in der Tür."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/wieder",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "sofort",
     "partOfSpeech": "adverb",
     "level": "A2",
@@ -190,29 +39,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/sofort",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "meistens",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "বেশিরভাগ সময়",
-      "en": "mostly"
-    },
-    "examples": [
-      {
-        "de": "Nachts schlafe ich meistens."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/meistens",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -259,29 +85,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/vorher",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "gleich",
-    "partOfSpeech": "adverb",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "এক্ষুনি",
-      "en": "right away"
-    },
-    "examples": [
-      {
-        "de": "Der Baum wird gleich fallen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gleich",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -422,47 +225,6 @@
     ]
   },
   {
-    "word": "aber",
-    "partOfSpeech": "conjunction",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "কিন্তু",
-      "en": "but"
-    },
-    "examples": [
-      {
-        "de": "Ich gehe, aber du bleibst hier."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/aber",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "oder",
-    "partOfSpeech": "conjunction",
-    "level": "A2",
-    "topic": "Zeit und Verbindungen",
-    "meanings": {
-      "bn": "অথবা",
-      "en": "or"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/oder",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "denn",
     "partOfSpeech": "conjunction",
     "level": "A2",
@@ -479,6 +241,533 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/denn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "damals",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "তখন, সেই সময়ে",
+      "en": "back then, at that time"
+    },
+    "examples": [
+      {
+        "de": "Damals war Vieles besser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/damals",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "immer noch",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "এখনো",
+      "en": "still"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "seit",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "থেকে (সময়)",
+      "en": "since; for (time)"
+    },
+    "examples": [
+      {
+        "de": "Seit dem Start von Juri Gagarin am 12. April 1961 gibt es bemannte Raumfahrt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/seit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "von Anfang an",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শুরু থেকেই",
+      "en": "from the beginning"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anfang",
+    "article": "der",
+    "plural": "Anfänge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শুরু",
+      "en": "beginning, start"
+    },
+    "examples": [
+      {
+        "de": "Der Anfang war schon lange vorbei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anfang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zukunft",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "ভবিষ্যৎ",
+      "en": "future"
+    },
+    "examples": [
+      {
+        "de": "Wir werden in Zukunft nicht mehr miteinander ausgehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zukunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "zuletzt",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "সবশেষে",
+      "en": "last, finally"
+    },
+    "examples": [
+      {
+        "de": "Horst und Irma kamen zuletzt an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuletzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "enden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শেষ হওয়া",
+      "en": "to end"
+    },
+    "examples": [
+      {
+        "de": "Der Tag endet mit einem großen Feuerwerk."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ende",
+        "du": "endest",
+        "er": "endet",
+        "wir": "enden",
+        "ihr": "endet",
+        "sie": "enden"
+      },
+      "praeteritum": "endete",
+      "partizip2": "geendet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/enden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "früher",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আগে, অতীতে",
+      "en": "earlier, in the past"
+    },
+    "examples": [
+      {
+        "de": "Ich habe heute früher Feierabend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fr%C3%BCher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "öfter",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আরও প্রায়ই",
+      "en": "more often"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%B6fter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "das nächste Mal",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "পরের বার",
+      "en": "next time"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "letzte",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শেষ, গত",
+      "en": "last (letzter, letzte, letztes)"
+    },
+    "examples": [
+      {
+        "de": "Dem letzten Redner dankten die Zuhörer durch Beifall im Stehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/letzte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tagesablauf",
+    "article": "der",
+    "plural": "Tagesabläufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "দৈনন্দিন রুটিন",
+      "en": "daily routine"
+    },
+    "examples": [
+      {
+        "de": "Arbeiten und Beten bestimmen den Tagesablauf der Nonnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tagesablauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "in letzter Zeit",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "ইদানীং",
+      "en": "lately"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Voraus",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আগে থেকেই",
+      "en": "in advance"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heutzutage",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আজকাল",
+      "en": "nowadays"
+    },
+    "examples": [
+      {
+        "de": "Heutzutage wird viel weniger gelesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heutzutage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spätestens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "সর্বশেষ",
+      "en": "at the latest"
+    },
+    "examples": [
+      {
+        "de": "Die Veranstaltung endet spätestens um 18 Uhr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4testens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zunächst",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "প্রথমে",
+      "en": "first, at first"
+    },
+    "examples": [
+      {
+        "de": "Behandeln wir zunächst die Symptome des Problems, später dessen Ursache."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zun%C3%A4chst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kurzfristig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "স্বল্প সময়ের নোটিশে",
+      "en": "at short notice"
+    },
+    "examples": [
+      {
+        "de": "Die Straße ist wegen Bauarbeiten kurzfristig gesperrt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kurzfristig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "übernächste",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "তার পরেরটা",
+      "en": "the one after next"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zum ersten Mal",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "প্রথমবারের মতো",
+      "en": "for the first time"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ablauf",
+    "article": "der",
+    "plural": "Abläufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "ধারাবাহিকতা",
+      "en": "sequence, procedure"
+    },
+    "examples": [
+      {
+        "de": "Können Sie den vorgesehenen Ablauf noch einmal erklären?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ablauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jederzeit",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "যেকোনো সময়",
+      "en": "at any time"
+    },
+    "examples": [
+      {
+        "de": "Eine Änderung ist jederzeit möglich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jederzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "morgen früh",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আগামীকাল সকালে",
+      "en": "tomorrow morning"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorbei sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শেষ হয়ে যাওয়া",
+      "en": "to be over"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jahrhundert",
+    "article": "das",
+    "plural": "Jahrhunderte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "শতাব্দী",
+      "en": "century"
+    },
+    "examples": [
+      {
+        "de": "Das letzte Jahrhundert hat viele Kriege gesehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jahrhundert",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

@@ -1,0 +1,1218 @@
+[
+  {
+    "word": "Straße",
+    "article": "die",
+    "plural": "Straßen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "রাস্তা",
+      "en": "street, road"
+    },
+    "examples": [
+      {
+        "de": "Das Auto ist von der Straße abgekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stra%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadt",
+    "article": "die",
+    "plural": "Städte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "শহর",
+      "en": "city, town"
+    },
+    "examples": [
+      {
+        "de": "In Deutschland gibt es kleine und große Städte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadt",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Land",
+    "article": "das",
+    "plural": "Länder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "দেশ; গ্রামাঞ্চল",
+      "en": "country; countryside"
+    },
+    "examples": [
+      {
+        "de": "Einige Schildkröten leben nur auf dem Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Land",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Polizei",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পুলিশ",
+      "en": "police"
+    },
+    "examples": [
+      {
+        "de": "Die Polizei hütet das Gesetz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Polizei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Park",
+    "article": "der",
+    "plural": "Parks",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পার্ক, উদ্যান",
+      "en": "park"
+    },
+    "examples": [
+      {
+        "de": "Der Park ist sehr schön angelegt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Park",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brücke",
+    "article": "die",
+    "plural": "Brücken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "সেতু, ব্রিজ",
+      "en": "bridge"
+    },
+    "examples": [
+      {
+        "de": "In der Stadt gibt es eine Brücke über den Fluss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%BCcke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kirche",
+    "article": "die",
+    "plural": "Kirchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "গির্জা",
+      "en": "church"
+    },
+    "examples": [
+      {
+        "de": "Jeden Sonntag findet in der Kirche der Gottesdienst statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kirche",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Schloss",
+    "article": "das",
+    "plural": "Schlösser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "প্রাসাদ, দুর্গ; তালা",
+      "en": "castle; lock"
+    },
+    "examples": [
+      {
+        "de": "Er hat versehentlich den Schlüssel im Schloss von außen stecken lassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schloss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Turm",
+    "article": "der",
+    "plural": "Türme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "টাওয়ার, মিনার",
+      "en": "tower"
+    },
+    "examples": [
+      {
+        "de": "Kennst Du den Turm am Meer?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Turm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rathaus",
+    "article": "das",
+    "plural": "Rathäuser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পৌরভবন, সিটি হল",
+      "en": "town hall"
+    },
+    "examples": [
+      {
+        "de": "Du musst ins Rathaus, um einen neuen Reisepass zu beantragen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rathaus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Post",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ডাকঘর; চিঠিপত্র",
+      "en": "post office; post, mail"
+    },
+    "examples": [
+      {
+        "de": "Am einfachsten geht der Versand per Post."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Post",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Weg",
+    "article": "der",
+    "plural": "Wege",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পথ, রাস্তা",
+      "en": "way, path"
+    },
+    "examples": [
+      {
+        "de": "Dieser Weg ist mir zu holprig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Richtung",
+    "article": "die",
+    "plural": "Richtungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "দিক",
+      "en": "direction"
+    },
+    "examples": [
+      {
+        "de": "Gehen Sie weiter in diese Richtung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Richtung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadtmitte",
+    "article": "die",
+    "plural": "Stadtmitten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "শহরের কেন্দ্র",
+      "en": "city centre"
+    },
+    "examples": [
+      {
+        "de": "Das Geschäft befindet sich in der Stuttgarter Stadtmitte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadtmitte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreuzung",
+    "article": "die",
+    "plural": "Kreuzungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "মোড়, চৌরাস্তা",
+      "en": "crossroads, intersection"
+    },
+    "examples": [
+      {
+        "de": "Der Straßenbelag der Kreuzung wurde erneuert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreuzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ampel",
+    "article": "die",
+    "plural": "Ampeln",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ট্রাফিক বাতি",
+      "en": "traffic light"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ampel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "daneben",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "তার পাশে",
+      "en": "next to it"
+    },
+    "examples": [
+      {
+        "de": "Es ist ein wunderschönes altes Hotel und daneben liegt die Aal-Räucherei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/daneben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "draußen",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "বাইরে",
+      "en": "outside"
+    },
+    "examples": [
+      {
+        "de": "Hunde müssen draußen bleiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/drau%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "drinnen",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ভেতরে",
+      "en": "inside"
+    },
+    "examples": [
+      {
+        "de": "Drinnen ist es warm und draußen schneit es."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/drinnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Platz",
+    "article": "der",
+    "plural": "Plätze",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "জায়গা; আসন; চত্বর",
+      "en": "space, room; seat; square"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Platz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neben",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পাশে",
+      "en": "next to"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "links",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "বামে",
+      "en": "left, on the left"
+    },
+    "examples": [
+      {
+        "de": "Links ist die Überholspur auf der Autobahn."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/links",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rechts",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ডানে",
+      "en": "right, on the right"
+    },
+    "examples": [
+      {
+        "de": "In Mitteleuropa fahren Autos rechts."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rechts",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zwischen",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "মাঝে, মধ্যে",
+      "en": "between"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zwischen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "উপরে",
+      "en": "on"
+    },
+    "examples": [
+      {
+        "de": "Er stand auf dem Dach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/auf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausgang",
+    "article": "der",
+    "plural": "Ausgänge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "বের হওয়ার পথ",
+      "en": "exit"
+    },
+    "examples": [
+      {
+        "de": "Der Ausgang ist als solcher gekennzeichnet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausgang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gebäude",
+    "article": "das",
+    "plural": "Gebäude",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "দালান, ভবন",
+      "en": "building"
+    },
+    "examples": [
+      {
+        "de": "Jedes Haus ist ein Gebäude."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geb%C3%A4ude",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hinter",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পেছনে",
+      "en": "behind"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hinter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notausgang",
+    "article": "der",
+    "plural": "Notausgänge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "জরুরি বহির্গমন পথ",
+      "en": "emergency exit"
+    },
+    "examples": [
+      {
+        "de": "Der Notausgang ermöglicht im Brandfall das schnelle Verlassen eines Gebäudes."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notausgang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schild",
+    "article": "das",
+    "plural": "Schilder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "সাইনবোর্ড, চিহ্ন",
+      "en": "sign"
+    },
+    "examples": [
+      {
+        "de": "Die Schilde schützten die Ritter vor den Pfeilen der Bogenschützen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schild",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "article",
+      "plural"
+    ]
+  },
+  {
+    "word": "über",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "উপরে; সম্পর্কে",
+      "en": "over, above; about"
+    },
+    "examples": [
+      {
+        "de": "Der erste Stock liegt über dem Erdgeschoss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unter",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "নিচে",
+      "en": "under, below"
+    },
+    "examples": [
+      {
+        "de": "Der Keller liegt unter dem Erdgeschoss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Allee",
+    "article": "die",
+    "plural": "Alleen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "গাছে ঘেরা রাস্তা, অ্যাভিনিউ",
+      "en": "avenue"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Allee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gasse",
+    "article": "die",
+    "plural": "Gassen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "গলি",
+      "en": "lane, alley"
+    },
+    "examples": [
+      {
+        "de": "Einsam geh ich durch die Gassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gasse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "in der Nähe",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "কাছাকাছি",
+      "en": "nearby"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadtplan",
+    "article": "der",
+    "plural": "Stadtpläne",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "শহরের মানচিত্র",
+      "en": "city map"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadtplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bis zum",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "…পর্যন্ত",
+      "en": "as far as the, up to the"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entlanggehen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "বরাবর হাঁটা",
+      "en": "to walk along"
+    },
+    "verb": {
+      "separablePrefix": "entlang",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe entlang",
+        "du": "gehst entlang",
+        "er": "geht entlang",
+        "wir": "gehen entlang",
+        "ihr": "geht entlang",
+        "sie": "gehen entlang"
+      },
+      "praeteritum": "ging entlang",
+      "partizip2": "entlanggegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entlanggehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überqueren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পার হওয়া",
+      "en": "to cross"
+    },
+    "examples": [
+      {
+        "de": "Peter half der alten Damen, die Straße zu überqueren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überquere",
+        "du": "überquerst",
+        "er": "überquert",
+        "wir": "überqueren",
+        "ihr": "überquert",
+        "sie": "überqueren"
+      },
+      "praeteritum": "überquerte",
+      "partizip2": "überquert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberqueren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorbeigehen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পাশ দিয়ে যাওয়া",
+      "en": "to go past"
+    },
+    "examples": [
+      {
+        "de": "Nun ging das Mädchen schon ganz nahe an uns vorbei, ohne uns anzusehen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "vorbei",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe vorbei",
+        "du": "gehst vorbei",
+        "er": "geht vorbei",
+        "wir": "gehen vorbei",
+        "ihr": "geht vorbei",
+        "sie": "gehen vorbei"
+      },
+      "praeteritum": "ging vorbei",
+      "partizip2": "vorbeigegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorbeigehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rechts/links in eine Straße biegen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ডানে/বামে কোনো রাস্তায় মোড় নেওয়া",
+      "en": "to turn right/left into a street"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf der linken Seite",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "বাম দিকে",
+      "en": "on the left-hand side"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf der rechten Seite",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ডান দিকে",
+      "en": "on the right-hand side"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dorthin",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "সেখানে, সেদিকে",
+      "en": "there (to that place)"
+    },
+    "examples": [
+      {
+        "de": "Dorthin, nämlich nach Süden werden wir fahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dorthin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "durch",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "ভেতর দিয়ে",
+      "en": "through"
+    },
+    "examples": [
+      {
+        "de": "Er kam durch die Tür."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/durch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ecke",
+    "article": "die",
+    "plural": "Ecken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "কোণ, মোড়",
+      "en": "corner"
+    },
+    "examples": [
+      {
+        "de": "In der Ecke des Zimmers stand ein Ofen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ecke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fußgängerzone",
+    "article": "die",
+    "plural": "Fußgängerzonen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "পথচারীদের এলাকা",
+      "en": "pedestrian zone"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fg%C3%A4ngerzone",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geradeaus",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "সোজা সামনে",
+      "en": "straight ahead"
+    },
+    "examples": [
+      {
+        "de": "Um zum Kino zu gelangen, müssen sie nur zweihundert Meter geradeaus gehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geradeaus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nah",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "কাছে",
+      "en": "near, close"
+    },
+    "examples": [
+      {
+        "de": "Der Schlüssel liegt zum Greifen nah auf dem Beistelltischchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nah",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "oben",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "উপরে",
+      "en": "above, upstairs"
+    },
+    "examples": [
+      {
+        "de": "Seid ihr schon oben gewesen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zentrum",
+    "article": "das",
+    "plural": "Zentren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "কেন্দ্র, শহরের কেন্দ্র",
+      "en": "centre, city centre"
+    },
+    "examples": [
+      {
+        "de": "Dort geht es ins Zentrum der Stadt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zentrum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fundbüro",
+    "article": "das",
+    "plural": "Fundbüros",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "হারানো জিনিসের অফিস",
+      "en": "lost property office"
+    },
+    "examples": [
+      {
+        "de": "Ich habe eine Brieftasche gefunden und ganz ehrlich zum Fundbüro gebracht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fundb%C3%BCro",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Amt",
+    "article": "das",
+    "plural": "Ämter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Stadt und Orientierung",
+    "meanings": {
+      "bn": "সরকারি দপ্তর",
+      "en": "(government) office, authority"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Amt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

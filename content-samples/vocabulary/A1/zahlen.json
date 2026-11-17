@@ -1,0 +1,900 @@
+[
+  {
+    "word": "Nummer",
+    "article": "die",
+    "plural": "Nummern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "নম্বর",
+      "en": "number"
+    },
+    "examples": [
+      {
+        "de": "Der Spieler mit der Nummer 10 wird ausgewechselt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nummer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zählen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "গোনা",
+      "en": "to count"
+    },
+    "examples": [
+      {
+        "de": "Horst zählt die leeren Bierflaschen auf seinem Küchentisch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zähle",
+        "du": "zählst",
+        "er": "zählt",
+        "wir": "zählen",
+        "ihr": "zählt",
+        "sie": "zählen"
+      },
+      "praeteritum": "zählte",
+      "partizip2": "gezählt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/z%C3%A4hlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dritte",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "তৃতীয়",
+      "en": "third (dritter, dritte, drittes)"
+    },
+    "examples": [
+      {
+        "de": "Ich habe am dritten August Geburtstag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dritte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einmal",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "একবার",
+      "en": "once"
+    },
+    "examples": [
+      {
+        "de": "Er gewann das Spiel nur einmal."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einmal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kilometer",
+    "article": "der",
+    "plural": "Kilometer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "কিলোমিটার",
+      "en": "kilometre"
+    },
+    "examples": [
+      {
+        "de": "Bis nach Hause sind es noch drei Kilometer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kilometer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "circa",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "প্রায়, আনুমানিক",
+      "en": "approximately (ca.)"
+    },
+    "examples": [
+      {
+        "de": "Es waren circa 40 Personen auf der Feier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/circa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ungefähr",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "প্রায়, আনুমানিক",
+      "en": "about, approximately"
+    },
+    "examples": [
+      {
+        "de": "Ungefähr 13% der Erwerbstätigen sind arbeitslos."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ungef%C3%A4hr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wie viele",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "কতগুলো",
+      "en": "how many"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahl",
+    "article": "die",
+    "plural": "Zahlen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "সংখ্যা",
+      "en": "number"
+    },
+    "examples": [
+      {
+        "de": "Eine Trillion ist eine sehr große Zahl."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eins",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "এক (১)",
+      "en": "one (1)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/eins",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zwei",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "দুই (২)",
+      "en": "two (2)"
+    },
+    "examples": [
+      {
+        "de": "antiquiert: Dort stunden ihrer zweie. — modern: Dort standen zwei von ihnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zwei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "drei",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "তিন (৩)",
+      "en": "three (3)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/drei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vier",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "চার (৪)",
+      "en": "four (4)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fünf",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "পাঁচ (৫)",
+      "en": "five (5)"
+    },
+    "examples": [
+      {
+        "de": "Zwei hoch fünf ist zweiunddreißig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%BCnf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sechs",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "ছয় (৬)",
+      "en": "six (6)"
+    },
+    "examples": [
+      {
+        "de": "Ich bin sechs Wochen krankgeschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sechs",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sieben",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "সাত (৭)",
+      "en": "seven (7)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sieben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "acht",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "আট (৮)",
+      "en": "eight (8)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/acht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neun",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "নয় (৯)",
+      "en": "nine (9)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neun",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zehn",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "দশ (১০)",
+      "en": "ten (10)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zehn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "elf",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "এগারো (১১)",
+      "en": "eleven (11)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/elf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zwölf",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "বারো (১২)",
+      "en": "twelve (12)"
+    },
+    "examples": [
+      {
+        "de": "Mein Zug fährt um zwanzig nach zwölf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zw%C3%B6lf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zwanzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "বিশ (২০)",
+      "en": "twenty (20)"
+    },
+    "examples": [
+      {
+        "de": "Die Münzen zu zwanzig Cent waren für die Deutschen neu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zwanzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dreißig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "ত্রিশ (৩০)",
+      "en": "thirty (30)"
+    },
+    "examples": [
+      {
+        "de": "Es gibt vier Monate mit genau dreißig Tagen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/drei%C3%9Fig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vierzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "চল্লিশ (৪০)",
+      "en": "forty (40)"
+    },
+    "examples": [
+      {
+        "de": "Die Geschichte von Ali Baba und den vierzig Räubern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vierzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fünfzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "পঞ্চাশ (৫০)",
+      "en": "fifty (50)"
+    },
+    "examples": [
+      {
+        "de": "Es waren aber ihrer fünfzig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%BCnfzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sechzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "ষাট (৬০)",
+      "en": "sixty (60)"
+    },
+    "examples": [
+      {
+        "de": "Eine Stunde hat sechzig Minuten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sechzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "siebzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "সত্তর (৭০)",
+      "en": "seventy (70)"
+    },
+    "examples": [
+      {
+        "de": "Das sind siebzig Stück."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/siebzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "achtzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "আশি (৮০)",
+      "en": "eighty (80)"
+    },
+    "examples": [
+      {
+        "de": "Auf schlechten Autobahnstrecken sind achtzig km/h vorgeschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/achtzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neunzig",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "নব্বই (৯০)",
+      "en": "ninety (90)"
+    },
+    "examples": [
+      {
+        "de": "Auf manchen Autobahnstrecken sind neunzig km/h vorgeschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neunzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einhundert",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "একশো (১০০)",
+      "en": "one hundred (100)"
+    },
+    "examples": [
+      {
+        "de": "Ein Fußballfeld ist einhundert Meter lang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einhundert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einhunderteins",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "একশো এক (১০১)",
+      "en": "one hundred and one (101)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einhunderteins",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dreihundert",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "তিনশো (৩০০)",
+      "en": "three hundred (300)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dreihundert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fünfhundert",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "পাঁচশো (৫০০)",
+      "en": "five hundred (500)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%BCnfhundert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "achthundert",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "আটশো (৮০০)",
+      "en": "eight hundred (800)"
+    },
+    "examples": [
+      {
+        "de": "Zum Konzert kamen fast achthundert Zuhörer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/achthundert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neunhundert",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "নয়শো (৯০০)",
+      "en": "nine hundred (900)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neunhundert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eintausend",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "এক হাজার (১০০০)",
+      "en": "one thousand (1000)"
+    },
+    "examples": [
+      {
+        "de": "Diese Schule hat eintausend Schüler."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/eintausend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jahre alt",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "বছর বয়সী",
+      "en": "years old"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich werde acht Jahre alt.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "আমার আট বছর পূর্ণ হবে",
+      "en": "I'm turning eight"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lotte wird acht Jahre alt.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "লটের আট বছর পূর্ণ হবে",
+      "en": "Lotte is turning eight"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie alt ist Emma?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "এমার বয়স কত?",
+      "en": "how old is Emma?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dreimal",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "তিনবার",
+      "en": "three times"
+    },
+    "examples": [
+      {
+        "de": "Die Meldung wurde heute schon dreimal wiederholt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dreimal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie alt bist du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "তোমার বয়স কত?",
+      "en": "how old are you? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie alt sind Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "আপনার বয়স কত?",
+      "en": "how old are you? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zweimal",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zahlen",
+    "meanings": {
+      "bn": "দুবার",
+      "en": "twice"
+    },
+    "examples": [
+      {
+        "de": "Ich habe jetzt schon zweimal vergeblich versucht, ihn zu erreichen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zweimal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

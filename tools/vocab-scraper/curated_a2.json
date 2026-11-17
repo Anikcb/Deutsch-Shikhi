@@ -1,149 +1,22 @@
 {
-  "_comment": "Curated values for A2 that fill gaps in, or replace, Wiktionary data. Changed fields (except English glosses) are listed in needsReview in the output.",
-  "Abfahrt": {
-    "bn": "ছাড়ার সময়, প্রস্থান"
+  "_comment": "Corrections and example sentences that fill gaps in, or replace, Wiktionary data. Meanings live in a2_words.txt. Everything here is flagged needsReview in the output.",
+  "Architektur": {
+    "plural": null
   },
-  "Abteilung": {
-    "bn": "বিভাগ"
-  },
-  "Ampel": {
-    "bn": "ট্রাফিক বাতি",
-    "en": "traffic light",
-    "examples": [
-      {
-        "de": "Die Ampel ist rot.",
-        "bn": "ট্রাফিক বাতিটা লাল।",
-        "en": "The traffic light is red."
-      }
-    ]
-  },
-  "Angebot": {
-    "bn": "অফার, প্রস্তাব"
-  },
-  "Ankunft": {
-    "bn": "আগমন"
-  },
-  "Anruf": {
-    "bn": "ফোন কল"
-  },
-  "Aufzug": {
-    "bn": "লিফট"
-  },
-  "Ausbildung": {
-    "bn": "বৃত্তিমূলক প্রশিক্ষণ",
-    "en": "vocational training, apprenticeship"
-  },
-  "Ausflug": {
-    "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া"
-  },
-  "Ausland": {
-    "bn": "বিদেশ",
-    "en": "abroad, foreign countries"
-  },
-  "Ausstellung": {
-    "bn": "প্রদর্শনী"
-  },
-  "Ausweis": {
-    "bn": "পরিচয়পত্র",
-    "en": "ID card"
-  },
-  "Balkon": {
-    "bn": "বারান্দা, ব্যালকনি"
-  },
-  "Bank": {
-    "bn": "ব্যাংক",
-    "en": "bank",
+  "Band": {
     "article": "die",
-    "plural": "Banken",
-    "examples": [
-      {
-        "de": "Ich gehe heute zur Bank.",
-        "bn": "আমি আজ ব্যাংকে যাচ্ছি।",
-        "en": "I'm going to the bank today."
-      }
-    ]
+    "plural": "Bands"
   },
-  "Bargeld": {
-    "bn": "নগদ টাকা"
+  "Benzin": {
+    "plural": null
   },
-  "Baum": {
-    "bn": "গাছ, বৃক্ষ"
+  "Betreuung": {
+    "plural": null
   },
-  "Besprechung": {
-    "bn": "মিটিং, আলোচনা"
-  },
-  "Bewerbung": {
-    "bn": "চাকরির আবেদন",
-    "en": "job application"
-  },
-  "Blume": {
-    "bn": "ফুল"
-  },
-  "Boden": {
-    "bn": "মেঝে",
-    "en": "floor, ground",
-    "examples": [
-      {
-        "de": "Das Buch liegt auf dem Boden.",
-        "bn": "বইটা মেঝেতে পড়ে আছে।",
-        "en": "The book is lying on the floor."
-      }
-    ]
-  },
-  "Briefmarke": {
-    "bn": "ডাকটিকিট"
-  },
-  "Brücke": {
-    "bn": "সেতু"
-  },
-  "Einladung": {
-    "bn": "আমন্ত্রণ"
-  },
-  "Erfahrung": {
-    "bn": "অভিজ্ঞতা"
-  },
-  "Erkältung": {
-    "bn": "সর্দি"
-  },
-  "Fach": {
-    "bn": "বিষয়",
-    "en": "subject"
-  },
-  "Fahrplan": {
-    "bn": "সময়সূচি",
-    "en": "timetable"
-  },
-  "Fehler": {
-    "bn": "ভুল"
-  },
-  "Feier": {
-    "bn": "অনুষ্ঠান, পার্টি",
-    "en": "party, celebration"
-  },
-  "Feierabend": {
-    "bn": "কাজ শেষের সময়",
-    "en": "end of the working day"
-  },
-  "Ferien": {
-    "bn": "ছুটি (স্কুল বা বিশ্ববিদ্যালয়ের)"
-  },
-  "Fernseher": {
-    "bn": "টেলিভিশন",
-    "en": "TV set"
-  },
-  "Fest": {
-    "bn": "উৎসব",
-    "en": "festival, celebration"
-  },
-  "Fieber": {
-    "bn": "জ্বর"
-  },
-  "Gabel": {
-    "bn": "কাঁটাচামচ"
+  "Familienstand": {
+    "plural": null
   },
   "Gehalt": {
-    "bn": "বেতন",
-    "en": "salary",
     "article": "das",
     "plural": "Gehälter",
     "examples": [
@@ -154,223 +27,67 @@
       }
     ]
   },
-  "Gepäck": {
-    "bn": "মালপত্র, লাগেজ",
-    "en": "luggage",
+  "Gleichberechtigung": {
     "plural": null
   },
-  "Geschenk": {
-    "bn": "উপহার"
-  },
-  "Getränk": {
-    "bn": "পানীয়",
-    "en": "drink"
-  },
-  "Gewitter": {
-    "bn": "বজ্রঝড়"
-  },
-  "Glas": {
-    "bn": "গ্লাস"
-  },
-  "Gleis": {
-    "bn": "প্ল্যাটফর্ম, রেললাইন",
-    "en": "platform, track"
-  },
-  "Grenze": {
-    "bn": "সীমান্ত"
-  },
-  "Grippe": {
-    "bn": "ফ্লু",
-    "en": "flu"
-  },
-  "Größe": {
-    "bn": "মাপ, আকার"
-  },
-  "Hals": {
-    "bn": "গলা"
-  },
-  "Hausaufgabe": {
-    "bn": "বাড়ির কাজ"
-  },
-  "Heizung": {
-    "bn": "হিটার, ঘর গরম রাখার ব্যবস্থা"
-  },
-  "Herd": {
-    "bn": "চুলা",
-    "en": "stove, cooker",
-    "examples": [
-      {
-        "de": "Der Topf steht auf dem Herd.",
-        "bn": "পাত্রটা চুলার উপর আছে।",
-        "en": "The pot is on the stove."
-      }
-    ]
-  },
-  "Herz": {
-    "bn": "হৃৎপিণ্ড, হৃদয়"
-  },
-  "Himmel": {
-    "bn": "আকাশ"
-  },
-  "Husten": {
-    "bn": "কাশি"
-  },
-  "Hähnchen": {
-    "bn": "মুরগি"
-  },
-  "Keller": {
-    "bn": "ভূগর্ভস্থ ঘর"
-  },
-  "Kellner": {
-    "bn": "ওয়েটার"
-  },
-  "Klasse": {
-    "bn": "শ্রেণি, ক্লাস"
-  },
-  "Knoblauch": {
-    "bn": "রসুন"
-  },
-  "Konto": {
-    "bn": "অ্যাকাউন্ট, হিসাব"
-  },
-  "Konzert": {
-    "bn": "কনসার্ট"
-  },
-  "Krankenkasse": {
-    "bn": "স্বাস্থ্যবিমা প্রতিষ্ঠান",
-    "en": "health insurance fund"
-  },
-  "Krankheit": {
-    "bn": "অসুখ, রোগ"
-  },
-  "Kreditkarte": {
-    "bn": "ক্রেডিট কার্ড"
-  },
-  "Kreuzung": {
-    "bn": "মোড়, চৌরাস্তা",
-    "en": "crossroads, junction"
-  },
-  "Kunde": {
-    "bn": "ক্রেতা, গ্রাহক",
-    "en": "customer"
-  },
-  "Kühlschrank": {
-    "bn": "ফ্রিজ, রেফ্রিজারেটর",
-    "en": "fridge"
-  },
-  "Lebenslauf": {
-    "bn": "জীবনবৃত্তান্ত, সিভি",
-    "en": "CV, résumé"
-  },
-  "Löffel": {
-    "bn": "চামচ"
-  },
-  "Mannschaft": {
-    "bn": "দল"
-  },
-  "Medikament": {
-    "bn": "ওষুধ",
-    "en": "medicine"
-  },
-  "Museum": {
-    "bn": "জাদুঘর"
-  },
-  "Möbel": {
-    "bn": "আসবাবপত্র",
-    "en": "furniture"
-  },
-  "Müll": {
-    "bn": "আবর্জনা, ময়লা"
-  },
-  "Nachbar": {
-    "bn": "প্রতিবেশী",
-    "en": "neighbour"
-  },
-  "Nachricht": {
-    "bn": "খবর, বার্তা"
-  },
-  "Nachtisch": {
-    "bn": "মিষ্টান্ন, ডেজার্ট",
-    "en": "dessert"
-  },
-  "Natur": {
-    "bn": "প্রকৃতি",
+  "Honig": {
     "plural": null
   },
-  "Note": {
-    "bn": "নম্বর, গ্রেড",
-    "en": "grade, mark",
-    "examples": [
-      {
-        "de": "Ich habe eine gute Note bekommen.",
-        "bn": "আমি ভালো নম্বর পেয়েছি।",
-        "en": "I got a good grade."
-      }
-    ]
-  },
-  "Nudel": {
-    "bn": "নুডলস, পাস্তা",
-    "en": "noodle, pasta"
-  },
-  "Paket": {
-    "bn": "পার্সেল",
-    "en": "parcel, package"
-  },
-  "Pass": {
-    "bn": "পাসপোর্ট"
-  },
-  "Pfeffer": {
-    "bn": "গোলমরিচ",
-    "en": "pepper"
-  },
-  "Pflanze": {
-    "bn": "উদ্ভিদ, চারাগাছ"
-  },
-  "Post": {
-    "bn": "ডাকঘর, ডাক",
-    "en": "post office, mail",
+  "Humor": {
     "plural": null
   },
-  "Praktikum": {
-    "bn": "ইন্টার্নশিপ",
-    "en": "internship"
+  "Höflichkeit": {
+    "plural": null
   },
-  "Quittung": {
-    "bn": "রসিদ"
+  "Integration": {
+    "plural": null
   },
-  "Rabatt": {
-    "bn": "ছাড়, ডিসকাউন্ট"
+  "Kundenservice": {
+    "plural": null
   },
-  "Radio": {
-    "bn": "রেডিও"
+  "Leiter": {
+    "article": "die",
+    "plural": "Leitern"
   },
-  "Rechnung": {
-    "bn": "বিল"
+  "Liebe": {
+    "plural": null
   },
-  "Regal": {
-    "bn": "তাক, শেলফ",
-    "en": "shelf"
+  "Luft": {
+    "plural": null
   },
-  "Rezept": {
-    "bn": "রান্নার প্রণালী, রেসিপি"
+  "Ostern": {
+    "plural": null
   },
-  "Rucksack": {
-    "bn": "ব্যাকপ্যাক",
-    "en": "backpack"
+  "Pech": {
+    "plural": null
   },
-  "Rücken": {
-    "bn": "পিঠ"
+  "Plastik": {
+    "article": "das",
+    "plural": null
   },
-  "Schlüssel": {
-    "bn": "চাবি"
+  "Publikum": {
+    "plural": null
   },
-  "Schmerz": {
-    "bn": "ব্যথা",
-    "en": "pain"
+  "rausbringen": {
+    "verb": {
+      "separablePrefix": "raus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bringe raus",
+        "du": "bringst raus",
+        "er": "bringt raus",
+        "wir": "bringen raus",
+        "ihr": "bringt raus",
+        "sie": "bringen raus"
+      },
+      "praeteritum": "brachte raus",
+      "partizip2": "rausgebracht"
+    }
+  },
+  "Schmuck": {
+    "plural": null
   },
   "Sendung": {
-    "bn": "অনুষ্ঠান",
-    "en": "programme, show",
     "examples": [
       {
         "de": "Die Sendung beginnt um acht Uhr.",
@@ -379,110 +96,47 @@
       }
     ]
   },
-  "Sofa": {
-    "bn": "সোফা",
-    "en": "sofa"
-  },
-  "Spaziergang": {
-    "bn": "হাঁটাহাঁটি",
-    "en": "walk"
-  },
-  "Speisekarte": {
-    "bn": "খাবারের তালিকা, মেনু"
-  },
-  "Stadtplan": {
-    "bn": "শহরের মানচিত্র"
-  },
-  "Stelle": {
-    "bn": "চাকরি, পদ",
-    "en": "job, position"
-  },
-  "Strand": {
-    "bn": "সমুদ্রসৈকত"
-  },
-  "Tasse": {
-    "bn": "কাপ"
-  },
-  "Teller": {
-    "bn": "প্লেট, থালা"
-  },
-  "Temperatur": {
-    "bn": "তাপমাত্রা"
-  },
-  "Teppich": {
-    "bn": "কার্পেট, গালিচা",
-    "en": "carpet, rug"
-  },
-  "Theater": {
-    "bn": "থিয়েটার, নাট্যশালা"
-  },
-  "Tier": {
-    "bn": "প্রাণী"
-  },
-  "Treppe": {
-    "bn": "সিঁড়ি",
-    "en": "stairs"
-  },
-  "Umwelt": {
-    "bn": "পরিবেশ",
+  "Service": {
     "plural": null
   },
-  "Universität": {
-    "bn": "বিশ্ববিদ্যালয়"
+  "Silvester": {
+    "plural": null
   },
-  "Unterkunft": {
-    "bn": "থাকার জায়গা",
-    "en": "accommodation"
+  "Spinat": {
+    "plural": null
   },
-  "Unterricht": {
-    "bn": "পাঠদান, ক্লাস",
-    "en": "lessons, classes"
+  "Star": {
+    "plural": "Stars"
   },
-  "Verein": {
-    "bn": "ক্লাব, সমিতি",
-    "en": "club, association"
+  "Staub": {
+    "plural": null
   },
-  "Verkäufer": {
-    "bn": "বিক্রেতা",
-    "en": "seller, shop assistant"
+  "Steuer": {
+    "article": "die",
+    "plural": "Steuern"
   },
-  "Vermieter": {
-    "bn": "বাড়িওয়ালা"
+  "Taschengeld": {
+    "plural": null
   },
-  "Versicherung": {
-    "bn": "বিমা"
+  "Teilzeit": {
+    "plural": null
   },
-  "Verspätung": {
-    "bn": "দেরি, বিলম্ব"
+  "Ton": {
+    "plural": "Töne"
   },
-  "Vertrag": {
-    "bn": "চুক্তি"
+  "Umwelt": {
+    "plural": null
   },
-  "Wald": {
-    "bn": "বন"
+  "Verhalten": {
+    "plural": null
   },
-  "Wand": {
-    "bn": "দেয়াল"
+  "Verpflegung": {
+    "plural": null
   },
-  "Waschmaschine": {
-    "bn": "ওয়াশিং মেশিন"
-  },
-  "Wolke": {
-    "bn": "মেঘ"
-  },
-  "Zahnarzt": {
-    "bn": "দাঁতের ডাক্তার"
-  },
-  "Zeitschrift": {
-    "bn": "পত্রিকা, ম্যাগাজিন"
-  },
-  "Zeitung": {
-    "bn": "সংবাদপত্র",
-    "en": "newspaper"
+  "Weihnachten": {
+    "plural": null
   },
   "Zeugnis": {
-    "bn": "রিপোর্ট কার্ড",
-    "en": "school report",
     "examples": [
       {
         "de": "Im Juli bekommen die Kinder ihr Zeugnis.",
@@ -491,396 +145,7 @@
       }
     ]
   },
-  "Zwiebel": {
-    "bn": "পেঁয়াজ"
-  },
-  "aber": {
-    "bn": "কিন্তু"
-  },
-  "anprobieren": {
-    "bn": "পরে দেখা (জামাকাপড়)"
-  },
-  "arbeitslos": {
-    "bn": "বেকার",
-    "en": "unemployed"
-  },
-  "aufräumen": {
-    "bn": "গুছিয়ে রাখা"
-  },
-  "ausgeben": {
-    "bn": "খরচ করা"
-  },
-  "aussteigen": {
-    "bn": "(যানবাহন থেকে) নামা"
-  },
-  "backen": {
-    "bn": "সেঁকা, বেক করা",
-    "verb": {
-      "praeteritum": "backte"
-    }
-  },
-  "bekommen": {
-    "bn": "পাওয়া"
-  },
-  "bequem": {
-    "bn": "আরামদায়ক"
-  },
-  "besetzt": {
-    "bn": "খালি নেই, দখলকৃত",
-    "en": "occupied, taken"
-  },
-  "bestehen": {
-    "bn": "পাস করা",
-    "en": "pass (an exam)"
-  },
-  "bestellen": {
-    "bn": "অর্ডার করা"
-  },
-  "buchen": {
-    "bn": "বুক করা"
-  },
-  "danach": {
-    "bn": "তারপর",
-    "en": "afterwards"
-  },
-  "dann": {
-    "bn": "তখন, তারপর"
-  },
-  "dass": {
-    "bn": "যে"
-  },
-  "denn": {
-    "bn": "কেননা",
-    "en": "because, for"
-  },
-  "deshalb": {
-    "bn": "সেজন্য"
-  },
-  "diskutieren": {
-    "bn": "আলোচনা করা"
-  },
-  "ehrlich": {
-    "bn": "সৎ",
-    "en": "honest"
-  },
-  "einfach": {
-    "bn": "সহজ",
-    "en": "easy, simple"
-  },
-  "einladen": {
-    "bn": "আমন্ত্রণ জানানো"
-  },
-  "einsteigen": {
-    "bn": "(যানবাহনে) ওঠা"
-  },
-  "endlich": {
-    "bn": "অবশেষে",
-    "en": "finally"
-  },
-  "erklären": {
-    "bn": "ব্যাখ্যা করা"
-  },
-  "erledigen": {
-    "bn": "সেরে ফেলা",
-    "en": "get done, finish"
-  },
-  "erzählen": {
-    "bn": "গল্প বলা, বর্ণনা করা",
-    "en": "tell"
-  },
-  "feiern": {
-    "bn": "উদযাপন করা"
-  },
-  "fleißig": {
-    "bn": "পরিশ্রমী",
-    "en": "hard-working"
-  },
-  "fotografieren": {
-    "bn": "ছবি তোলা"
-  },
-  "frei": {
-    "bn": "মুক্ত, খালি",
-    "en": "free"
-  },
-  "freundlich": {
-    "bn": "বন্ধুসুলভ",
-    "en": "friendly"
-  },
-  "früh": {
-    "bn": "তাড়াতাড়ি, ভোরে"
-  },
-  "gefährlich": {
-    "bn": "বিপজ্জনক"
-  },
-  "gleich": {
-    "bn": "এক্ষুনি",
-    "en": "right away"
-  },
-  "günstig": {
-    "bn": "সস্তা, সাশ্রয়ী",
-    "en": "cheap, good value"
-  },
-  "höflich": {
-    "bn": "ভদ্র, বিনয়ী",
-    "en": "polite"
-  },
-  "interessant": {
-    "bn": "আকর্ষণীয়"
-  },
-  "kostenlos": {
-    "bn": "বিনামূল্যে"
-  },
-  "kündigen": {
-    "bn": "চাকরি ছাড়া, বাতিল করা",
-    "en": "quit (a job), cancel"
-  },
-  "langweilig": {
-    "bn": "বিরক্তিকর"
-  },
-  "laut": {
-    "bn": "জোরে, উচ্চস্বরে"
-  },
-  "lecker": {
-    "bn": "সুস্বাদু"
-  },
-  "lustig": {
-    "bn": "মজার",
-    "en": "funny"
-  },
-  "meistens": {
-    "bn": "বেশিরভাগ সময়",
-    "en": "mostly"
-  },
-  "mieten": {
-    "bn": "ভাড়া নেওয়া"
-  },
-  "möglich": {
-    "bn": "সম্ভব"
-  },
-  "nervös": {
-    "bn": "নার্ভাস, উদ্বিগ্ন",
-    "en": "nervous"
-  },
-  "nett": {
-    "bn": "ভালো, সদয়",
-    "en": "nice, kind"
-  },
-  "noch": {
-    "bn": "এখনো",
-    "en": "still, yet"
-  },
-  "ob": {
-    "bn": "কিনা"
-  },
-  "oder": {
-    "bn": "অথবা",
-    "en": "or"
-  },
-  "packen": {
-    "bn": "গোছানো, প্যাক করা"
-  },
-  "plötzlich": {
-    "bn": "হঠাৎ"
-  },
-  "probieren": {
-    "bn": "চেখে দেখা, চেষ্টা করা",
-    "en": "try, taste"
-  },
-  "putzen": {
-    "bn": "পরিষ্কার করা"
-  },
-  "pünktlich": {
-    "bn": "সময়মতো"
-  },
-  "ruhig": {
-    "bn": "শান্ত",
-    "en": "quiet, calm"
-  },
-  "satt": {
-    "bn": "পেট ভরা"
-  },
-  "sauber": {
-    "bn": "পরিষ্কার"
-  },
-  "scharf": {
-    "bn": "ঝাল",
-    "en": "spicy, hot; sharp"
-  },
-  "scheinen": {
-    "bn": "আলো দেওয়া, মনে হওয়া",
-    "en": "shine; seem"
-  },
-  "schenken": {
-    "bn": "উপহার দেওয়া",
-    "en": "give (as a present)"
-  },
-  "schicken": {
-    "bn": "পাঠানো"
-  },
-  "schmecken": {
-    "bn": "স্বাদ লাগা",
-    "en": "taste"
-  },
-  "schmutzig": {
-    "bn": "নোংরা"
-  },
-  "schon": {
-    "bn": "ইতিমধ্যে"
-  },
-  "schwach": {
-    "bn": "দুর্বল"
-  },
-  "schwierig": {
-    "bn": "কঠিন"
-  },
-  "selbstständig": {
-    "bn": "স্বনির্ভর, নিজের ব্যবসায় নিয়োজিত",
-    "en": "self-employed, independent"
-  },
-  "selten": {
-    "bn": "কদাচিৎ",
-    "en": "rarely, seldom"
-  },
-  "sich bewerben": {
-    "bn": "আবেদন করা"
-  },
-  "sich erholen": {
-    "bn": "সেরে ওঠা, বিশ্রাম নেওয়া",
-    "en": "recover, relax"
-  },
-  "sich erinnern": {
-    "bn": "মনে করা"
-  },
-  "sich freuen": {
-    "bn": "খুশি হওয়া"
-  },
-  "sich interessieren": {
-    "bn": "আগ্রহী হওয়া",
-    "en": "be interested"
-  },
-  "sich treffen": {
-    "bn": "দেখা করা"
-  },
-  "sich verletzen": {
-    "bn": "আঘাত পাওয়া",
-    "en": "hurt oneself"
-  },
-  "sicher": {
-    "bn": "নিরাপদ, নিশ্চিত"
-  },
-  "sofort": {
-    "bn": "এখনই, সঙ্গে সঙ্গে",
-    "en": "immediately"
-  },
-  "sparen": {
-    "bn": "সঞ্চয় করা"
-  },
-  "spät": {
-    "bn": "দেরিতে"
-  },
-  "stark": {
-    "bn": "শক্তিশালী"
-  },
-  "stolz": {
-    "bn": "গর্বিত"
-  },
-  "studieren": {
-    "bn": "(বিশ্ববিদ্যালয়ে) পড়াশোনা করা"
-  },
-  "süß": {
-    "bn": "মিষ্টি"
-  },
-  "telefonieren": {
-    "bn": "ফোনে কথা বলা",
-    "en": "make a phone call"
-  },
-  "traurig": {
-    "bn": "দুঃখিত"
-  },
-  "trotzdem": {
-    "bn": "তবুও",
-    "en": "nevertheless"
-  },
-  "umsteigen": {
-    "bn": "যানবাহন বদলানো",
-    "en": "change (trains, buses)"
-  },
-  "umtauschen": {
-    "bn": "বদলে নেওয়া"
-  },
-  "umziehen": {
-    "bn": "বাসা বদলানো",
-    "en": "move (house)"
-  },
-  "unterschreiben": {
-    "bn": "সই করা"
-  },
-  "untersuchen": {
-    "bn": "পরীক্ষা করা",
-    "en": "examine"
-  },
-  "verdienen": {
-    "bn": "উপার্জন করা"
-  },
-  "vergessen": {
-    "bn": "ভুলে যাওয়া"
-  },
-  "verkaufen": {
-    "bn": "বিক্রি করা"
-  },
-  "verpassen": {
-    "bn": "মিস করা, ধরতে না পারা"
-  },
-  "vorher": {
-    "bn": "আগে"
-  },
-  "wandern": {
-    "bn": "প্রকৃতিতে লম্বা হাঁটা",
-    "en": "hike"
-  },
-  "waschen": {
-    "bn": "ধোয়া"
-  },
-  "wehtun": {
-    "bn": "ব্যথা করা"
-  },
-  "weil": {
-    "bn": "কারণ"
-  },
-  "wenn": {
-    "bn": "যখন, যদি",
-    "en": "when, if"
-  },
-  "wichtig": {
-    "bn": "গুরুত্বপূর্ণ",
-    "en": "important"
-  },
-  "wieder": {
-    "bn": "আবার"
-  },
-  "wiederholen": {
-    "bn": "পুনরাবৃত্তি করা",
-    "en": "repeat"
-  },
-  "zahlen": {
-    "bn": "টাকা দেওয়া"
-  },
-  "zuerst": {
-    "bn": "প্রথমে",
-    "en": "first"
-  },
-  "zufrieden": {
-    "bn": "সন্তুষ্ট"
-  },
-  "Übung": {
-    "bn": "অনুশীলন",
-    "en": "exercise, practice"
-  },
-  "üben": {
-    "bn": "অনুশীলন করা",
-    "en": "practise"
-  },
-  "übernachten": {
-    "bn": "রাত কাটানো"
+  "Zukunft": {
+    "plural": null
   }
 }

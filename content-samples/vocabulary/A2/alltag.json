@@ -1,0 +1,4452 @@
+[
+  {
+    "word": "fliehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পালিয়ে যাওয়া",
+      "en": "to flee"
+    },
+    "examples": [
+      {
+        "de": "Wenn das Hochwasser kommt, müssen wir fliehen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fliehe",
+        "du": "fliehst",
+        "er": "flieht",
+        "wir": "fliehen",
+        "ihr": "flieht",
+        "sie": "fliehen"
+      },
+      "praeteritum": "floh",
+      "partizip2": "geflohen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fliehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gehören",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "কারও হওয়া, অন্তর্ভুক্ত হওয়া",
+      "en": "to belong (to)"
+    },
+    "examples": [
+      {
+        "de": "Ihm gehört das ganze Land."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gehöre",
+        "du": "gehörst",
+        "er": "gehört",
+        "wir": "gehören",
+        "ihr": "gehört",
+        "sie": "gehören"
+      },
+      "praeteritum": "gehörte",
+      "partizip2": "gehört"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geh%C3%B6ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sterben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মারা যাওয়া",
+      "en": "to die"
+    },
+    "examples": [
+      {
+        "de": "Er starb im Alter von 82 Jahren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "sterbe",
+        "du": "stirbst",
+        "er": "stirbt",
+        "wir": "sterben",
+        "ihr": "sterbt",
+        "sie": "sterben"
+      },
+      "praeteritum": "starb",
+      "partizip2": "gestorben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sterben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ansehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখা, তাকিয়ে দেখা",
+      "en": "to look at, to watch"
+    },
+    "examples": [
+      {
+        "de": "Was siehst du mich so an? Habe ich etwas Falsches gesagt?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sehe an",
+        "du": "siehst an",
+        "er": "sieht an",
+        "wir": "sehen an",
+        "ihr": "seht an",
+        "sie": "sehen an"
+      },
+      "praeteritum": "sah an",
+      "partizip2": "angesehen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ansehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufpassen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খেয়াল রাখা; দেখাশোনা করা",
+      "en": "to pay attention; to look after"
+    },
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "passe auf",
+        "du": "passt auf",
+        "er": "passt auf",
+        "wir": "passen auf",
+        "ihr": "passt auf",
+        "sie": "passen auf"
+      },
+      "praeteritum": "passte auf",
+      "partizip2": "aufgepasst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufpassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verlassen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ছেড়ে যাওয়া",
+      "en": "to leave"
+    },
+    "examples": [
+      {
+        "de": "Er verließ das Haus wie jeden Werktag um sieben Uhr."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verlasse",
+        "du": "verlässt",
+        "er": "verlässt",
+        "wir": "verlassen",
+        "ihr": "verlasst",
+        "sie": "verlassen"
+      },
+      "praeteritum": "verließ",
+      "partizip2": "verlassen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verlassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Integration",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সমাজে মিশে যাওয়া (ইন্টিগ্রেশন)",
+      "en": "integration"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Integration",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Migrant",
+    "article": "der",
+    "plural": "Migranten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অভিবাসী",
+      "en": "migrant (male)"
+    },
+    "examples": [
+      {
+        "de": "Ein Boot mit Migranten aus Afrika war bei starkem Wind gesunken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Migrant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Migrantin",
+    "article": "die",
+    "plural": "Migrantinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অভিবাসী (নারী)",
+      "en": "migrant (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Migrantin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nachsehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখে নেওয়া, যাচাই করা",
+      "en": "to check, to look up"
+    },
+    "examples": [
+      {
+        "de": "Die Frage kann ich nicht beantworten; da muss ich erst nachsehen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "nach",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sehe nach",
+        "du": "siehst nach",
+        "er": "sieht nach",
+        "wir": "sehen nach",
+        "ihr": "seht nach",
+        "sie": "sehen nach"
+      },
+      "praeteritum": "sah nach",
+      "partizip2": "nachgesehen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nachsehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schaffen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পেরে ওঠা, সফল হওয়া",
+      "en": "to manage, to make it"
+    },
+    "examples": [
+      {
+        "de": "Im Anfang schuf Gott Himmel und Erde."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schaffe",
+        "du": "schaffst",
+        "er": "schafft",
+        "wir": "schaffen",
+        "ihr": "schafft",
+        "sie": "schaffen"
+      },
+      "praeteritum": "schuf",
+      "partizip2": "geschaffen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schaffen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich anmelden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিবন্ধন করা, নাম লেখানো",
+      "en": "to register, to sign up"
+    },
+    "examples": [
+      {
+        "de": "Der Bürgermeister hat sein Kommen telefonisch angemeldet."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "melde mich an",
+        "du": "meldest dich an",
+        "er": "meldet sich an",
+        "wir": "melden uns an",
+        "ihr": "meldet euch an",
+        "sie": "melden sich an"
+      },
+      "praeteritum": "meldete an",
+      "partizip2": "angemeldet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anmelden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausländer",
+    "article": "der",
+    "plural": "Ausländer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বিদেশি",
+      "en": "foreigner (male)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausl%C3%A4nder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausländerin",
+    "article": "die",
+    "plural": "Ausländerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বিদেশি (নারী)",
+      "en": "foreigner (female)"
+    },
+    "examples": [
+      {
+        "de": "So gut wie ihre Aussprache ist, meint man kaum, dass sie Ausländerin ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausl%C3%A4nderin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bescheinigung",
+    "article": "die",
+    "plural": "Bescheinigungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "প্রত্যয়নপত্র",
+      "en": "certificate (official confirmation)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bescheinigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einwohnermeldeamt",
+    "article": "das",
+    "plural": "Einwohnermeldeämter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বাসিন্দা নিবন্ধন অফিস",
+      "en": "residents' registration office"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einwohnermeldeamt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meldebescheinigung",
+    "article": "die",
+    "plural": "Meldebescheinigungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ঠিকানা নিবন্ধনের সনদ",
+      "en": "certificate of registration (address)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anmeldung",
+    "article": "die",
+    "plural": "Anmeldungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিবন্ধন",
+      "en": "registration"
+    },
+    "examples": [
+      {
+        "de": "Sie können direkt nach der Anmeldung loslegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anmeldung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausfüllen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "(ফরম) পূরণ করা",
+      "en": "to fill in (a form)"
+    },
+    "examples": [
+      {
+        "de": "Akribisch füllte er das Kreuzworträtsel bis zum letzten Kästchen aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fülle aus",
+        "du": "füllst aus",
+        "er": "füllt aus",
+        "wir": "füllen aus",
+        "ihr": "füllt aus",
+        "sie": "füllen aus"
+      },
+      "praeteritum": "füllte aus",
+      "partizip2": "ausgefüllt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausf%C3%BCllen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Familienstand",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বৈবাহিক অবস্থা",
+      "en": "marital status"
+    },
+    "examples": [
+      {
+        "de": "Der Familienstand meiner Arbeitskollegen interessiert mich nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Familienstand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Formular",
+    "article": "das",
+    "plural": "Formulare",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ফরম",
+      "en": "form"
+    },
+    "examples": [
+      {
+        "de": "Zur Beantragung des Benutzerausweises füllen Sie bitte das grüne Formular aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Formular",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geburtsdatum",
+    "article": "das",
+    "plural": "Geburtsdaten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "জন্মতারিখ",
+      "en": "date of birth"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geburtsdatum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geburtsort",
+    "article": "der",
+    "plural": "Geburtsorte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "জন্মস্থান",
+      "en": "place of birth"
+    },
+    "examples": [
+      {
+        "de": "Goethes Geburtsort ist Frankfurt am Main."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geburtsort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschlecht",
+    "article": "das",
+    "plural": "Geschlechter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "লিঙ্গ",
+      "en": "gender, sex"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschlecht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nachfragen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খোঁজ নেওয়া, জিজ্ঞেস করা",
+      "en": "to ask, to enquire"
+    },
+    "verb": {
+      "separablePrefix": "nach",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "frage nach",
+        "du": "fragst nach",
+        "er": "fragt nach",
+        "wir": "fragen nach",
+        "ihr": "fragt nach",
+        "sie": "fragen nach"
+      },
+      "praeteritum": "fragte nach",
+      "partizip2": "nachgefragt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nachfragen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nationalität",
+    "article": "die",
+    "plural": "Nationalitäten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "জাতীয়তা",
+      "en": "nationality"
+    },
+    "examples": [
+      {
+        "de": "Ich bin deutscher Nationalität."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nationalit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "achten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খেয়াল রাখা",
+      "en": "to pay attention (to)"
+    },
+    "examples": [
+      {
+        "de": "Wir haben alle die Regeln zu achten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "achte",
+        "du": "achtest",
+        "er": "achtet",
+        "wir": "achten",
+        "ihr": "achtet",
+        "sie": "achten"
+      },
+      "praeteritum": "achtete",
+      "partizip2": "geachtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/achten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausschalten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বন্ধ করা (সুইচ)",
+      "en": "to switch off"
+    },
+    "examples": [
+      {
+        "de": "Bei technischen Störungen sollte man den Strom ausschalten."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schalte aus",
+        "du": "schaltest aus",
+        "er": "schaltet aus",
+        "wir": "schalten aus",
+        "ihr": "schaltet aus",
+        "sie": "schalten aus"
+      },
+      "praeteritum": "schaltete aus",
+      "partizip2": "ausgeschaltet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausschalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erinnern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মনে করিয়ে দেওয়া; মনে পড়া",
+      "en": "to remind; (sich) to remember"
+    },
+    "examples": [
+      {
+        "de": "Ich erinnere mich an dich."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erinnere",
+        "du": "erinnerst",
+        "er": "erinnert",
+        "wir": "erinnern",
+        "ihr": "erinnert",
+        "sie": "erinnern"
+      },
+      "praeteritum": "erinnerte",
+      "partizip2": "erinnert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erinnern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich kümmern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখাশোনা করা",
+      "en": "to take care (of), to look after"
+    },
+    "examples": [
+      {
+        "de": "Sie kümmern sich um ihr Kind."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kümmere mich",
+        "du": "kümmerst dich",
+        "er": "kümmert sich",
+        "wir": "kümmern uns",
+        "ihr": "kümmert euch",
+        "sie": "kümmern sich"
+      },
+      "praeteritum": "kümmerte",
+      "partizip2": "gekümmert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BCmmern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schauen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "তাকানো, দেখা",
+      "en": "to look"
+    },
+    "examples": [
+      {
+        "de": "Auf die Straße schauen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schaue",
+        "du": "schaust",
+        "er": "schaut",
+        "wir": "schauen",
+        "ihr": "schaut",
+        "sie": "schauen"
+      },
+      "praeteritum": "schaute",
+      "partizip2": "geschaut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auswählen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বেছে নেওয়া",
+      "en": "to choose, to select"
+    },
+    "examples": [
+      {
+        "de": "Zwei Hosen und einen Hut haben wir aus den Angeboten ausgewählt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wähle aus",
+        "du": "wählst aus",
+        "er": "wählt aus",
+        "wir": "wählen aus",
+        "ihr": "wählt aus",
+        "sie": "wählen aus"
+      },
+      "praeteritum": "wählte aus",
+      "partizip2": "ausgewählt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausw%C3%A4hlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bestätigung",
+    "article": "die",
+    "plural": "Bestätigungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিশ্চিতকরণ",
+      "en": "confirmation"
+    },
+    "examples": [
+      {
+        "de": "Die Journalisten konnten für diese Neuigkeit noch keine Bestätigung erhalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Best%C3%A4tigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "drücken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চাপ দেওয়া",
+      "en": "to press; to push"
+    },
+    "examples": [
+      {
+        "de": "Drücken Sie diesen Knopf, um den Computer anzuschalten!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "drücke",
+        "du": "drückst",
+        "er": "drückt",
+        "wir": "drücken",
+        "ihr": "drückt",
+        "sie": "drücken"
+      },
+      "praeteritum": "drückte",
+      "partizip2": "gedrückt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dr%C3%BCcken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stecken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ঢোকানো; আটকে থাকা",
+      "en": "to put (in), to insert; to be stuck"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stecke",
+        "du": "steckst",
+        "er": "steckt",
+        "wir": "stecken",
+        "ihr": "steckt",
+        "sie": "stecken"
+      },
+      "praeteritum": "steckte",
+      "partizip2": "gesteckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schieben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ঠেলা",
+      "en": "to push"
+    },
+    "examples": [
+      {
+        "de": "Hilf mir mal, das Auto von der Straße zu schieben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schiebe",
+        "du": "schiebst",
+        "er": "schiebt",
+        "wir": "schieben",
+        "ihr": "schiebt",
+        "sie": "schieben"
+      },
+      "praeteritum": "schob",
+      "partizip2": "geschoben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schieben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zuhören",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মন দিয়ে শোনা",
+      "en": "to listen"
+    },
+    "examples": [
+      {
+        "de": "Hör zu! Die Nachrichten kommen!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "höre zu",
+        "du": "hörst zu",
+        "er": "hört zu",
+        "wir": "hören zu",
+        "ihr": "hört zu",
+        "sie": "hören zu"
+      },
+      "praeteritum": "hörte zu",
+      "partizip2": "zugehört"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuh%C3%B6ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beschreiben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বর্ণনা করা",
+      "en": "to describe"
+    },
+    "examples": [
+      {
+        "de": "Er beschrieb den Block innerhalb kurzer Zeit."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beschreibe",
+        "du": "beschreibst",
+        "er": "beschreibt",
+        "wir": "beschreiben",
+        "ihr": "beschreibt",
+        "sie": "beschreiben"
+      },
+      "praeteritum": "beschrieb",
+      "partizip2": "beschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "begleiten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সঙ্গে যাওয়া",
+      "en": "to accompany"
+    },
+    "examples": [
+      {
+        "de": "Hast du Lust, mich zum Abschlussball zu begleiten?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "begleite",
+        "du": "begleitest",
+        "er": "begleitet",
+        "wir": "begleiten",
+        "ihr": "begleitet",
+        "sie": "begleiten"
+      },
+      "praeteritum": "begleitete",
+      "partizip2": "begleitet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/begleiten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unterstützen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সহায়তা করা",
+      "en": "to support"
+    },
+    "examples": [
+      {
+        "de": "Sie unterstützten die Widerstandskämpfer bei ihrem Aufstand."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "unterstütze",
+        "du": "unterstützt",
+        "er": "unterstützt",
+        "wir": "unterstützen",
+        "ihr": "unterstützt",
+        "sie": "unterstützen"
+      },
+      "praeteritum": "unterstützte",
+      "partizip2": "unterstützt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unterst%C3%BCtzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterstützung",
+    "article": "die",
+    "plural": "Unterstützungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সহায়তা",
+      "en": "support"
+    },
+    "examples": [
+      {
+        "de": "Wir rechnen mit Ihrer Unterstützung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterst%C3%BCtzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich ändern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বদলে যাওয়া",
+      "en": "to change"
+    },
+    "examples": [
+      {
+        "de": "Wir änderten den Plan."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ändere mich",
+        "du": "änderst dich",
+        "er": "ändert sich",
+        "wir": "ändern uns",
+        "ihr": "ändert euch",
+        "sie": "ändern sich"
+      },
+      "praeteritum": "änderte",
+      "partizip2": "geändert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%A4ndern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anbieten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "প্রস্তাব দেওয়া",
+      "en": "to offer"
+    },
+    "examples": [
+      {
+        "de": "Ich könnte dir einen Kaffee anbieten."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "biete an",
+        "du": "bietest an",
+        "er": "bietet an",
+        "wir": "bieten an",
+        "ihr": "bietet an",
+        "sie": "bieten an"
+      },
+      "praeteritum": "bot an",
+      "partizip2": "angeboten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anbieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gruppe",
+    "article": "die",
+    "plural": "Gruppen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দল",
+      "en": "group"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gruppe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ziehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "টানা; সরে যাওয়া",
+      "en": "to pull; to move"
+    },
+    "examples": [
+      {
+        "de": "Die Lok zieht 40 Güterwaggons."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ziehe",
+        "du": "ziehst",
+        "er": "zieht",
+        "wir": "ziehen",
+        "ihr": "zieht",
+        "sie": "ziehen"
+      },
+      "praeteritum": "zog",
+      "partizip2": "gezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kriegen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পাওয়া (কথ্য)",
+      "en": "to get (informal)"
+    },
+    "examples": [
+      {
+        "de": "Nimm, was du kriegen kannst."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kriege",
+        "du": "kriegst",
+        "er": "kriegt",
+        "wir": "kriegen",
+        "ihr": "kriegt",
+        "sie": "kriegen"
+      },
+      "praeteritum": "kriegte",
+      "partizip2": "gekriegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kriegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "privat",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ব্যক্তিগত",
+      "en": "private"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/privat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "akzeptieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মেনে নেওয়া",
+      "en": "to accept"
+    },
+    "examples": [
+      {
+        "de": "Der Vorschlag wurde von allen akzeptiert."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "akzeptiere",
+        "du": "akzeptierst",
+        "er": "akzeptiert",
+        "wir": "akzeptieren",
+        "ihr": "akzeptiert",
+        "sie": "akzeptieren"
+      },
+      "praeteritum": "akzeptierte",
+      "partizip2": "akzeptiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/akzeptieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "benötigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "প্রয়োজন হওয়া",
+      "en": "to need, to require"
+    },
+    "examples": [
+      {
+        "de": "Ich benötige unbedingt einen neuen Plattenspieler."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "benötige",
+        "du": "benötigst",
+        "er": "benötigt",
+        "wir": "benötigen",
+        "ihr": "benötigt",
+        "sie": "benötigen"
+      },
+      "praeteritum": "benötigte",
+      "partizip2": "benötigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ben%C3%B6tigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sorgen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ব্যবস্থা করা, খেয়াল রাখা",
+      "en": "to take care (of); to provide (for)"
+    },
+    "examples": [
+      {
+        "de": "Man muss sich nicht um jede Kleinigkeit sorgen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sorge",
+        "du": "sorgst",
+        "er": "sorgt",
+        "wir": "sorgen",
+        "ihr": "sorgt",
+        "sie": "sorgen"
+      },
+      "praeteritum": "sorgte",
+      "partizip2": "gesorgt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sorgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abholen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিয়ে আসা, তুলে নেওয়া",
+      "en": "to pick up, to collect"
+    },
+    "examples": [
+      {
+        "de": "Ich muss noch ein Paket von der Post abholen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "hole ab",
+        "du": "holst ab",
+        "er": "holt ab",
+        "wir": "holen ab",
+        "ihr": "holt ab",
+        "sie": "holen ab"
+      },
+      "praeteritum": "holte ab",
+      "partizip2": "abgeholt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abholen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "automatisch",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "স্বয়ংক্রিয়",
+      "en": "automatic"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/automatisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "halten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ধরে রাখা; থামা",
+      "en": "to hold; to stop"
+    },
+    "examples": [
+      {
+        "de": "Ich halte dich fest im Arm."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "halte",
+        "du": "hältst",
+        "er": "hält",
+        "wir": "halten",
+        "ihr": "haltet",
+        "sie": "halten"
+      },
+      "praeteritum": "hielt",
+      "partizip2": "gehalten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/halten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wählen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বেছে নেওয়া; ভোট দেওয়া; ডায়াল করা",
+      "en": "to choose; to vote; to dial"
+    },
+    "examples": [
+      {
+        "de": "Ich wähle diese Hose da, die mit der Bügelfalte."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wähle",
+        "du": "wählst",
+        "er": "wählt",
+        "wir": "wählen",
+        "ihr": "wählt",
+        "sie": "wählen"
+      },
+      "praeteritum": "wählte",
+      "partizip2": "gewählt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/w%C3%A4hlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich engagieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সক্রিয়ভাবে যুক্ত হওয়া",
+      "en": "to get involved"
+    },
+    "examples": [
+      {
+        "de": "Für die Hochzeit werden wir eine Band engagieren."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "engagiere mich",
+        "du": "engagierst dich",
+        "er": "engagiert sich",
+        "wir": "engagieren uns",
+        "ihr": "engagiert euch",
+        "sie": "engagieren sich"
+      },
+      "praeteritum": "engagierte",
+      "partizip2": "engagiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/engagieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich entscheiden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সিদ্ধান্ত নেওয়া",
+      "en": "to decide"
+    },
+    "examples": [
+      {
+        "de": "Sie können zwischen Fleisch- und Fischmenü entscheiden."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entscheide mich",
+        "du": "entscheidest dich",
+        "er": "entscheidet sich",
+        "wir": "entscheiden uns",
+        "ihr": "entscheidet euch",
+        "sie": "entscheiden sich"
+      },
+      "praeteritum": "entschied",
+      "partizip2": "entschieden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entscheiden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich kämmen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চুল আঁচড়ানো",
+      "en": "to comb one's hair"
+    },
+    "examples": [
+      {
+        "de": "Die Mutter kämmte das Kind."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kämme mich",
+        "du": "kämmst dich",
+        "er": "kämmt sich",
+        "wir": "kämmen uns",
+        "ihr": "kämmt euch",
+        "sie": "kämmen sich"
+      },
+      "praeteritum": "kämmte",
+      "partizip2": "gekämmt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%A4mmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich rasieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দাড়ি কামানো",
+      "en": "to shave"
+    },
+    "examples": [
+      {
+        "de": "Während sie sich die Beine rasiert, rasiert er seinen Vollbart."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rasiere mich",
+        "du": "rasierst dich",
+        "er": "rasiert sich",
+        "wir": "rasieren uns",
+        "ihr": "rasiert euch",
+        "sie": "rasieren sich"
+      },
+      "praeteritum": "rasierte",
+      "partizip2": "rasiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rasieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich schminken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মেকআপ করা",
+      "en": "to put on make-up"
+    },
+    "examples": [
+      {
+        "de": "Für die Feier schminkte sich Julia, um besonders hübsch auszusehen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schminke mich",
+        "du": "schminkst dich",
+        "er": "schminkt sich",
+        "wir": "schminken uns",
+        "ihr": "schminkt euch",
+        "sie": "schminken sich"
+      },
+      "praeteritum": "schminkte",
+      "partizip2": "geschminkt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schminken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weitermachen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চালিয়ে যাওয়া",
+      "en": "to carry on"
+    },
+    "examples": [
+      {
+        "de": "Sollen wir weitermachen, oder willst du eine Pause einlegen?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "weiter",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache weiter",
+        "du": "machst  weiter",
+        "er": "macht weiter",
+        "wir": "machen weiter",
+        "ihr": "macht weiter",
+        "sie": "machen weiter"
+      },
+      "praeteritum": "machte weiter",
+      "partizip2": "weitergemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weitermachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufmachen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খোলা",
+      "en": "to open"
+    },
+    "examples": [
+      {
+        "de": "Kannst du mir die Dose aufmachen?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache auf",
+        "du": "machst auf",
+        "er": "macht auf",
+        "wir": "machen auf",
+        "ihr": "macht auf",
+        "sie": "machen auf"
+      },
+      "praeteritum": "machte auf",
+      "partizip2": "aufgemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufmachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bestätigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিশ্চিত করা",
+      "en": "to confirm"
+    },
+    "examples": [
+      {
+        "de": "Die Untersuchungsergebnisse bestätigen unsere Vorhersagen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bestätige",
+        "du": "bestätigst",
+        "er": "bestätigt",
+        "wir": "bestätigen",
+        "ihr": "bestätigt",
+        "sie": "bestätigen"
+      },
+      "praeteritum": "bestätigte",
+      "partizip2": "bestätigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/best%C3%A4tigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gucken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখা (কথ্য)",
+      "en": "to look (informal)"
+    },
+    "examples": [
+      {
+        "de": "Guck mal, was ich hier habe!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gucke",
+        "du": "guckst",
+        "er": "guckt",
+        "wir": "gucken",
+        "ihr": "guckt",
+        "sie": "gucken"
+      },
+      "praeteritum": "guckte",
+      "partizip2": "geguckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gucken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klappen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ঠিকঠাক হওয়া",
+      "en": "to work out"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "klappe",
+        "du": "klappst",
+        "er": "klappt",
+        "wir": "klappen",
+        "ihr": "klappt",
+        "sie": "klappen"
+      },
+      "praeteritum": "klappte",
+      "partizip2": "geklappt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klappen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "werfen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ছোড়া",
+      "en": "to throw"
+    },
+    "examples": [
+      {
+        "de": "Er wirft den Ball ziemlich weit."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "werfe",
+        "du": "wirfst",
+        "er": "wirft",
+        "wir": "werfen",
+        "ihr": "werft",
+        "sie": "werfen"
+      },
+      "praeteritum": "warf",
+      "partizip2": "geworfen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/werfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Entscheidung",
+    "article": "die",
+    "plural": "Entscheidungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সিদ্ধান্ত",
+      "en": "decision"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Entscheidung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klären",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মীমাংসা করা",
+      "en": "to clarify, to sort out"
+    },
+    "examples": [
+      {
+        "de": "Damit wären hoffentlich alle Unstimmigkeiten geklärt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kläre",
+        "du": "klärst",
+        "er": "klärt",
+        "wir": "klären",
+        "ihr": "klärt",
+        "sie": "klären"
+      },
+      "praeteritum": "klärte",
+      "partizip2": "geklärt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kl%C3%A4ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schließen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বন্ধ করা",
+      "en": "to close"
+    },
+    "examples": [
+      {
+        "de": "Tür bitte schließen!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schließe",
+        "du": "schließt",
+        "er": "schließt",
+        "wir": "schließen",
+        "ihr": "schließt",
+        "sie": "schließen"
+      },
+      "praeteritum": "schloss",
+      "partizip2": "geschlossen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schlie%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "steigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ওঠা; বাড়া",
+      "en": "to climb; to rise"
+    },
+    "examples": [
+      {
+        "de": "Der Drachen steigt bei diesem Wind ganz hervorragend."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige",
+        "du": "steigst",
+        "er": "steigt",
+        "wir": "steigen",
+        "ihr": "steigt",
+        "sie": "steigen"
+      },
+      "praeteritum": "stieg",
+      "partizip2": "gestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/steigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verändern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পরিবর্তিত হওয়া",
+      "en": "to change"
+    },
+    "examples": [
+      {
+        "de": "Er veränderte die Einstellungen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verändere mich",
+        "du": "veränderst dich",
+        "er": "verändert sich",
+        "wir": "verändern uns",
+        "ihr": "verändert euch",
+        "sie": "verändern sich"
+      },
+      "praeteritum": "veränderte",
+      "partizip2": "verändert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ver%C3%A4ndern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich beschäftigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ব্যস্ত থাকা, মন দেওয়া",
+      "en": "to occupy oneself (with)"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beschäftige mich",
+        "du": "beschäftigst dich",
+        "er": "beschäftigt sich",
+        "wir": "beschäftigen uns",
+        "ihr": "beschäftigt euch",
+        "sie": "beschäftigen sich"
+      },
+      "praeteritum": "beschäftigte",
+      "partizip2": "beschäftigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besch%C3%A4ftigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fangen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ধরা",
+      "en": "to catch"
+    },
+    "examples": [
+      {
+        "de": "Fang mich doch! Du kriegst mich ja doch nicht."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fange",
+        "du": "fängst",
+        "er": "fängt",
+        "wir": "fangen",
+        "ihr": "fangt",
+        "sie": "fangen"
+      },
+      "praeteritum": "fing",
+      "partizip2": "gefangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fangen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feuerwehr",
+    "article": "die",
+    "plural": "Feuerwehren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ফায়ার সার্ভিস",
+      "en": "fire brigade"
+    },
+    "examples": [
+      {
+        "de": "Ein Nachbar alarmierte rasch die Feuerwehr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feuerwehr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überlegen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ভেবে দেখা",
+      "en": "to think about, to consider"
+    },
+    "examples": [
+      {
+        "de": "Mit elegantem Schwung legte sie sich die Nerzstola über."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "über",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lege über",
+        "du": "legst über",
+        "er": "legt über",
+        "wir": "legen über",
+        "ihr": "legt über",
+        "sie": "legen über"
+      },
+      "praeteritum": "legte über",
+      "partizip2": "übergelegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberlegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorhaben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পরিকল্পনা থাকা",
+      "en": "to plan, to intend"
+    },
+    "examples": [
+      {
+        "de": "Was hast du heute Abend vor?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "vor",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "habe vor",
+        "du": "hast vor",
+        "er": "hat vor",
+        "wir": "haben vor",
+        "ihr": "habt vor",
+        "sie": "haben vor"
+      },
+      "praeteritum": "hatte vor",
+      "partizip2": "vorgehabt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorhaben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weitergehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "এগিয়ে যাওয়া, চলতে থাকা",
+      "en": "to go on, to continue"
+    },
+    "examples": [
+      {
+        "de": "Bitte gehen Sie weiter, hier gibt es nichts zu schauen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "weiter",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe weiter",
+        "du": "gehst weiter",
+        "er": "geht weiter",
+        "wir": "gehen weiter",
+        "ihr": "geht weiter",
+        "sie": "gehen weiter"
+      },
+      "praeteritum": "ging weiter",
+      "partizip2": "weitergegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weitergehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sozial",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সামাজিক",
+      "en": "social"
+    },
+    "examples": [
+      {
+        "de": "Bei der Stadtplanung sind soziale Belange zu berücksichtigen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sozial",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "defekt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ত্রুটিপূর্ণ",
+      "en": "faulty, broken"
+    },
+    "examples": [
+      {
+        "de": "Der defekte Plattenspieler zerkratzt die Schallplatten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/defekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freiheit",
+    "article": "die",
+    "plural": "Freiheiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "স্বাধীনতা",
+      "en": "freedom"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freiheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nutzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ব্যবহার করা",
+      "en": "to use"
+    },
+    "examples": [
+      {
+        "de": "Sabine nutzt täglich den Bus, um ohne Stress zur Arbeit zu kommen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nutze",
+        "du": "nutzt",
+        "er": "nutzt",
+        "wir": "nutzen",
+        "ihr": "nutzt",
+        "sie": "nutzen"
+      },
+      "praeteritum": "nutzte",
+      "partizip2": "genutzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nutzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "platt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চ্যাপ্টা; ক্লান্ত",
+      "en": "flat (tyre); worn out"
+    },
+    "examples": [
+      {
+        "de": "Die Scholle ist ein platter Fisch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/platt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich lohnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "লাভজনক হওয়া",
+      "en": "to be worth it"
+    },
+    "examples": [
+      {
+        "de": "Wir wollen ihm seinen Einsatz für unsere Ziele lohnen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lohne mich",
+        "du": "lohnst dich",
+        "er": "lohnt sich",
+        "wir": "lohnen uns",
+        "ihr": "lohnt euch",
+        "sie": "lohnen sich"
+      },
+      "praeteritum": "lohnte",
+      "partizip2": "gelohnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lohnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein Problem lösen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সমস্যার সমাধান করা",
+      "en": "to solve a problem"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich setzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বসা",
+      "en": "to sit down"
+    },
+    "examples": [
+      {
+        "de": "Sie setzte ihren Teddybären aufs Sofa."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "setze mich",
+        "du": "setzt dich",
+        "er": "setzt sich",
+        "wir": "setzen uns",
+        "ihr": "setzt euch",
+        "sie": "setzen sich"
+      },
+      "praeteritum": "setzte",
+      "partizip2": "gesetzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/setzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "testen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পরীক্ষা করা",
+      "en": "to test"
+    },
+    "examples": [
+      {
+        "de": "Ob das funktionieren kann, müssen wir noch testen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "teste",
+        "du": "testest",
+        "er": "testet",
+        "wir": "testen",
+        "ihr": "testet",
+        "sie": "testen"
+      },
+      "praeteritum": "testete",
+      "partizip2": "getestet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/testen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "empfehlen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সুপারিশ করা",
+      "en": "to recommend"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "empfehle",
+        "du": "empfiehlst",
+        "er": "empfiehlt",
+        "wir": "empfehlen",
+        "ihr": "empfehlt",
+        "sie": "empfehlen"
+      },
+      "praeteritum": "empfahl",
+      "partizip2": "empfohlen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/empfehlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wetten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বাজি ধরা",
+      "en": "to bet"
+    },
+    "examples": [
+      {
+        "de": "Die Besucher einer Pferderennbahn wetten auf das siegreiche Pferd."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wette",
+        "du": "wettest",
+        "er": "wettet",
+        "wir": "wetten",
+        "ihr": "wettet",
+        "sie": "wetten"
+      },
+      "praeteritum": "wettete",
+      "partizip2": "gewettet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wetten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aussuchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বেছে নেওয়া",
+      "en": "to choose"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir dieses Paar Schuhe ausgesucht, das will ich haben!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "suche aus",
+        "du": "suchst aus",
+        "er": "sucht aus",
+        "wir": "suchen aus",
+        "ihr": "sucht aus",
+        "sie": "suchen aus"
+      },
+      "praeteritum": "suchte aus",
+      "partizip2": "ausgesucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aussuchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gesellschaft",
+    "article": "die",
+    "plural": "Gesellschaften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সমাজ; সঙ্গ",
+      "en": "society; company"
+    },
+    "examples": [
+      {
+        "de": "Die Integration von Ausländern in die Gesellschaft muss verbessert werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesellschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rufen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ডাকা",
+      "en": "to call, to shout"
+    },
+    "examples": [
+      {
+        "de": "Das Kind rief nach seiner Mutter."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rufe",
+        "du": "rufst",
+        "er": "ruft",
+        "wir": "rufen",
+        "ihr": "ruft",
+        "sie": "rufen"
+      },
+      "praeteritum": "rief",
+      "partizip2": "gerufen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich gewöhnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অভ্যস্ত হওয়া",
+      "en": "to get used (to)"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mich von klein auf daran gewöhnt, früh aufzustehen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gewöhne mich",
+        "du": "gewöhnst dich",
+        "er": "gewöhnt sich",
+        "wir": "gewöhnen uns",
+        "ihr": "gewöhnt euch",
+        "sie": "gewöhnen sich"
+      },
+      "praeteritum": "gewöhnte",
+      "partizip2": "gewöhnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gew%C3%B6hnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stinken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দুর্গন্ধ ছড়ানো",
+      "en": "to stink"
+    },
+    "examples": [
+      {
+        "de": "Wenn diese Stinktiere doch nicht immer so stänken!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stinke",
+        "du": "stinkst",
+        "er": "stinkt",
+        "wir": "stinken",
+        "ihr": "stinkt",
+        "sie": "stinken"
+      },
+      "praeteritum": "stank",
+      "partizip2": "gestunken"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stinken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "versuchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চেষ্টা করা",
+      "en": "to try"
+    },
+    "examples": [
+      {
+        "de": "Man sollte es wenigstens versucht haben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "versuche",
+        "du": "versuchst",
+        "er": "versucht",
+        "wir": "versuchen",
+        "ihr": "versucht",
+        "sie": "versuchen"
+      },
+      "praeteritum": "versuchte",
+      "partizip2": "versucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/versuchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erwischen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ধরে ফেলা",
+      "en": "to catch"
+    },
+    "examples": [
+      {
+        "de": "Die Polizei wird die Gammelfleisch-Betrüger schon erwischen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erwische",
+        "du": "erwischst",
+        "er": "erwischt",
+        "wir": "erwischen",
+        "ihr": "erwischt",
+        "sie": "erwischen"
+      },
+      "praeteritum": "erwischte",
+      "partizip2": "erwischt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erwischen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kaputtgehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নষ্ট হয়ে যাওয়া",
+      "en": "to break"
+    },
+    "verb": {
+      "separablePrefix": "kaputt",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe kaputt",
+        "du": "gehst kaputt",
+        "er": "geht kaputt",
+        "wir": "gehen kaputt",
+        "ihr": "geht kaputt",
+        "sie": "gehen kaputt"
+      },
+      "praeteritum": "ging kaputt",
+      "partizip2": "kaputtgegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kaputtgehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "legen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "শুইয়ে রাখা, রাখা",
+      "en": "to lay, to put (down flat)"
+    },
+    "examples": [
+      {
+        "de": "Ich lege ein Buch auf den Tisch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lege",
+        "du": "legst",
+        "er": "legt",
+        "wir": "legen",
+        "ihr": "legt",
+        "sie": "legen"
+      },
+      "praeteritum": "legte",
+      "partizip2": "gelegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/legen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sortieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বাছাই করা, সাজানো",
+      "en": "to sort"
+    },
+    "examples": [
+      {
+        "de": "Ich sortiere die Briefe nach ihrem Datum."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sortiere",
+        "du": "sortierst",
+        "er": "sortiert",
+        "wir": "sortieren",
+        "ihr": "sortiert",
+        "sie": "sortieren"
+      },
+      "praeteritum": "sortierte",
+      "partizip2": "sortiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sortieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stellen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দাঁড় করিয়ে রাখা",
+      "en": "to put (upright)"
+    },
+    "examples": [
+      {
+        "de": "Er stellte die Vase auf den Tisch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stelle",
+        "du": "stellst",
+        "er": "stellt",
+        "wir": "stellen",
+        "ihr": "stellt",
+        "sie": "stellen"
+      },
+      "praeteritum": "stellte",
+      "partizip2": "gestellt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stellen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich anstrengen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খাটা, চেষ্টা করা",
+      "en": "to make an effort"
+    },
+    "examples": [
+      {
+        "de": "Strenge dich an, damit du den Abschluss erfolgreich schaffst."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "strenge mich an",
+        "du": "strengst dich an",
+        "er": "strengt sich an",
+        "wir": "strengen uns an",
+        "ihr": "strengt euch an",
+        "sie": "strengen sich an"
+      },
+      "praeteritum": "strengte an",
+      "partizip2": "angestrengt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anstrengen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fallen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পড়ে যাওয়া",
+      "en": "to fall"
+    },
+    "examples": [
+      {
+        "de": "Nachdem er auf die Leiter stand, fiel er auf den harten Boden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "falle",
+        "du": "fällst",
+        "er": "fällt",
+        "wir": "fallen",
+        "ihr": "fallt",
+        "sie": "fallen"
+      },
+      "praeteritum": "fiel",
+      "partizip2": "gefallen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fallen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich festhalten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "শক্ত করে ধরে থাকা",
+      "en": "to hold on"
+    },
+    "examples": [
+      {
+        "de": "Ich hielt das Buch fest."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "fest",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "halte mich fest",
+        "du": "hältst dich fest",
+        "er": "hält sich fest",
+        "wir": "halten uns fest",
+        "ihr": "haltet euch fest",
+        "sie": "halten sich fest"
+      },
+      "praeteritum": "hielt fest",
+      "partizip2": "festgehalten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/festhalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kleben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "আঠা দিয়ে লাগানো",
+      "en": "to stick, to glue"
+    },
+    "examples": [
+      {
+        "de": "Ich klebe jetzt das Foto in das Album."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "klebe",
+        "du": "klebst",
+        "er": "klebt",
+        "wir": "kleben",
+        "ihr": "klebt",
+        "sie": "kleben"
+      },
+      "praeteritum": "klebte",
+      "partizip2": "geklebt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kleben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reichen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "যথেষ্ট হওয়া; এগিয়ে দেওয়া",
+      "en": "to be enough; to pass"
+    },
+    "examples": [
+      {
+        "de": "Kannst du mir mal das Salz reichen?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "reiche",
+        "du": "reichst",
+        "er": "reicht",
+        "wir": "reichen",
+        "ihr": "reicht",
+        "sie": "reichen"
+      },
+      "praeteritum": "reichte",
+      "partizip2": "gereicht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reichen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich umschauen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চারপাশে তাকানো",
+      "en": "to look around"
+    },
+    "examples": [
+      {
+        "de": "Der Kunde schaute sich im Geschäft um."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "um",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schaue mich um",
+        "du": "schaust dich um",
+        "er": "schaut sich um",
+        "wir": "schauen uns um",
+        "ihr": "schaut euch um",
+        "sie": "schauen sich um"
+      },
+      "praeteritum": "schaute um",
+      "partizip2": "umgeschaut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umschauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gleichberechtigung",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সমান অধিকার",
+      "en": "equal rights"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gleichberechtigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Pflicht",
+    "article": "die",
+    "plural": "Pflichten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "কর্তব্য",
+      "en": "duty"
+    },
+    "examples": [
+      {
+        "de": "Als Polizist ist es seine Pflicht, gegen das Verbrechen zu kämpfen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Recht",
+    "article": "das",
+    "plural": "Rechte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অধিকার; আইন",
+      "en": "right; law"
+    },
+    "examples": [
+      {
+        "de": "Das Recht der Bundesrepublik Deutschland ist mustergültig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Recht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zurechtkommen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সামলে নেওয়া",
+      "en": "to cope, to manage"
+    },
+    "examples": [
+      {
+        "de": "Es ist nicht für alle Leute leicht, mit der Realität zurechtzukommen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zurecht",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "komme zurecht",
+        "du": "kommst zurecht",
+        "er": "kommt zurecht",
+        "wir": "kommen zurecht",
+        "ihr": "kommt zurecht",
+        "sie": "kommen zurecht"
+      },
+      "praeteritum": "kam zurecht",
+      "partizip2": "zurechtgekommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zurechtkommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entdecken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "আবিষ্কার করা",
+      "en": "to discover"
+    },
+    "examples": [
+      {
+        "de": "Clyde Tombaugh entdeckte 1930 den Pluto."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entdecke",
+        "du": "entdeckst",
+        "er": "entdeckt",
+        "wir": "entdecken",
+        "ihr": "entdeckt",
+        "sie": "entdecken"
+      },
+      "praeteritum": "entdeckte",
+      "partizip2": "entdeckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entdecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "starten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "শুরু করা",
+      "en": "to start"
+    },
+    "examples": [
+      {
+        "de": "Zu Beginn der Sommerferien starten viele Familien ihren Urlaub."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "starte",
+        "du": "startest",
+        "er": "startet",
+        "wir": "starten",
+        "ihr": "startet",
+        "sie": "starten"
+      },
+      "praeteritum": "startete",
+      "partizip2": "gestartet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/starten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tod",
+    "article": "der",
+    "plural": "Tode",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "মৃত্যু",
+      "en": "death"
+    },
+    "examples": [
+      {
+        "de": "Sein Tod kam sehr überraschend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tod",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "verboten",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নিষিদ্ধ",
+      "en": "forbidden"
+    },
+    "examples": [
+      {
+        "de": "Rauchen ist in diesem Gebäude strengstens verboten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verboten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausprobieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চেষ্টা করে দেখা",
+      "en": "to try out"
+    },
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "probiere aus",
+        "du": "probierst aus",
+        "er": "probiert aus",
+        "wir": "probieren aus",
+        "ihr": "probiert aus",
+        "sie": "probieren aus"
+      },
+      "praeteritum": "probierte aus",
+      "partizip2": "ausprobiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausprobieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entstehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "সৃষ্টি হওয়া",
+      "en": "to arise, to come into being"
+    },
+    "examples": [
+      {
+        "de": "Vor Millionen von Jahren entstand auf der Erde Leben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "entstehe",
+        "du": "entstehst",
+        "er": "entsteht",
+        "wir": "entstehen",
+        "ihr": "entsteht",
+        "sie": "entstehen"
+      },
+      "praeteritum": "entstand",
+      "partizip2": "entstanden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entstehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bieten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেওয়া, প্রস্তাব করা",
+      "en": "to offer"
+    },
+    "examples": [
+      {
+        "de": "Ich biete dir einen mehr als adäquaten Ersatz für dein altes Fahrrad."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "biete",
+        "du": "bietest",
+        "er": "bietet",
+        "wir": "bieten",
+        "ihr": "bietet",
+        "sie": "bieten"
+      },
+      "praeteritum": "bot",
+      "partizip2": "geboten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beobachten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পর্যবেক্ষণ করা",
+      "en": "to observe"
+    },
+    "examples": [
+      {
+        "de": "Der Typ da drüben beobachtet mich schon die ganze Zeit."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beobachte",
+        "du": "beobachtest",
+        "er": "beobachtet",
+        "wir": "beobachten",
+        "ihr": "beobachtet",
+        "sie": "beobachten"
+      },
+      "praeteritum": "beobachtete",
+      "partizip2": "beobachtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beobachten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bitten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অনুরোধ করা",
+      "en": "to ask (for), to request"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bitte",
+        "du": "bittest",
+        "er": "bittet",
+        "wir": "bitten",
+        "ihr": "bittet",
+        "sie": "bitten"
+      },
+      "praeteritum": "bat",
+      "partizip2": "gebeten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bitten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einwohner",
+    "article": "der",
+    "plural": "Einwohner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "বাসিন্দা",
+      "en": "inhabitant (male)"
+    },
+    "examples": [
+      {
+        "de": "Die Stadt Soundso hat 50.000 Einwohner."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einwohner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bauen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "নির্মাণ করা",
+      "en": "to build"
+    },
+    "examples": [
+      {
+        "de": "Klaus baut ein Haus."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "baue",
+        "du": "baust",
+        "er": "baut",
+        "wir": "bauen",
+        "ihr": "baut",
+        "sie": "bauen"
+      },
+      "praeteritum": "baute",
+      "partizip2": "gebaut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "teilnehmen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অংশগ্রহণ করা",
+      "en": "to take part"
+    },
+    "examples": [
+      {
+        "de": "Nach der Eingangskontrolle konnten wir an der Veranstaltung teilnehmen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "teil",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nehme teil",
+        "du": "nimmst teil",
+        "er": "nimmt teil",
+        "wir": "nehmen teil",
+        "ihr": "nehmt teil",
+        "sie": "nehmen teil"
+      },
+      "praeteritum": "nahm teil",
+      "partizip2": "teilgenommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/teilnehmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ablehnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "প্রত্যাখ্যান করা",
+      "en": "to refuse, to reject"
+    },
+    "examples": [
+      {
+        "de": "Er lehnte den Vorschlag schlichtweg ab."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lehne ab",
+        "du": "lehnst ab",
+        "er": "lehnt ab",
+        "wir": "lehnen ab",
+        "ihr": "lehnt ab",
+        "sie": "lehnen ab"
+      },
+      "praeteritum": "lehnte ab",
+      "partizip2": "abgelehnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ablehnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auswandern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অন্য দেশে চলে যাওয়া",
+      "en": "to emigrate"
+    },
+    "examples": [
+      {
+        "de": "Zweiunddreißig wanderte er nach Deutschland aus und dann nach Chile."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wandere aus",
+        "du": "wanderst aus",
+        "er": "wandert aus",
+        "wir": "wandern aus",
+        "ihr": "wandert aus",
+        "sie": "wandern aus"
+      },
+      "praeteritum": "wanderte aus",
+      "partizip2": "ausgewandert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/auswandern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verwechseln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "গুলিয়ে ফেলা",
+      "en": "to mix up"
+    },
+    "examples": [
+      {
+        "de": "Immer wieder verwechselte er die Zwillinge."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verwechsle",
+        "du": "verwechselst",
+        "er": "verwechselt",
+        "wir": "verwechseln",
+        "ihr": "verwechselt",
+        "sie": "verwechseln"
+      },
+      "praeteritum": "verwechselte",
+      "partizip2": "verwechselt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verwechseln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zeigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখানো",
+      "en": "to show"
+    },
+    "examples": [
+      {
+        "de": "Darf ich Ihnen meine Briefmarkensammlung zeigen?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zeige",
+        "du": "zeigst",
+        "er": "zeigt",
+        "wir": "zeigen",
+        "ihr": "zeigt",
+        "sie": "zeigen"
+      },
+      "praeteritum": "zeigte",
+      "partizip2": "gezeigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zeigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "herausfinden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "খুঁজে বের করা",
+      "en": "to find out"
+    },
+    "examples": [
+      {
+        "de": "Ich habe herausgefunden, dass mein Freund mich betrügt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "heraus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "finde heraus",
+        "du": "findest heraus",
+        "er": "findet heraus",
+        "wir": "finden heraus",
+        "ihr": "findet heraus",
+        "sie": "finden heraus"
+      },
+      "praeteritum": "fand heraus",
+      "partizip2": "herausgefunden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/herausfinden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verstecken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "লুকানো",
+      "en": "to hide"
+    },
+    "examples": [
+      {
+        "de": "Zu Ostern werden bemalte Eier und kleine Geschenke versteckt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verstecke",
+        "du": "versteckst",
+        "er": "versteckt",
+        "wir": "verstecken",
+        "ihr": "versteckt",
+        "sie": "verstecken"
+      },
+      "praeteritum": "versteckte",
+      "partizip2": "versteckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verstecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "begegnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দেখা হয়ে যাওয়া",
+      "en": "to meet, to come across"
+    },
+    "examples": [
+      {
+        "de": "Ich begegnete ihr zum ersten Mal auf meinem Weg nach Hause von der Bibliothek."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "begegne",
+        "du": "begegnest",
+        "er": "begegnet",
+        "wir": "begegnen",
+        "ihr": "begegnet",
+        "sie": "begegnen"
+      },
+      "praeteritum": "begegnete",
+      "partizip2": "begegnet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/begegnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verändern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "পরিবর্তন করা",
+      "en": "to change"
+    },
+    "examples": [
+      {
+        "de": "Er veränderte die Einstellungen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verändere",
+        "du": "veränderst",
+        "er": "verändert",
+        "wir": "verändern",
+        "ihr": "verändert",
+        "sie": "verändern"
+      },
+      "praeteritum": "veränderte",
+      "partizip2": "verändert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ver%C3%A4ndern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rennen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "দৌড়ানো",
+      "en": "to run"
+    },
+    "examples": [
+      {
+        "de": "So schnell wie Maik rennt niemand bei uns in der Klasse."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "renne",
+        "du": "rennst",
+        "er": "rennt",
+        "wir": "rennen",
+        "ihr": "rennt",
+        "sie": "rennen"
+      },
+      "praeteritum": "rannte",
+      "partizip2": "gerannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überprüfen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "যাচাই করা",
+      "en": "to check"
+    },
+    "examples": [
+      {
+        "de": "Ob der Apparat weiterhin funktioniert, muss noch überprüft werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überprüfe",
+        "du": "überprüfst",
+        "er": "überprüft",
+        "wir": "überprüfen",
+        "ihr": "überprüft",
+        "sie": "überprüfen"
+      },
+      "praeteritum": "überprüfte",
+      "partizip2": "überprüft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberpr%C3%BCfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erlauben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "অনুমতি দেওয়া",
+      "en": "to allow"
+    },
+    "examples": [
+      {
+        "de": "Ich erlaube dir heute, länger wach zu bleiben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erlaube",
+        "du": "erlaubst",
+        "er": "erlaubt",
+        "wir": "erlauben",
+        "ihr": "erlaubt",
+        "sie": "erlauben"
+      },
+      "praeteritum": "erlaubte",
+      "partizip2": "erlaubt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erlauben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erkennen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "চিনতে পারা",
+      "en": "to recognise"
+    },
+    "examples": [
+      {
+        "de": "Sie erkannte Peter erst, als er direkt vor ihr stand."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erkenne",
+        "du": "erkennst",
+        "er": "erkennt",
+        "wir": "erkennen",
+        "ihr": "erkennt",
+        "sie": "erkennen"
+      },
+      "praeteritum": "erkannte",
+      "partizip2": "erkannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erkennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufgeben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "হাল ছেড়ে দেওয়া",
+      "en": "to give up"
+    },
+    "examples": [
+      {
+        "de": "Der Läufer gab nach einem Sturz auf."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gebe auf",
+        "du": "gibst auf",
+        "er": "gibt auf",
+        "wir": "geben auf",
+        "ihr": "gebt auf",
+        "sie": "geben auf"
+      },
+      "praeteritum": "gab auf",
+      "partizip2": "aufgegeben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufgeben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erfinden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "আবিষ্কার করা",
+      "en": "to invent"
+    },
+    "examples": [
+      {
+        "de": "Etwas zu erfinden ist weder als Kunst noch als Wissenschaft zu verstehen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erfinde",
+        "du": "erfindest",
+        "er": "erfindet",
+        "wir": "erfinden",
+        "ihr": "erfindet",
+        "sie": "erfinden"
+      },
+      "praeteritum": "erfand",
+      "partizip2": "erfunden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erfinden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erfindung",
+    "article": "die",
+    "plural": "Erfindungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "আবিষ্কার",
+      "en": "invention"
+    },
+    "examples": [
+      {
+        "de": "Die Erfindung des Automobils sollte die industrielle Welt verändern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erfindung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "füllen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ভরা",
+      "en": "to fill"
+    },
+    "examples": [
+      {
+        "de": "Ich fülle eine Flasche mit Wasser."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fülle",
+        "du": "füllst",
+        "er": "füllt",
+        "wir": "füllen",
+        "ihr": "füllt",
+        "sie": "füllen"
+      },
+      "praeteritum": "füllte",
+      "partizip2": "gefüllt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%BCllen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nachdenken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Alltag",
+    "meanings": {
+      "bn": "ভাবা, চিন্তা করা",
+      "en": "to think (about)"
+    },
+    "examples": [
+      {
+        "de": "Ich habe lange darüber nachgedacht."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "nach",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "denke nach",
+        "du": "denkst nach",
+        "er": "denkt nach",
+        "wir": "denken nach",
+        "ihr": "denkt nach",
+        "sie": "denken nach"
+      },
+      "praeteritum": "dachte nach",
+      "partizip2": "nachgedacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nachdenken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

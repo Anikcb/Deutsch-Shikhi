@@ -1,0 +1,1216 @@
+[
+  {
+    "word": "Hallo",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "হ্যালো",
+      "en": "hello"
+    },
+    "examples": [
+      {
+        "de": "Als er die Treppe hinaufkam, wurde er mit großem Hallo empfangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hallo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Guten Morgen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "সুপ্রভাত",
+      "en": "good morning"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Guten Abend",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "শুভ সন্ধ্যা",
+      "en": "good evening"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auf Wiedersehen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আবার দেখা হবে, বিদায়",
+      "en": "goodbye (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bitte",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "দয়া করে; আপনাকে স্বাগতম",
+      "en": "please; you're welcome"
+    },
+    "examples": [
+      {
+        "de": "Gibst du mir das Buch bitte wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bitte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "danke",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ধন্যবাদ",
+      "en": "thank you"
+    },
+    "examples": [
+      {
+        "de": "Danke für das Wiktionary!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ja",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "হ্যাঁ",
+      "en": "yes"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ja",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nein",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "না",
+      "en": "no"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Entschuldigung",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "মাফ করবেন; দুঃখিত",
+      "en": "excuse me; sorry"
+    },
+    "examples": [
+      {
+        "de": "Entschuldigung. Ich wollte dich nicht verletzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Entschuldigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Name",
+    "article": "der",
+    "plural": "Namen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "নাম",
+      "en": "name"
+    },
+    "examples": [
+      {
+        "de": "Wie ist dein Name?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Name",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Adresse",
+    "article": "die",
+    "plural": "Adressen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ঠিকানা",
+      "en": "address"
+    },
+    "examples": [
+      {
+        "de": "Die Adresse beinhaltet im Allgemeinen Straßennamen, Postleitzahl und Ortsnamen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Adresse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freut mich!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার সাথে পরিচিত হয়ে খুশি হলাম",
+      "en": "pleased to meet you"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Komm rein!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ভেতরে এসো!",
+      "en": "come in!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tut mir leid.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "দুঃখিত",
+      "en": "I'm sorry"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heimat",
+    "article": "die",
+    "plural": "Heimaten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "জন্মভূমি, নিজের দেশ",
+      "en": "home, home country"
+    },
+    "examples": [
+      {
+        "de": "Nach zehn Jahren kehrte er in seine alte Heimat zurück."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heimat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie bitte?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "কী বললেন? আবার বলবেন?",
+      "en": "pardon?, sorry?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auf Wiederhören!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আবার কথা হবে (ফোনে বিদায়)",
+      "en": "goodbye (on the phone)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das macht nichts.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "কোনো সমস্যা নেই",
+      "en": "that doesn't matter"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ist schon gut.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ঠিক আছে",
+      "en": "it's all right"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "viele Grüße",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "শুভেচ্ছাসহ",
+      "en": "best regards"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Viel Erfolg!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "সাফল্য কামনা করি!",
+      "en": "good luck!, every success!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schönen Tag noch!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "দিনটা ভালো কাটুক!",
+      "en": "have a nice day!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich muss los.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমাকে এখন যেতে হবে",
+      "en": "I have to go"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Du langweilst mich!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি আমাকে বিরক্ত করছ!",
+      "en": "you're boring me!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Du spinnst!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি পাগল হয়েছ নাকি!",
+      "en": "you're crazy!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich mag dich.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমি তোমাকে পছন্দ করি",
+      "en": "I like you"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kein Problem",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "কোনো সমস্যা নেই",
+      "en": "no problem"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herr",
+    "article": "der",
+    "plural": "Herren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "জনাব; ভদ্রলোক",
+      "en": "Mr.; gentleman"
+    },
+    "examples": [
+      {
+        "de": "Dieser Herr hier wollte mit Ihnen reden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie geht es Ihnen?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি কেমন আছেন?",
+      "en": "how are you? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Und Ihnen?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আর আপনি?",
+      "en": "and you? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Guten Tag",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "শুভ দিন",
+      "en": "good day, hello"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sehr gut",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "খুব ভালো",
+      "en": "very good"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Und dir?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আর তুমি?",
+      "en": "and you? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Es geht mir gut.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমি ভালো আছি",
+      "en": "I'm fine"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tschüss",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "বিদায়, আসি",
+      "en": "bye (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mach's gut!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ভালো থেকো!",
+      "en": "take care!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bis bald!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "শীঘ্রই দেখা হবে!",
+      "en": "see you soon!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Danke schön!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "অনেক ধন্যবাদ",
+      "en": "thank you very much"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vielen Dank!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "অনেক ধন্যবাদ",
+      "en": "many thanks"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nicht schlecht",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "খারাপ না",
+      "en": "not bad"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hausnummer",
+    "article": "die",
+    "plural": "Hausnummern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "বাড়ির নম্বর",
+      "en": "house number"
+    },
+    "examples": [
+      {
+        "de": "Die Hausnummer ist ein Bestandteil der Adresse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausnummer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist dein Name?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তোমার নাম কী?",
+      "en": "what's your name? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist Ihr Name?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার নাম কী?",
+      "en": "what's your name? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ich heiße",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমার নাম",
+      "en": "my name is"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie heißt du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তোমার নাম কী?",
+      "en": "what's your name? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie heißen Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার নাম কী?",
+      "en": "what's your name? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wer sind Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি কে?",
+      "en": "who are you? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Familienname",
+    "article": "der",
+    "plural": "Familiennamen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "বংশনাম, পদবি",
+      "en": "surname, family name"
+    },
+    "examples": [
+      {
+        "de": "In der westlichen Kultur steht der Familienname meist hinter dem Vornamen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Familienname",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorname",
+    "article": "der",
+    "plural": "Vornamen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "নামের প্রথম অংশ",
+      "en": "first name"
+    },
+    "examples": [
+      {
+        "de": "Der Nobelpreisträger Einstein hieß mit Vornamen Albert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorname",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Woher kommst du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি কোথা থেকে এসেছ?",
+      "en": "where are you from? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich komme aus Deutschland.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমি জার্মানি থেকে এসেছি",
+      "en": "I come from Germany"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Woher kommst du genau?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি ঠিক কোথা থেকে এসেছ?",
+      "en": "where exactly are you from?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich wohne in Berlin.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমি বার্লিনে থাকি",
+      "en": "I live in Berlin"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hier ist",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "এই যে; আমি … বলছি (ফোনে)",
+      "en": "here is; this is … speaking (phone)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sie sprechen gut Deutsch.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি ভালো জার্মান বলেন",
+      "en": "you speak German well (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was machen Sie hier?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি এখানে কী করছেন?",
+      "en": "what are you doing here? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wo wohnen Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি কোথায় থাকেন?",
+      "en": "where do you live? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wo wohnst du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি কোথায় থাকো?",
+      "en": "where do you live? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Woher kommen Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনি কোথা থেকে এসেছেন?",
+      "en": "where are you from? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich wohne in Sevilla.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আমি সেভিয়ায় থাকি",
+      "en": "I live in Seville"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bis später!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "পরে দেখা হবে!",
+      "en": "see you later!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bis morgen!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "কাল দেখা হবে!",
+      "en": "see you tomorrow!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist deine Telefonnummer?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তোমার ফোন নম্বর কত?",
+      "en": "what's your phone number? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist Ihre Telefonnummer?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার ফোন নম্বর কত?",
+      "en": "what's your phone number? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wer ist da?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "কে?",
+      "en": "who is it?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Viel Glück!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "শুভকামনা!",
+      "en": "good luck!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heimatland",
+    "article": "das",
+    "plural": "Heimatländer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "নিজের দেশ",
+      "en": "home country"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mein Heimatland ewig nicht mehr gesehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heimatland",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachname",
+    "article": "der",
+    "plural": "Nachnamen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "বংশনাম, পদবি",
+      "en": "surname, last name"
+    },
+    "examples": [
+      {
+        "de": "Unterschreibe lieber mit Vor- und Nachnamen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachname",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Postleitzahl",
+    "article": "die",
+    "plural": "Postleitzahlen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "পোস্ট কোড",
+      "en": "postcode"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Postleitzahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Welche Nummer haben Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার নম্বর কত?",
+      "en": "what's your number? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Welche Nummer hast du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তোমার নম্বর কত?",
+      "en": "what's your number? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist deine Adresse?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তোমার ঠিকানা কী?",
+      "en": "what's your address? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wie ist Ihre Adresse?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আপনার ঠিকানা কী?",
+      "en": "what's your address? (formal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wohnort",
+    "article": "der",
+    "plural": "Wohnorte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "বসবাসের স্থান",
+      "en": "place of residence"
+    },
+    "examples": [
+      {
+        "de": "Wegen beruflicher Veränderung musste er auch seinen Wohnort wechseln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wohnort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wer ist denn das?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "ওটা কে?",
+      "en": "who is that?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was machst du hier?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি এখানে কী করছ?",
+      "en": "what are you doing here? (informal)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "willkommen",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "স্বাগতম",
+      "en": "welcome"
+    },
+    "examples": [
+      {
+        "de": "Willkommen im neuen Heim!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/willkommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herzlich willkommen!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "আন্তরিক স্বাগতম!",
+      "en": "a warm welcome!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was suchst du?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Begrüßung und Kontakt",
+    "meanings": {
+      "bn": "তুমি কী খুঁজছ?",
+      "en": "what are you looking for?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

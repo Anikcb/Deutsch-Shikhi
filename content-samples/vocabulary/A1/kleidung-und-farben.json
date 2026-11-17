@@ -1,0 +1,1444 @@
+[
+  {
+    "word": "Farbe",
+    "article": "die",
+    "plural": "Farben",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "রং",
+      "en": "colour"
+    },
+    "examples": [
+      {
+        "de": "Die Farben haben eine hohe Brillanz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Farbe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tasche",
+    "article": "die",
+    "plural": "Taschen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "ব্যাগ; পকেট",
+      "en": "bag; pocket"
+    },
+    "examples": [
+      {
+        "de": "Ich habe die Taschen voll."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tasche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Regenschirm",
+    "article": "der",
+    "plural": "Regenschirme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "ছাতা",
+      "en": "umbrella"
+    },
+    "examples": [
+      {
+        "de": "Einen Regenschirm hat man im Herbst gerne dabei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regenschirm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jacke",
+    "article": "die",
+    "plural": "Jacken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জ্যাকেট",
+      "en": "jacket"
+    },
+    "examples": [
+      {
+        "de": "Ziehe dir eine Jacke über, es ist Herbst!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jacke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pullover",
+    "article": "der",
+    "plural": "Pullover",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "সোয়েটার",
+      "en": "jumper, sweater"
+    },
+    "examples": [
+      {
+        "de": "Er zog sich einen warmen Pullover an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pullover",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hose",
+    "article": "die",
+    "plural": "Hosen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "প্যান্ট",
+      "en": "trousers"
+    },
+    "examples": [
+      {
+        "de": "Die Hosen stehen dir sehr gut. / Die Hose steht dir sehr gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hemd",
+    "article": "das",
+    "plural": "Hemden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "শার্ট",
+      "en": "shirt"
+    },
+    "examples": [
+      {
+        "de": "Sie sucht eine passende Krawatte zu seinem Hemd aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hemd",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "T-Shirt",
+    "article": "das",
+    "plural": "T-Shirts",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "টি-শার্ট",
+      "en": "T-shirt"
+    },
+    "examples": [
+      {
+        "de": "Er trug Boxershorts und ein T-Shirt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T-Shirt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schuh",
+    "article": "der",
+    "plural": "Schuhe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জুতা",
+      "en": "shoe"
+    },
+    "examples": [
+      {
+        "de": "Zieh dir die Schuhe an!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schuh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Socke",
+    "article": "die",
+    "plural": "Socken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "মোজা",
+      "en": "sock"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Socke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brille",
+    "article": "die",
+    "plural": "Brillen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "চশমা",
+      "en": "glasses"
+    },
+    "examples": [
+      {
+        "de": "Es ist nicht bekannt, wer die erste Brille herstellte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brille",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Größe",
+    "article": "die",
+    "plural": "Größen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "মাপ, সাইজ",
+      "en": "size"
+    },
+    "examples": [
+      {
+        "de": "Das Paket hat eine Größe von 20 cm × 30 cm × 40 cm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gr%C3%B6%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brillenetui",
+    "article": "das",
+    "plural": "Brillenetuis",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "চশমার খাপ",
+      "en": "glasses case"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brillenetui",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rot",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "লাল",
+      "en": "red"
+    },
+    "examples": [
+      {
+        "de": "Der rote Knopf ist für den Notfall."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gelb",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "হলুদ",
+      "en": "yellow"
+    },
+    "examples": [
+      {
+        "de": "Das gelbe Auto gehört mir."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gelb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weiß",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "সাদা",
+      "en": "white"
+    },
+    "examples": [
+      {
+        "de": "Schnee ist weiß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wei%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Armbanduhr",
+    "article": "die",
+    "plural": "Armbanduhren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "হাতঘড়ি",
+      "en": "wristwatch"
+    },
+    "examples": [
+      {
+        "de": "Er trägt an seinem linken Handgelenk eine vornehme Armbanduhr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Armbanduhr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterhose",
+    "article": "die",
+    "plural": "Unterhosen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জাঙ্গিয়া, অন্তর্বাস",
+      "en": "underpants"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterhose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "grün",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "সবুজ",
+      "en": "green"
+    },
+    "examples": [
+      {
+        "de": "Er mischte grüne und rote Farbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gr%C3%BCn",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "grau",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "ধূসর",
+      "en": "grey"
+    },
+    "examples": [
+      {
+        "de": "Er hat graue Augen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/grau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sachen zum Anziehen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পরার জিনিস, জামাকাপড়",
+      "en": "things to wear, clothes"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hut",
+    "article": "der",
+    "plural": "Hüte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "টুপি",
+      "en": "hat"
+    },
+    "examples": [
+      {
+        "de": "Das ist mein neuer Hut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jeans",
+    "article": "die",
+    "plural": "Jeans",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জিন্স",
+      "en": "jeans"
+    },
+    "examples": [
+      {
+        "de": "Wieso hast du meine Jeans gebügelt?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jeans",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleidung",
+    "article": "die",
+    "plural": "Kleidungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পোশাক, জামাকাপড়",
+      "en": "clothing, clothes"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleidung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mantel",
+    "article": "der",
+    "plural": "Mäntel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "কোট, ওভারকোট",
+      "en": "coat"
+    },
+    "examples": [
+      {
+        "de": "Ich brauche für den Winter einen neuen Mantel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mantel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mütze",
+    "article": "die",
+    "plural": "Mützen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "উলের টুপি",
+      "en": "cap, woolly hat"
+    },
+    "examples": [
+      {
+        "de": "Setz deine Mütze auf!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCtze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rock",
+    "article": "der",
+    "plural": "Röcke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "স্কার্ট",
+      "en": "skirt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rock",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sandale",
+    "article": "die",
+    "plural": "Sandalen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "স্যান্ডেল",
+      "en": "sandal"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir diesen Sommer neue Sandalen gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sandale",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schick",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "কেতাদুরস্ত, সুন্দর সাজের",
+      "en": "smart, stylish"
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine ausgesprochen schicke Person."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schick",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tragen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পরা; বহন করা",
+      "en": "to wear; to carry"
+    },
+    "examples": [
+      {
+        "de": "Er trug schwer an dieser Last."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trage",
+        "du": "trägst",
+        "er": "trägt",
+        "wir": "tragen",
+        "ihr": "tragt",
+        "sie": "tragen"
+      },
+      "praeteritum": "trug",
+      "partizip2": "getragen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tragen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Turnschuh",
+    "article": "der",
+    "plural": "Turnschuhe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "কেডস, স্নিকার",
+      "en": "trainer, sneaker"
+    },
+    "examples": [
+      {
+        "de": "Joschka Fischer wurde in Turnschuhen vereidigt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Turnschuh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lieblingsfarbe",
+    "article": "die",
+    "plural": "Lieblingsfarben",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "প্রিয় রং",
+      "en": "favourite colour"
+    },
+    "examples": [
+      {
+        "de": "Rosa ist die Lieblingsfarbe vieler Mädchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lieblingsfarbe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bunt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "রঙিন",
+      "en": "colourful"
+    },
+    "examples": [
+      {
+        "de": "Die Maskeraden ergaben ein buntes Bild."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bunt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "altmodisch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "সেকেলে",
+      "en": "old-fashioned"
+    },
+    "examples": [
+      {
+        "de": "Seine Großeltern haben sehr altmodische Ansichten zum Thema Ehe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/altmodisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anziehen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "(কাপড়) পরা",
+      "en": "to put on (clothes)"
+    },
+    "examples": [
+      {
+        "de": "Ich weiß nicht, was ich anziehen soll."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ziehe an",
+        "du": "ziehst an",
+        "er": "zieht an",
+        "wir": "ziehen an",
+        "ihr": "zieht an",
+        "sie": "ziehen an"
+      },
+      "praeteritum": "zog an",
+      "partizip2": "angezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blau",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "নীল",
+      "en": "blue"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "braun",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "বাদামি",
+      "en": "brown"
+    },
+    "examples": [
+      {
+        "de": "Dieser braune Vogel gehört bestimmt zur Familie der Drosseln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/braun",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lila",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "বেগুনি",
+      "en": "purple"
+    },
+    "examples": [
+      {
+        "de": "Meine Buntstifte sind alle lila."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lila",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "orange",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "কমলা রঙের",
+      "en": "orange (colour)"
+    },
+    "examples": [
+      {
+        "de": "Ich ziehe heute das orange Kleid an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/orange",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rosa",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "গোলাপি",
+      "en": "pink"
+    },
+    "examples": [
+      {
+        "de": "Sie hat einen rosa Pullover an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rosa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schal",
+    "article": "der",
+    "plural": "Schals",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "মাফলার, স্কার্ফ",
+      "en": "scarf"
+    },
+    "examples": [
+      {
+        "de": "Zieh dir deinen Schal an, es wird kalt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das gefällt mir.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "এটা আমার পছন্দ হয়েছে",
+      "en": "I like that"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das steht dir gut.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "এটা তোমাকে ভালো মানিয়েছে",
+      "en": "that looks good on you"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "passen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "মাপে হওয়া; মানানো",
+      "en": "to fit; to suit"
+    },
+    "examples": [
+      {
+        "de": "Die Jeans passt mir nicht, ich brauche eine Größe kleiner."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "passe",
+        "du": "passt",
+        "er": "passt",
+        "wir": "passen",
+        "ihr": "passt",
+        "sie": "passen"
+      },
+      "praeteritum": "passte",
+      "partizip2": "gepasst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/passen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anprobieren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পরে দেখা",
+      "en": "to try on"
+    },
+    "examples": [
+      {
+        "de": "Schuhe sollte man immer anprobieren, bevor man sie kauft."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "probiere an",
+        "du": "probierst an",
+        "er": "probiert an",
+        "wir": "probieren an",
+        "ihr": "probiert an",
+        "sie": "probieren an"
+      },
+      "praeteritum": "probierte an",
+      "partizip2": "anprobiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anprobieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ärmel",
+    "article": "der",
+    "plural": "Ärmel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "হাতা",
+      "en": "sleeve"
+    },
+    "examples": [
+      {
+        "de": "Der Ärmel des Hemdes ist zu kurz geraten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%84rmel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "elegant",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "মার্জিত, রুচিশীল",
+      "en": "elegant"
+    },
+    "examples": [
+      {
+        "de": "Sie trägt einen eleganten Mantel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/elegant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eng",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "আঁটসাঁট; সরু",
+      "en": "tight; narrow"
+    },
+    "examples": [
+      {
+        "de": "Ich habe wohl zugenommen, meine Hose ist jetzt etwas eng."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/eng",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Paar",
+    "article": "das",
+    "plural": "Paare",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জোড়া; দম্পতি",
+      "en": "pair; couple"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Paar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steht mir die Hose?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "প্যান্টটা কি আমাকে মানাচ্ছে?",
+      "en": "do these trousers suit me?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umkleidekabine",
+    "article": "die",
+    "plural": "Umkleidekabinen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পোশাক বদলানোর ঘর",
+      "en": "changing room"
+    },
+    "examples": [
+      {
+        "de": "Die Umkleidekabinen im Freibad sind sehr klein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umkleidekabine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Welche Größe haben Sie?",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "আপনার মাপ কত?",
+      "en": "what size are you?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anhaben",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পরে থাকা",
+      "en": "to have on, to wear"
+    },
+    "examples": [
+      {
+        "de": "Er hat immer dasselbe an."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "habe an",
+        "du": "hast an",
+        "er": "hat an",
+        "wir": "haben an",
+        "ihr": "habt an",
+        "sie": "haben an"
+      },
+      "praeteritum": "hatte an",
+      "partizip2": "angehabt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anhaben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anzug",
+    "article": "der",
+    "plural": "Anzüge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "স্যুট",
+      "en": "suit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anzug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitsschuh",
+    "article": "der",
+    "plural": "Arbeitsschuhe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "কাজের জুতা",
+      "en": "work shoe"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "formell",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "আনুষ্ঠানিক",
+      "en": "formal"
+    },
+    "examples": [
+      {
+        "de": "Meinen Frack trage ich nur zu formellen Anlässen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/formell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "grell",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "চড়া, চোখ ধাঁধানো",
+      "en": "garish, glaring (colour, light)"
+    },
+    "examples": [
+      {
+        "de": "Ich wurde vom grellen Licht der Scheinwerfer geblendet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/grell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handschuh",
+    "article": "der",
+    "plural": "Handschuhe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "দস্তানা, গ্লাভস",
+      "en": "glove"
+    },
+    "examples": [
+      {
+        "de": "Zieh dir lieber Handschuhe an, es ist kalt draußen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handschuh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleid",
+    "article": "das",
+    "plural": "Kleider",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "জামা, ফ্রক",
+      "en": "dress"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleid",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kostüm",
+    "article": "das",
+    "plural": "Kostüme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "পোশাক, কস্টিউম",
+      "en": "costume; women's suit"
+    },
+    "examples": [
+      {
+        "de": "Ein flottes Kostüm trägt Frau Reimann heute wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kost%C3%BCm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausziehen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Kleidung und Farben",
+    "meanings": {
+      "bn": "(কাপড়) খোলা; বাসা ছেড়ে দেওয়া",
+      "en": "to take off (clothes); to move out"
+    },
+    "examples": [
+      {
+        "de": "Er zog sich einen Splitter aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "ziehe aus",
+        "du": "ziehst aus",
+        "er": "zieht aus",
+        "wir": "ziehen aus",
+        "ihr": "zieht aus",
+        "sie": "ziehen aus"
+      },
+      "praeteritum": "zog aus",
+      "partizip2": "ausgezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

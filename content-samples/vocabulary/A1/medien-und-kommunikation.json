@@ -1,0 +1,580 @@
+[
+  {
+    "word": "Zeitung",
+    "article": "die",
+    "plural": "Zeitungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "খবরের কাগজ, পত্রিকা",
+      "en": "newspaper"
+    },
+    "examples": [
+      {
+        "de": "Ich lese wenig Zeitung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fernseher",
+    "article": "der",
+    "plural": "Fernseher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "টেলিভিশন",
+      "en": "television (set)"
+    },
+    "examples": [
+      {
+        "de": "Mach mal endlich den Fernseher aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fernseher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Telefon",
+    "article": "das",
+    "plural": "Telefone",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "টেলিফোন",
+      "en": "telephone"
+    },
+    "examples": [
+      {
+        "de": "Mensch, geh doch mal ans Telefon!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Telefon",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Handy",
+    "article": "das",
+    "plural": "Handys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মোবাইল ফোন",
+      "en": "mobile phone"
+    },
+    "examples": [
+      {
+        "de": "Dank meines neuen Handys bin ich jetzt überall erreichbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handy",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Computer",
+    "article": "der",
+    "plural": "Computer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কম্পিউটার",
+      "en": "computer"
+    },
+    "examples": [
+      {
+        "de": "Dieser Computer ist nicht leistungsfähig genug für neue Computerspiele."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Computer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Internet",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ইন্টারনেট",
+      "en": "internet"
+    },
+    "examples": [
+      {
+        "de": "Das Internet verbindet viele Computer auf der Welt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Internet",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Anzeige",
+    "article": "die",
+    "plural": "Anzeigen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিজ্ঞাপন",
+      "en": "advertisement"
+    },
+    "examples": [
+      {
+        "de": "Sie geben ihre Hochzeit durch eine Anzeige im Lokalblatt bekannt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anzeige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Politik",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "রাজনীতি",
+      "en": "politics"
+    },
+    "examples": [
+      {
+        "de": "Ich unterstütze die Politik unserer Regierung nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Politik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Tastatur",
+    "article": "die",
+    "plural": "Tastaturen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কিবোর্ড",
+      "en": "keyboard"
+    },
+    "examples": [
+      {
+        "de": "Dieser Text wurde mit einer Tastatur geschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tastatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Drucker",
+    "article": "der",
+    "plural": "Drucker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রিন্টার",
+      "en": "printer"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Drucker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bildschirm",
+    "article": "der",
+    "plural": "Bildschirme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পর্দা, মনিটর",
+      "en": "screen, monitor"
+    },
+    "examples": [
+      {
+        "de": "Es knallte und der Bildschirm erlosch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bildschirm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brief",
+    "article": "der",
+    "plural": "Briefe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "চিঠি",
+      "en": "letter"
+    },
+    "examples": [
+      {
+        "de": "Ich schreibe dir einen Brief."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brief",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Liebe … / Lieber …",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রিয় … (চিঠির শুরুতে)",
+      "en": "Dear … (in letters)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Maus",
+    "article": "die",
+    "plural": "Mäuse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মাউস; ইঁদুর",
+      "en": "mouse (computer; animal)"
+    },
+    "examples": [
+      {
+        "de": "Der Elefant hat Angst vor der kleinen weißen Maus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Maus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kontakt",
+    "article": "der",
+    "plural": "Kontakte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "যোগাযোগ",
+      "en": "contact"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kontakt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auflegen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "(ফোন) রেখে দেওয়া",
+      "en": "to hang up (the phone)"
+    },
+    "examples": [
+      {
+        "de": "Du hast mir die Hand aufgelegt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lege auf",
+        "du": "legst auf",
+        "er": "legt auf",
+        "wir": "legen auf",
+        "ihr": "legt auf",
+        "sie": "legen auf"
+      },
+      "praeteritum": "legte auf",
+      "partizip2": "aufgelegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/auflegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "E-Mail",
+    "article": "die",
+    "plural": "E-Mails",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ই-মেইল",
+      "en": "e-mail"
+    },
+    "examples": [
+      {
+        "de": "Ich schicke dir Näheres per E-Mail."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/E-Mail",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Information",
+    "article": "die",
+    "plural": "Informationen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "তথ্য",
+      "en": "information"
+    },
+    "examples": [
+      {
+        "de": "Haben Sie neue Informationen zur Lage im Einsatzgebiet?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Information",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anrufen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ফোন করা",
+      "en": "to call (on the phone)"
+    },
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rufe an",
+        "du": "rufst an",
+        "er": "ruft an",
+        "wir": "rufen an",
+        "ihr": "ruft an",
+        "sie": "rufen an"
+      },
+      "praeteritum": "rief an",
+      "partizip2": "angerufen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anrufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handynummer",
+    "article": "die",
+    "plural": "Handynummern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মোবাইল নম্বর",
+      "en": "mobile number"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handynummer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Radio",
+    "article": "das",
+    "plural": "Radios",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "রেডিও",
+      "en": "radio"
+    },
+    "examples": [
+      {
+        "de": "Ich kam in Paris an und schaltete als erstes das Radio an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radio",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mit jemandem sprechen",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কারও সাথে কথা বলা",
+      "en": "to speak with someone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "posten",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অনলাইনে পোস্ট করা",
+      "en": "to post (online)"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "poste",
+        "du": "postest",
+        "er": "postet",
+        "wir": "posten",
+        "ihr": "postet",
+        "sie": "posten"
+      },
+      "praeteritum": "postete",
+      "partizip2": "gepostet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/posten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachricht",
+    "article": "die",
+    "plural": "Nachrichten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বার্তা; খবর",
+      "en": "message; (pl.) the news"
+    },
+    "examples": [
+      {
+        "de": "Es gibt noch keine Nachricht über seinen Verbleib."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachricht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

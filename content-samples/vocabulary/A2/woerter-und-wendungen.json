@@ -1,0 +1,2088 @@
+[
+  {
+    "word": "etwa",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রায়",
+      "en": "about, approximately"
+    },
+    "examples": [
+      {
+        "de": "Peter kommt etwa um drei Uhr. Um vier Uhr wird er sicher da sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/etwa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ganz",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি",
+      "en": "whole; quite; completely"
+    },
+    "examples": [
+      {
+        "de": "Obwohl die Vase auf den Boden gefallen ist, ist sie noch ganz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ganz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "höchstens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সর্বোচ্চ",
+      "en": "at most"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%B6chstens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mindestens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অন্তত",
+      "en": "at least"
+    },
+    "examples": [
+      {
+        "de": "Ein LKW hat mindestens zwei Achsen mit je mindestens zwei Rädern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mindestens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Situation",
+    "article": "die",
+    "plural": "Situationen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পরিস্থিতি",
+      "en": "situation"
+    },
+    "examples": [
+      {
+        "de": "In dieser Situation hätte ich genauso gehandelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Situation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zwar …, aber",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "যদিও …, তবে",
+      "en": "it's true …, but"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf keinen Fall",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোনোভাবেই না",
+      "en": "under no circumstances"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bestimmt",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "নিশ্চয়ই",
+      "en": "certainly, surely"
+    },
+    "examples": [
+      {
+        "de": "Ich werde bestimmt morgen abreisen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bestimmt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das reicht nicht.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা যথেষ্ট নয়",
+      "en": "that's not enough"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selbst",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "নিজে; এমনকি",
+      "en": "oneself; even"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selbst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was ist mit …?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "… -এর কী খবর?",
+      "en": "what about …?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wirklich?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সত্যি?",
+      "en": "really?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf jeden Fall",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অবশ্যই",
+      "en": "definitely, in any case"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Was meinst du damit?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এর দ্বারা তুমি কী বোঝাতে চাও?",
+      "en": "what do you mean by that?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "per",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "মাধ্যমে",
+      "en": "by, via"
+    },
+    "examples": [
+      {
+        "de": "Peter versandte den Brief per Post."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/per",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "statt",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-এর বদলে",
+      "en": "instead of"
+    },
+    "examples": [
+      {
+        "de": "Statt seines Vaters kam dieses Mal seine Mutter zum Elternsprechtag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/statt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unten",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "নিচে",
+      "en": "below, downstairs"
+    },
+    "examples": [
+      {
+        "de": "Siehe Bild 2.1c unten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "außerdem",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তাছাড়া",
+      "en": "besides, moreover"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/au%C3%9Ferdem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bei",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-এর কাছে, -এর বাড়িতে",
+      "en": "at (someone's place); near; with"
+    },
+    "examples": [
+      {
+        "de": "Pinneberg liegt bei Hamburg."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "deswegen",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সেজন্য",
+      "en": "that's why, therefore"
+    },
+    "examples": [
+      {
+        "de": "Plötzlich fiel mir das Versprechen wieder ein; deswegen war ich so still."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/deswegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grund",
+    "article": "der",
+    "plural": "Gründe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কারণ; ভিত্তি",
+      "en": "reason; ground"
+    },
+    "examples": [
+      {
+        "de": "Er hatte gute Gründe dafür, sich zur Wehr zu setzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Oh, Verzeihung!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ওহ, মাফ করবেন!",
+      "en": "oh, sorry!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "direkt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সরাসরি",
+      "en": "direct(ly)"
+    },
+    "examples": [
+      {
+        "de": "Der direkte Weg vom Bahnhof zum Rathaus ist die Hauptstraße."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/direkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gegenüber",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিপরীতে, উল্টো দিকে",
+      "en": "opposite"
+    },
+    "examples": [
+      {
+        "de": "Das Haus gegenüber ist unseres."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gegen%C3%BCber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alles in Ordnung?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সব ঠিক আছে?",
+      "en": "is everything OK?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das heißt …",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এর মানে …",
+      "en": "that means …"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mancher",
+    "partOfSpeech": "pronoun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কিছু কিছু",
+      "en": "some, many a (mancher, manche, manches)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mancher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterschied",
+    "article": "der",
+    "plural": "Unterschiede",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পার্থক্য",
+      "en": "difference"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterschied",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ergebnis",
+    "article": "das",
+    "plural": "Ergebnisse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ফলাফল",
+      "en": "result"
+    },
+    "examples": [
+      {
+        "de": "Das Ergebnis seiner Bemühungen war gleich null."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ergebnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gegen",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিরুদ্ধে; প্রায় (সময়)",
+      "en": "against; around (time)"
+    },
+    "examples": [
+      {
+        "de": "Er lehnte sich gegen die Wand."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wahrscheinlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সম্ভবত",
+      "en": "probably"
+    },
+    "examples": [
+      {
+        "de": "Sie wird wahrscheinlich erst morgen reisen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wahrscheinlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "übrigens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রসঙ্গত",
+      "en": "by the way"
+    },
+    "examples": [
+      {
+        "de": "Ah, übrigens – wusstest du, dass wir ein neues Auto gekauft haben?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCbrigens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einige",
+    "partOfSpeech": "pronoun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কয়েকটি",
+      "en": "some, a few"
+    },
+    "examples": [
+      {
+        "de": "Ich habe noch einige Tausend Euro Schulden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleinigkeit",
+    "article": "die",
+    "plural": "Kleinigkeiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ছোটখাটো জিনিস",
+      "en": "small thing"
+    },
+    "examples": [
+      {
+        "de": "Um die Kleinigkeiten kümmern wir uns später."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleinigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das hört sich gut an.",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "শুনতে ভালো লাগছে",
+      "en": "that sounds good"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "genau",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ঠিক তাই",
+      "en": "exactly"
+    },
+    "examples": [
+      {
+        "de": "Sie ist in Geldangelegenheiten sehr genau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/genau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überhaupt nicht",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "একদমই না",
+      "en": "not at all"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ding",
+    "article": "das",
+    "plural": "Dinge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "জিনিস",
+      "en": "thing"
+    },
+    "examples": [
+      {
+        "de": "Was ist denn das für ein seltsames Ding?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ding",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "niemand",
+    "partOfSpeech": "pronoun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কেউ না",
+      "en": "nobody"
+    },
+    "examples": [
+      {
+        "de": "Diesen Begriff kann niemand leicht erklären."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/niemand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wenige",
+    "partOfSpeech": "pronoun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অল্প কয়েকটি",
+      "en": "few"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wenigstens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অন্তত",
+      "en": "at least"
+    },
+    "examples": [
+      {
+        "de": "Wenigstens mit ein paar Euro könntest du dich beteiligen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenigstens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vergiss es!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বাদ দাও!",
+      "en": "forget it!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weiter",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আরও, সামনে",
+      "en": "further, on"
+    },
+    "examples": [
+      {
+        "de": "Du kannst weiter die Perlen sortieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weiter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überall",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সব জায়গায়",
+      "en": "everywhere"
+    },
+    "examples": [
+      {
+        "de": "Heute ist es überall warm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Möglichkeit",
+    "article": "die",
+    "plural": "Möglichkeiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সম্ভাবনা, সুযোগ",
+      "en": "possibility"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%B6glichkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weltweit",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিশ্বব্যাপী",
+      "en": "worldwide"
+    },
+    "examples": [
+      {
+        "de": "Viele Populärwissenschaftler prognostizieren eine weltweite Klimakatastrophe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weltweit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schließlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অবশেষে; শেষ পর্যন্ত",
+      "en": "finally; after all"
+    },
+    "examples": [
+      {
+        "de": "Dazu konnte er sich schließlich doch noch durchringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schlie%C3%9Flich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selbstverständlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অবশ্যই",
+      "en": "of course"
+    },
+    "examples": [
+      {
+        "de": "Dieser Gedanke ist selbstverständlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selbstverst%C3%A4ndlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "üblich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রচলিত",
+      "en": "usual, customary"
+    },
+    "examples": [
+      {
+        "de": "Die Presse erging sich in den üblichen Spekulationen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCblich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Idee",
+    "article": "die",
+    "plural": "Ideen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ধারণা, বুদ্ধি",
+      "en": "idea"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Idee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besonders",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিশেষ করে",
+      "en": "especially"
+    },
+    "examples": [
+      {
+        "de": "Diese Punkte werden wir später besonders behandeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besonders",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "echt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আসল; সত্যিই",
+      "en": "real; (adv.) really"
+    },
+    "examples": [
+      {
+        "de": "Die Briefmarke ist echt und keine Fälschung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/echt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klar",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পরিষ্কার; অবশ্যই",
+      "en": "clear; (adv.) of course"
+    },
+    "examples": [
+      {
+        "de": "Heute soll es klares Wetter geben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachteil",
+    "article": "der",
+    "plural": "Nachteile",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অসুবিধা",
+      "en": "disadvantage"
+    },
+    "examples": [
+      {
+        "de": "Wenn du uns hilfst, soll das nicht zu deinem Nachteil sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorteil",
+    "article": "der",
+    "plural": "Vorteile",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সুবিধা",
+      "en": "advantage"
+    },
+    "examples": [
+      {
+        "de": "Es wäre von Vorteil, wenn man die Sache anders angehen würde."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abkürzung",
+    "article": "die",
+    "plural": "Abkürzungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সংক্ষিপ্ত রূপ; শর্টকাট",
+      "en": "abbreviation; shortcut"
+    },
+    "examples": [
+      {
+        "de": "Weil er eine Abkürzung nahm, war er schneller am Ziel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abk%C3%BCrzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "teilweise",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আংশিকভাবে",
+      "en": "partly"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/teilweise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hinten",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পেছনে",
+      "en": "at the back"
+    },
+    "examples": [
+      {
+        "de": "Hinten liegt das Dorf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hinten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Inhalt",
+    "article": "der",
+    "plural": "Inhalte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিষয়বস্তু",
+      "en": "content(s)"
+    },
+    "examples": [
+      {
+        "de": "In diesem Programm finden Sie den Inhalt des Theaterstücks kurz beschrieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Inhalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jede Menge",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রচুর",
+      "en": "loads of"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Seite",
+    "article": "die",
+    "plural": "Seiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পাশ; পৃষ্ঠা",
+      "en": "side; page"
+    },
+    "examples": [
+      {
+        "de": "Auf dieser Seite des Hauses ist es nachmittags angenehm kühl."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Seite",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorne",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সামনে",
+      "en": "at the front"
+    },
+    "examples": [
+      {
+        "de": "Der Eingang eines Hauses befindet sich normalerweise vorne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gegenstand",
+    "article": "der",
+    "plural": "Gegenstände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বস্তু",
+      "en": "object"
+    },
+    "examples": [
+      {
+        "de": "Räume bitte all deine Gegenstände aus meinem Zimmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gegenstand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Vergleich zu",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তুলনায়",
+      "en": "compared to"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sondern",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বরং",
+      "en": "but (rather)"
+    },
+    "examples": [
+      {
+        "de": "Ich komme heute nicht nach Hause, sondern übernachte bei einem Freund."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sondern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "komplett",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সম্পূর্ণ",
+      "en": "complete(ly)"
+    },
+    "examples": [
+      {
+        "de": "Das komplette Haus ist jetzt saniert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/komplett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abhängig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "নির্ভরশীল",
+      "en": "dependent"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abh%C3%A4ngig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unsinn",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আজেবাজে কথা",
+      "en": "nonsense"
+    },
+    "examples": [
+      {
+        "de": "Was für einen Unsinn sie da wieder von sich gibt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unsinn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Gegensatz zu",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-এর বিপরীতে",
+      "en": "in contrast to"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kaum",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "খুব কমই",
+      "en": "hardly"
+    },
+    "examples": [
+      {
+        "de": "Er kann kaum lesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kaum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nötig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রয়োজনীয়",
+      "en": "necessary"
+    },
+    "examples": [
+      {
+        "de": "Das war doch gar nicht nötig!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/n%C3%B6tig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dringend",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "জরুরি",
+      "en": "urgent"
+    },
+    "examples": [
+      {
+        "de": "Schnell, es ist dringend!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dringend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Es geht um …",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ব্যাপারটা হলো …",
+      "en": "it's about …"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jedoch",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তবে",
+      "en": "however"
+    },
+    "examples": [
+      {
+        "de": "Der Zeuge tätigte zwar eine Aussage, sagte jedoch nicht die Wahrheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jedoch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unbedingt",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অবশ্যই",
+      "en": "absolutely, definitely"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unbedingt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mal sehen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দেখা যাক",
+      "en": "we'll see"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "passend",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "মানানসই",
+      "en": "suitable, matching"
+    },
+    "examples": [
+      {
+        "de": "Das ist das passende Modell."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/passend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gelegenheit",
+    "article": "die",
+    "plural": "Gelegenheiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সুযোগ, উপলক্ষ",
+      "en": "opportunity, occasion"
+    },
+    "examples": [
+      {
+        "de": "Das ist die Gelegenheit, dir etwas zu kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gelegenheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorschlag",
+    "article": "der",
+    "plural": "Vorschläge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রস্তাব",
+      "en": "suggestion"
+    },
+    "examples": [
+      {
+        "de": "Wir hätten auf ihren Vorschlag hören sollen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorschlag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mal",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "একবার; একটু",
+      "en": "once; just (softening)"
+    },
+    "examples": [
+      {
+        "de": "Ich werde sie mal besuchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vor allem",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিশেষ করে",
+      "en": "above all"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "woanders",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অন্য কোথাও",
+      "en": "somewhere else"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/woanders",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Quatsch",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ফালতু কথা",
+      "en": "nonsense"
+    },
+    "examples": [
+      {
+        "de": "Red nicht solchen Quatsch, natürlich kommt er wieder nach Hause!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Quatsch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wegen",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কারণে",
+      "en": "because of"
+    },
+    "examples": [
+      {
+        "de": "Wegen des defekten Wagens wurde die Straße blockiert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "deutlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "স্পষ্ট",
+      "en": "clear"
+    },
+    "examples": [
+      {
+        "de": "Die Worte waren deutlich hinter der Tür vernehmbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/deutlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "irgendwie",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোনোভাবে",
+      "en": "somehow"
+    },
+    "examples": [
+      {
+        "de": "Irgendwie werden wir uns treffen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/irgendwie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "irgendetwas",
+    "partOfSpeech": "pronoun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কিছু একটা",
+      "en": "anything, something"
+    },
+    "examples": [
+      {
+        "de": "Ich will mich nicht für irgendetwas entscheiden, sondern für etwas Bestimmtes."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/irgendetwas",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mit Absicht",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ইচ্ছাকৃতভাবে",
+      "en": "on purpose"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unmöglich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অসম্ভব",
+      "en": "impossible"
+    },
+    "examples": [
+      {
+        "de": "Es ist unmöglich, diese schwierige Aufgabe in so kurzer Zeit zu lösen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unm%C3%B6glich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wahr",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সত্য",
+      "en": "true"
+    },
+    "examples": [
+      {
+        "de": "Ist es wahr, dass du geheiratet hast?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wahr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "absolut",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "একেবারে",
+      "en": "absolutely"
+    },
+    "examples": [
+      {
+        "de": "Dieses Gesetz garantiert absolute Glaubensfreiheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/absolut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "total",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পুরোপুরি",
+      "en": "totally"
+    },
+    "examples": [
+      {
+        "de": "Nach dem achtstündigen Marsch war ich total erschöpft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/total",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "flach",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সমতল",
+      "en": "flat"
+    },
+    "examples": [
+      {
+        "de": "Ich finde Ostfriesland zu flach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/flach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Risiko",
+    "article": "das",
+    "plural": "Risikos",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ঝুঁকি",
+      "en": "risk"
+    },
+    "examples": [
+      {
+        "de": "Es besteht ein enormes Risiko."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Risiko",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "damit",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "যাতে",
+      "en": "so that"
+    },
+    "examples": [
+      {
+        "de": "Es wurden Vorräte angelegt, damit es in Notzeiten nicht mangelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/damit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "offensichtlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "স্পষ্টত",
+      "en": "obvious(ly)"
+    },
+    "examples": [
+      {
+        "de": "Den Wolken nach zu urteilen, wird es offensichtlich regnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/offensichtlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "um … zu",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "… করার জন্য",
+      "en": "in order to"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wozu",
+    "partOfSpeech": "other",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কী জন্য",
+      "en": "what for"
+    },
+    "examples": [
+      {
+        "de": "Wozu brauchst du einen neuen Anzug?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wozu",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zumindest",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অন্তত",
+      "en": "at least"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zumindest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "völlig",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সম্পূর্ণভাবে",
+      "en": "completely"
+    },
+    "examples": [
+      {
+        "de": "Ich bin mit dir völlig einverstanden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/v%C3%B6llig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zusätzlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অতিরিক্ত",
+      "en": "additional"
+    },
+    "examples": [
+      {
+        "de": "Die zusätzlichen Einnahmen kamen der Ausgestaltung des neuen Traktes zugute."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zus%C3%A4tzlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

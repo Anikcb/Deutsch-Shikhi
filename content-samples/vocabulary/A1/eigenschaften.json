@@ -5,8 +5,8 @@
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "বড়",
-      "en": "big, large"
+      "bn": "বড়; লম্বা",
+      "en": "big; tall"
     },
     "examples": [
       {
@@ -28,8 +28,8 @@
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "ছোট",
-      "en": "small, little"
+      "bn": "ছোট; খাটো",
+      "en": "small; short"
     },
     "examples": [
       {
@@ -39,328 +39,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/klein",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "gut",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "ভালো",
-      "en": "good"
-    },
-    "examples": [
-      {
-        "de": "Es geht mir gut."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gut",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schlecht",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "খারাপ",
-      "en": "bad, shoddy"
-    },
-    "examples": [
-      {
-        "de": "Die Messer sind von schlechter Qualität, sie schneiden nicht."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schlecht",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "neu",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "নতুন",
-      "en": "new"
-    },
-    "examples": [
-      {
-        "de": "Die Schuhe sind neu und ungetragen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/neu",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "alt",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "পুরোনো, বয়স্ক",
-      "en": "old"
-    },
-    "examples": [
-      {
-        "de": "Die Schuhe sind alt und durchgetreten."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/alt",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "jung",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "তরুণ, অল্পবয়সী",
-      "en": "young"
-    },
-    "examples": [
-      {
-        "de": "Das ist aber ein junger Mensch!"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/jung",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schön",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "সুন্দর",
-      "en": "beautiful, nice"
-    },
-    "examples": [
-      {
-        "de": "Sie hat schönes Haar. Das Musikstück ist schön."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/sch%C3%B6n",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "teuer",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "দামি",
-      "en": "expensive"
-    },
-    "examples": [
-      {
-        "de": "Er hat ihr einen sehr teuren Ring geschenkt."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/teuer",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "billig",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "সস্তা",
-      "en": "cheap"
-    },
-    "examples": [
-      {
-        "de": "Es ist nur billig, so zu entscheiden."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/billig",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "warm",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "উষ্ণ",
-      "en": "warm"
-    },
-    "examples": [
-      {
-        "de": "Der Sommer war recht warm."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/warm",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "kalt",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "ঠান্ডা",
-      "en": "cold"
-    },
-    "examples": [
-      {
-        "de": "Ein kalter Wind wehte von Osten."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/kalt",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "heiß",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "গরম",
-      "en": "hot"
-    },
-    "examples": [
-      {
-        "de": "Jetzt ist mir aber heiß."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/hei%C3%9F",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schnell",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "দ্রুত",
-      "en": "fast, quick"
-    },
-    "examples": [
-      {
-        "de": "Heute nehme ich den schnelleren Zug."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schnell",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "langsam",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "ধীর",
-      "en": "slow"
-    },
-    "examples": [
-      {
-        "de": "Eine Schnecke bewegt sich im Vergleich zu einem Verkehrsflugzeug sehr langsam."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/langsam",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "richtig",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "সঠিক",
-      "en": "right, correct"
-    },
-    "examples": [
-      {
-        "de": "Das ist richtig."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/richtig",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -391,22 +69,17 @@
     ]
   },
   {
-    "word": "leicht",
+    "word": "kaputt",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "হালকা, সহজ",
-      "en": "light, easy"
+      "bn": "নষ্ট, ভাঙা",
+      "en": "broken"
     },
-    "examples": [
-      {
-        "de": "Das ist aber ein sehr leichtes Fahrrad. Das wiegt ja fast nichts!"
-      }
-    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/leicht",
+      "url": "https://de.wiktionary.org/wiki/kaputt",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -414,22 +87,22 @@
     ]
   },
   {
-    "word": "schwer",
+    "word": "besser",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "ভারী, কঠিন",
-      "en": "heavy, difficult"
+      "bn": "আরও ভালো",
+      "en": "better"
     },
     "examples": [
       {
-        "de": "Der Amboss war extrem schwer."
+        "de": "Hast du eine bessere Antwort?"
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schwer",
+      "url": "https://de.wiktionary.org/wiki/besser",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -437,22 +110,160 @@
     ]
   },
   {
-    "word": "lang",
+    "word": "frei",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "লম্বা, দীর্ঘ",
-      "en": "long"
+      "bn": "খালি, মুক্ত; বিনা পয়সায়",
+      "en": "free, available"
     },
     "examples": [
       {
-        "de": "Der Fastnachtszug war dieses Jahr besonders lang."
+        "de": "Ich bin ein freier Mann und mache, was ich machen kann."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/lang",
+      "url": "https://de.wiktionary.org/wiki/frei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nett",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভালো, দয়ালু",
+      "en": "nice, kind"
+    },
+    "examples": [
+      {
+        "de": "Die Tochter des neuen Nachbars ist ein nettes Mädchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schnell",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "দ্রুত, তাড়াতাড়ি",
+      "en": "fast, quick"
+    },
+    "examples": [
+      {
+        "de": "Heute nehme ich den schnelleren Zug."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schnell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hell",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "উজ্জ্বল, আলোকিত",
+      "en": "bright, light"
+    },
+    "examples": [
+      {
+        "de": "Er steht im hellen Sonnenlicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ruhig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "শান্ত, নীরব",
+      "en": "quiet, calm"
+    },
+    "examples": [
+      {
+        "de": "Wir verleben einen ruhigen Nachmittag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ruhig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gemütlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "আরামদায়ক, ঘরোয়া",
+      "en": "cosy, comfortable"
+    },
+    "examples": [
+      {
+        "de": "Diese Wohnlage ist sehr gemütlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gem%C3%BCtlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dunkel",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "অন্ধকার; গাঢ়",
+      "en": "dark"
+    },
+    "examples": [
+      {
+        "de": "Im Winter wird es früher dunkel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dunkel",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -465,7 +276,7 @@
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "ছোট, সংক্ষিপ্ত",
+      "bn": "ছোট, খাটো",
       "en": "short"
     },
     "examples": [
@@ -483,12 +294,462 @@
     ]
   },
   {
+    "word": "lang",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "লম্বা",
+      "en": "long"
+    },
+    "examples": [
+      {
+        "de": "Der Fastnachtszug war dieses Jahr besonders lang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "laut",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "জোরে, উচ্চ শব্দের",
+      "en": "loud"
+    },
+    "examples": [
+      {
+        "de": "Dreh bitte mal das Radio lauter!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/laut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ungemütlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "অস্বস্তিকর",
+      "en": "uncomfortable, not cosy"
+    },
+    "examples": [
+      {
+        "de": "Plötzlich breitete sich eine sehr ungemütliche Stimmung aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ungem%C3%BCtlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bequem",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "আরামদায়ক",
+      "en": "comfortable"
+    },
+    "examples": [
+      {
+        "de": "Das Sofa ist sehr bequem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bequem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sauber",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "পরিষ্কার",
+      "en": "clean"
+    },
+    "examples": [
+      {
+        "de": "Das Hemd ist sauber."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sauber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dreckig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নোংরা, ময়লা",
+      "en": "dirty"
+    },
+    "examples": [
+      {
+        "de": "Der Boden ist sehr dreckig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dreckig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schlimm",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "খারাপ, ভয়ানক",
+      "en": "bad, terrible"
+    },
+    "examples": [
+      {
+        "de": "Deine schlimme Handschrift kann kein Mensch lesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schlimm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bekannt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "পরিচিত, বিখ্যাত",
+      "en": "well-known, famous"
+    },
+    "examples": [
+      {
+        "de": "Der Klimawandel ist mittlerweile eine bekannte Tatsache geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bekannt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwer",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভারী; কঠিন",
+      "en": "heavy; difficult"
+    },
+    "examples": [
+      {
+        "de": "Der Amboss war extrem schwer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spannend",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "রোমাঞ্চকর",
+      "en": "exciting"
+    },
+    "examples": [
+      {
+        "de": "Spannende Abenteuer erwarten Sie in unserem Erlebnispark."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/spannend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entspannt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নিশ্চিন্ত, আরামে",
+      "en": "relaxed"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gemein",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নিষ্ঠুর, বাজে",
+      "en": "mean, nasty"
+    },
+    "examples": [
+      {
+        "de": "All diesen Leuten ist die Muttersprache Deutsch gemein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gemein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kompliziert",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "জটিল",
+      "en": "complicated"
+    },
+    "examples": [
+      {
+        "de": "Die Einsteinsche Relativitätstheorie ist mir zu kompliziert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kompliziert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dick",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "মোটা",
+      "en": "thick; fat"
+    },
+    "examples": [
+      {
+        "de": "Die Wand ist aber dick."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dick",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dünn",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "পাতলা, চিকন",
+      "en": "thin"
+    },
+    "examples": [
+      {
+        "de": "Ich hätte gerne eine dünne Scheibe Brot."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/d%C3%BCnn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hässlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "কুৎসিত",
+      "en": "ugly"
+    },
+    "examples": [
+      {
+        "de": "Zieh bloß dieses hässliche Kleid nicht mehr an!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%A4sslich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weit",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ঢিলা, চওড়া; দূরে",
+      "en": "wide, loose; far"
+    },
+    "examples": [
+      {
+        "de": "Das WWW ist ein weites Feld."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fertig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "শেষ, তৈরি",
+      "en": "finished, ready"
+    },
+    "examples": [
+      {
+        "de": "Nächste Woche sind wir damit wohl fertig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fertig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unpünktlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সময়মতো না আসা",
+      "en": "unpunctual"
+    },
+    "examples": [
+      {
+        "de": "Heute ist mein Zug unpünktlicher als sonst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unp%C3%BCnktlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "langsam",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ধীর, আস্তে",
+      "en": "slow"
+    },
+    "examples": [
+      {
+        "de": "Eine Schnecke bewegt sich im Vergleich zu einem Verkehrsflugzeug sehr langsam."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
     "word": "voll",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "পূর্ণ, ভরা",
+      "bn": "ভর্তি, পূর্ণ",
       "en": "full"
     },
     "examples": [
@@ -506,22 +767,22 @@
     ]
   },
   {
-    "word": "leer",
+    "word": "freundlich",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "খালি",
-      "en": "empty"
+      "bn": "বন্ধুসুলভ, ভদ্র",
+      "en": "friendly, kind"
     },
     "examples": [
       {
-        "de": "Die Flasche ist leer."
+        "de": "Der Verkäufer ist freundlich."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/leer",
+      "url": "https://de.wiktionary.org/wiki/freundlich",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -529,22 +790,17 @@
     ]
   },
   {
-    "word": "glücklich",
+    "word": "still",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "খুশি, সুখী",
-      "en": "happy"
+      "bn": "চুপচাপ, নিঃশব্দ",
+      "en": "quiet, still"
     },
-    "examples": [
-      {
-        "de": "In Erzählungen enden die meisten Abenteuer glücklich."
-      }
-    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gl%C3%BCcklich",
+      "url": "https://de.wiktionary.org/wiki/still",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -552,22 +808,22 @@
     ]
   },
   {
-    "word": "rot",
+    "word": "schrecklich",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "লাল",
-      "en": "red"
+      "bn": "ভয়ংকর, জঘন্য",
+      "en": "awful, terrible"
     },
     "examples": [
       {
-        "de": "Der rote Knopf ist für den Notfall."
+        "de": "Er hatte schreckliche Alpträume."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/rot",
+      "url": "https://de.wiktionary.org/wiki/schrecklich",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -575,17 +831,22 @@
     ]
   },
   {
-    "word": "blau",
+    "word": "beliebt",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "নীল",
-      "en": "blue"
+      "bn": "জনপ্রিয়",
+      "en": "popular"
     },
+    "examples": [
+      {
+        "de": "Er war bei seinen Kollegen sehr beliebt."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/blau",
+      "url": "https://de.wiktionary.org/wiki/beliebt",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -593,42 +854,22 @@
     ]
   },
   {
-    "word": "grün",
+    "word": "furchtbar",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "সবুজ",
-      "en": "green"
+      "bn": "ভয়াবহ",
+      "en": "terrible"
     },
     "examples": [
       {
-        "de": "Er mischte grüne und rote Farbe."
+        "de": "Das ist ja furchtbar."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gr%C3%BCn",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "gelb",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Eigenschaften",
-    "meanings": {
-      "bn": "হলুদ",
-      "en": "yellow"
-    },
-    "examples": [
-      {
-        "de": "Das gelbe Auto gehört mir."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gelb",
+      "url": "https://de.wiktionary.org/wiki/furchtbar",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -636,22 +877,22 @@
     ]
   },
   {
-    "word": "schwarz",
+    "word": "gleich",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "কালো",
-      "en": "black"
+      "bn": "একই; এখনই",
+      "en": "same; (adv.) right away"
     },
     "examples": [
       {
-        "de": "Mir fehlt die schwarze Druckerpatrone."
+        "de": "Das Fell eines Hundes ist dem einer Katze gleich."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schwarz",
+      "url": "https://de.wiktionary.org/wiki/gleich",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -659,22 +900,375 @@
     ]
   },
   {
-    "word": "weiß",
+    "word": "ordentlich",
     "partOfSpeech": "adjective",
     "level": "A1",
     "topic": "Eigenschaften",
     "meanings": {
-      "bn": "সাদা",
-      "en": "white"
+      "bn": "গোছানো, পরিপাটি",
+      "en": "tidy, neat"
     },
     "examples": [
       {
-        "de": "Schnee ist weiß."
+        "de": "Dein Zimmer ist ja heute so ordentlich."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/wei%C3%9F",
+      "url": "https://de.wiktionary.org/wiki/ordentlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unordentlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "অগোছালো",
+      "en": "untidy, messy"
+    },
+    "examples": [
+      {
+        "de": "Dein Zimmer ist sehr unordentlich. Bitte räum es auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unordentlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entspannend",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "আরামদায়ক, প্রশান্তিদায়ক",
+      "en": "relaxing"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "interessant",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "আকর্ষণীয়",
+      "en": "interesting"
+    },
+    "examples": [
+      {
+        "de": "Indien ist ein sehr interessantes Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/interessant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "langweilig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্তিকর",
+      "en": "boring"
+    },
+    "examples": [
+      {
+        "de": "Das ist ein langweiliges Buch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langweilig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "müde",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ক্লান্ত",
+      "en": "tired"
+    },
+    "examples": [
+      {
+        "de": "Wenn ich müde bin, gehe ich zu Bett."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leicht",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সহজ; হালকা",
+      "en": "easy; light"
+    },
+    "examples": [
+      {
+        "de": "Das ist aber ein sehr leichtes Fahrrad. Das wiegt ja fast nichts!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "großartig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "চমৎকার, অসাধারণ",
+      "en": "great, magnificent"
+    },
+    "examples": [
+      {
+        "de": "Das hast du großartig gemacht!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gro%C3%9Fartig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fantastisch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "দারুণ",
+      "en": "fantastic"
+    },
+    "examples": [
+      {
+        "de": "Was da erzählt wird, ist fantastisch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fantastisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hübsch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সুন্দর",
+      "en": "pretty"
+    },
+    "examples": [
+      {
+        "de": "Ein hübsches Mädchen sitzt dort."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%BCbsch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hoch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "উঁচু",
+      "en": "high, tall"
+    },
+    "examples": [
+      {
+        "de": "Die Hütte liegt hoch in den Bergen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hoch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schmutzig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নোংরা",
+      "en": "dirty"
+    },
+    "examples": [
+      {
+        "de": "Die Tischdecke war schmutzig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmutzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "undenkbar",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "অকল্পনীয়",
+      "en": "unthinkable"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/undenkbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gut",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভালো",
+      "en": "good"
+    },
+    "examples": [
+      {
+        "de": "Es geht mir gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schön",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সুন্দর",
+      "en": "beautiful, nice"
+    },
+    "examples": [
+      {
+        "de": "Sie hat schönes Haar. Das Musikstück ist schön."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%B6n",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "richtig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সঠিক",
+      "en": "right, correct"
+    },
+    "examples": [
+      {
+        "de": "Das ist richtig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/richtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wichtig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "গুরুত্বপূর্ণ",
+      "en": "important"
+    },
+    "examples": [
+      {
+        "de": "Es ist ihm wichtig, dass du es weißt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wichtig",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

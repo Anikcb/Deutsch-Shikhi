@@ -1,0 +1,1291 @@
+# Deutsch-Shikhi A1 word list: the source for content-samples/vocabulary/A1.
+#
+# One entry per line:   pos | word | topic | English | Bengali | article | plural
+#   pos      n (noun), v (verb), adj, adv, prep, pron, conj, ph (phrase), o (other)
+#   article  nouns only: der / die / das
+#   plural   nouns only: the plural, "-" = no plural, "pl" = used only in the plural,
+#            empty = unknown. Article and plural are a fallback: Wiktionary's values win
+#            when the page exists, and differences are reported by the scraper.
+# Phrases are never looked up on Wiktionary. Bengali meanings are flagged needsReview.
+#
+# topic BK = Begrüßung und Kontakt
+# topic ZA = Zahlen
+# topic WW = Wörter und Wendungen
+# topic FA = Familie und Menschen
+# topic WO = Wohnen
+# topic HH = Haushalt
+# topic ES = Essen und Trinken
+# topic EK = Einkaufen und Geld
+# topic ZE = Zeit
+# topic WE = Wetter
+# topic NA = Natur und Tiere
+# topic KL = Kleidung und Farben
+# topic GE = Körper und Gesundheit
+# topic VR = Verkehr und Reisen
+# topic ST = Stadt und Orientierung
+# topic AB = Arbeit und Beruf
+# topic SL = Schule und Lernen
+# topic FZ = Freizeit
+# topic EI = Eigenschaften
+# topic AL = Alltag
+# topic MK = Medien und Kommunikation
+
+o|Hallo|BK|hello|হ্যালো
+ph|Guten Morgen|BK|good morning|সুপ্রভাত
+ph|Guten Abend|BK|good evening|শুভ সন্ধ্যা
+ph|Auf Wiedersehen|BK|goodbye (formal)|আবার দেখা হবে, বিদায়
+o|bitte|BK|please; you're welcome|দয়া করে; আপনাকে স্বাগতম
+o|danke|BK|thank you|ধন্যবাদ
+o|ja|BK|yes|হ্যাঁ
+o|nein|BK|no|না
+o|Entschuldigung|BK|excuse me; sorry|মাফ করবেন; দুঃখিত
+n|Bahnhof|VR|train station|রেলস্টেশন|der|Bahnhöfe
+n|Flughafen|VR|airport|বিমানবন্দর|der|Flughäfen
+n|Hotel|VR|hotel|হোটেল|das|Hotels
+n|Zimmer|WO|room|ঘর, কামরা|das|Zimmer
+n|Bad|WO|bathroom; bath|বাথরুম, গোসলখানা|das|Bäder
+n|Bett|WO|bed|বিছানা, খাট|das|Betten
+n|Tür|WO|door|দরজা|die|Türen
+n|Fenster|WO|window|জানালা|das|Fenster
+n|Schlüssel|WO|key|চাবি|der|Schlüssel
+n|Bus|VR|bus|বাস|der|Busse
+n|Zug|VR|train|ট্রেন|der|Züge
+n|Auto|VR|car|গাড়ি|das|Autos
+n|Taxi|VR|taxi|ট্যাক্সি|das|Taxis
+n|Fahrrad|VR|bicycle|সাইকেল|das|Fahrräder
+n|Straße|ST|street, road|রাস্তা|die|Straßen
+n|Stadt|ST|city, town|শহর|die|Städte
+n|Land|ST|country; countryside|দেশ; গ্রামাঞ্চল|das|Länder
+n|Haus|WO|house|বাড়ি|das|Häuser
+n|Familie|FA|family|পরিবার|die|Familien
+n|Freund|FA|friend (male); boyfriend|বন্ধু (ছেলে); প্রেমিক|der|Freunde
+n|Name|BK|name|নাম|der|Namen
+n|Wasser|ES|water|পানি|das|Wasser
+n|Brot|ES|bread|রুটি|das|Brote
+n|Milch|ES|milk|দুধ|die|-
+n|Kaffee|ES|coffee|কফি|der|Kaffees
+n|Tee|ES|tea|চা|der|Tees
+n|Bier|ES|beer|বিয়ার|das|Biere
+n|Wein|ES|wine|ওয়াইন, মদ|der|Weine
+n|Essen|ES|food; meal|খাবার|das|Essen
+n|Frühstück|ES|breakfast|সকালের নাস্তা|das|Frühstücke
+n|Mittagessen|ES|lunch|দুপুরের খাবার|das|Mittagessen
+n|Abendessen|ES|dinner|রাতের খাবার|das|Abendessen
+n|Geld|EK|money|টাকা, অর্থ|das|Gelder
+n|Euro|EK|euro (currency)|ইউরো (মুদ্রা)|der|Euros
+n|Markt|EK|market|বাজার|der|Märkte
+n|Laden|EK|shop|দোকান|der|Läden
+n|Supermarkt|EK|supermarket|সুপারমার্কেট|der|Supermärkte
+n|Apotheke|GE|pharmacy|ওষুধের দোকান, ফার্মেসি|die|Apotheken
+n|Krankenhaus|GE|hospital|হাসপাতাল|das|Krankenhäuser
+n|Arzt|GE|doctor (male)|ডাক্তার (পুরুষ)|der|Ärzte
+n|Polizei|ST|police|পুলিশ|die|-
+n|Notfall|GE|emergency|জরুরি অবস্থা|der|Notfälle
+n|Nummer|ZA|number|নম্বর|die|Nummern
+n|Deutsch|SL|German (language)|জার্মান ভাষা|das|-
+n|Englisch|SL|English (language)|ইংরেজি ভাষা|das|-
+n|Sprache|SL|language|ভাষা|die|Sprachen
+n|Wort|SL|word|শব্দ|das|Wörter
+n|Satz|SL|sentence|বাক্য|der|Sätze
+n|Frage|SL|question|প্রশ্ন|die|Fragen
+n|Antwort|SL|answer|উত্তর|die|Antworten
+n|Mann|FA|man; husband|পুরুষ, লোক; স্বামী|der|Männer
+n|Frau|FA|woman; wife; Mrs.|নারী, মহিলা; স্ত্রী; মিসেস|die|Frauen
+n|Kind|FA|child|শিশু, বাচ্চা|das|Kinder
+n|Baby|FA|baby|ছোট বাচ্চা, শিশু|das|Babys
+n|Mutter|FA|mother|মা|die|Mütter
+n|Vater|FA|father|বাবা|der|Väter
+n|Bruder|FA|brother|ভাই|der|Brüder
+n|Schwester|FA|sister|বোন|die|Schwestern
+n|Oma|FA|grandma|দাদি, নানি|die|Omas
+n|Opa|FA|grandpa|দাদা, নানা|der|Opas
+n|Buch|SL|book|বই|das|Bücher
+n|Zeitung|MK|newspaper|খবরের কাগজ, পত্রিকা|die|Zeitungen
+n|Fernseher|MK|television (set)|টেলিভিশন|der|Fernseher
+n|Telefon|MK|telephone|টেলিফোন|das|Telefone
+n|Handy|MK|mobile phone|মোবাইল ফোন|das|Handys
+n|Computer|MK|computer|কম্পিউটার|der|Computer
+n|Internet|MK|internet|ইন্টারনেট|das|-
+n|Arbeit|AB|work, job|কাজ, চাকরি|die|Arbeiten
+n|Schule|SL|school|স্কুল, বিদ্যালয়|die|Schulen
+n|Universität|SL|university|বিশ্ববিদ্যালয়|die|Universitäten
+n|Tag|ZE|day|দিন|der|Tage
+n|Woche|ZE|week|সপ্তাহ|die|Wochen
+n|Monat|ZE|month|মাস|der|Monate
+n|Jahr|ZE|year|বছর|das|Jahre
+n|Stunde|ZE|hour; lesson|ঘণ্টা; ক্লাস|die|Stunden
+n|Minute|ZE|minute|মিনিট|die|Minuten
+n|Sekunde|ZE|second|সেকেন্ড|die|Sekunden
+n|Morgen|ZE|morning|সকাল|der|Morgen
+n|Abend|ZE|evening|সন্ধ্যা|der|Abende
+n|Nacht|ZE|night|রাত|die|Nächte
+n|Regen|WE|rain|বৃষ্টি|der|-
+n|Schnee|WE|snow|তুষার, বরফ|der|-
+n|Sonne|WE|sun|সূর্য, রোদ|die|Sonnen
+n|Wind|WE|wind|বাতাস|der|Winde
+n|Wetter|WE|weather|আবহাওয়া|das|-
+n|Farbe|KL|colour|রং|die|Farben
+n|Schmerz|GE|pain|ব্যথা|der|Schmerzen
+n|Medizin|GE|medicine|ওষুধ; চিকিৎসাবিদ্যা|die|-
+n|Hilfe|GE|help|সাহায্য|die|Hilfen
+n|Feuer|GE|fire|আগুন|das|Feuer
+n|Gesundheit|GE|health|স্বাস্থ্য|die|-
+n|Krankheit|GE|illness, disease|অসুখ, রোগ|die|Krankheiten
+n|Frühling|ZE|spring|বসন্তকাল|der|Frühlinge
+n|Sommer|ZE|summer|গ্রীষ্মকাল|der|Sommer
+n|Herbst|ZE|autumn|শরৎকাল|der|Herbste
+n|Winter|ZE|winter|শীতকাল|der|Winter
+n|Montag|ZE|Monday|সোমবার|der|Montage
+n|Dienstag|ZE|Tuesday|মঙ্গলবার|der|Dienstage
+n|Mittwoch|ZE|Wednesday|বুধবার|der|Mittwoche
+n|Donnerstag|ZE|Thursday|বৃহস্পতিবার|der|Donnerstage
+n|Freitag|ZE|Friday|শুক্রবার|der|Freitage
+n|Samstag|ZE|Saturday|শনিবার|der|Samstage
+n|Sonntag|ZE|Sunday|রবিবার|der|Sonntage
+n|Januar|ZE|January|জানুয়ারি|der|Januare
+n|Februar|ZE|February|ফেব্রুয়ারি|der|Februare
+n|März|ZE|March|মার্চ|der|Märze
+n|April|ZE|April|এপ্রিল|der|Aprile
+n|Mai|ZE|May|মে|der|Maie
+n|Juni|ZE|June|জুন|der|Junis
+n|Juli|ZE|July|জুলাই|der|Julis
+n|August|ZE|August|আগস্ট|der|Auguste
+n|September|ZE|September|সেপ্টেম্বর|der|September
+n|Oktober|ZE|October|অক্টোবর|der|Oktober
+n|November|ZE|November|নভেম্বর|der|November
+n|Dezember|ZE|December|ডিসেম্বর|der|Dezember
+n|Tisch|WO|table|টেবিল|der|Tische
+n|Stuhl|WO|chair|চেয়ার|der|Stühle
+n|Glas|ES|glass|গ্লাস; কাচ|das|Gläser
+n|Tasse|ES|cup|কাপ|die|Tassen
+n|Teller|ES|plate|প্লেট, থালা|der|Teller
+n|Gabel|ES|fork|কাঁটাচামচ|die|Gabeln
+n|Messer|ES|knife|ছুরি|das|Messer
+n|Löffel|ES|spoon|চামচ|der|Löffel
+n|Küche|WO|kitchen|রান্নাঘর|die|Küchen
+n|Badezimmer|WO|bathroom|বাথরুম, গোসলখানা|das|Badezimmer
+n|Wohnzimmer|WO|living room|বসার ঘর|das|Wohnzimmer
+n|Schlafzimmer|WO|bedroom|শোবার ঘর|das|Schlafzimmer
+n|Toilette|WO|toilet|টয়লেট|die|Toiletten
+n|Spiegel|WO|mirror|আয়না|der|Spiegel
+n|Lampe|WO|lamp|বাতি, ল্যাম্প|die|Lampen
+n|Licht|WO|light|আলো|das|Lichter
+n|Park|ST|park|পার্ক, উদ্যান|der|Parks
+n|Haltestelle|VR|stop (bus, tram)|বাস বা ট্রামের স্টপ|die|Haltestellen
+n|Fahrkarte|VR|ticket (for transport)|টিকিট|die|Fahrkarten
+n|Pass|VR|passport|পাসপোর্ট|der|Pässe
+n|Personalausweis|VR|identity card|জাতীয় পরিচয়পত্র|der|Personalausweise
+n|Visum|VR|visa|ভিসা|das|Visa
+n|Koffer|VR|suitcase|স্যুটকেস|der|Koffer
+n|Rucksack|VR|backpack|পিঠব্যাগ, ব্যাকপ্যাক|der|Rucksäcke
+n|Tasche|KL|bag; pocket|ব্যাগ; পকেট|die|Taschen
+n|Regenschirm|KL|umbrella|ছাতা|der|Regenschirme
+n|Jacke|KL|jacket|জ্যাকেট|die|Jacken
+n|Pullover|KL|jumper, sweater|সোয়েটার|der|Pullover
+n|Hose|KL|trousers|প্যান্ট|die|Hosen
+n|Hemd|KL|shirt|শার্ট|das|Hemden
+n|T-Shirt|KL|T-shirt|টি-শার্ট|das|T-Shirts
+n|Schuh|KL|shoe|জুতা|der|Schuhe
+n|Socke|KL|sock|মোজা|die|Socken
+n|Brille|KL|glasses|চশমা|die|Brillen
+n|Uhr|ZE|clock, watch; o'clock|ঘড়ি; ...টা (সময় বলতে)|die|Uhren
+n|Stift|SL|pen|কলম|der|Stifte
+n|Papier|SL|paper|কাগজ|das|Papiere
+n|Bleistift|SL|pencil|পেন্সিল|der|Bleistifte
+n|Heft|SL|exercise book, notebook|খাতা|das|Hefte
+n|Lehrer|SL|teacher (male)|শিক্ষক|der|Lehrer
+n|Lehrerin|SL|teacher (female)|শিক্ষিকা|die|Lehrerinnen
+n|Schüler|SL|pupil (male)|ছাত্র (স্কুলের)|der|Schüler
+n|Schülerin|SL|pupil (female)|ছাত্রী (স্কুলের)|die|Schülerinnen
+n|Prüfung|SL|exam|পরীক্ষা|die|Prüfungen
+n|Note|SL|grade, mark|নম্বর, গ্রেড|die|Noten
+n|Fehler|SL|mistake|ভুল|der|Fehler
+n|Hausaufgabe|SL|homework|বাড়ির কাজ|die|Hausaufgaben
+n|Urlaub|VR|holiday, vacation|ছুটি|der|Urlaube
+n|Reise|VR|trip, journey|ভ্রমণ, যাত্রা|die|Reisen
+n|Museum|FZ|museum|জাদুঘর|das|Museen
+n|Theater|FZ|theatre|থিয়েটার, নাট্যশালা|das|Theater
+n|Kino|FZ|cinema|সিনেমা হল|das|Kinos
+n|Musik|FZ|music|গান, সংগীত|die|-
+n|Lied|FZ|song|গান|das|Lieder
+n|Film|FZ|film, movie|ছবি, সিনেমা|der|Filme
+n|Foto|FZ|photo|ছবি, ফটো|das|Fotos
+n|Kamera|FZ|camera|ক্যামেরা|die|Kameras
+n|Sport|FZ|sport|খেলাধুলা, ব্যায়াম|der|-
+n|Fußball|FZ|football|ফুটবল|der|Fußbälle
+n|Hund|NA|dog|কুকুর|der|Hunde
+n|Katze|NA|cat|বিড়াল|die|Katzen
+n|Pferd|NA|horse|ঘোড়া|das|Pferde
+n|Vogel|NA|bird|পাখি|der|Vögel
+n|Fisch|ES|fish|মাছ|der|Fische
+n|Blume|NA|flower|ফুল|die|Blumen
+n|Baum|NA|tree|গাছ|der|Bäume
+n|Gras|NA|grass|ঘাস|das|Gräser
+n|Natur|NA|nature|প্রকৃতি|die|-
+n|Berg|NA|mountain|পাহাড়, পর্বত|der|Berge
+n|See|NA|lake|হ্রদ, লেক|der|Seen
+n|Meer|NA|sea|সমুদ্র, সাগর|das|Meere
+n|Strand|NA|beach|সমুদ্রসৈকত|der|Strände
+n|Insel|NA|island|দ্বীপ|die|Inseln
+n|Brücke|ST|bridge|সেতু, ব্রিজ|die|Brücken
+n|Fluss|NA|river|নদী|der|Flüsse
+n|Kirche|ST|church|গির্জা|die|Kirchen
+n|Schloss|ST|castle; lock|প্রাসাদ, দুর্গ; তালা|das|Schlösser
+n|Turm|ST|tower|টাওয়ার, মিনার|der|Türme
+n|Rathaus|ST|town hall|পৌরভবন, সিটি হল|das|Rathäuser
+n|Post|ST|post office; post, mail|ডাকঘর; চিঠিপত্র|die|-
+n|Bank|EK|bank; bench|ব্যাংক; বেঞ্চ|die|Banken
+n|Restaurant|ES|restaurant|রেস্তোরাঁ|das|Restaurants
+n|Café|ES|café|ক্যাফে|das|Cafés
+n|Bar|ES|bar|বার|die|Bars
+n|Kellner|ES|waiter|ওয়েটার|der|Kellner
+n|Kellnerin|ES|waitress|ওয়েটার (নারী)|die|Kellnerinnen
+n|Rechnung|EK|bill|বিল|die|Rechnungen
+n|Trinkgeld|EK|tip|বকশিশ|das|Trinkgelder
+n|Preis|EK|price|দাম|der|Preise
+n|Rabatt|EK|discount|মূল্যছাড়|der|Rabatte
+n|Größe|KL|size|মাপ, সাইজ|die|Größen
+n|Qualität|EK|quality|মান|die|Qualitäten
+n|Verkäufer|EK|shop assistant, salesperson (male)|বিক্রেতা (পুরুষ)|der|Verkäufer
+n|Verkäuferin|EK|shop assistant, salesperson (female)|বিক্রেতা (নারী)|die|Verkäuferinnen
+n|Öffnungszeit|EK|opening hours|খোলার সময়|die|Öffnungszeiten
+n|Feiertag|ZE|public holiday|সরকারি ছুটির দিন|der|Feiertage
+n|Wochenende|ZE|weekend|সপ্তাহান্ত|das|Wochenenden
+n|Party|FZ|party|পার্টি|die|Partys
+n|Einladung|FZ|invitation|দাওয়াত, নিমন্ত্রণ|die|Einladungen
+n|Geschenk|FZ|present, gift|উপহার|das|Geschenke
+n|Geburtstag|FZ|birthday|জন্মদিন|der|Geburtstage
+n|Hochzeit|FZ|wedding|বিয়ে|die|Hochzeiten
+n|Fest|FZ|festival, celebration|উৎসব|das|Feste
+n|Karte|EK|card; ticket; map|কার্ড; টিকিট; মানচিত্র|die|Karten
+n|Weg|ST|way, path|পথ, রাস্তা|der|Wege
+n|Richtung|ST|direction|দিক|die|Richtungen
+n|Adresse|BK|address|ঠিকানা|die|Adressen
+n|Stadtmitte|ST|city centre|শহরের কেন্দ্র|die|Stadtmitten
+n|Kreuzung|ST|crossroads, intersection|মোড়, চৌরাস্তা|die|Kreuzungen
+n|Ampel|ST|traffic light|ট্রাফিক বাতি|die|Ampeln
+n|Fahrplan|VR|timetable|সময়সূচি|der|Fahrpläne
+n|Anzeige|MK|advertisement|বিজ্ঞাপন|die|Anzeigen
+n|Wohnung|WO|flat, apartment|ফ্ল্যাট, বাসা|die|Wohnungen
+n|Terrasse|WO|terrace|টেরেস, খোলা বারান্দা|die|Terrassen
+n|Aufzug|WO|lift, elevator|লিফট|der|Aufzüge
+n|Zettel|SL|note, slip of paper|চিরকুট, কাগজের টুকরা|der|Zettel
+n|Mieter|WO|tenant (male)|ভাড়াটে (পুরুষ)|der|Mieter
+n|Brillenetui|KL|glasses case|চশমার খাপ|das|Brillenetuis
+n|Garage|WO|garage|গ্যারেজ|die|Garagen
+n|Mieterin|WO|tenant (female)|ভাড়াটে (নারী)|die|Mieterinnen
+n|WG|WO|flat share|একসাথে ভাড়া নেওয়া ফ্ল্যাট, মেস|die|WGs
+n|Wohngemeinschaft|WO|flat share, shared flat|একসাথে ভাড়া নেওয়া ফ্ল্যাট, মেস|die|Wohngemeinschaften
+adj|groß|EI|big; tall|বড়; লম্বা
+adj|rot|KL|red|লাল
+adj|klein|EI|small; short|ছোট; খাটো
+adj|gelb|KL|yellow|হলুদ
+adj|falsch|EI|wrong|ভুল
+pron|andere|WW|other (anderer, andere, anderes)|অন্য
+adj|billig|EK|cheap|সস্তা
+adj|teuer|EK|expensive|দামি
+adj|weiß|KL|white|সাদা
+v|können|AL|can, to be able to|পারা
+v|umziehen|WO|to move (house); to change (clothes)|বাসা বদলানো; জামা বদলানো
+v|verstehen|AL|to understand|বোঝা
+n|Heizung|WO|heating, heater|হিটার, ঘর গরম রাখার ব্যবস্থা|die|Heizungen
+adj|kaputt|EI|broken|নষ্ট, ভাঙা
+n|Jugendherberge|VR|youth hostel|যুব হোস্টেল|die|Jugendherbergen
+adj|besser|EI|better|আরও ভালো
+n|Bekannte|FA|acquaintance (der/die Bekannte)|পরিচিত লোক|der|Bekannten
+adv|vielleicht|WW|maybe, perhaps|হয়তো
+adj|frei|EI|free, available|খালি, মুক্ত; বিনা পয়সায়
+n|Balkon|WO|balcony|বারান্দা, ব্যালকনি|der|Balkone
+ph|auf dem Land|WO|in the country (rural area)|গ্রামে, গ্রামাঞ্চলে
+n|Garten|WO|garden|বাগান|der|Gärten
+n|Hochhaus|WO|high-rise building|উঁচু দালান|das|Hochhäuser
+v|hoffen|AL|to hope|আশা করা
+v|leben|AL|to live|বেঁচে থাকা, বাস করা
+adv|meist|WW|mostly, usually|বেশিরভাগ সময়
+n|Miete|WO|rent|ভাড়া|die|Mieten
+n|Mitbewohner|WO|flatmate, roommate (male)|রুমমেট|der|Mitbewohner
+adj|nett|EI|nice, kind|ভালো, দয়ালু
+adv|oft|ZE|often|প্রায়ই
+adj|schnell|EI|fast, quick|দ্রুত, তাড়াতাড়ি
+v|teilen|AL|to share; to divide|ভাগ করা, শেয়ার করা
+n|Umzug|WO|move (to a new home)|বাসা বদল|der|Umzüge
+pron|viele|WW|many|অনেক
+ph|Freut mich!|BK|pleased to meet you|আপনার সাথে পরিচিত হয়ে খুশি হলাম
+adj|hell|EI|bright, light|উজ্জ্বল, আলোকিত
+ph|es gibt|WW|there is, there are|আছে
+n|Quadratmeter|WO|square metre|বর্গমিটার|der|Quadratmeter
+adj|ruhig|EI|quiet, calm|শান্ত, নীরব
+adj|gemütlich|EI|cosy, comfortable|আরামদায়ক, ঘরোয়া
+v|sitzen|AL|to sit|বসে থাকা
+n|Interessent|WO|interested person (e.g. for a flat)|আগ্রহী ব্যক্তি|der|Interessenten
+adj|dunkel|EI|dark|অন্ধকার; গাঢ়
+n|Flur|WO|hallway|হলওয়ে, ঘরে ঢোকার পথ|der|Flure
+n|Keller|WO|basement, cellar|মাটির নিচের ঘর|der|Keller
+adj|kurz|EI|short|ছোট, খাটো
+adj|lang|EI|long|লম্বা
+adj|laut|EI|loud|জোরে, উচ্চ শব্দের
+n|Pommes frites|ES|chips, French fries|ফ্রেঞ্চ ফ্রাই|die|pl
+adj|ungemütlich|EI|uncomfortable, not cosy|অস্বস্তিকর
+n|Schrank|WO|cupboard, cabinet|আলমারি|der|Schränke
+prep|zu|WW|to; too (much)|দিকে, কাছে; খুব বেশি
+n|Teppich|WO|carpet, rug|কার্পেট, গালিচা|der|Teppiche
+n|Kissen|WO|cushion, pillow|বালিশ, কুশন|das|Kissen
+adj|bequem|EI|comfortable|আরামদায়ক
+n|Bild|WO|picture|ছবি|das|Bilder
+n|Bücherregal|WO|bookshelf|বইয়ের তাক|das|Bücherregale
+n|Bürostuhl|AB|office chair|অফিসের চেয়ার|der|Bürostühle
+n|Couch|WO|couch, sofa|সোফা|die|Couches
+v|finden|AL|to find; to think (have an opinion)|খুঁজে পাওয়া; মনে করা
+n|Gardine|WO|curtain|পর্দা|die|Gardinen
+n|Herd|HH|stove, cooker|চুলা|der|Herde
+n|Kleiderschrank|WO|wardrobe|কাপড়ের আলমারি|der|Kleiderschränke
+n|Kühlschrank|HH|fridge, refrigerator|ফ্রিজ|der|Kühlschränke
+n|Möbel|WO|piece of furniture; (pl.) furniture|আসবাবপত্র|das|Möbel
+n|Nachttisch|WO|bedside table|খাটের পাশের ছোট টেবিল|der|Nachttische
+n|Regal|WO|shelf|তাক|das|Regale
+n|Schreibtisch|WO|desk|লেখার টেবিল|der|Schreibtische
+n|Schreibtischstuhl|WO|desk chair|লেখার টেবিলের চেয়ার|der|Schreibtischstühle
+n|Sessel|WO|armchair|হাতলওয়ালা গদির চেয়ার|der|Sessel
+n|Spüle|HH|kitchen sink|রান্নাঘরের সিংক|die|Spülen
+n|Stehlampe|WO|floor lamp|স্ট্যান্ড ল্যাম্প|die|Stehlampen
+n|Waschmaschine|HH|washing machine|কাপড় ধোয়ার মেশিন|die|Waschmaschinen
+pron|dein|WW|your (informal)|তোমার
+v|duschen|HH|to shower|শাওয়ারে গোসল করা
+pron|alle|WW|all, everyone|সবাই, সব
+adj|sauber|EI|clean|পরিষ্কার
+v|putzen|HH|to clean|পরিষ্কার করা
+ph|Kommt drauf an.|WW|it depends|নির্ভর করে
+adj|dreckig|EI|dirty|নোংরা, ময়লা
+n|Nachbar|FA|neighbour (male)|প্রতিবেশী (পুরুষ)|der|Nachbarn
+n|Armbanduhr|KL|wristwatch|হাতঘড়ি|die|Armbanduhren
+adv|bald|ZE|soon|শীঘ্রই
+adv|daneben|ST|next to it|তার পাশে
+n|Föhn|HH|hair dryer|চুল শুকানোর যন্ত্র|der|Föhne
+n|Handtuch|HH|towel|তোয়ালে, গামছা|das|Handtücher
+adv|immer|ZE|always|সবসময়
+n|Kinderzimmer|WO|children's room|বাচ্চাদের ঘর|das|Kinderzimmer
+ph|Komm rein!|BK|come in!|ভেতরে এসো!
+ph|Möchtest du etwas trinken?|ES|would you like something to drink?|তুমি কি কিছু পান করবে?
+n|Nachbarin|FA|neighbour (female)|প্রতিবেশী (নারী)|die|Nachbarinnen
+v|schlafen|AL|to sleep|ঘুমানো
+n|Unterhose|KL|underpants|জাঙ্গিয়া, অন্তর্বাস|die|Unterhosen
+adj|warm|WE|warm (wärmer, am wärmsten)|গরম, উষ্ণ
+adj|krank|GE|sick, ill|অসুস্থ
+v|beginnen|AL|to begin, to start|শুরু করা
+ph|Das geht nicht.|WW|that won't work|এটা হবে না
+prep|von|WW|from; of|থেকে; -এর
+prep|bis|WW|until; as far as|পর্যন্ত
+n|Volleyballtraining|FZ|volleyball training|ভলিবল অনুশীলন|das|Volleyballtrainings
+n|Training|FZ|training|অনুশীলন, প্রশিক্ষণ|das|Trainings
+n|Uni|SL|uni (university)|বিশ্ববিদ্যালয় (সংক্ষেপে)|die|Unis
+ph|Tut mir leid.|BK|I'm sorry|দুঃখিত
+n|Termin|ZE|appointment|অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়|der|Termine
+n|Lösung|SL|solution|সমাধান|die|Lösungen
+ph|Das weiß ich leider nicht.|WW|unfortunately I don't know that|দুঃখিত, এটা আমি জানি না
+adj|halb|ZE|half|অর্ধেক, আধা
+n|Mittagspause|AB|lunch break|দুপুরের বিরতি|die|Mittagspausen
+adv|morgen|ZE|tomorrow|আগামীকাল
+prep|um|ZE|at (a time); around|-টায়; চারপাশে
+ph|Wie spät ist es?|ZE|what time is it?|কয়টা বাজে?
+ph|Wie viel Uhr ist es?|ZE|what time is it?|কয়টা বাজে?
+v|mitnehmen|AL|to take along|সাথে নেওয়া
+adj|kalt|WE|cold|ঠান্ডা
+v|frieren|WE|to be cold; to freeze|ঠান্ডায় কাঁপা; জমে যাওয়া
+adj|schlimm|EI|bad, terrible|খারাপ, ভয়ানক
+conj|als|WW|than; as; when|চেয়ে; হিসেবে; যখন
+adj|bekannt|EI|well-known, famous|পরিচিত, বিখ্যাত
+n|Blatt|NA|leaf; sheet (of paper)|পাতা|das|Blätter
+adv|genauso|WW|just as, exactly as|ঠিক একইভাবে
+adj|grün|KL|green|সবুজ
+adj|heiß|WE|hot|গরম
+n|Jahreszeit|ZE|season|ঋতু|die|Jahreszeiten
+n|Kälte|WE|cold, coldness|ঠান্ডা, শীত|die|-
+adj|nass|WE|wet|ভেজা
+adj|regnerisch|WE|rainy|বৃষ্টিময়
+adj|schwer|EI|heavy; difficult|ভারী; কঠিন
+ph|Ski fahren|FZ|to ski|স্কি করা
+adj|sonnig|WE|sunny|রৌদ্রোজ্জ্বল
+adj|spannend|EI|exciting|রোমাঞ্চকর
+n|Temperatur|WE|temperature|তাপমাত্রা|die|Temperaturen
+adj|trocken|WE|dry|শুকনো
+v|verlieren|AL|to lose|হারানো
+o|wie|WW|how; as, like|কীভাবে, কেমন; মতো
+adj|windig|WE|windy|বাতাস বইছে এমন
+v|wegfahren|VR|to go away (by car, train …)|বেড়াতে চলে যাওয়া
+v|grillen|FZ|to grill, to barbecue|গ্রিল করা, বারবিকিউ করা
+n|Spaziergang|FZ|walk, stroll|হাঁটাহাঁটি|der|Spaziergänge
+n|Cousine|FA|cousin (female)|চাচাতো/মামাতো/খালাতো/ফুফাতো বোন|die|Cousinen
+n|Angst|AL|fear|ভয়|die|Ängste
+n|Boden|WO|floor; ground|মেঝে; মাটি|der|Böden
+n|Cousin|FA|cousin (male)|চাচাতো/মামাতো/খালাতো/ফুফাতো ভাই|der|Cousins
+adj|entspannt|EI|relaxed|নিশ্চিন্ত, আরামে
+v|lachen|AL|to laugh|হাসা
+v|verkaufen|EK|to sell|বিক্রি করা
+adj|bewölkt|WE|cloudy|মেঘলা
+n|Himmel|WE|sky|আকাশ|der|Himmel
+adj|grau|KL|grey|ধূসর
+adj|gemein|EI|mean, nasty|নিষ্ঠুর, বাজে
+ph|auf Platz eins|WW|in first place|প্রথম স্থানে
+v|aufwachen|AL|to wake up|ঘুম থেকে জাগা
+v|bleiben|AL|to stay, to remain|থাকা
+v|einschlafen|AL|to fall asleep|ঘুমিয়ে পড়া
+n|Heimat|BK|home, home country|জন্মভূমি, নিজের দেশ|die|Heimaten
+adj|heiter|WE|bright, fair (weather); cheerful|রৌদ্রোজ্জ্বল; প্রফুল্ল
+adj|kompliziert|EI|complicated|জটিল
+adj|kühl|WE|cool|শীতল, ঠান্ডা ঠান্ডা
+n|Nebel|WE|fog|কুয়াশা|der|Nebel
+adj|neblig|WE|foggy|কুয়াশাচ্ছন্ন
+v|passieren|AL|to happen|ঘটা
+n|Politik|MK|politics|রাজনীতি|die|-
+n|Radtour|FZ|bike tour|সাইকেলে ভ্রমণ|die|Radtouren
+v|scheinen|WE|to shine; to seem|(সূর্য) আলো দেওয়া; মনে হওয়া
+n|Thema|SL|topic, subject|বিষয়|das|Themen
+n|Unfall|GE|accident|দুর্ঘটনা|der|Unfälle
+n|Wärme|WE|warmth, heat|উষ্ণতা, তাপ|die|-
+v|wehen|WE|to blow (wind)|(বাতাস) বওয়া
+n|Wolke|WE|cloud|মেঘ|die|Wolken
+ph|Wie bitte?|BK|pardon?, sorry?|কী বললেন? আবার বলবেন?
+ph|Sachen zum Anziehen|KL|things to wear, clothes|পরার জিনিস, জামাকাপড়
+adj|dick|EI|thick; fat|মোটা
+adj|dünn|EI|thin|পাতলা, চিকন
+v|einpacken|VR|to pack|গুছিয়ে ভরা, প্যাক করা
+adj|hässlich|EI|ugly|কুৎসিত
+n|Hut|KL|hat|টুপি|der|Hüte
+n|Jeans|KL|jeans|জিন্স|die|Jeans
+n|Kleidung|KL|clothing, clothes|পোশাক, জামাকাপড়|die|Kleidungen
+n|Mantel|KL|coat|কোট, ওভারকোট|der|Mäntel
+n|Mütze|KL|cap, woolly hat|উলের টুপি|die|Mützen
+n|Rock|KL|skirt|স্কার্ট|der|Röcke
+n|Sandale|KL|sandal|স্যান্ডেল|die|Sandalen
+adj|schick|KL|smart, stylish|কেতাদুরস্ত, সুন্দর সাজের
+v|tragen|KL|to wear; to carry|পরা; বহন করা
+n|Turnschuh|KL|trainer, sneaker|কেডস, স্নিকার|der|Turnschuhe
+adj|weit|EI|wide, loose; far|ঢিলা, চওড়া; দূরে
+n|Lieblingsfarbe|KL|favourite colour|প্রিয় রং|die|Lieblingsfarben
+adv|ziemlich|WW|quite, rather|বেশ, মোটামুটি
+adj|bunt|KL|colourful|রঙিন
+adj|altmodisch|KL|old-fashioned|সেকেলে
+v|anziehen|KL|to put on (clothes)|(কাপড়) পরা
+pron|beide|WW|both|দুজনেই, উভয়
+adj|blau|KL|blue|নীল
+adj|braun|KL|brown|বাদামি
+pron|dieser|WW|this (dieser, diese, dieses)|এই
+adj|lila|KL|purple|বেগুনি
+v|mischen|AL|to mix|মেশানো
+adj|orange|KL|orange (colour)|কমলা রঙের
+adj|rosa|KL|pink|গোলাপি
+n|Schal|KL|scarf|মাফলার, স্কার্ফ|der|Schals
+ph|Das gefällt mir.|KL|I like that|এটা আমার পছন্দ হয়েছে
+ph|Das steht dir gut.|KL|that looks good on you|এটা তোমাকে ভালো মানিয়েছে
+v|passen|KL|to fit; to suit|মাপে হওয়া; মানানো
+v|anprobieren|KL|to try on|পরে দেখা
+v|stehen|AL|to stand; to suit (someone); to be written|দাঁড়ানো; মানানো; লেখা থাকা
+n|Ärmel|KL|sleeve|হাতা|der|Ärmel
+adj|egal|WW|all the same, it doesn't matter|যায় আসে না, একই কথা
+adj|elegant|KL|elegant|মার্জিত, রুচিশীল
+adj|eng|KL|tight; narrow|আঁটসাঁট; সরু
+v|gefallen|AL|to please (someone likes something)|ভালো লাগা
+n|Marke|EK|brand|ব্র্যান্ড|die|Marken
+n|Paar|KL|pair; couple|জোড়া; দম্পতি|das|Paare
+ph|Steht mir die Hose?|KL|do these trousers suit me?|প্যান্টটা কি আমাকে মানাচ্ছে?
+n|Stock|WO|floor, storey|তলা|der|Stockwerke
+n|Umkleidekabine|KL|changing room|পোশাক বদলানোর ঘর|die|Umkleidekabinen
+ph|Welche Größe haben Sie?|KL|what size are you?|আপনার মাপ কত?
+ph|Zähne putzen|AL|to brush one's teeth|দাঁত মাজা
+adv|manchmal|ZE|sometimes|মাঝে মাঝে
+ph|fast immer|ZE|almost always|প্রায় সবসময়
+adv|normalerweise|ZE|normally, usually|সাধারণত
+n|Gemüse|ES|vegetables|শাকসবজি|das|Gemüse
+n|Flöte|FZ|flute|বাঁশি|die|Flöten
+v|wissen|AL|to know (a fact)|জানা
+v|frühstücken|ES|to have breakfast|সকালের নাস্তা করা
+ph|jeden Tag|ZE|every day|প্রতিদিন
+adv|meistens|ZE|mostly, most of the time|বেশিরভাগ সময়
+adv|nie|ZE|never|কখনো না
+n|Vormittag|ZE|morning (before noon)|দুপুরের আগের সময়|der|Vormittage
+n|Nachmittag|ZE|afternoon|বিকেল|der|Nachmittage
+n|Mittag|ZE|midday, noon|দুপুর|der|Mittage
+v|kochen|ES|to cook; to boil|রান্না করা; ফোটানো
+v|waschen|HH|to wash|ধোয়া
+v|glauben|AL|to believe, to think|বিশ্বাস করা, মনে করা
+adj|spät|ZE|late|দেরি
+adj|fertig|EI|finished, ready|শেষ, তৈরি
+v|korrigieren|SL|to correct|সংশোধন করা
+n|Übung|SL|exercise|অনুশীলন|die|Übungen
+v|vorlesen|SL|to read aloud|জোরে পড়ে শোনানো
+n|Zeit|ZE|time; tense (grammar)|সময়; কাল (ব্যাকরণ)|die|Zeiten
+adv|dann|WW|then|তারপর
+adv|zuerst|WW|first, at first|প্রথমে
+ph|Mir ist schlecht.|GE|I feel sick|আমার খারাপ লাগছে
+v|besuchen|AL|to visit|দেখা করতে যাওয়া, বেড়াতে যাওয়া
+adv|danach|WW|after that|এরপর
+v|denken|AL|to think|চিন্তা করা, ভাবা
+adv|draußen|ST|outside|বাইরে
+adv|drinnen|ST|inside|ভেতরে
+ph|Fahrrad fahren|FZ|to ride a bike|সাইকেল চালানো
+adj|früh|ZE|early|সকাল সকাল, তাড়াতাড়ি
+ph|Frühstück machen|ES|to make breakfast|নাস্তা বানানো
+ph|ins Bett gehen|AL|to go to bed|ঘুমাতে যাওয়া
+ph|ins Kino gehen|FZ|to go to the cinema|সিনেমা দেখতে যাওয়া
+ph|ins Theater gehen|FZ|to go to the theatre|থিয়েটারে যাওয়া
+ph|nach draußen gehen|AL|to go outside|বাইরে যাওয়া
+ph|nach Hause gehen|AL|to go home|বাড়ি যাওয়া
+v|rausgehen|AL|to go out|বাইরে যাওয়া
+v|schwimmen|FZ|to swim|সাঁতার কাটা
+n|Tennis|FZ|tennis|টেনিস|das|-
+ph|Zeit haben|ZE|to have time|সময় থাকা
+ph|geöffnet haben|EK|to be open (shop, office)|খোলা থাকা
+ph|geschlossen haben|EK|to be closed (shop, office)|বন্ধ থাকা
+n|Mittagsangebot|ES|lunch special|দুপুরের বিশেষ খাবার|das|Mittagsangebote
+n|Roulade|ES|roulade (rolled braised meat)|রুলাড (মাংসের রোল)|die|Rouladen
+v|warten|AL|to wait|অপেক্ষা করা
+prep|ab|ZE|from (… on)|থেকে (শুরু করে)
+ph|ab wann|ZE|from when?|কখন থেকে?
+adv|allein|WW|alone|একা
+o|am|WW|on the, at the (an dem)|-তে (যেমন: am Montag = সোমবারে)
+ph|Auf Wiederhören!|BK|goodbye (on the phone)|আবার কথা হবে (ফোনে বিদায়)
+n|Dreiviertelstunde|ZE|three quarters of an hour|পৌনে এক ঘণ্টা|die|Dreiviertelstunden
+ph|halbe Stunde|ZE|half an hour|আধা ঘণ্টা
+ph|kurz nach|ZE|shortly after|একটু পরে
+ph|kurz vor|ZE|shortly before|একটু আগে
+adv|leider|WW|unfortunately|দুর্ভাগ্যবশত
+prep|nach|WW|after; to (a place)|পরে; দিকে
+ph|Viertel nach|ZE|quarter past|সোয়া (…টা বেজে ১৫ মিনিট)
+ph|Viertel vor|ZE|quarter to|পৌনে
+prep|vor|WW|before; in front of|আগে; সামনে
+adv|übermorgen|ZE|the day after tomorrow|পরশু
+n|Frühdienst|AB|early shift|সকালের শিফট|der|Frühdienste
+v|reservieren|VR|to reserve, to book|সংরক্ষণ করা, বুক করা
+ph|Das passt gut.|WW|that works, that suits me|এটা ঠিক আছে, সুবিধা হবে
+n|Datum|ZE|date (calendar)|তারিখ|das|Daten
+ph|Der Wievielte ist heute?|ZE|what's the date today?|আজ কত তারিখ?
+ph|Heute ist der …|ZE|today is the … (date)|আজ … তারিখ
+adv|mittags|ZE|at noon|দুপুরে
+adv|morgens|ZE|in the morning|সকালে
+adv|vorgestern|ZE|the day before yesterday|গত পরশু
+adv|vormittags|ZE|in the morning (before noon)|দুপুরের আগে
+adj|nächste|ZE|next (nächster, nächste, nächstes)|পরের, আগামী
+v|treffen|AL|to meet|দেখা করা
+n|Schwimmbad|FZ|swimming pool|সুইমিং পুল|das|Schwimmbäder
+ph|Das geht.|WW|that works, that's possible|এটা চলবে, সম্ভব
+v|brauchen|AL|to need|দরকার হওয়া, লাগা
+adv|erst|WW|only; not until; first|মাত্র; তার আগে নয়; প্রথমে
+n|Teilzeitstelle|AB|part-time job|খণ্ডকালীন চাকরি|die|Teilzeitstellen
+n|Vollzeitstelle|AB|full-time job|পূর্ণকালীন চাকরি|die|Vollzeitstellen
+ph|den ganzen Tag|ZE|all day long|সারা দিন
+ph|Ich habe Lust.|FZ|I feel like it, I'd like to|আমার ইচ্ছা করছে
+ph|Ich habe keine Lust.|FZ|I don't feel like it|আমার ইচ্ছা করছে না
+adv|noch|WW|still; yet; more|এখনো; আরও
+adv|nur|WW|only|শুধু
+adv|schon|WW|already|ইতিমধ্যে, আগেই
+n|Zoo|FZ|zoo|চিড়িয়াখানা|der|Zoos
+adj|unpünktlich|EI|unpunctual|সময়মতো না আসা
+n|Stau|VR|traffic jam|যানজট|der|Staus
+adj|langsam|EI|slow|ধীর, আস্তে
+n|Platz|ST|space, room; seat; square|জায়গা; আসন; চত্বর|der|Plätze
+ph|ein paar Tage|ZE|a few days|কয়েক দিন
+v|absagen|AL|to cancel|বাতিল করা
+ph|Das macht nichts.|BK|that doesn't matter|কোনো সমস্যা নেই
+ph|Ist schon gut.|BK|it's all right|ঠিক আছে
+n|Panne|VR|breakdown|(গাড়ি) বিকল হওয়া|die|Pannen
+ph|Spaß haben|FZ|to have fun|মজা করা
+adv|später|ZE|later|পরে
+n|Treffen|FZ|meeting|সাক্ষাৎ, মিটিং|das|Treffen
+n|Verspätung|VR|delay|দেরি, বিলম্ব|die|Verspätungen
+ph|viele Grüße|BK|best regards|শুভেচ্ছাসহ
+adj|voll|EI|full|ভর্তি, পূর্ণ
+n|Bewerbungsgespräch|AB|job interview|চাকরির সাক্ষাৎকার|das|Bewerbungsgespräche
+n|Beruf|AB|occupation, profession|পেশা|der|Berufe
+ph|Viel Erfolg!|BK|good luck!, every success!|সাফল্য কামনা করি!
+n|Ingenieur|AB|engineer (male)|প্রকৌশলী (পুরুষ)|der|Ingenieure
+n|Ingenieurin|AB|engineer (female)|প্রকৌশলী (নারী)|die|Ingenieurinnen
+n|Elektriker|AB|electrician (male)|ইলেকট্রিশিয়ান (পুরুষ)|der|Elektriker
+n|Elektrikerin|AB|electrician (female)|ইলেকট্রিশিয়ান (নারী)|die|Elektrikerinnen
+v|mögen|AL|to like|পছন্দ করা
+n|Anwalt|AB|lawyer (male)|আইনজীবী (পুরুষ)|der|Anwälte
+n|Anwältin|AB|lawyer (female)|আইনজীবী (নারী)|die|Anwältinnen
+n|Arbeitszeit|AB|working hours|কাজের সময়|die|Arbeitszeiten
+ph|von Beruf|AB|by profession|পেশায়
+adj|beruflich|AB|professional; for work|পেশাগত; কাজের সূত্রে
+n|Chef|AB|boss (male)|বস (পুরুষ)|der|Chefs
+n|Chefin|AB|boss (female)|বস (নারী)|die|Chefinnen
+n|Fabrik|AB|factory|কারখানা|die|Fabriken
+v|freihaben|AB|to have time off|ছুটি থাকা
+n|Friseur|AB|hairdresser (male)|নাপিত, হেয়ারড্রেসার|der|Friseure
+n|Friseursalon|AB|hair salon|সেলুন|der|Friseursalons
+n|Geschäft|EK|shop, store; business|দোকান; ব্যবসা|das|Geschäfte
+n|Informatiker|AB|computer scientist (male)|কম্পিউটার বিজ্ঞানী (পুরুষ)|der|Informatiker
+n|Koch|AB|cook, chef (male)|বাবুর্চি, রাঁধুনি (পুরুষ)|der|Köche
+n|Köchin|AB|cook, chef (female)|রাঁধুনি (নারী)|die|Köchinnen
+n|Kollege|AB|colleague (male)|সহকর্মী (পুরুষ)|der|Kollegen
+n|Kunde|EK|customer (male)|ক্রেতা, গ্রাহক (পুরুষ)|der|Kunden
+n|Kundin|EK|customer (female)|ক্রেতা, গ্রাহক (নারী)|die|Kundinnen
+n|Werkstatt|AB|workshop; (car) garage|মেরামতের কারখানা, ওয়ার্কশপ|die|Werkstätten
+adj|lecker|ES|delicious, tasty|সুস্বাদু
+v|müssen|AL|to have to, must|করতে হওয়া
+v|zählen|ZA|to count|গোনা
+v|organisieren|AB|to organise|আয়োজন করা
+n|Vertrag|AB|contract|চুক্তি|der|Verträge
+v|unterschreiben|AB|to sign|সই করা, স্বাক্ষর করা
+adv|natürlich|WW|of course; naturally|অবশ্যই; স্বাভাবিকভাবে
+adj|freundlich|EI|friendly, kind|বন্ধুসুলভ, ভদ্র
+n|Gerät|HH|device, appliance|যন্ত্র|das|Geräte
+v|reparieren|AB|to repair|মেরামত করা
+v|bringen|AL|to bring|নিয়ে আসা
+n|Arbeitstreffen|AB|work meeting|কাজের মিটিং|das|Arbeitstreffen
+v|buchen|VR|to book|বুক করা
+n|Büroarbeit|AB|office work|অফিসের কাজ|die|Büroarbeiten
+n|Erzieher|AB|nursery teacher (male)|কিন্ডারগার্টেনের শিক্ষক, শিশু পরিচর্যাকারী|der|Erzieher
+n|Fitnessstudio|FZ|gym|জিম|das|Fitnessstudios
+pron|jeder|WW|each, every (jeder, jede, jedes)|প্রত্যেক
+n|Mitarbeiter|AB|employee, staff member (male)|কর্মী, কর্মচারী|der|Mitarbeiter
+v|planen|AL|to plan|পরিকল্পনা করা
+n|Sekretär|AB|secretary (male)|সচিব, সেক্রেটারি|der|Sekretäre
+n|Traumberuf|AB|dream job|স্বপ্নের পেশা|der|Traumberufe
+n|Besprechungsraum|AB|meeting room|মিটিং রুম|der|Besprechungsräume
+v|stattfinden|AL|to take place|অনুষ্ঠিত হওয়া
+adj|dritte|ZA|third (dritter, dritte, drittes)|তৃতীয়
+n|Etage|WO|floor, storey|তলা|die|Etagen
+prep|neben|ST|next to|পাশে
+n|Kantine|AB|canteen|ক্যান্টিন|die|Kantinen
+adv|links|ST|left, on the left|বামে
+adv|rechts|ST|right, on the right|ডানে
+prep|zwischen|ST|between|মাঝে, মধ্যে
+n|Konferenzraum|AB|conference room|সম্মেলন কক্ষ|der|Konferenzräume
+prep|auf|ST|on|উপরে
+n|Ausgang|ST|exit|বের হওয়ার পথ|der|Ausgänge
+n|Bibliothek|SL|library|লাইব্রেরি, গ্রন্থাগার|die|Bibliotheken
+n|Büroraum|AB|office room|অফিস কক্ষ|der|Büroräume
+n|Empfang|AB|reception|অভ্যর্থনা, রিসেপশন|der|Empfänge
+n|Erdgeschoss|WO|ground floor|নিচতলা|das|Erdgeschosse
+n|Garderobe|WO|cloakroom; coat rack|কোট রাখার জায়গা|die|Garderoben
+n|Gebäude|ST|building|দালান, ভবন|das|Gebäude
+v|hängen|AL|to hang|ঝোলানো, ঝুলে থাকা
+prep|hinter|ST|behind|পেছনে
+n|Lesesaal|SL|reading room|পাঠকক্ষ|der|Lesesäle
+n|Notausgang|ST|emergency exit|জরুরি বহির্গমন পথ|der|Notausgänge
+n|Raum|WO|room, space|কক্ষ, জায়গা|der|Räume
+n|Schild|ST|sign|সাইনবোর্ড, চিহ্ন|das|Schilder
+n|Sekretariat|AB|(administrative) office|অফিস, দপ্তর|das|Sekretariate
+prep|über|ST|over, above; about|উপরে; সম্পর্কে
+prep|unter|ST|under, below|নিচে
+n|Untergeschoss|WO|basement (floor)|ভূগর্ভস্থ তলা|das|Untergeschosse
+n|Wand|WO|wall|দেয়াল|die|Wände
+adj|still|EI|quiet, still|চুপচাপ, নিঃশব্দ
+v|wollen|AL|to want|চাওয়া
+v|hassen|AL|to hate|ঘৃণা করা
+adv|weg|WW|away, gone|দূরে, চলে গেছে
+ph|zu Hause|WO|at home|বাড়িতে
+n|Architekt|AB|architect (male)|স্থপতি|der|Architekten
+n|Designer|AB|designer (male)|ডিজাইনার|der|Designer
+n|Fotograf|AB|photographer (male)|ফটোগ্রাফার, আলোকচিত্রী|der|Fotografen
+v|zurückgeben|EK|to give back, to return|ফেরত দেওয়া
+v|behalten|AL|to keep|রেখে দেওয়া
+n|Allee|ST|avenue|গাছে ঘেরা রাস্তা, অ্যাভিনিউ|die|Alleen
+n|Gasse|ST|lane, alley|গলি|die|Gassen
+ph|in der Nähe|ST|nearby|কাছাকাছি
+v|schenken|FZ|to give (as a present)|উপহার দেওয়া
+n|Stadtplan|ST|city map|শহরের মানচিত্র|der|Stadtpläne
+n|Tankstelle|VR|petrol station|পেট্রল পাম্প|die|Tankstellen
+ph|bis zum|ST|as far as the, up to the|…পর্যন্ত
+v|entlanggehen|ST|to walk along|বরাবর হাঁটা
+v|überqueren|ST|to cross|পার হওয়া
+v|vorbeigehen|ST|to go past|পাশ দিয়ে যাওয়া
+ph|rechts/links in eine Straße biegen|ST|to turn right/left into a street|ডানে/বামে কোনো রাস্তায় মোড় নেওয়া
+ph|auf der linken Seite|ST|on the left-hand side|বাম দিকে
+ph|auf der rechten Seite|ST|on the right-hand side|ডান দিকে
+n|Autobahn|VR|motorway|মহাসড়ক|die|Autobahnen
+adv|dorthin|ST|there (to that place)|সেখানে, সেদিকে
+prep|durch|ST|through|ভেতর দিয়ে
+n|Ecke|ST|corner|কোণ, মোড়|die|Ecken
+n|Ende|ZE|end|শেষ|das|Enden
+n|Fußgängerzone|ST|pedestrian zone|পথচারীদের এলাকা|die|Fußgängerzonen
+adv|geradeaus|ST|straight ahead|সোজা সামনে
+adj|nah|ST|near, close|কাছে
+v|parken|VR|to park|গাড়ি পার্ক করা
+n|Parkhaus|VR|multi-storey car park|বহুতল পার্কিং|das|Parkhäuser
+n|Parkplatz|VR|parking space; car park|পার্কিংয়ের জায়গা|der|Parkplätze
+ph|zu Fuß gehen|VR|to go on foot|হেঁটে যাওয়া
+n|U-Bahn|VR|underground, subway|পাতাল রেল, মেট্রো|die|U-Bahnen
+n|Rest|WW|rest, remainder|বাকি অংশ|der|Reste
+n|Straßenbahn|VR|tram|ট্রাম|die|Straßenbahnen
+adv|hoffentlich|WW|hopefully|আশা করি
+v|ankommen|VR|to arrive|পৌঁছানো
+n|Bahn|VR|train; railway|ট্রেন; রেলপথ|die|Bahnen
+n|Buslinie|VR|bus route|বাসের রুট|die|Buslinien
+v|dauern|ZE|to last, to take (time)|সময় লাগা
+n|Fahrt|VR|ride, journey|যাত্রা|die|Fahrten
+n|Linie|VR|line (bus, tram)|লাইন, রুট|die|Linien
+prep|mit|WW|with; by (transport)|সাথে; দিয়ে, করে
+n|Motorrad|VR|motorbike|মোটরসাইকেল|das|Motorräder
+v|umsteigen|VR|to change (trains, buses)|যানবাহন বদলানো
+ph|wie lange|ZE|how long|কতক্ষণ
+n|Tastatur|MK|keyboard|কিবোর্ড|die|Tastaturen
+n|Drucker|MK|printer|প্রিন্টার|der|Drucker
+adv|endlich|ZE|finally, at last|অবশেষে
+ph|Schönen Tag noch!|BK|have a nice day!|দিনটা ভালো কাটুক!
+n|Bildschirm|MK|screen, monitor|পর্দা, মনিটর|der|Bildschirme
+n|Brief|MK|letter|চিঠি|der|Briefe
+ph|Ich muss los.|BK|I have to go|আমাকে এখন যেতে হবে
+ph|Das kann nicht sein.|WW|that can't be!|এটা হতে পারে না!
+ph|Liebe … / Lieber …|MK|Dear … (in letters)|প্রিয় … (চিঠির শুরুতে)
+n|Loch|WW|hole|গর্ত, ছিদ্র|das|Löcher
+n|Locher|AB|hole punch|কাগজ ফুটো করার যন্ত্র|der|Locher
+n|Maus|MK|mouse (computer; animal)|মাউস; ইঁদুর|die|Mäuse
+adj|schrecklich|EI|awful, terrible|ভয়ংকর, জঘন্য
+n|Stempel|AB|(rubber) stamp|সিল|der|Stempel
+n|Tacker|AB|stapler|স্ট্যাপলার|der|Tacker
+n|Touristeninformation|VR|tourist information|পর্যটন তথ্যকেন্দ্র|die|Touristeninformationen
+n|Verkehr|VR|traffic|যানবাহন চলাচল|der|-
+n|Obst|ES|fruit|ফল|das|-
+adv|oben|ST|above, upstairs|উপরে
+n|Marmelade|ES|jam|জ্যাম, মোরব্বা|die|Marmeladen
+n|Butter|ES|butter|মাখন|die|-
+n|Quark|ES|quark (soft white cheese)|কোয়ার্ক (নরম সাদা পনির)|der|-
+n|Besuch|FZ|visit; visitor(s)|বেড়াতে আসা; অতিথি|der|Besuche
+n|Beilage|ES|side dish|সাথের খাবার|die|Beilagen
+adj|beliebt|EI|popular|জনপ্রিয়
+n|Birne|ES|pear|নাশপাতি|die|Birnen
+n|Brokkoli|ES|broccoli|ব্রকলি|der|Brokkolis
+adv|dazu|WW|in addition, with it|সাথে, এর সাথে
+n|Gurke|ES|cucumber|শসা|die|Gurken
+n|Himbeere|ES|raspberry|রাস্পবেরি|die|Himbeeren
+n|Joghurt|ES|yoghurt|দই|der|Joghurts
+n|Karotte|ES|carrot|গাজর|die|Karotten
+n|Kartoffel|ES|potato|আলু|die|Kartoffeln
+n|Kiwi|ES|kiwi|কিউই ফল|die|Kiwis
+o|Lieblings-|WW|favourite … (prefix)|প্রিয় … (শব্দের শুরুতে বসে)
+n|Nudel|ES|noodle; (pl.) pasta|নুডলস, পাস্তা|die|Nudeln
+v|öffnen|AL|to open|খোলা
+n|Reis|ES|rice|চাল, ভাত|der|-
+n|Steak|ES|steak|স্টেক|das|Steaks
+n|Wurst|ES|sausage|সসেজ|die|Würste
+n|Zitrone|ES|lemon|লেবু|die|Zitronen
+n|Sache|WW|thing|জিনিস|die|Sachen
+v|wiederkommen|AL|to come back|ফিরে আসা
+n|Kohlrabi|ES|kohlrabi|ওলকপি|der|Kohlrabis
+ph|am liebsten|WW|most of all, best of all|সবচেয়ে বেশি পছন্দ করে
+n|Alkohol|ES|alcohol|অ্যালকোহল, মদ|der|Alkohole
+adv|also|WW|so, therefore|তাহলে, সুতরাং
+adv|fast|WW|almost|প্রায়
+n|Gericht|ES|dish, meal; court|খাবারের পদ; আদালত|das|Gerichte
+adj|gesund|GE|healthy|স্বাস্থ্যকর, সুস্থ
+n|Menü|ES|set menu|মেনু, খাবারের সেট|das|Menüs
+n|Pfannkuchen|ES|pancake|প্যানকেক|der|Pfannkuchen
+prep|pro|WW|per|প্রতি
+v|schmecken|ES|to taste|স্বাদ লাগা
+adj|vegetarisch|ES|vegetarian|নিরামিষ
+v|abwaschen|HH|to wash up|থালাবাসন ধোয়া
+n|Geschirr|HH|dishes, crockery|থালাবাসন|das|-
+v|spülen|HH|to rinse; to wash the dishes|ধুয়ে ফেলা; থালাবাসন ধোয়া
+ph|in Ordnung|WW|fine, all right, OK|ঠিক আছে
+n|Staubsauger|HH|vacuum cleaner|ভ্যাকুয়াম ক্লিনার|der|Staubsauger
+v|saugen|HH|to vacuum|ভ্যাকুয়াম করা
+n|Hausarbeit|HH|housework|ঘরের কাজ|die|Hausarbeiten
+v|abtrocknen|HH|to dry (the dishes)|মুছে শুকানো
+adj|furchtbar|EI|terrible|ভয়াবহ
+v|aufhängen|HH|to hang up|ঝুলিয়ে রাখা
+v|aufräumen|HH|to tidy up|গুছিয়ে রাখা
+n|Besen|HH|broom|ঝাড়ু|der|Besen
+v|einräumen|HH|to put away; to load (the dishwasher)|গুছিয়ে তুলে রাখা
+adj|gleich|EI|same; (adv.) right away|একই; এখনই
+adv|häufig|ZE|often, frequently|প্রায়ই
+n|Hausfrau|FA|housewife|গৃহিণী|die|Hausfrauen
+n|Haushalt|HH|household; housework|সংসার, ঘরকন্না|der|Haushalte
+n|Hausmann|FA|househusband|ঘরের কাজ করা স্বামী|der|Hausmänner
+v|kehren|HH|to sweep|ঝাড়ু দেওয়া
+v|mitbringen|AL|to bring along|সাথে করে আনা
+adv|niemals|ZE|never|কখনোই না
+ph|nie mehr|ZE|never again|আর কখনো না
+adj|ordentlich|EI|tidy, neat|গোছানো, পরিপাটি
+adj|regelmäßig|ZE|regular, regularly|নিয়মিত
+n|Spülmaschine|HH|dishwasher|থালাবাসন ধোয়ার মেশিন|die|Spülmaschinen
+adv|ständig|ZE|constantly|সারাক্ষণ
+adj|unordentlich|EI|untidy, messy|অগোছালো
+n|Wäsche|HH|laundry|ধোয়ার কাপড়|die|-
+n|Schnitzel|ES|schnitzel (breaded cutlet)|শ্নিৎসেল (ভাজা মাংসের কাটলেট)|das|Schnitzel
+n|Freizeit|FZ|free time|অবসর সময়|die|-
+v|joggen|FZ|to jog|জগিং করা
+v|angeln|FZ|to fish (with a rod)|বড়শি দিয়ে মাছ ধরা
+n|Ball|FZ|ball|বল|der|Bälle
+adv|einmal|ZA|once|একবার
+adj|entspannend|EI|relaxing|আরামদায়ক, প্রশান্তিদায়ক
+v|fotografieren|FZ|to take photos (of)|ছবি তোলা
+adj|interessant|EI|interesting|আকর্ষণীয়
+n|Kilometer|ZA|kilometre|কিলোমিটার|der|Kilometer
+adj|langweilig|EI|boring|বিরক্তিকর
+v|laufen|AL|to run; to walk|দৌড়ানো; হাঁটা
+adj|müde|EI|tired|ক্লান্ত
+ph|Spaß machen|FZ|to be fun|মজা লাগা
+ph|spazieren gehen|FZ|to go for a walk|হাঁটতে যাওয়া
+ph|Sport treiben|FZ|to do sport|খেলাধুলা বা ব্যায়াম করা
+v|wandern|FZ|to hike|প্রকৃতিতে লম্বা হাঁটা
+n|Yoga|FZ|yoga|যোগব্যায়াম|das|-
+n|Lebensmittel|EK|food, groceries|খাদ্যদ্রব্য, মুদি সামগ্রী|das|Lebensmittel
+v|bekommen|AL|to get, to receive|পাওয়া
+adv|umsonst|EK|free (of charge); in vain|বিনামূল্যে; বৃথা
+n|Hähnchen|ES|chicken|মুরগি|das|Hähnchen
+n|Pfund|EK|pound (500 g)|পাউন্ড (৫০০ গ্রাম)|das|Pfunde
+n|Gramm|EK|gram|গ্রাম|das|Gramm
+n|Kilo|EK|kilo|কেজি|das|Kilos
+n|Bäckerei|EK|bakery|বেকারি|die|Bäckereien
+n|Dose|EK|tin, can|কৌটা, টিন|die|Dosen
+ph|Kannst du das wiederholen?|SL|can you repeat that?|তুমি কি এটা আবার বলতে পারবে?
+n|Liste|WW|list|তালিকা|die|Listen
+n|Liter|EK|litre|লিটার|der|Liter
+n|Mais|ES|corn, maize|ভুট্টা|der|-
+n|Mehl|ES|flour|ময়দা, আটা|das|-
+n|Menge|EK|amount, quantity|পরিমাণ|die|Mengen
+n|Metzgerei|EK|butcher's shop|মাংসের দোকান|die|Metzgereien
+n|Olivenöl|ES|olive oil|জলপাই তেল|das|Olivenöle
+n|Packung|EK|packet, pack|প্যাকেট|die|Packungen
+n|Rindfleisch|ES|beef|গরুর মাংস|das|-
+n|Stück|EK|piece|টুকরা|das|Stücke
+n|Tafel|SL|board, blackboard; bar (of chocolate)|ব্ল্যাকবোর্ড; (চকলেটের) বার|die|Tafeln
+ph|Ich hätte gern …|EK|I would like …|আমি … নিতে চাই
+ph|Darf es sonst noch was sein?|EK|would you like anything else?|আর কিছু লাগবে?
+ph|Das macht dann …|EK|that comes to …|তাহলে মোট … হলো
+ph|Haben Sie sonst noch einen Wunsch?|EK|would you like anything else?|আপনার আর কিছু লাগবে?
+v|schneiden|ES|to cut, to slice|কাটা
+v|vergessen|AL|to forget|ভুলে যাওয়া
+n|Tüte|EK|bag (plastic or paper)|ব্যাগ, ঠোঙা|die|Tüten
+ph|Was darf es sein?|EK|what would you like?|কী দেব আপনাকে?
+ph|Was hätten Sie gern?|EK|what would you like?|আপনি কী নিতে চান?
+ph|Was kann ich für Sie tun?|EK|what can I do for you?|আপনার জন্য কী করতে পারি?
+v|zurückbekommen|EK|to get back|ফেরত পাওয়া
+n|Dattel|ES|date (fruit)|খেজুর|die|Datteln
+ph|im Angebot sein|EK|to be on offer|ছাড়ে পাওয়া যাওয়া
+adj|günstig|EK|inexpensive, good value|সস্তা, সাশ্রয়ী
+n|Bauer|AB|farmer (male)|কৃষক|der|Bauern
+n|Bäuerin|AB|farmer (female)|কৃষাণী|die|Bäuerinnen
+n|Discounter|EK|discount store|কম দামের সুপারমার্কেট|der|Discounter
+n|Produkt|EK|product|পণ্য|das|Produkte
+ph|Sie wünschen?|EK|can I help you?|আপনার কী লাগবে?
+adj|süß|ES|sweet|মিষ্টি
+n|Traube|ES|grape|আঙুর|die|Trauben
+ph|Wie teuer sind die Tomaten?|EK|how much are the tomatoes?|টমেটোর দাম কত?
+n|Wochenmarkt|EK|weekly market|সাপ্তাহিক বাজার, হাট|der|Wochenmärkte
+n|Zwiebel|ES|onion|পেঁয়াজ|die|Zwiebeln
+ph|klein schneiden|ES|to chop (into small pieces)|ছোট ছোট করে কাটা
+ph|zum Schluss|WW|finally, at the end|শেষে
+n|Kochbuch|ES|cookbook|রান্নার বই|das|Kochbücher
+n|Würfel|ES|cube; dice|ঘনক, কিউব; ছক্কা|der|Würfel
+n|Ofen|HH|oven|ওভেন, চুলা|der|Öfen
+n|Grad|WE|degree (temperature)|ডিগ্রি (তাপমাত্রা)|das|Grad
+v|backen|ES|to bake|বেক করা, সেঁকা
+adj|leicht|EI|easy; light|সহজ; হালকা
+v|bestreuen|ES|to sprinkle|ছিটিয়ে দেওয়া
+v|braten|ES|to fry, to roast|ভাজা
+adv|circa|ZA|approximately (ca.)|প্রায়, আনুমানিক
+n|Form|ES|baking tin, dish; shape|বেকিং পাত্র; আকার|die|Formen
+n|Gewürz|ES|spice|মসলা|das|Gewürze
+v|gießen|ES|to pour; to water (plants)|ঢালা; (গাছে) পানি দেওয়া
+n|Knoblauch|ES|garlic|রসুন|der|-
+n|Mischung|ES|mixture|মিশ্রণ|die|Mischungen
+n|Nudelauflauf|ES|pasta bake|পাস্তার ক্যাসারোল|der|Nudelaufläufe
+n|Paprika|ES|bell pepper|ক্যাপসিকাম|die|Paprika
+n|Pfanne|HH|frying pan|ফ্রাইং প্যান, কড়াই|die|Pfannen
+n|Pfeffer|ES|pepper (spice)|গোলমরিচ|der|-
+n|Rezept|ES|recipe; prescription|রেসিপি; প্রেসক্রিপশন|das|Rezepte
+n|Sahne|ES|cream|ক্রিম (দুধের সর)|die|-
+n|Scheibe|ES|slice|টুকরা, স্লাইস|die|Scheiben
+v|servieren|ES|to serve|পরিবেশন করা
+n|Teig|ES|dough|ময়দার খামির|der|Teige
+n|Zutat|ES|ingredient|উপকরণ|die|Zutaten
+adj|großartig|EI|great, magnificent|চমৎকার, অসাধারণ
+adj|fantastisch|EI|fantastic|দারুণ
+v|aussteigen|VR|to get off, to get out|নেমে যাওয়া
+n|Ferien|VR|holidays|ছুটি (স্কুল বা বার্ষিক)|die|pl
+ph|gar nichts|WW|nothing at all|কিছুই না
+n|Gepäck|VR|luggage|মালপত্র, লাগেজ|das|-
+adv|gerade|ZE|just now; straight|এইমাত্র; সোজা
+n|Glück|WW|luck; happiness|ভাগ্য; সুখ|das|-
+n|Märchen|FZ|fairy tale|রূপকথা|das|Märchen
+n|Reisetasche|VR|travel bag|ভ্রমণ ব্যাগ|die|Reisetaschen
+n|Sommerferien|VR|summer holidays|গ্রীষ্মের ছুটি|die|pl
+v|stoppen|VR|to stop|থামা, থামানো
+v|übernachten|VR|to stay overnight|রাত কাটানো
+n|Wanderung|FZ|hike|পায়ে হেঁটে দীর্ঘ ভ্রমণ|die|Wanderungen
+v|zelten|VR|to camp (in a tent)|তাঁবুতে থাকা
+v|herkommen|AL|to come here; to come from|এখানে আসা; কোথা থেকে আসা
+n|Überraschung|FZ|surprise|চমক, বিস্ময়|die|Überraschungen
+ph|nicht mehr|WW|no longer, not any more|আর না
+adj|hübsch|EI|pretty|সুন্দর
+v|anhaben|KL|to have on, to wear|পরে থাকা
+n|Anzug|KL|suit|স্যুট|der|Anzüge
+n|Arbeitsschuh|KL|work shoe|কাজের জুতা|der|Arbeitsschuhe
+adj|formell|KL|formal|আনুষ্ঠানিক
+adj|grell|KL|garish, glaring (colour, light)|চড়া, চোখ ধাঁধানো
+n|Handschuh|KL|glove|দস্তানা, গ্লাভস|der|Handschuhe
+adj|hoch|EI|high, tall|উঁচু
+n|Kleid|KL|dress|জামা, ফ্রক|das|Kleider
+n|Kostüm|KL|costume; women's suit|পোশাক, কস্টিউম|das|Kostüme
+n|Krankenpfleger|GE|nurse (male)|নার্স (পুরুষ)|der|Krankenpfleger
+n|Krankenschwester|GE|nurse (female)|নার্স (নারী)|die|Krankenschwestern
+n|Unternehmen|AB|company, enterprise|প্রতিষ্ঠান, কোম্পানি|das|Unternehmen
+v|ausziehen|KL|to take off (clothes); to move out|(কাপড়) খোলা; বাসা ছেড়ে দেওয়া
+n|Portemonnaie|EK|wallet, purse|মানিব্যাগ|das|Portemonnaies
+n|Geschwister|FA|siblings|ভাইবোন|das|Geschwister
+n|Großeltern|FA|grandparents|দাদা-দাদি, নানা-নানি|die|pl
+n|Enkelkind|FA|grandchild|নাতি-নাতনি|das|Enkelkinder
+n|Enkelsohn|FA|grandson|নাতি|der|Enkelsöhne
+n|Enkeltochter|FA|granddaughter|নাতনি|die|Enkeltöchter
+adj|geschieden|FA|divorced|তালাকপ্রাপ্ত
+n|Großmutter|FA|grandmother|দাদি, নানি|die|Großmütter
+n|Großvater|FA|grandfather|দাদা, নানা|der|Großväter
+n|Junge|FA|boy|ছেলে|der|Jungen
+adj|ledig|FA|single, unmarried|অবিবাহিত
+n|Mädchen|FA|girl|মেয়ে|das|Mädchen
+n|Neffe|FA|nephew|ভাতিজা, ভাগ্নে|der|Neffen
+n|Sohn|FA|son|ছেলে, পুত্র|der|Söhne
+adj|tot|FA|dead|মৃত
+adj|verheiratet|FA|married|বিবাহিত
+adj|verwitwet|FA|widowed|বিধবা, বিপত্নীক
+adv|ungefähr|ZA|about, approximately|প্রায়, আনুমানিক
+v|verreisen|VR|to go away (on a trip)|ভ্রমণে যাওয়া
+v|erreichen|AL|to reach; to achieve|পৌঁছানো; অর্জন করা
+n|Kontakt|MK|contact|যোগাযোগ|der|Kontakte
+adj|berufstätig|AB|working, employed|চাকরিজীবী
+n|Leben|AL|life|জীবন|das|Leben
+n|Streit|FA|argument, quarrel|ঝগড়া|der|Streite
+n|Studium|SL|(university) studies|বিশ্ববিদ্যালয়ের পড়াশোনা|das|Studien
+v|auflegen|MK|to hang up (the phone)|(ফোন) রেখে দেওয়া
+n|Ausbildung|AB|vocational training (Ausbildung)|পেশাগত প্রশিক্ষণ|die|Ausbildungen
+n|Auszubildende|AB|trainee, apprentice (der/die Auszubildende)|শিক্ষানবিশ, প্রশিক্ষণার্থী|der|Auszubildenden
+n|Bäcker|AB|baker (male)|রুটি প্রস্তুতকারক (পুরুষ)|der|Bäcker
+n|Bäckerin|AB|baker (female)|রুটি প্রস্তুতকারক (নারী)|die|Bäckerinnen
+n|Generation|FA|generation|প্রজন্ম|die|Generationen
+n|Hand|GE|hand|হাত|die|Hände
+ph|immer mehr|WW|more and more|দিন দিন বেশি
+adj|männlich|FA|male, masculine|পুরুষ, পুংলিঙ্গ
+n|Mensch|FA|person, human being|মানুষ|der|Menschen
+adj|schmutzig|EI|dirty|নোংরা
+adj|undenkbar|EI|unthinkable|অকল্পনীয়
+adj|weiblich|FA|female, feminine|নারী, স্ত্রীলিঙ্গ
+v|weitersuchen|AL|to keep looking|খুঁজতে থাকা
+n|Verwandte|FA|relative (der/die Verwandte)|আত্মীয়|der|Verwandten
+ph|Du langweilst mich!|BK|you're boring me!|তুমি আমাকে বিরক্ত করছ!
+ph|Du spinnst!|BK|you're crazy!|তুমি পাগল হয়েছ নাকি!
+v|füttern|AL|to feed|খাওয়ানো
+adj|geboren|FA|born|জন্মগ্রহণ করেছে এমন (জন্ম)
+ph|Ich mag dich.|BK|I like you|আমি তোমাকে পছন্দ করি
+v|rauchen|AL|to smoke|ধূমপান করা
+v|sollen|AL|should, to be supposed to|উচিত হওয়া
+n|Stress|AL|stress|মানসিক চাপ|der|-
+n|Tipp|WW|tip, hint|পরামর্শ|der|Tipps
+n|Zwillingsbruder|FA|twin brother|যমজ ভাই|der|Zwillingsbrüder
+n|Zwillingsschwester|FA|twin sister|যমজ বোন|die|Zwillingsschwestern
+n|Zentrum|ST|centre, city centre|কেন্দ্র, শহরের কেন্দ্র|das|Zentren
+ph|kein Problem|BK|no problem|কোনো সমস্যা নেই
+n|Herr|BK|Mr.; gentleman|জনাব; ভদ্রলোক|der|Herren
+ph|Wie geht es Ihnen?|BK|how are you? (formal)|আপনি কেমন আছেন?
+adj|gut|EI|good|ভালো
+conj|und|WW|and|এবং, আর
+ph|Und Ihnen?|BK|and you? (formal)|আর আপনি?
+ph|Guten Tag|BK|good day, hello|শুভ দিন
+ph|sehr gut|BK|very good|খুব ভালো
+ph|Und dir?|BK|and you? (informal)|আর তুমি?
+adj|schön|EI|beautiful, nice|সুন্দর
+n|Büro|AB|office|অফিস|das|Büros
+n|E-Mail|MK|e-mail|ই-মেইল|die|E-Mails
+n|Gitarre|FZ|guitar|গিটার|die|Gitarren
+n|Hobby|FZ|hobby|শখ|das|Hobbys
+n|Information|MK|information|তথ্য|die|Informationen
+n|Konzert|FZ|concert|কনসার্ট|das|Konzerte
+n|Kultur|FZ|culture|সংস্কৃতি|die|Kulturen
+n|Pilot|AB|pilot (male)|পাইলট (পুরুষ)|der|Piloten
+n|Pilotin|AB|pilot (female)|পাইলট (নারী)|die|Pilotinnen
+n|Pizza|ES|pizza|পিৎজা|die|Pizzas
+n|Problem|WW|problem|সমস্যা|das|Probleme
+n|Spaghetti|ES|spaghetti|স্প্যাগেটি|die|pl
+n|Student|SL|student (male)|ছাত্র (বিশ্ববিদ্যালয়ের)|der|Studenten
+n|Studentin|SL|student (female)|ছাত্রী (বিশ্ববিদ্যালয়ের)|die|Studentinnen
+v|studieren|SL|to study (at university)|বিশ্ববিদ্যালয়ে পড়াশোনা করা
+adv|auch|WW|also, too|-ও
+n|Beispiel|SL|example|উদাহরণ|das|Beispiele
+ph|Es geht mir gut.|BK|I'm fine|আমি ভালো আছি
+ph|Es ist 09:00 Uhr.|ZE|it's 9 o'clock|এখন সকাল ৯টা বাজে
+adv|nicht|WW|not|না
+conj|oder|WW|or|অথবা
+ph|ich bin|WW|I am|আমি (হই/আছি)
+ph|du bist|WW|you are (informal singular)|তুমি (হও/আছ)
+ph|er ist|WW|he is|সে (ছেলে) (হয়/আছে)
+ph|sie ist|WW|she is|সে (মেয়ে) (হয়/আছে)
+ph|es ist|WW|it is|এটা (হয়/আছে)
+ph|wir sind|WW|we are|আমরা (হই/আছি)
+ph|ihr seid|WW|you are (informal plural)|তোমরা (হও/আছ)
+ph|sie sind|WW|they are|তারা (হয়/আছে)
+o|wo|WW|where|কোথায়
+o|was|WW|what|কী
+o|wer|WW|who|কে
+o|wann|WW|when|কখন
+o|warum|WW|why|কেন
+o|wieso|WW|why|কেন
+o|weshalb|WW|why, for what reason|কেন, কী কারণে
+pron|welcher|WW|which (welcher, welche, welches)|কোনটি
+o|wohin|WW|where to|কোথায় (কোন দিকে)
+o|woher|WW|where from|কোথা থেকে
+ph|wie viel|WW|how much|কত
+o|Tschüss|BK|bye (informal)|বিদায়, আসি
+ph|Gute Reise!|VR|have a good trip!|শুভ যাত্রা!
+ph|Mach's gut!|BK|take care!|ভালো থেকো!
+ph|Bis bald!|BK|see you soon!|শীঘ্রই দেখা হবে!
+ph|Danke schön!|BK|thank you very much|অনেক ধন্যবাদ
+ph|Vielen Dank!|BK|many thanks|অনেক ধন্যবাদ
+pron|mein|WW|my|আমার
+pron|sein|WW|his; its|তার (ছেলের); এর
+pron|ihr|WW|her; their; your (informal plural)|তার (মেয়ের); তাদের; তোমাদের
+pron|unser|WW|our|আমাদের
+adv|heute|ZE|today|আজ
+n|Tante|FA|aunt|খালা, ফুফু, চাচি, মামি|die|Tanten
+ph|nicht schlecht|BK|not bad|খারাপ না
+n|Hausnummer|BK|house number|বাড়ির নম্বর|die|Hausnummern
+n|Mama|FA|mum|আম্মু, মা|die|Mamas
+v|fliegen|VR|to fly|ওড়া, বিমানে যাওয়া
+n|Buchstabe|SL|letter (of the alphabet)|অক্ষর, বর্ণ|der|Buchstaben
+ph|Bitte buchstabiere das.|SL|please spell that|দয়া করে এটার বানান বলো
+ph|Langsam, bitte.|SL|slowly, please|আস্তে বলুন, দয়া করে
+ph|Wie ist dein Name?|BK|what's your name? (informal)|তোমার নাম কী?
+ph|Wie ist Ihr Name?|BK|what's your name? (formal)|আপনার নাম কী?
+ph|Noch einmal, bitte!|SL|again, please|আরেকবার, দয়া করে
+v|suchen|AL|to look for, to search|খোঁজা
+ph|Wie schreibt man das?|SL|how do you spell that?|এটা কীভাবে লেখে?
+n|Apfel|ES|apple|আপেল|der|Äpfel
+n|Banane|ES|banana|কলা|die|Bananen
+n|Orange|ES|orange|কমলা|die|Orangen
+n|Tomate|ES|tomato|টমেটো|die|Tomaten
+n|Salat|ES|salad; lettuce|সালাদ; লেটুস পাতা|der|Salate
+n|Ei|ES|egg|ডিম|das|Eier
+n|Fleisch|ES|meat|মাংস|das|-
+n|Käse|ES|cheese|পনির|der|Käse
+ph|ich heiße|BK|my name is|আমার নাম
+ph|Wie heißt du?|BK|what's your name? (informal)|তোমার নাম কী?
+conj|aber|WW|but|কিন্তু
+adv|jetzt|ZE|now|এখন
+ph|Wie heißen Sie?|BK|what's your name? (formal)|আপনার নাম কী?
+ph|Wer sind Sie?|BK|who are you? (formal)|আপনি কে?
+ph|keine Ahnung|WW|no idea|জানি না, কোনো ধারণা নেই
+n|Familienname|BK|surname, family name|বংশনাম, পদবি|der|Familiennamen
+v|helfen|AL|to help|সাহায্য করা
+n|Kurs|SL|course, class|কোর্স|der|Kurse
+n|Taxifahrer|AB|taxi driver (male)|ট্যাক্সিচালক|der|Taxifahrer
+ph|Er ist Taxifahrer.|AB|he is a taxi driver|সে একজন ট্যাক্সিচালক
+ph|Sie ist Taxifahrerin.|AB|she is a taxi driver|সে একজন ট্যাক্সিচালক (নারী)
+n|Vorname|BK|first name|নামের প্রথম অংশ|der|Vornamen
+ph|Woher kommst du?|BK|where are you from? (informal)|তুমি কোথা থেকে এসেছ?
+ph|Ich komme aus Deutschland.|BK|I come from Germany|আমি জার্মানি থেকে এসেছি
+ph|Woher kommst du genau?|BK|where exactly are you from?|তুমি ঠিক কোথা থেকে এসেছ?
+ph|Ich wohne in Berlin.|BK|I live in Berlin|আমি বার্লিনে থাকি
+v|anrufen|MK|to call (on the phone)|ফোন করা
+ph|Gute Idee!|WW|good idea!|ভালো বুদ্ধি!
+prep|aus|WW|from; out of|থেকে; ভেতর থেকে বাইরে
+ph|hier ist|BK|here is; this is … speaking (phone)|এই যে; আমি … বলছি (ফোনে)
+v|kommen|AL|to come|আসা
+n|Sprachkurs|SL|language course|ভাষা কোর্স|der|Sprachkurse
+v|sprechen|AL|to speak|কথা বলা
+ph|Sie sprechen gut Deutsch.|BK|you speak German well (formal)|আপনি ভালো জার্মান বলেন
+n|Tourist|VR|tourist (male)|পর্যটক (পুরুষ)|der|Touristen
+n|Touristin|VR|tourist (female)|পর্যটক (নারী)|die|Touristinnen
+ph|Was machen Sie hier?|BK|what are you doing here? (formal)|আপনি এখানে কী করছেন?
+ph|Wo wohnen Sie?|BK|where do you live? (formal)|আপনি কোথায় থাকেন?
+ph|Wo wohnst du?|BK|where do you live? (informal)|তুমি কোথায় থাকো?
+ph|Woher kommen Sie?|BK|where are you from? (formal)|আপনি কোথা থেকে এসেছেন?
+v|wohnen|AL|to live (reside)|বাস করা, থাকা
+ph|Ich wohne in Sevilla.|BK|I live in Seville|আমি সেভিয়ায় থাকি
+n|Zucker|ES|sugar|চিনি|der|-
+n|Salz|ES|salt|লবণ|das|Salze
+n|Öl|ES|oil|তেল|das|Öle
+n|Suppe|ES|soup|স্যুপ|die|Suppen
+n|Kuchen|ES|cake|কেক|der|Kuchen
+n|Eis|ES|ice cream; ice|আইসক্রিম; বরফ|das|-
+n|Saft|ES|juice|জুস, রস|der|Säfte
+n|Flasche|ES|bottle|বোতল|die|Flaschen
+n|Schokolade|ES|chocolate|চকলেট|die|Schokoladen
+n|Hunger|ES|hunger|ক্ষুধা|der|-
+n|Fahrradgeschäft|EK|bicycle shop|সাইকেলের দোকান|das|Fahrradgeschäfte
+adj|richtig|EI|right, correct|সঠিক
+ph|Bis später!|BK|see you later!|পরে দেখা হবে!
+n|Freundin|FA|friend (female); girlfriend|বান্ধবী; প্রেমিকা|die|Freundinnen
+n|Papa|FA|dad|আব্বু, বাবা|der|Papas
+n|Polizist|AB|police officer (male)|পুলিশ সদস্য (পুরুষ)|der|Polizisten
+n|Polizistin|AB|police officer (female)|পুলিশ সদস্য (নারী)|die|Polizistinnen
+ph|Bis morgen!|BK|see you tomorrow!|কাল দেখা হবে!
+o|zum|WW|to the; for the (zu dem)|-তে; -এর জন্য
+ph|wie viele|ZA|how many|কতগুলো
+n|Zahl|ZA|number|সংখ্যা|die|Zahlen
+o|eins|ZA|one (1)|এক (১)
+o|zwei|ZA|two (2)|দুই (২)
+o|drei|ZA|three (3)|তিন (৩)
+o|vier|ZA|four (4)|চার (৪)
+o|fünf|ZA|five (5)|পাঁচ (৫)
+o|sechs|ZA|six (6)|ছয় (৬)
+o|sieben|ZA|seven (7)|সাত (৭)
+o|acht|ZA|eight (8)|আট (৮)
+o|neun|ZA|nine (9)|নয় (৯)
+o|zehn|ZA|ten (10)|দশ (১০)
+o|elf|ZA|eleven (11)|এগারো (১১)
+o|zwölf|ZA|twelve (12)|বারো (১২)
+o|zwanzig|ZA|twenty (20)|বিশ (২০)
+o|dreißig|ZA|thirty (30)|ত্রিশ (৩০)
+o|vierzig|ZA|forty (40)|চল্লিশ (৪০)
+o|fünfzig|ZA|fifty (50)|পঞ্চাশ (৫০)
+o|sechzig|ZA|sixty (60)|ষাট (৬০)
+o|siebzig|ZA|seventy (70)|সত্তর (৭০)
+o|achtzig|ZA|eighty (80)|আশি (৮০)
+o|neunzig|ZA|ninety (90)|নব্বই (৯০)
+o|einhundert|ZA|one hundred (100)|একশো (১০০)
+o|einhunderteins|ZA|one hundred and one (101)|একশো এক (১০১)
+o|dreihundert|ZA|three hundred (300)|তিনশো (৩০০)
+o|fünfhundert|ZA|five hundred (500)|পাঁচশো (৫০০)
+o|achthundert|ZA|eight hundred (800)|আটশো (৮০০)
+o|neunhundert|ZA|nine hundred (900)|নয়শো (৯০০)
+o|eintausend|ZA|one thousand (1000)|এক হাজার (১০০০)
+ph|Jahre alt|ZA|years old|বছর বয়সী
+v|feiern|FZ|to celebrate|উদযাপন করা
+ph|Ich werde acht Jahre alt.|ZA|I'm turning eight|আমার আট বছর পূর্ণ হবে
+ph|Lotte wird acht Jahre alt.|ZA|Lotte is turning eight|লটের আট বছর পূর্ণ হবে
+n|Person|FA|person|ব্যক্তি|die|Personen
+ph|Wie alt ist Emma?|ZA|how old is Emma?|এমার বয়স কত?
+n|Durst|ES|thirst|তৃষ্ণা, পিপাসা|der|-
+n|Arzttermin|GE|doctor's appointment|ডাক্তারের অ্যাপয়েন্টমেন্ট|der|Arzttermine
+n|Tablette|GE|tablet, pill|ট্যাবলেট, বড়ি|die|Tabletten
+n|Creme|GE|cream (for skin)|ক্রিম, মলম|die|Cremes
+n|Pflaster|GE|plaster (for a cut)|প্লাস্টার, ব্যান্ড-এইড|das|Pflaster
+n|Maske|GE|mask|মাস্ক|die|Masken
+n|Impfung|GE|vaccination|টিকা|die|Impfungen
+n|Kopf|GE|head|মাথা|der|Köpfe
+n|Bauch|GE|stomach, belly|পেট|der|Bäuche
+n|Rücken|GE|back|পিঠ|der|Rücken
+n|Fieber|GE|fever|জ্বর|das|-
+n|Erkältung|GE|cold (illness)|সর্দি-ঠান্ডা|die|Erkältungen
+n|Husten|GE|cough|কাশি|der|-
+n|Nase|GE|nose|নাক|die|Nasen
+n|Hals|GE|throat; neck|গলা; ঘাড়|der|Hälse
+n|Notarzt|GE|emergency doctor|জরুরি ডাক্তার|der|Notärzte
+n|Krankenwagen|GE|ambulance|অ্যাম্বুলেন্স|der|Krankenwagen
+n|Versicherung|GE|insurance|বিমা|die|Versicherungen
+n|Zahnarzt|GE|dentist (male)|দাঁতের ডাক্তার|der|Zahnärzte
+n|Fundbüro|ST|lost property office|হারানো জিনিসের অফিস|das|Fundbüros
+v|hören|AL|to hear; to listen|শোনা
+v|antworten|AL|to answer|উত্তর দেওয়া
+adv|dreimal|ZA|three times|তিনবার
+v|fragen|AL|to ask|জিজ্ঞাসা করা
+n|Handynummer|MK|mobile number|মোবাইল নম্বর|die|Handynummern
+n|Radio|MK|radio|রেডিও|das|Radios
+ph|mit jemandem sprechen|MK|to speak with someone|কারও সাথে কথা বলা
+ph|Wie ist deine Telefonnummer?|BK|what's your phone number? (informal)|তোমার ফোন নম্বর কত?
+ph|Wie ist Ihre Telefonnummer?|BK|what's your phone number? (formal)|আপনার ফোন নম্বর কত?
+adj|wichtig|EI|important|গুরুত্বপূর্ণ
+ph|Wie alt bist du?|ZA|how old are you? (informal)|তোমার বয়স কত?
+ph|Wie alt sind Sie?|ZA|how old are you? (formal)|আপনার বয়স কত?
+adv|zweimal|ZA|twice|দুবার
+ph|Wer ist da?|BK|who is it?|কে?
+ph|Viel Glück!|BK|good luck!|শুভকামনা!
+n|Passnummer|VR|passport number|পাসপোর্ট নম্বর|die|Passnummern
+ph|Ich weiß es nicht.|WW|I don't know|আমি জানি না
+n|Amt|ST|(government) office, authority|সরকারি দপ্তর|das|Ämter
+n|Dialog|SL|dialogue|কথোপকথন|der|Dialoge
+n|Heimatland|BK|home country|নিজের দেশ|das|Heimatländer
+v|kosten|EK|to cost|দাম হওয়া
+n|Nachname|BK|surname, last name|বংশনাম, পদবি|der|Nachnamen
+n|Onkel|FA|uncle|চাচা, মামা, খালু, ফুফা|der|Onkel
+n|Postleitzahl|BK|postcode|পোস্ট কোড|die|Postleitzahlen
+n|Reisepassnummer|VR|passport number|পাসপোর্ট নম্বর|die|Reisepassnummern
+n|Tochter|FA|daughter|মেয়ে, কন্যা|die|Töchter
+ph|Welche Nummer haben Sie?|BK|what's your number? (formal)|আপনার নম্বর কত?
+ph|Welche Nummer hast du?|BK|what's your number? (informal)|তোমার নম্বর কত?
+ph|Wie ist deine Adresse?|BK|what's your address? (informal)|তোমার ঠিকানা কী?
+ph|Wie ist Ihre Adresse?|BK|what's your address? (formal)|আপনার ঠিকানা কী?
+n|Wohnort|BK|place of residence|বসবাসের স্থান|der|Wohnorte
+ph|Wer ist denn das?|BK|who is that?|ওটা কে?
+ph|Was machst du hier?|BK|what are you doing here? (informal)|তুমি এখানে কী করছ?
+o|willkommen|BK|welcome|স্বাগতম
+ph|Herzlich willkommen!|BK|a warm welcome!|আন্তরিক স্বাগতম!
+n|Flugzeug|VR|aeroplane|বিমান, উড়োজাহাজ|das|Flugzeuge
+v|funktionieren|AL|to work, to function|কাজ করা, চলা
+adv|wieder|WW|again|আবার
+v|trinken|ES|to drink|পান করা
+n|Getränk|ES|drink, beverage|পানীয়|das|Getränke
+adv|gern|WW|gladly, with pleasure|সানন্দে
+v|kennen|AL|to know (a person, a place)|চেনা
+v|möchten|AL|would like (to)|চাওয়া (ভদ্রভাবে)
+n|Apfelsaft|ES|apple juice|আপেলের জুস|der|Apfelsäfte
+n|Limonade|ES|lemonade, soft drink|লেমনেড, কোমল পানীয়|die|Limonaden
+ph|alles klar|WW|all right, got it|ঠিক আছে, বুঝেছি
+adv|viel|WW|a lot, much|অনেক
+adv|wenig|WW|little, not much|কম, অল্প
+ph|Ich habe eine Idee.|WW|I have an idea|আমার মাথায় একটা বুদ্ধি এসেছে
+v|posten|MK|to post (online)|অনলাইনে পোস্ট করা
+n|Speisekarte|ES|menu|খাবারের মেনু|die|Speisekarten
+o|Prost|ES|cheers!|চিয়ার্স!
+adv|lieber|WW|rather, preferably|বরং
+n|Limo|ES|lemonade, fizzy drink|কোমল পানীয়|die|Limos
+v|nehmen|AL|to take|নেওয়া
+n|Orangensaft|ES|orange juice|কমলার জুস|der|Orangensäfte
+v|essen|ES|to eat|খাওয়া
+ph|Was gibt es denn?|ES|what is there?|কী কী আছে?
+n|Thunfisch|ES|tuna|টুনা মাছ|der|Thunfische
+n|Salami|ES|salami|সালামি|die|Salamis
+n|Schinken|ES|ham|হ্যাম|der|Schinken
+v|lieben|AL|to love|ভালোবাসা
+n|Vegetarierin|ES|vegetarian (female)|নিরামিষভোজী (নারী)|die|Vegetarierinnen
+v|bestellen|ES|to order|অর্ডার দেওয়া
+ph|Sonst noch etwas?|EK|anything else?|আর কিছু?
+ph|Was suchst du?|BK|what are you looking for?|তুমি কী খুঁজছ?
+n|Unterricht|SL|lessons, class|ক্লাস, পাঠদান|der|Unterrichte
+n|Sprachschule|SL|language school|ভাষা শিক্ষার স্কুল|die|Sprachschulen
+v|unterrichten|SL|to teach|পড়ানো
+n|Deutschkurs|SL|German course|জার্মান কোর্স|der|Deutschkurse
+n|Notizblock|SL|notepad|নোটপ্যাড|der|Notizblöcke
+n|Radiergummi|SL|rubber, eraser|ইরেজার|der|Radiergummis
+ph|Wie heißt das auf Deutsch?|SL|what is that called in German?|এটাকে জার্মানে কী বলে?
+n|Zahnpasta|HH|toothpaste|টুথপেস্ট|die|Zahnpasten
+n|Zahnbürste|HH|toothbrush|টুথব্রাশ|die|Zahnbürsten
+n|Seife|HH|soap|সাবান|die|Seifen
+n|Shampoo|HH|shampoo|শ্যাম্পু|das|Shampoos
+n|Rasierer|HH|razor, shaver|রেজার|der|Rasierer
+n|Deo|HH|deodorant|ডিওডোরেন্ট|das|Deos
+n|Parfüm|HH|perfume|সুগন্ধি, পারফিউম|das|Parfüms
+n|Müll|HH|rubbish, garbage|ময়লা, আবর্জনা|der|-
+n|Mülltonne|HH|wheelie bin|ময়লার বড় ডাস্টবিন|die|Mülltonnen
+n|Strom|HH|electricity|বিদ্যুৎ|der|-
+n|Treppe|WO|stairs|সিঁড়ি|die|Treppen
+n|Fahrstuhl|WO|lift, elevator|লিফট|der|Fahrstühle
+n|Briefkasten|WO|letterbox|চিঠির বাক্স|der|Briefkästen
+n|Trockner|HH|tumble dryer|কাপড় শুকানোর মেশিন|der|Trockner
+n|Bügeleisen|HH|iron (for clothes)|ইস্ত্রি|das|Bügeleisen
+n|Lappen|HH|cloth, rag|ন্যাকড়া|der|Lappen
+n|Waschmittel|HH|washing powder, detergent|কাপড় কাচার সাবান|das|Waschmittel
+n|Mülleimer|HH|bin|ময়লার ঝুড়ি|der|Mülleimer
+n|Mikrowelle|HH|microwave|মাইক্রোওয়েভ|die|Mikrowellen
+n|Wasserkocher|HH|kettle|কেটলি|der|Wasserkocher
+n|Topf|HH|pot, saucepan|হাঁড়ি|der|Töpfe
+n|Besteck|HH|cutlery|চামচ, কাঁটাচামচ ও ছুরি|das|Bestecke
+n|Korb|EK|basket|ঝুড়ি|der|Körbe
+n|Quittung|EK|receipt|রসিদ|die|Quittungen
+n|EC-Karte|EK|debit card|ডেবিট কার্ড|die|EC-Karten
+n|Kreditkarte|EK|credit card|ক্রেডিট কার্ড|die|Kreditkarten
+n|Bargeld|EK|cash|নগদ টাকা|das|-
+n|Geldautomat|EK|cash machine, ATM|এটিএম মেশিন|der|Geldautomaten
+n|Bankkarte|EK|bank card|ব্যাংক কার্ড|die|Bankkarten
+n|PIN|EK|PIN|পিন নম্বর|die|PINs
+n|Betrag|EK|amount, sum|টাকার অঙ্ক|der|Beträge
+n|Unterschrift|EK|signature|স্বাক্ষর|die|Unterschriften
+n|Kaution|WO|deposit|জামানত|die|Kautionen
+n|Vermieter|WO|landlord|বাড়িওয়ালা|der|Vermieter
+n|Reinigung|HH|cleaning; dry cleaner's|পরিষ্কার করা; লন্ড্রি|die|Reinigungen
+n|Kalender|ZE|calendar|ক্যালেন্ডার|der|Kalender
+n|Plan|WW|plan|পরিকল্পনা|der|Pläne
+v|wiederholen|SL|to repeat|আবার বলা, পুনরাবৃত্তি করা
+n|Bestellung|ES|order|অর্ডার|die|Bestellungen
+n|Deutschunterricht|SL|German lessons|জার্মান ক্লাস|der|-
+n|Kursteilnehmer|SL|course participant (male)|কোর্সের অংশগ্রহণকারী (পুরুষ)|der|Kursteilnehmer
+n|Kursteilnehmerin|SL|course participant (female)|কোর্সের অংশগ্রহণকারী (নারী)|die|Kursteilnehmerinnen
+v|lesen|SL|to read|পড়া
+n|Nachricht|MK|message; (pl.) the news|বার্তা; খবর|die|Nachrichten
+n|Ordner|SL|folder, binder|ফাইল, ফোল্ডার|der|Ordner
+n|Pause|SL|break|বিরতি|die|Pausen
+v|schreiben|SL|to write|লেখা
+v|üben|SL|to practise|অনুশীলন করা
+n|Wörterbuch|SL|dictionary|অভিধান|das|Wörterbücher
+ph|zum Beispiel|WW|for example|উদাহরণস্বরূপ

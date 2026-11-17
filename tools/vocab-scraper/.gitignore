@@ -1,2 +1,4 @@
 .cache/
 __pycache__/
+# Working list of words missing from our A2, derived from DW Nicos Weg (not ours to publish).
+a2_gaps_nicos_weg.csv

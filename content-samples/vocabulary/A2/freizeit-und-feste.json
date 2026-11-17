@@ -1,80 +1,5 @@
 [
   {
-    "word": "Konzert",
-    "article": "das",
-    "plural": "Konzerte",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "কনসার্ট",
-      "en": "concert"
-    },
-    "examples": [
-      {
-        "de": "Paul geht regelmäßig zu Konzerten."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Konzert",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Theater",
-    "article": "das",
-    "plural": "Theater",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "থিয়েটার, নাট্যশালা",
-      "en": "theatre, theater"
-    },
-    "examples": [
-      {
-        "de": "Das Theater wird renoviert."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Theater",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Museum",
-    "article": "das",
-    "plural": "Museen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "জাদুঘর",
-      "en": "museum"
-    },
-    "examples": [
-      {
-        "de": "Ein Besuch des Museums lohnt sich immer."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Museum",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Ausstellung",
     "article": "die",
     "plural": "Ausstellungen",
@@ -150,56 +75,6 @@
     ]
   },
   {
-    "word": "Spaziergang",
-    "article": "der",
-    "plural": "Spaziergänge",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "হাঁটাহাঁটি",
-      "en": "walk"
-    },
-    "examples": [
-      {
-        "de": "Viele Menschen machen am Sonntag einen Spaziergang mit ihrer Familie."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Spaziergang",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Fest",
-    "article": "das",
-    "plural": "Feste",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "উৎসব",
-      "en": "festival, celebration"
-    },
-    "examples": [
-      {
-        "de": "Wir feiern heute ein Fest."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Fest",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Feier",
     "article": "die",
     "plural": "Feiern",
@@ -213,77 +88,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Feier",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Einladung",
-    "article": "die",
-    "plural": "Einladungen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "আমন্ত্রণ",
-      "en": "invitation"
-    },
-    "examples": [
-      {
-        "de": "Ich schreibe die Einladungen für meine Geburtstagsfeier."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Einladung",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Geschenk",
-    "article": "das",
-    "plural": "Geschenke",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "উপহার",
-      "en": "gift, present"
-    },
-    "examples": [
-      {
-        "de": "Das Auto war ein Geschenk meiner Eltern."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Geschenk",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Ferien",
-    "article": "die",
-    "plural": null,
-    "pluralOnly": true,
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "ছুটি (স্কুল বা বিশ্ববিদ্যালয়ের)",
-      "en": "holidays, vacations, vacation"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Ferien",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -321,150 +125,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/einladen",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "feiern",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "উদযাপন করা",
-      "en": "celebrate"
-    },
-    "examples": [
-      {
-        "de": "Ich wurde befördert! Es darf gefeiert werden!"
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "feiere",
-        "du": "feierst",
-        "er": "feiert",
-        "wir": "feiern",
-        "ihr": "feiert",
-        "sie": "feiern"
-      },
-      "praeteritum": "feierte",
-      "partizip2": "gefeiert"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/feiern",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "schenken",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "উপহার দেওয়া",
-      "en": "give (as a present)"
-    },
-    "examples": [
-      {
-        "de": "Sie schenkte ihm zum Geburtstag ein Buch."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "schenke",
-        "du": "schenkst",
-        "er": "schenkt",
-        "wir": "schenken",
-        "ihr": "schenkt",
-        "sie": "schenken"
-      },
-      "praeteritum": "schenkte",
-      "partizip2": "geschenkt"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/schenken",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "wandern",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "প্রকৃতিতে লম্বা হাঁটা",
-      "en": "hike"
-    },
-    "examples": [
-      {
-        "de": "Mein Großvater ist als Geselle nach Magdeburg gewandert."
-      }
-    ],
-    "verb": {
-      "auxiliary": "sein",
-      "praesens": {
-        "ich": "wandere",
-        "du": "wanderst",
-        "er": "wandert",
-        "wir": "wandern",
-        "ihr": "wandert",
-        "sie": "wandern"
-      },
-      "praeteritum": "wanderte",
-      "partizip2": "gewandert"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/wandern",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "fotografieren",
-    "partOfSpeech": "verb",
-    "level": "A2",
-    "topic": "Freizeit und Feste",
-    "meanings": {
-      "bn": "ছবি তোলা",
-      "en": "take a photo"
-    },
-    "examples": [
-      {
-        "de": "Ich fotografierte mich selbst mit angeschaltetem Blitzlicht."
-      }
-    ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "fotografiere",
-        "du": "fotografierst",
-        "er": "fotografiert",
-        "wir": "fotografieren",
-        "ihr": "fotografiert",
-        "sie": "fotografieren"
-      },
-      "praeteritum": "fotografierte",
-      "partizip2": "fotografiert"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/fotografieren",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -576,6 +236,1265 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/interessieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chor",
+    "article": "der",
+    "plural": "Chöre",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "গানের দল (কোরাস)",
+      "en": "choir"
+    },
+    "examples": [
+      {
+        "de": "Der Chor sucht neue Sänger."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich entspannen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বিশ্রাম নেওয়া",
+      "en": "to relax"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entspanne mich",
+        "du": "entspannst dich",
+        "er": "entspannt sich",
+        "wir": "entspannen uns",
+        "ihr": "entspannt euch",
+        "sie": "entspannen sich"
+      },
+      "praeteritum": "entspannte",
+      "partizip2": "entspannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entspannen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verabreden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "দেখা করার সময় ঠিক করা",
+      "en": "to arrange to meet"
+    },
+    "examples": [
+      {
+        "de": "Paula und Johann verabreden ein Treffen für die nächste Woche."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verabrede mich",
+        "du": "verabredest dich",
+        "er": "verabredet sich",
+        "wir": "verabreden uns",
+        "ihr": "verabredet euch",
+        "sie": "verabreden sich"
+      },
+      "praeteritum": "verabredete",
+      "partizip2": "verabredet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verabreden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "segeln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "পালতোলা নৌকা চালানো",
+      "en": "to sail"
+    },
+    "examples": [
+      {
+        "de": "Das Blatt Papier segelte zum Fenster hinaus."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "segle",
+        "du": "segelst",
+        "er": "segelt",
+        "wir": "segeln",
+        "ihr": "segelt",
+        "sie": "segeln"
+      },
+      "praeteritum": "segelte",
+      "partizip2": "gesegelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/segeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "surfen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "সার্ফ করা",
+      "en": "to surf"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "surfe",
+        "du": "surfst",
+        "er": "surft",
+        "wir": "surfen",
+        "ihr": "surft",
+        "sie": "surfen"
+      },
+      "praeteritum": "surfte",
+      "partizip2": "gesurft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/surfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verabredung",
+    "article": "die",
+    "plural": "Verabredungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "পূর্বনির্ধারিত সাক্ষাৎ",
+      "en": "appointment, date"
+    },
+    "examples": [
+      {
+        "de": "Eine Verabredung war geplant, kam aber nicht zustande, weil wir uns verfehlten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verabredung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herzlichen Glückwunsch!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "অভিনন্দন!",
+      "en": "congratulations!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aktivität",
+    "article": "die",
+    "plural": "Aktivitäten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "কার্যকলাপ",
+      "en": "activity"
+    },
+    "examples": [
+      {
+        "de": "Deine Aktivität im Unterricht lässt zu wünschen übrig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aktivit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mitglied",
+    "article": "das",
+    "plural": "Mitglieder",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "সদস্য",
+      "en": "member"
+    },
+    "examples": [
+      {
+        "de": "Die Gewerkschaften haben viele Mitglieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mitglied",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reiten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ঘোড়ায় চড়া",
+      "en": "to ride (a horse)"
+    },
+    "examples": [
+      {
+        "de": "Er ritt seit frühester Kindheit."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "reite",
+        "du": "reitest",
+        "er": "reitet",
+        "wir": "reiten",
+        "ihr": "reitet",
+        "sie": "reiten"
+      },
+      "praeteritum": "ritt",
+      "partizip2": "geritten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reiten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "turnen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "জিমন্যাস্টিকস করা",
+      "en": "to do gymnastics"
+    },
+    "examples": [
+      {
+        "de": "Am Reck turnte er diesmal besonders gut."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "turne",
+        "du": "turnst",
+        "er": "turnt",
+        "wir": "turnen",
+        "ihr": "turnt",
+        "sie": "turnen"
+      },
+      "praeteritum": "turnte",
+      "partizip2": "geturnt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/turnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeit verbringen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "সময় কাটানো",
+      "en": "to spend time"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gratulieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "অভিনন্দন জানানো",
+      "en": "to congratulate"
+    },
+    "examples": [
+      {
+        "de": "Zum Gewinn des Wettbewerbs gratulierten alle Anwesenden dem Sieger."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gratuliere",
+        "du": "gratulierst",
+        "er": "gratuliert",
+        "wir": "gratulieren",
+        "ihr": "gratuliert",
+        "sie": "gratulieren"
+      },
+      "praeteritum": "gratulierte",
+      "partizip2": "gratuliert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gratulieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dabei sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "উপস্থিত থাকা, অংশ নেওয়া",
+      "en": "to be there, to take part"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Karten spielen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "তাস খেলা",
+      "en": "to play cards"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verabredet sein",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "দেখা করার কথা থাকা",
+      "en": "to have a date or an appointment"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anstoßen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "গ্লাস ঠেকিয়ে শুভকামনা জানানো",
+      "en": "to clink glasses, to toast"
+    },
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stoße an",
+        "du": "stößt an",
+        "er": "stößt an",
+        "wir": "stoßen an",
+        "ihr": "stoßt an",
+        "sie": "stoßen an"
+      },
+      "praeteritum": "stieß an",
+      "partizip2": "angestoßen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ansto%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herzlichen Glückwunsch zum Geburtstag!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "শুভ জন্মদিন!",
+      "en": "happy birthday!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hochzeitstag",
+    "article": "der",
+    "plural": "Hochzeitstage",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বিবাহবার্ষিকী",
+      "en": "wedding anniversary"
+    },
+    "examples": [
+      {
+        "de": "Am Hochzeitstag stand eine blumengeschmückte Kutsche für das Brautpaar bereit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hochzeitstag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hier ist immer was los!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "এখানে সবসময় কিছু না কিছু হচ্ছে!",
+      "en": "there's always something going on here!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sammeln",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "সংগ্রহ করা",
+      "en": "to collect"
+    },
+    "examples": [
+      {
+        "de": "Ich sammle Briefmarken."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sammle",
+        "du": "sammelst",
+        "er": "sammelt",
+        "wir": "sammeln",
+        "ihr": "sammelt",
+        "sie": "sammeln"
+      },
+      "praeteritum": "sammelte",
+      "partizip2": "gesammelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sammeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zelt",
+    "article": "das",
+    "plural": "Zelte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "তাঁবু",
+      "en": "tent"
+    },
+    "examples": [
+      {
+        "de": "Baue bitte das Zelt auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zelt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Karneval",
+    "article": "der",
+    "plural": "Karnevale",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "কার্নিভাল",
+      "en": "carnival"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Karneval",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ostern",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ইস্টার",
+      "en": "Easter"
+    },
+    "examples": [
+      {
+        "de": "In einer Woche ist Ostern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ostern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Silvester",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বছরের শেষ রাত",
+      "en": "New Year's Eve"
+    },
+    "examples": [
+      {
+        "de": "Zu Silvester werden viele Feuerwerkskörper verschossen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Silvester",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "sich verkleiden",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ছদ্মবেশ ধরা",
+      "en": "to dress up (in costume)"
+    },
+    "examples": [
+      {
+        "de": "An Fasching verkleidete er sich als Pirat und sie sich als Prinzessin."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verkleide mich",
+        "du": "verkleidest dich",
+        "er": "verkleidet sich",
+        "wir": "verkleiden uns",
+        "ihr": "verkleidet euch",
+        "sie": "verkleiden sich"
+      },
+      "praeteritum": "verkleidete",
+      "partizip2": "verkleidet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verkleiden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weihnachten",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বড়দিন",
+      "en": "Christmas"
+    },
+    "examples": [
+      {
+        "de": "In drei Tagen ist Weihnachten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weihnachten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Weihnachtsbaum",
+    "article": "der",
+    "plural": "Weihnachtsbäume",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ক্রিসমাস ট্রি",
+      "en": "Christmas tree"
+    },
+    "examples": [
+      {
+        "de": "Habt ihr euren Weihnachtsbaum schon gekauft?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weihnachtsbaum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nationalfeiertag",
+    "article": "der",
+    "plural": "Nationalfeiertage",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "জাতীয় ছুটির দিন",
+      "en": "national holiday"
+    },
+    "examples": [
+      {
+        "de": "Der Schweizer Nationalfeiertag wird am ersten August begangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nationalfeiertag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Volksfest",
+    "article": "das",
+    "plural": "Volksfeste",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "মেলা, লোকউৎসব",
+      "en": "fair, folk festival"
+    },
+    "examples": [
+      {
+        "de": "Das Volksfest lockt jährlich viele Besucher in die Kleinstadt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Volksfest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mitmachen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "যোগ দেওয়া",
+      "en": "to join in"
+    },
+    "examples": [
+      {
+        "de": "Wir spielen Verstecken! Willst du mitmachen?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "mit",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache mit",
+        "du": "machst mit",
+        "er": "macht mit",
+        "wir": "machen mit",
+        "ihr": "macht mit",
+        "sie": "machen mit"
+      },
+      "praeteritum": "machte mit",
+      "partizip2": "mitgemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mitmachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alles Gute!",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "শুভকামনা!",
+      "en": "all the best!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Glückwunsch",
+    "article": "der",
+    "plural": "Glückwünsche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "অভিনন্দন",
+      "en": "congratulations"
+    },
+    "examples": [
+      {
+        "de": "Die besten Glückwünsche zur Vermählung!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gl%C3%BCckwunsch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taufe",
+    "article": "die",
+    "plural": "Taufen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "খ্রিস্টীয় নামকরণ অনুষ্ঠান",
+      "en": "baptism, christening"
+    },
+    "examples": [
+      {
+        "de": "In der Taufe bekam er die Namen Maik Lothar Maximilian."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taufe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spielzeug",
+    "article": "das",
+    "plural": "Spielzeuge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "খেলনা",
+      "en": "toy"
+    },
+    "examples": [
+      {
+        "de": "Räume dein Spielzeug auf!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spielzeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überraschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "চমকে দেওয়া",
+      "en": "to surprise"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überrasche",
+        "du": "überraschst",
+        "er": "überrascht",
+        "wir": "überraschen",
+        "ihr": "überrascht",
+        "sie": "überraschen"
+      },
+      "praeteritum": "überraschte",
+      "partizip2": "überrascht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberraschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blumenstrauß",
+    "article": "der",
+    "plural": "Blumensträuße",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ফুলের তোড়া",
+      "en": "bunch of flowers"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blumenstrau%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Muttertag",
+    "article": "der",
+    "plural": "Muttertage",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "মা দিবস",
+      "en": "Mother's Day"
+    },
+    "examples": [
+      {
+        "de": "In Deutschland findet der Muttertag am zweiten Sonntag im Mai statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Muttertag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Advent",
+    "article": "der",
+    "plural": "Advente",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বড়দিনের আগের সপ্তাহগুলো",
+      "en": "Advent"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Advent",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "feierlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "উৎসবমুখর",
+      "en": "festive, solemn"
+    },
+    "examples": [
+      {
+        "de": "Mit feierlicher Stimme verkündete der Chef den neuen Großauftrag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/feierlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schmücken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "সাজানো",
+      "en": "to decorate"
+    },
+    "examples": [
+      {
+        "de": "Für den Ball schmückte sie sich mit ihrer wertvollen Perlenkette."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schmücke",
+        "du": "schmückst",
+        "er": "schmückt",
+        "wir": "schmücken",
+        "ihr": "schmückt",
+        "sie": "schmücken"
+      },
+      "praeteritum": "schmückte",
+      "partizip2": "geschmückt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schm%C3%BCcken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verschenken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "উপহার হিসেবে দিয়ে দেওয়া",
+      "en": "to give away"
+    },
+    "examples": [
+      {
+        "de": "Die Deutschen verschenken gern Bücher an Weihnachten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verschenke",
+        "du": "verschenkst",
+        "er": "verschenkt",
+        "wir": "verschenken",
+        "ihr": "verschenkt",
+        "sie": "verschenken"
+      },
+      "praeteritum": "verschenkte",
+      "partizip2": "verschenkt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verschenken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewinner",
+    "article": "der",
+    "plural": "Gewinner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বিজয়ী",
+      "en": "winner (male)"
+    },
+    "examples": [
+      {
+        "de": "Ein Gewinner hat gut Lachen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewinner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einen Preis gewinnen",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "পুরস্কার জেতা",
+      "en": "to win a prize"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "veranstalten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "আয়োজন করা",
+      "en": "to organise (an event)"
+    },
+    "examples": [
+      {
+        "de": "Er hat ein riesiges Fest veranstaltet."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "veranstalte",
+        "du": "veranstaltest",
+        "er": "veranstaltet",
+        "wir": "veranstalten",
+        "ihr": "veranstaltet",
+        "sie": "veranstalten"
+      },
+      "praeteritum": "veranstaltete",
+      "partizip2": "veranstaltet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/veranstalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tor",
+    "article": "das",
+    "plural": "Tore",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "গোল; ফটক",
+      "en": "goal; gate"
+    },
+    "examples": [
+      {
+        "de": "Öffnet das Tor!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schießen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "গুলি করা; (বল) মারা",
+      "en": "to shoot; to kick (a ball)"
+    },
+    "examples": [
+      {
+        "de": "Er schoss, ohne darüber nachzudenken, wohin."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schieße",
+        "du": "schießt",
+        "er": "schießt",
+        "wir": "schießen",
+        "ihr": "schießt",
+        "sie": "schießen"
+      },
+      "praeteritum": "schoss",
+      "partizip2": "geschossen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schie%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadion",
+    "article": "das",
+    "plural": "Stadien",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "স্টেডিয়াম",
+      "en": "stadium"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen zum Fußball ins Stadion."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weltmeister",
+    "article": "der",
+    "plural": "Weltmeister",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "বিশ্বচ্যাম্পিয়ন",
+      "en": "world champion"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weltmeister",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

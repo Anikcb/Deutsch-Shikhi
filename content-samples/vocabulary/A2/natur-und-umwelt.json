@@ -1,26 +1,5 @@
 [
   {
-    "word": "Natur",
-    "article": "die",
-    "plural": null,
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "প্রকৃতি",
-      "en": "nature"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Natur",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn",
-      "plural"
-    ]
-  },
-  {
     "word": "Umwelt",
     "article": "die",
     "plural": null,
@@ -97,56 +76,6 @@
     ]
   },
   {
-    "word": "Baum",
-    "article": "der",
-    "plural": "Bäume",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "গাছ, বৃক্ষ",
-      "en": "tree"
-    },
-    "examples": [
-      {
-        "de": "Die Verliebten haben ein Herz in den Baum geritzt."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Baum",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Blume",
-    "article": "die",
-    "plural": "Blumen",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "ফুল",
-      "en": "flower"
-    },
-    "examples": [
-      {
-        "de": "Eine schöne Blume, die du da gepflückt hast."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Blume",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
     "word": "Wald",
     "article": "der",
     "plural": "Wälder",
@@ -165,78 +94,6 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Wald",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Fluss",
-    "article": "der",
-    "plural": "Flüsse",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "নদী",
-      "en": "river"
-    },
-    "examples": [
-      {
-        "de": "Die größten Flüsse Deutschlands sind der Rhein, die Donau und die Elbe."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Fluss",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Himmel",
-    "article": "der",
-    "plural": "Himmel",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "আকাশ",
-      "en": "sky, firmament"
-    },
-    "examples": [
-      {
-        "de": "Wir mussten die Nacht unter freiem Himmel verbringen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Himmel",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Wolke",
-    "article": "die",
-    "plural": "Wolken",
-    "partOfSpeech": "noun",
-    "level": "A2",
-    "topic": "Natur und Umwelt",
-    "meanings": {
-      "bn": "মেঘ",
-      "en": "cloud"
-    },
-    "examples": [
-      {
-        "de": "Der Himmel ist mit Wolken bedeckt."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Wolke",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -269,19 +126,24 @@
     ]
   },
   {
-    "word": "Temperatur",
+    "word": "Welt",
     "article": "die",
-    "plural": "Temperaturen",
+    "plural": "Welten",
     "partOfSpeech": "noun",
     "level": "A2",
     "topic": "Natur und Umwelt",
     "meanings": {
-      "bn": "তাপমাত্রা",
-      "en": "temperature"
+      "bn": "পৃথিবী, বিশ্ব",
+      "en": "world"
     },
+    "examples": [
+      {
+        "de": "Ein Globus ist ein Modell der Welt."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Temperatur",
+      "url": "https://de.wiktionary.org/wiki/Welt",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -289,19 +151,69 @@
     ]
   },
   {
-    "word": "Müll",
+    "word": "Energie",
+    "article": "die",
+    "plural": "Energien",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "শক্তি",
+      "en": "energy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Energie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haustier",
+    "article": "das",
+    "plural": "Haustiere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "পোষা প্রাণী",
+      "en": "pet"
+    },
+    "examples": [
+      {
+        "de": "Die Kuh ist ein Haustier und Nutztier des Bauern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haustier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Naturschutz",
     "article": "der",
     "plural": null,
     "partOfSpeech": "noun",
     "level": "A2",
     "topic": "Natur und Umwelt",
     "meanings": {
-      "bn": "আবর্জনা, ময়লা",
-      "en": "garbage, refuse, rubbish"
+      "bn": "প্রকৃতি সংরক্ষণ",
+      "en": "nature conservation"
     },
+    "examples": [
+      {
+        "de": "Naturschutz dient der Erhaltung der Natur."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/M%C3%BCll",
+      "url": "https://de.wiktionary.org/wiki/Naturschutz",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -309,39 +221,321 @@
     ]
   },
   {
-    "word": "scheinen",
-    "partOfSpeech": "verb",
+    "word": "Kuh",
+    "article": "die",
+    "plural": "Kühe",
+    "partOfSpeech": "noun",
     "level": "A2",
     "topic": "Natur und Umwelt",
     "meanings": {
-      "bn": "আলো দেওয়া, মনে হওয়া",
-      "en": "shine; seem"
+      "bn": "গরু",
+      "en": "cow"
     },
     "examples": [
       {
-        "de": "Die Sonne hat den ganzen Tag geschienen."
+        "de": "Der Bauer melkt die Kuh."
       }
     ],
-    "verb": {
-      "auxiliary": "haben",
-      "praesens": {
-        "ich": "scheine",
-        "du": "scheinst",
-        "er": "scheint",
-        "wir": "scheinen",
-        "ihr": "scheint",
-        "sie": "scheinen"
-      },
-      "praeteritum": "schien",
-      "partizip2": "geschienen"
-    },
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/scheinen",
+      "url": "https://de.wiktionary.org/wiki/Kuh",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
       "meanings.bn"
+    ]
+  },
+  {
+    "word": "Region",
+    "article": "die",
+    "plural": "Regionen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "অঞ্চল",
+      "en": "region"
+    },
+    "examples": [
+      {
+        "de": "Die Region um den Bodensee lebt vom internationalen Austausch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Region",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schlange",
+    "article": "die",
+    "plural": "Schlangen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "সাপ; লাইন",
+      "en": "snake; queue"
+    },
+    "examples": [
+      {
+        "de": "Vorsicht, hier gibt’s Schlangen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schlange",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Luft",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "বাতাস",
+      "en": "air"
+    },
+    "examples": [
+      {
+        "de": "Könnte bitte jemand ein Fenster aufmachen, die Luft ist ja zum Schneiden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Luft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Bauernhof",
+    "article": "der",
+    "plural": "Bauernhöfe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "খামারবাড়ি",
+      "en": "farm"
+    },
+    "examples": [
+      {
+        "de": "Sie verbringt ihre Ferien jedes Jahr auf dem Bauernhof ihres Onkels."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bauernhof",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Holz",
+    "article": "das",
+    "plural": "Hölzer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "কাঠ",
+      "en": "wood"
+    },
+    "examples": [
+      {
+        "de": "Das Holz ist morsch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Holz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonnenaufgang",
+    "article": "der",
+    "plural": "Sonnenaufgänge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "সূর্যোদয়",
+      "en": "sunrise"
+    },
+    "examples": [
+      {
+        "de": "Sie wurden Zeugen eines fantastischen Sonnenaufgangs."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonnenaufgang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonnenuntergang",
+    "article": "der",
+    "plural": "Sonnenuntergänge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "সূর্যাস্ত",
+      "en": "sunset"
+    },
+    "examples": [
+      {
+        "de": "Am 22. September und am 21. März ist der Sonnenuntergang um 18:00 Uhr Ortszeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonnenuntergang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Elefant",
+    "article": "der",
+    "plural": "Elefanten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "হাতি",
+      "en": "elephant"
+    },
+    "examples": [
+      {
+        "de": "Elefanten haben Rüssel und Stoßzähne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Elefant",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Ente",
+    "article": "die",
+    "plural": "Enten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "হাঁস",
+      "en": "duck"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Teich schwimmen Enten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ente",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spinne",
+    "article": "die",
+    "plural": "Spinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "মাকড়সা",
+      "en": "spider"
+    },
+    "examples": [
+      {
+        "de": "Eine Spinne fängt viele Insekten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spinne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umweltfreundlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "পরিবেশবান্ধব",
+      "en": "environmentally friendly"
+    },
+    "examples": [
+      {
+        "de": "Das neue umweltfreundliche Verfahren spart gleichzeitig erhebliche Kosten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umweltfreundlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Plastik",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "প্লাস্টিক",
+      "en": "plastic"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Plastik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "article",
+      "plural"
     ]
   }
 ]

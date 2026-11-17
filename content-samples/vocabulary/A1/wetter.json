@@ -1,55 +1,8 @@
 [
   {
-    "word": "Wetter",
-    "article": "das",
-    "plural": "Wetter",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Wetter",
-    "meanings": {
-      "bn": "আবহাওয়া",
-      "en": "weather"
-    },
-    "examples": [
-      {
-        "de": "Morgen wird schönes Wetter."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Wetter",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Sonne",
-    "article": "die",
-    "plural": "Sonnen",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Wetter",
-    "meanings": {
-      "bn": "সূর্য",
-      "en": "sun"
-    },
-    "examples": [
-      {
-        "de": "Die Sonne geht auf."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Sonne",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
     "word": "Regen",
     "article": "der",
-    "plural": "Regen",
+    "plural": null,
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Wetter",
@@ -66,7 +19,10 @@
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Regen",
       "license": "CC BY-SA 4.0"
-    }
+    },
+    "needsReview": [
+      "plural"
+    ]
   },
   {
     "word": "Schnee",
@@ -87,6 +43,31 @@
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Schnee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonne",
+    "article": "die",
+    "plural": "Sonnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "সূর্য, রোদ",
+      "en": "sun"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne geht auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonne",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -116,6 +97,561 @@
     }
   },
   {
+    "word": "Wetter",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "আবহাওয়া",
+      "en": "weather"
+    },
+    "examples": [
+      {
+        "de": "Morgen wird schönes Wetter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "warm",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "গরম, উষ্ণ",
+      "en": "warm (wärmer, am wärmsten)"
+    },
+    "examples": [
+      {
+        "de": "Der Sommer war recht warm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/warm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kalt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "ঠান্ডা",
+      "en": "cold"
+    },
+    "examples": [
+      {
+        "de": "Ein kalter Wind wehte von Osten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "frieren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "ঠান্ডায় কাঁপা; জমে যাওয়া",
+      "en": "to be cold; to freeze"
+    },
+    "examples": [
+      {
+        "de": "Mich friert schon, wenn ich nur aus dem Fenster schaue."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "friere",
+        "du": "frierst",
+        "er": "friert",
+        "wir": "frieren",
+        "ihr": "friert",
+        "sie": "frieren"
+      },
+      "praeteritum": "fror",
+      "partizip2": "gefroren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/frieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heiß",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "গরম",
+      "en": "hot"
+    },
+    "examples": [
+      {
+        "de": "Jetzt ist mir aber heiß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hei%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kälte",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "ঠান্ডা, শীত",
+      "en": "cold, coldness"
+    },
+    "examples": [
+      {
+        "de": "Der Januar 2006 wurde berüchtigt durch seine Kälte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4lte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nass",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "ভেজা",
+      "en": "wet"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Regen ist das Gras nass."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "regnerisch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "বৃষ্টিময়",
+      "en": "rainy"
+    },
+    "examples": [
+      {
+        "de": "Während der nächsten Wochen ist mit regnerischem Wetter zu rechnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/regnerisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sonnig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "রৌদ্রোজ্জ্বল",
+      "en": "sunny"
+    },
+    "examples": [
+      {
+        "de": "Wir haben im Winter viele sonnige Tage."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sonnig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Temperatur",
+    "article": "die",
+    "plural": "Temperaturen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "তাপমাত্রা",
+      "en": "temperature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Temperatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "trocken",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "শুকনো",
+      "en": "dry"
+    },
+    "examples": [
+      {
+        "de": "Das Handtuch ist trocken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trocken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "windig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "বাতাস বইছে এমন",
+      "en": "windy"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Gipfel ist es oft sehr windig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/windig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bewölkt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "মেঘলা",
+      "en": "cloudy"
+    },
+    "examples": [
+      {
+        "de": "Der Himmel war gestern sehr bewölkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bew%C3%B6lkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Himmel",
+    "article": "der",
+    "plural": "Himmel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "আকাশ",
+      "en": "sky"
+    },
+    "examples": [
+      {
+        "de": "Wir mussten die Nacht unter freiem Himmel verbringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Himmel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heiter",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "রৌদ্রোজ্জ্বল; প্রফুল্ল",
+      "en": "bright, fair (weather); cheerful"
+    },
+    "examples": [
+      {
+        "de": "Alle waren in heiterer und ausgelassener Stimmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heiter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kühl",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "শীতল, ঠান্ডা ঠান্ডা",
+      "en": "cool"
+    },
+    "examples": [
+      {
+        "de": "Es ist kühler geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BChl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nebel",
+    "article": "der",
+    "plural": "Nebel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "কুয়াশা",
+      "en": "fog"
+    },
+    "examples": [
+      {
+        "de": "Nebel mit Sichtweiten unter 50 Meter behindert den Verkehr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nebel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neblig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "কুয়াশাচ্ছন্ন",
+      "en": "foggy"
+    },
+    "examples": [
+      {
+        "de": "Es ist heute sehr neblig draußen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neblig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "scheinen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "(সূর্য) আলো দেওয়া; মনে হওয়া",
+      "en": "to shine; to seem"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne hat den ganzen Tag geschienen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "scheine",
+        "du": "scheinst",
+        "er": "scheint",
+        "wir": "scheinen",
+        "ihr": "scheint",
+        "sie": "scheinen"
+      },
+      "praeteritum": "schien",
+      "partizip2": "geschienen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/scheinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wärme",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "উষ্ণতা, তাপ",
+      "en": "warmth, heat"
+    },
+    "examples": [
+      {
+        "de": "Die Wärme ihres Bettes wollte sie nicht missen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/W%C3%A4rme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wehen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "(বাতাস) বওয়া",
+      "en": "to blow (wind)"
+    },
+    "examples": [
+      {
+        "de": "Der Sturm weht übers Land."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wehe",
+        "du": "wehst",
+        "er": "weht",
+        "wir": "wehen",
+        "ihr": "weht",
+        "sie": "wehen"
+      },
+      "praeteritum": "wehte",
+      "partizip2": "geweht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wolke",
+    "article": "die",
+    "plural": "Wolken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "মেঘ",
+      "en": "cloud"
+    },
+    "examples": [
+      {
+        "de": "Der Himmel ist mit Wolken bedeckt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wolke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
     "word": "Grad",
     "article": "der",
     "plural": "Grade",
@@ -123,8 +659,8 @@
     "level": "A1",
     "topic": "Wetter",
     "meanings": {
-      "bn": "ডিগ্রি",
-      "en": "degree"
+      "bn": "ডিগ্রি (তাপমাত্রা)",
+      "en": "degree (temperature)"
     },
     "examples": [
       {

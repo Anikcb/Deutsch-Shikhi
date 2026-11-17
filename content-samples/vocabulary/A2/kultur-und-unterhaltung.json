@@ -1,0 +1,1610 @@
+[
+  {
+    "word": "Autor",
+    "article": "der",
+    "plural": "Autoren",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "লেখক",
+      "en": "author (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Autor dieses Buches heißt Umberto Eco."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Autor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Autorin",
+    "article": "die",
+    "plural": "Autorinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "লেখিকা",
+      "en": "author (female)"
+    },
+    "examples": [
+      {
+        "de": "Aha, das ist also die Autorin dieses Machwerks!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Autorin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Künstler",
+    "article": "der",
+    "plural": "Künstler",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "শিল্পী",
+      "en": "artist (male)"
+    },
+    "examples": [
+      {
+        "de": "Nicht nur Künstler produzieren Kunst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BCnstler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Künstlerin",
+    "article": "die",
+    "plural": "Künstlerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "শিল্পী (নারী)",
+      "en": "artist (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine große Künstlerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BCnstlerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Maler",
+    "article": "der",
+    "plural": "Maler",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "চিত্রশিল্পী",
+      "en": "painter (male)"
+    },
+    "examples": [
+      {
+        "de": "Guernica ist wohl das berühmteste Werk des Malers Picasso."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Maler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schauspieler",
+    "article": "der",
+    "plural": "Schauspieler",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অভিনেতা",
+      "en": "actor"
+    },
+    "examples": [
+      {
+        "de": "Er war mal ein berühmter Schauspieler in Hollywood."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schauspieler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schauspielerin",
+    "article": "die",
+    "plural": "Schauspielerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অভিনেত্রী",
+      "en": "actress"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schauspielerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "König",
+    "article": "der",
+    "plural": "Könige",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "রাজা",
+      "en": "king"
+    },
+    "examples": [
+      {
+        "de": "Der König stattete der Stadt einen Besuch ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%B6nig",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Königin",
+    "article": "die",
+    "plural": "Königinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "রানি",
+      "en": "queen"
+    },
+    "examples": [
+      {
+        "de": "Die Königin winkte huldvoll dem Volke zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%B6nigin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Biografie",
+    "article": "die",
+    "plural": "Biografien",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "জীবনী",
+      "en": "biography"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Biografie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Krimi",
+    "article": "der",
+    "plural": "Krimis",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গোয়েন্দা কাহিনি",
+      "en": "crime novel, crime film"
+    },
+    "examples": [
+      {
+        "de": "Wir waren heute im Kino und haben uns einen spannenden Krimi angesehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krimi",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Literatur",
+    "article": "die",
+    "plural": "Literaturen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "সাহিত্য",
+      "en": "literature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Literatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Roman",
+    "article": "der",
+    "plural": "Romane",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "উপন্যাস",
+      "en": "novel"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Roman",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tradition",
+    "article": "die",
+    "plural": "Traditionen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ঐতিহ্য",
+      "en": "tradition"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tradition",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kritik",
+    "article": "die",
+    "plural": "Kritiken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "সমালোচনা",
+      "en": "criticism; review"
+    },
+    "examples": [
+      {
+        "de": "Diese Kritik ist sehr gut aufbereitet und leicht verständlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kritik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kulturell",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "সাংস্কৃতিক",
+      "en": "cultural"
+    },
+    "examples": [
+      {
+        "de": "Museen sind kulturell bedeutsame Einrichtungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kulturell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rolle",
+    "article": "die",
+    "plural": "Rollen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ভূমিকা",
+      "en": "role"
+    },
+    "examples": [
+      {
+        "de": "Der Stuhl hat Rollen, er lässt sich leicht verschieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rolle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "traditionell",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ঐতিহ্যবাহী",
+      "en": "traditional"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/traditionell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "berühmt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "বিখ্যাত",
+      "en": "famous"
+    },
+    "examples": [
+      {
+        "de": "Fernando Vallejo ist ein berühmter Schriftsteller."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ber%C3%BChmt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klavier",
+    "article": "das",
+    "plural": "Klaviere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "পিয়ানো",
+      "en": "piano"
+    },
+    "examples": [
+      {
+        "de": "Ich spiele Klavier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klavier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "malen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ছবি আঁকা",
+      "en": "to paint"
+    },
+    "examples": [
+      {
+        "de": "(bildlich) Der Herbst malt die Wälder bunt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "male",
+        "du": "malst",
+        "er": "malt",
+        "wir": "malen",
+        "ihr": "malt",
+        "sie": "malen"
+      },
+      "praeteritum": "malte",
+      "partizip2": "gemalt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/malen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tanz",
+    "article": "der",
+    "plural": "Tänze",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "নাচ",
+      "en": "dance"
+    },
+    "examples": [
+      {
+        "de": "Die Schülerin wurde beim Abiball zum Tanz aufgefordert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tanz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tänzer",
+    "article": "der",
+    "plural": "Tänzer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "নৃত্যশিল্পী",
+      "en": "dancer (male)"
+    },
+    "examples": [
+      {
+        "de": "Das Mauerblümchen fand während des ganzen Abends keinen Tänzer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%A4nzer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Band",
+    "article": "die",
+    "plural": "Bands",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গানের দল",
+      "en": "band (music)"
+    },
+    "examples": [
+      {
+        "de": "Der Highway, ein Band aus Asphalt, verbindet die West- mit der Ostküste."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Band",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "article",
+      "plural"
+    ]
+  },
+  {
+    "word": "Bühne",
+    "article": "die",
+    "plural": "Bühnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "মঞ্চ",
+      "en": "stage"
+    },
+    "examples": [
+      {
+        "de": "Es traten vier als Indianer verkleidete Jungen auf die Bühne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BChne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Eintritt",
+    "article": "der",
+    "plural": "Eintritte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রবেশ; প্রবেশমূল্য",
+      "en": "entry; admission (fee)"
+    },
+    "examples": [
+      {
+        "de": "Der Eintritt in dieses Gebäude ist verboten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Eintritt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fan",
+    "article": "der",
+    "plural": "Fans",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ভক্ত",
+      "en": "fan"
+    },
+    "examples": [
+      {
+        "de": "Ich bin ihr größter Fan."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Festival",
+    "article": "das",
+    "plural": "Festivals",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "উৎসব",
+      "en": "festival"
+    },
+    "examples": [
+      {
+        "de": "Ich war letztes Jahr auf drei Festivals."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Festival",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gedicht",
+    "article": "das",
+    "plural": "Gedichte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "কবিতা",
+      "en": "poem"
+    },
+    "examples": [
+      {
+        "de": "Manche Menschen finden Trost in Gedichten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gedicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kunst",
+    "article": "die",
+    "plural": "Künste",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "শিল্পকলা",
+      "en": "art"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kunst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "live",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "সরাসরি",
+      "en": "live"
+    },
+    "examples": [
+      {
+        "de": "Die Fernsehübertragung ist live."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/live",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Programm",
+    "article": "das",
+    "plural": "Programme",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অনুষ্ঠানসূচি",
+      "en": "programme"
+    },
+    "examples": [
+      {
+        "de": "Hast du das neue Programm schon installiert?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Programm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sänger",
+    "article": "der",
+    "plural": "Sänger",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গায়ক",
+      "en": "singer (male)"
+    },
+    "examples": [
+      {
+        "de": "Wer war nochmal der Sänger von diesem Lied?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/S%C3%A4nger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sängerin",
+    "article": "die",
+    "plural": "Sängerinnen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গায়িকা",
+      "en": "singer (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/S%C3%A4ngerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Veranstaltung",
+    "article": "die",
+    "plural": "Veranstaltungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অনুষ্ঠান",
+      "en": "event"
+    },
+    "examples": [
+      {
+        "de": "Die Veranstaltung einer Messe ist ein enormer Aufwand."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Veranstaltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Führung",
+    "article": "die",
+    "plural": "Führungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গাইডসহ ভ্রমণ; নেতৃত্ব",
+      "en": "guided tour; leadership"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/F%C3%BChrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gemälde",
+    "article": "das",
+    "plural": "Gemälde",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "চিত্রকর্ম",
+      "en": "painting"
+    },
+    "examples": [
+      {
+        "de": "Als er vor dem Gemälde stand, machte er halt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gem%C3%A4lde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Architektur",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "স্থাপত্য",
+      "en": "architecture"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Architektur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Geige",
+    "article": "die",
+    "plural": "Geigen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "বেহালা",
+      "en": "violin"
+    },
+    "examples": [
+      {
+        "de": "Diese Geige besticht durch ihren warmen Klang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schriftsteller",
+    "article": "der",
+    "plural": "Schriftsteller",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "লেখক",
+      "en": "writer (male)"
+    },
+    "examples": [
+      {
+        "de": "Ah, das Buch scheint von demselben Schriftsteller zu sein wie das andere."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schriftsteller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stil",
+    "article": "der",
+    "plural": "Stile",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "শৈলী",
+      "en": "style"
+    },
+    "examples": [
+      {
+        "de": "Zum guten Stil beim Verfassen von Werken gehören Einleitung und Ausklang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufführung",
+    "article": "die",
+    "plural": "Aufführungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "পরিবেশনা",
+      "en": "performance"
+    },
+    "examples": [
+      {
+        "de": "Die Aufführung war diesmal ziemlich enttäuschend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auff%C3%BChrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Eintritt frei",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রবেশ বিনামূল্যে",
+      "en": "free admission"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "populär",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "জনপ্রিয়",
+      "en": "popular"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/popul%C3%A4r",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Publikum",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "দর্শক",
+      "en": "audience"
+    },
+    "examples": [
+      {
+        "de": "Das Publikum war begeistert vom Theaterstück."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Publikum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Reihe",
+    "article": "die",
+    "plural": "Reihen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "সারি; ধারাবাহিক",
+      "en": "row; series"
+    },
+    "examples": [
+      {
+        "de": "Die Soldaten traten in einer Reihe an; sie standen Schulter an Schulter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reihe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Theaterstück",
+    "article": "das",
+    "plural": "Theaterstücke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "নাটক",
+      "en": "play"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Theaterst%C3%BCck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorverkauf",
+    "article": "der",
+    "plural": "Vorverkäufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অগ্রিম টিকিট বিক্রি",
+      "en": "advance booking"
+    },
+    "examples": [
+      {
+        "de": "Im Vorverkauf sind Eintrittskarten häufig günstiger als an der Abendkasse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorverkauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brauch",
+    "article": "der",
+    "plural": "Bräuche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রথা",
+      "en": "custom"
+    },
+    "examples": [
+      {
+        "de": "Bei uns ist es Brauch, die Braut über die Schwelle zu tragen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brauch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Symbol",
+    "article": "das",
+    "plural": "Symbole",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রতীক",
+      "en": "symbol"
+    },
+    "examples": [
+      {
+        "de": "Jeanne d'Arc war ein Symbol des französischen Widerstands."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Symbol",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Religion",
+    "article": "die",
+    "plural": "Religionen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ধর্ম",
+      "en": "religion"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Religion",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "drehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ঘোরানো; (চলচ্চিত্র) শুটিং করা",
+      "en": "to turn; to shoot (a film)"
+    },
+    "examples": [
+      {
+        "de": "Wir müssen das Auto nur drehen, dann passt es schon in die Lücke."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "drehe",
+        "du": "drehst",
+        "er": "dreht",
+        "wir": "drehen",
+        "ihr": "dreht",
+        "sie": "drehen"
+      },
+      "praeteritum": "drehte",
+      "partizip2": "gedreht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/drehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "filmen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "ভিডিও করা",
+      "en": "to film"
+    },
+    "examples": [
+      {
+        "de": "Seit ich meine Videokamera habe, filme ich fast alles."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "filme",
+        "du": "filmst",
+        "er": "filmt",
+        "wir": "filmen",
+        "ihr": "filmt",
+        "sie": "filmen"
+      },
+      "praeteritum": "filmte",
+      "partizip2": "gefilmt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/filmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gesang",
+    "article": "der",
+    "plural": "Gesänge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "গান গাওয়া",
+      "en": "singing"
+    },
+    "examples": [
+      {
+        "de": "Der Gesang hat allen Zuhörern gefallen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Regisseur",
+    "article": "der",
+    "plural": "Regisseure",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "চলচ্চিত্র পরিচালক",
+      "en": "film director (male)"
+    },
+    "examples": [
+      {
+        "de": "Alfred Hitchcock war einer der berühmtesten Regisseure."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regisseur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Actionfilm",
+    "article": "der",
+    "plural": "Actionfilme",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অ্যাকশন ছবি",
+      "en": "action film"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Actionfilm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Drama",
+    "article": "das",
+    "plural": "Dramen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "নাটক",
+      "en": "drama"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Drama",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Drehbuch",
+    "article": "das",
+    "plural": "Drehbücher",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "চিত্রনাট্য",
+      "en": "screenplay"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Drehbuch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handlung",
+    "article": "die",
+    "plural": "Handlungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "কাহিনি; কাজ",
+      "en": "plot; action"
+    },
+    "examples": [
+      {
+        "de": "Sie hat sich zu einer unüberlegten Handlung hinreißen lassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Komödie",
+    "article": "die",
+    "plural": "Komödien",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "কমেডি",
+      "en": "comedy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kom%C3%B6die",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Thriller",
+    "article": "der",
+    "plural": "Thriller",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "থ্রিলার",
+      "en": "thriller"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Thriller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Worum geht es?",
+    "partOfSpeech": "phrase",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "এটা কী নিয়ে?",
+      "en": "what is it about?"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zuschauer",
+    "article": "der",
+    "plural": "Zuschauer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "দর্শক",
+      "en": "viewer, spectator (male)"
+    },
+    "examples": [
+      {
+        "de": "Die zahlreichen Zuschauer feuerten ihre Mannschaft lautstark an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zuschauer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Autogramm",
+    "article": "das",
+    "plural": "Autogramme",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "অটোগ্রাফ",
+      "en": "autograph"
+    },
+    "examples": [
+      {
+        "de": "Sie wollte unbedingt ein Autogramm von ihrem Star haben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Autogramm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Star",
+    "article": "der",
+    "plural": "Stars",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "তারকা",
+      "en": "star (celebrity)"
+    },
+    "examples": [
+      {
+        "de": "Stare fressen gerne Kirschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Star",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Talent",
+    "article": "das",
+    "plural": "Talente",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রতিভা",
+      "en": "talent"
+    },
+    "examples": [
+      {
+        "de": "Man muss sein Talent für das Musizieren unbedingt fördern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Talent",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auszeichnung",
+    "article": "die",
+    "plural": "Auszeichnungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "পুরস্কার",
+      "en": "award"
+    },
+    "examples": [
+      {
+        "de": "Die Auszeichnung der Soldaten erfolgte im Festsaal."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auszeichnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hauptrolle",
+    "article": "die",
+    "plural": "Hauptrollen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kultur und Unterhaltung",
+    "meanings": {
+      "bn": "প্রধান চরিত্র",
+      "en": "leading role"
+    },
+    "examples": [
+      {
+        "de": "Er träumt von einer Hauptrolle in einer anspruchsvollen Literaturverfilmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hauptrolle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

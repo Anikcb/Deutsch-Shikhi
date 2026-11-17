@@ -1,16 +1,16 @@
 [
   {
-    "word": "ja",
-    "partOfSpeech": "other",
+    "word": "andere",
+    "partOfSpeech": "pronoun",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "হ্যাঁ",
-      "en": "yes"
+      "bn": "অন্য",
+      "en": "other (anderer, andere, anderes)"
     },
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/ja",
+      "url": "https://de.wiktionary.org/wiki/andere",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -18,127 +18,22 @@
     ]
   },
   {
-    "word": "nein",
-    "partOfSpeech": "other",
-    "level": "A1",
-    "topic": "Wörter und Wendungen",
-    "meanings": {
-      "bn": "না",
-      "en": "no, nope, nay"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/nein",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "bitte",
-    "partOfSpeech": "other",
-    "level": "A1",
-    "topic": "Wörter und Wendungen",
-    "meanings": {
-      "bn": "দয়া করে",
-      "en": "please"
-    },
-    "examples": [
-      {
-        "de": "Gibst du mir das Buch bitte wieder."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/bitte",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "danke",
-    "partOfSpeech": "other",
-    "level": "A1",
-    "topic": "Wörter und Wendungen",
-    "meanings": {
-      "bn": "ধন্যবাদ",
-      "en": "thank you, thanks, cheers"
-    },
-    "examples": [
-      {
-        "de": "Danke für das Wiktionary!"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/danke",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "hallo",
-    "partOfSpeech": "other",
-    "level": "A1",
-    "topic": "Wörter und Wendungen",
-    "meanings": {
-      "bn": "হ্যালো",
-      "en": "hello"
-    },
-    "examples": [
-      {
-        "de": "Hallo, bist du vollkommen bescheuert?"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/hallo",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "tschüss",
-    "partOfSpeech": "other",
-    "level": "A1",
-    "topic": "Wörter und Wendungen",
-    "meanings": {
-      "bn": "বিদায়",
-      "en": "bye"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/tsch%C3%BCss",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "hier",
+    "word": "vielleicht",
     "partOfSpeech": "adverb",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "এখানে",
-      "en": "here"
+      "bn": "হয়তো",
+      "en": "maybe, perhaps"
     },
     "examples": [
       {
-        "de": "Ich bin hier geboren."
+        "de": "Vielleicht scheint morgen die Sonne."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/hier",
+      "url": "https://de.wiktionary.org/wiki/vielleicht",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -146,22 +41,22 @@
     ]
   },
   {
-    "word": "dort",
+    "word": "meist",
     "partOfSpeech": "adverb",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "ওখানে, সেখানে",
-      "en": "there"
+      "bn": "বেশিরভাগ সময়",
+      "en": "mostly, usually"
     },
     "examples": [
       {
-        "de": "Den Tisch dort möchten wir kaufen."
+        "de": "Er kommt meist gegen Abend."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/dort",
+      "url": "https://de.wiktionary.org/wiki/meist",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -169,22 +64,1159 @@
     ]
   },
   {
-    "word": "sehr",
-    "partOfSpeech": "adverb",
+    "word": "viele",
+    "partOfSpeech": "pronoun",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "খুব",
-      "en": "very"
+      "bn": "অনেক",
+      "en": "many"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/viele",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "es gibt",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আছে",
+      "en": "there is, there are"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zu",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দিকে, কাছে; খুব বেশি",
+      "en": "to; too (much)"
     },
     "examples": [
       {
-        "de": "Das ist sehr nett."
+        "de": "Er lief zu seiner Mutter."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/sehr",
+      "url": "https://de.wiktionary.org/wiki/zu",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dein",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তোমার",
+      "en": "your (informal)"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir gestern dein Auto ausgeliehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alle",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সবাই, সব",
+      "en": "all, everyone"
+    },
+    "examples": [
+      {
+        "de": "Das Bier ist alle, wir sollten neues kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/alle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommt drauf an.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "নির্ভর করে",
+      "en": "it depends"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das geht nicht.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা হবে না",
+      "en": "that won't work"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "von",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "থেকে; -এর",
+      "en": "from; of"
+    },
+    "examples": [
+      {
+        "de": "Der Zug fährt vom (von dem) Gleis 1."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/von",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bis",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পর্যন্ত",
+      "en": "until; as far as"
+    },
+    "examples": [
+      {
+        "de": "Bis nächsten Monat muss die Präsentation fertig sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das weiß ich leider nicht.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দুঃখিত, এটা আমি জানি না",
+      "en": "unfortunately I don't know that"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "als",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "চেয়ে; হিসেবে; যখন",
+      "en": "than; as; when"
+    },
+    "examples": [
+      {
+        "de": "Goliath war größer als David."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/als",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "genauso",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ঠিক একইভাবে",
+      "en": "just as, exactly as"
+    },
+    "examples": [
+      {
+        "de": "Wir sind wegen des Unwetters genauso schockiert wie ihr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/genauso",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wie",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কীভাবে, কেমন; মতো",
+      "en": "how; as, like"
+    },
+    "examples": [
+      {
+        "de": "Wie wird das Wetter morgen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auf Platz eins",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রথম স্থানে",
+      "en": "in first place"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ziemlich",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বেশ, মোটামুটি",
+      "en": "quite, rather"
+    },
+    "examples": [
+      {
+        "de": "Der Regen ist ziemlich stark."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ziemlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beide",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দুজনেই, উভয়",
+      "en": "both"
+    },
+    "examples": [
+      {
+        "de": "Wie, ich kann statt Papas auch Mamas Auto benutzen, beide Autos sind kaputt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beide",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dieser",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এই",
+      "en": "this (dieser, diese, dieses)"
+    },
+    "examples": [
+      {
+        "de": "Dieser Zug fährt nach Osten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dieser",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "egal",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "যায় আসে না, একই কথা",
+      "en": "all the same, it doesn't matter"
+    },
+    "examples": [
+      {
+        "de": "Das ist mir so was von egal!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/egal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dann",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তারপর",
+      "en": "then"
+    },
+    "examples": [
+      {
+        "de": "Wir kommen heute etwas später, dann wird es draußen schon dunkel sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zuerst",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রথমে",
+      "en": "first, at first"
+    },
+    "examples": [
+      {
+        "de": "Die Erdbeertörtchen waren zuerst alle."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuerst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "danach",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এরপর",
+      "en": "after that"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "allein",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "একা",
+      "en": "alone"
+    },
+    "examples": [
+      {
+        "de": "Bei dieser Unternehmung sind wir allein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/allein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "am",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-তে (যেমন: am Montag = সোমবারে)",
+      "en": "on the, at the (an dem)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/am",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leider",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দুর্ভাগ্যবশত",
+      "en": "unfortunately"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leider",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nach",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পরে; দিকে",
+      "en": "after; to (a place)"
+    },
+    "examples": [
+      {
+        "de": "veraltet: Sie reisen nach der Schweiz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vor",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আগে; সামনে",
+      "en": "before; in front of"
+    },
+    "examples": [
+      {
+        "de": "Das Altertum kam vor dem Mittelalter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das passt gut.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা ঠিক আছে, সুবিধা হবে",
+      "en": "that works, that suits me"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das geht.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা চলবে, সম্ভব",
+      "en": "that works, that's possible"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erst",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "মাত্র; তার আগে নয়; প্রথমে",
+      "en": "only; not until; first"
+    },
+    "examples": [
+      {
+        "de": "Erst musst du deine Eltern fragen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "noch",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এখনো; আরও",
+      "en": "still; yet; more"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/noch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nur",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "শুধু",
+      "en": "only"
+    },
+    "examples": [
+      {
+        "de": "Nur Gott kann uns jetzt noch helfen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schon",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ইতিমধ্যে, আগেই",
+      "en": "already"
+    },
+    "examples": [
+      {
+        "de": "Er konnte schon mit 5 Jahren lesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "natürlich",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অবশ্যই; স্বাভাবিকভাবে",
+      "en": "of course; naturally"
+    },
+    "examples": [
+      {
+        "de": "Er hat den Geburtstag natürlich vergessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nat%C3%BCrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jeder",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রত্যেক",
+      "en": "each, every (jeder, jede, jedes)"
+    },
+    "examples": [
+      {
+        "de": "Jeder Schuss war ein Treffer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jeder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weg",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দূরে, চলে গেছে",
+      "en": "away, gone"
+    },
+    "examples": [
+      {
+        "de": "Ich muss weg!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rest",
+    "article": "der",
+    "plural": "Reste",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বাকি অংশ",
+      "en": "rest, remainder"
+    },
+    "examples": [
+      {
+        "de": "Auf seinem Teller blieb noch ein kleiner Rest Fleisch liegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hoffentlich",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আশা করি",
+      "en": "hopefully"
+    },
+    "examples": [
+      {
+        "de": "Hoffentlich versetzt mein Freund mich heute nicht schon wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hoffentlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mit",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সাথে; দিয়ে, করে",
+      "en": "with; by (transport)"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe mit Freunden spazieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Das kann nicht sein.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা হতে পারে না!",
+      "en": "that can't be!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Loch",
+    "article": "das",
+    "plural": "Löcher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "গর্ত, ছিদ্র",
+      "en": "hole"
+    },
+    "examples": [
+      {
+        "de": "Die Sandwespen benutzen Löcher in der Uferböschung als Behausung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Loch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dazu",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সাথে, এর সাথে",
+      "en": "in addition, with it"
+    },
+    "examples": [
+      {
+        "de": "Noch zwei, drei Anzeigen dazu, und wir haben diese Zielgruppe gut abgedeckt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dazu",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lieblings-",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রিয় … (শব্দের শুরুতে বসে)",
+      "en": "favourite … (prefix)"
+    },
+    "examples": [
+      {
+        "de": "Grün ist meine Lieblingsfarbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lieblings-",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sache",
+    "article": "die",
+    "plural": "Sachen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "জিনিস",
+      "en": "thing"
+    },
+    "examples": [
+      {
+        "de": "Ich packe meine Sachen wieder ein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sache",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "am liebsten",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সবচেয়ে বেশি পছন্দ করে",
+      "en": "most of all, best of all"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "also",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তাহলে, সুতরাং",
+      "en": "so, therefore"
+    },
+    "examples": [
+      {
+        "de": "Es regnet und wir haben keinen Schirm dabei, also werden wir nass werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/also",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fast",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রায়",
+      "en": "almost"
+    },
+    "examples": [
+      {
+        "de": "Das sind fast drei Millionen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fast",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pro",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "প্রতি",
+      "en": "per"
+    },
+    "examples": [
+      {
+        "de": "Zum Grillen benötigen wir zwei Bratwürste pro Person."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pro",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "in Ordnung",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ঠিক আছে",
+      "en": "fine, all right, OK"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Liste",
+    "article": "die",
+    "plural": "Listen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তালিকা",
+      "en": "list"
+    },
+    "examples": [
+      {
+        "de": "Ihr Name steht leider nicht auf der Liste."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Liste",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zum Schluss",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "শেষে",
+      "en": "finally, at the end"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gar nichts",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কিছুই না",
+      "en": "nothing at all"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Glück",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ভাগ্য; সুখ",
+      "en": "luck; happiness"
+    },
+    "examples": [
+      {
+        "de": "Ich habe Glück in der Lotterie gehabt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gl%C3%BCck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nicht mehr",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আর না",
+      "en": "no longer, not any more"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "immer mehr",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দিন দিন বেশি",
+      "en": "more and more"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tipp",
+    "article": "der",
+    "plural": "Tipps",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পরামর্শ",
+      "en": "tip, hint"
+    },
+    "examples": [
+      {
+        "de": "Kannst Du mir einen Tipp geben, wie ich dieses Programm richtig konfiguriere?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tipp",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "und",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এবং, আর",
+      "en": "and"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne scheint und es ist warm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/und",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Problem",
+    "article": "das",
+    "plural": "Probleme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সমস্যা",
+      "en": "problem"
+    },
+    "examples": [
+      {
+        "de": "Wir haben ein schwerwiegendes Problem!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Problem",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -197,12 +1229,613 @@
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "-ও, এছাড়াও",
-      "en": "also, too, as well"
+      "bn": "-ও",
+      "en": "also, too"
     },
     "source": {
       "name": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/auch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nicht",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "না",
+      "en": "not"
+    },
+    "examples": [
+      {
+        "de": "Sie kommt nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "oder",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অথবা",
+      "en": "or"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ich bin",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমি (হই/আছি)",
+      "en": "I am"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "du bist",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তুমি (হও/আছ)",
+      "en": "you are (informal singular)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "er ist",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সে (ছেলে) (হয়/আছে)",
+      "en": "he is"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sie ist",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সে (মেয়ে) (হয়/আছে)",
+      "en": "she is"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "es ist",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এটা (হয়/আছে)",
+      "en": "it is"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wir sind",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমরা (হই/আছি)",
+      "en": "we are"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ihr seid",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তোমরা (হও/আছ)",
+      "en": "you are (informal plural)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sie sind",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তারা (হয়/আছে)",
+      "en": "they are"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wo",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোথায়",
+      "en": "where"
+    },
+    "examples": [
+      {
+        "de": "Wo bist du?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "was",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কী",
+      "en": "what"
+    },
+    "examples": [
+      {
+        "de": "Was ist denn das da?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/was",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wer",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কে",
+      "en": "who"
+    },
+    "examples": [
+      {
+        "de": "Wer hat an der Uhr gedreht?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wann",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কখন",
+      "en": "when"
+    },
+    "examples": [
+      {
+        "de": "Wann hast du Schluss gemacht?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "warum",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কেন",
+      "en": "why"
+    },
+    "examples": [
+      {
+        "de": "Er wusste nicht, warum sie ihn schlug."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/warum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wieso",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কেন",
+      "en": "why"
+    },
+    "examples": [
+      {
+        "de": "Er fragte sie, wieso sie ihn geschlagen habe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wieso",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weshalb",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কেন, কী কারণে",
+      "en": "why, for what reason"
+    },
+    "examples": [
+      {
+        "de": "Weshalb machst Du so ein trauriges Gesicht?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weshalb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "welcher",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোনটি",
+      "en": "which (welcher, welche, welches)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/welcher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wohin",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোথায় (কোন দিকে)",
+      "en": "where to"
+    },
+    "examples": [
+      {
+        "de": "Wohin gehst du?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wohin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "woher",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কোথা থেকে",
+      "en": "where from"
+    },
+    "examples": [
+      {
+        "de": "Woher kommst du?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/woher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wie viel",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কত",
+      "en": "how much"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mein",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমার",
+      "en": "my"
+    },
+    "examples": [
+      {
+        "de": "Er ist mein Taufpate."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sein",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তার (ছেলের); এর",
+      "en": "his; its"
+    },
+    "examples": [
+      {
+        "de": "Ein Mann und sein Auto, das ist ja bekanntlich eine Sache für sich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ihr",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "তার (মেয়ের); তাদের; তোমাদের",
+      "en": "her; their; your (informal plural)"
+    },
+    "examples": [
+      {
+        "de": "Ihr wisst, was ihr zu tun habt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ihr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unser",
+    "partOfSpeech": "pronoun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমাদের",
+      "en": "our"
+    },
+    "examples": [
+      {
+        "de": "Da sie nur wenig Gäste hatten, schätzten sie sich unser glücklich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unser",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aber",
+    "partOfSpeech": "conjunction",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কিন্তু",
+      "en": "but"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe, aber du bleibst hier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "keine Ahnung",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "জানি না, কোনো ধারণা নেই",
+      "en": "no idea"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gute Idee!",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ভালো বুদ্ধি!",
+      "en": "good idea!"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aus",
+    "partOfSpeech": "preposition",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "থেকে; ভেতর থেকে বাইরে",
+      "en": "from; out of"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zum",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-তে; -এর জন্য",
+      "en": "to the; for the (zu dem)"
+    },
+    "examples": [
+      {
+        "de": "Die Straße führt zum Rathaus der Stadt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ich weiß es nicht.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমি জানি না",
+      "en": "I don't know"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wieder",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আবার",
+      "en": "again"
+    },
+    "examples": [
+      {
+        "de": "Wieder stehst du in der Tür."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wieder",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -215,8 +1848,8 @@
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "সানন্দে, খুশি মনে",
-      "en": "gladly"
+      "bn": "সানন্দে",
+      "en": "gladly, with pleasure"
     },
     "examples": [
       {
@@ -233,13 +1866,26 @@
     ]
   },
   {
+    "word": "alles klar",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ঠিক আছে, বুঝেছি",
+      "en": "all right, got it"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
     "word": "viel",
     "partOfSpeech": "adverb",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
       "bn": "অনেক",
-      "en": "a lot, much, many"
+      "en": "a lot, much"
     },
     "examples": [
       {
@@ -262,7 +1908,7 @@
     "topic": "Wörter und Wendungen",
     "meanings": {
       "bn": "কম, অল্প",
-      "en": "little, a few"
+      "en": "little, not much"
     },
     "examples": [
       {
@@ -279,23 +1925,74 @@
     ]
   },
   {
-    "word": "zusammen",
+    "word": "Ich habe eine Idee.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "আমার মাথায় একটা বুদ্ধি এসেছে",
+      "en": "I have an idea"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lieber",
     "partOfSpeech": "adverb",
     "level": "A1",
     "topic": "Wörter und Wendungen",
     "meanings": {
-      "bn": "একসাথে",
-      "en": "together"
+      "bn": "বরং",
+      "en": "rather, preferably"
     },
     "examples": [
       {
-        "de": "Die Nachbarskinder spielten zusammen."
+        "de": "Ich tue das lieber als alles, was du mir bisher vorgeschlagen hast."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/zusammen",
+      "url": "https://de.wiktionary.org/wiki/lieber",
       "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Plan",
+    "article": "der",
+    "plural": "Pläne",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "পরিকল্পনা",
+      "en": "plan"
+    },
+    "examples": [
+      {
+        "de": "Der Plan sieht verschiedene Möglichkeiten vor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Plan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zum Beispiel",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "উদাহরণস্বরূপ",
+      "en": "for example"
     },
     "needsReview": [
       "meanings.bn"

@@ -1,0 +1,348 @@
+[
+  {
+    "word": "Hund",
+    "article": "der",
+    "plural": "Hunde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "কুকুর",
+      "en": "dog"
+    },
+    "examples": [
+      {
+        "de": "Der Hund bellt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hund",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Katze",
+    "article": "die",
+    "plural": "Katzen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "বিড়াল",
+      "en": "cat"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Katze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pferd",
+    "article": "das",
+    "plural": "Pferde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "ঘোড়া",
+      "en": "horse"
+    },
+    "examples": [
+      {
+        "de": "Das Pferd wiehert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pferd",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Vogel",
+    "article": "der",
+    "plural": "Vögel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "পাখি",
+      "en": "bird"
+    },
+    "examples": [
+      {
+        "de": "Ein Seeadler ist ein großer Vogel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vogel",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Blume",
+    "article": "die",
+    "plural": "Blumen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "ফুল",
+      "en": "flower"
+    },
+    "examples": [
+      {
+        "de": "Eine schöne Blume, die du da gepflückt hast."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blume",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Baum",
+    "article": "der",
+    "plural": "Bäume",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "গাছ",
+      "en": "tree"
+    },
+    "examples": [
+      {
+        "de": "Die Verliebten haben ein Herz in den Baum geritzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Baum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gras",
+    "article": "das",
+    "plural": "Gräser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "ঘাস",
+      "en": "grass"
+    },
+    "examples": [
+      {
+        "de": "Die Schafe fraßen saftiges Gras."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gras",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Natur",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "প্রকৃতি",
+      "en": "nature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Natur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Berg",
+    "article": "der",
+    "plural": "Berge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "পাহাড়, পর্বত",
+      "en": "mountain"
+    },
+    "examples": [
+      {
+        "de": "Die Berge grüßen uns."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Berg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "See",
+    "article": "der",
+    "plural": "Seen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "হ্রদ, লেক",
+      "en": "lake"
+    },
+    "examples": [
+      {
+        "de": "Ein ausgetrockneter See hat kein Wasser mehr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/See",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meer",
+    "article": "das",
+    "plural": "Meere",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "সমুদ্র, সাগর",
+      "en": "sea"
+    },
+    "examples": [
+      {
+        "de": "Ich fahre nächste Woche ans Meer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Meer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Strand",
+    "article": "der",
+    "plural": "Strände",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "সমুদ্রসৈকত",
+      "en": "beach"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen an den Strand."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Insel",
+    "article": "die",
+    "plural": "Inseln",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "দ্বীপ",
+      "en": "island"
+    },
+    "examples": [
+      {
+        "de": "Guernsey ist eine Insel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Insel",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Fluss",
+    "article": "der",
+    "plural": "Flüsse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "নদী",
+      "en": "river"
+    },
+    "examples": [
+      {
+        "de": "Die größten Flüsse Deutschlands sind der Rhein, die Donau und die Elbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fluss",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Blatt",
+    "article": "das",
+    "plural": "Blätter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Natur und Tiere",
+    "meanings": {
+      "bn": "পাতা",
+      "en": "leaf; sheet (of paper)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

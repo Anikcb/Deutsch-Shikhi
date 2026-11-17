@@ -1,23 +1,521 @@
 [
   {
-    "word": "Körper",
-    "article": "der",
-    "plural": "Körper",
+    "word": "Apotheke",
+    "article": "die",
+    "plural": "Apotheken",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "শরীর, দেহ",
-      "en": "body"
+      "bn": "ওষুধের দোকান, ফার্মেসি",
+      "en": "pharmacy"
     },
     "examples": [
       {
-        "de": "Tu mal was für deinen Körper!"
+        "de": "Fünfhundert Meter weiter auf der rechten Seite befindet sich eine Apotheke."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/K%C3%B6rper",
+      "url": "https://de.wiktionary.org/wiki/Apotheke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Krankenhaus",
+    "article": "das",
+    "plural": "Krankenhäuser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "হাসপাতাল",
+      "en": "hospital"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankenhaus",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Arzt",
+    "article": "der",
+    "plural": "Ärzte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ডাক্তার (পুরুষ)",
+      "en": "doctor (male)"
+    },
+    "examples": [
+      {
+        "de": "Ein Arzt hat gelernt, seinen Patienten zu helfen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notfall",
+    "article": "der",
+    "plural": "Notfälle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "জরুরি অবস্থা",
+      "en": "emergency"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schmerz",
+    "article": "der",
+    "plural": "Schmerzen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ব্যথা",
+      "en": "pain"
+    },
+    "examples": [
+      {
+        "de": "Der Täter fügte seinem Opfer mit einem Stock erhebliche Schmerzen zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schmerz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Medizin",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ওষুধ; চিকিৎসাবিদ্যা",
+      "en": "medicine"
+    },
+    "examples": [
+      {
+        "de": "Ich studiere Medizin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Medizin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Hilfe",
+    "article": "die",
+    "plural": "Hilfen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "সাহায্য",
+      "en": "help"
+    },
+    "examples": [
+      {
+        "de": "Es war eine große Hilfe, dass wir seinen PKW vorübergehend nutzen konnten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hilfe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feuer",
+    "article": "das",
+    "plural": "Feuer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "আগুন",
+      "en": "fire"
+    },
+    "examples": [
+      {
+        "de": "Hast du mal Feuer?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feuer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Gesundheit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্য",
+      "en": "health"
+    },
+    "examples": [
+      {
+        "de": "Ich gebe meiner Gesundheit den Vorrang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesundheit",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Krankheit",
+    "article": "die",
+    "plural": "Krankheiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "অসুখ, রোগ",
+      "en": "illness, disease"
+    },
+    "examples": [
+      {
+        "de": "Diese Krankheit wird auch vorübergehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "krank",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "অসুস্থ",
+      "en": "sick, ill"
+    },
+    "examples": [
+      {
+        "de": "Er muss im Bett liegen, weil er krank ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/krank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unfall",
+    "article": "der",
+    "plural": "Unfälle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "দুর্ঘটনা",
+      "en": "accident"
+    },
+    "examples": [
+      {
+        "de": "Ein Unfall ist schnell passiert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mir ist schlecht.",
+    "partOfSpeech": "phrase",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "আমার খারাপ লাগছে",
+      "en": "I feel sick"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gesund",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্যকর, সুস্থ",
+      "en": "healthy"
+    },
+    "examples": [
+      {
+        "de": "Ich bin vollkommen gesund."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gesund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Krankenpfleger",
+    "article": "der",
+    "plural": "Krankenpfleger",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "নার্স (পুরুষ)",
+      "en": "nurse (male)"
+    },
+    "examples": [
+      {
+        "de": "Der Krankenpfleger begleitete den Patienten zur Röntgenabteilung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankenpfleger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Krankenschwester",
+    "article": "die",
+    "plural": "Krankenschwestern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "নার্স (নারী)",
+      "en": "nurse (female)"
+    },
+    "examples": [
+      {
+        "de": "Krankenschwestern haben einen aufreibenden Beruf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankenschwester",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hand",
+    "article": "die",
+    "plural": "Hände",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "হাত",
+      "en": "hand"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hand",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Arzttermin",
+    "article": "der",
+    "plural": "Arzttermine",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ডাক্তারের অ্যাপয়েন্টমেন্ট",
+      "en": "doctor's appointment"
+    },
+    "examples": [
+      {
+        "de": "Am Donnerstag verpasste Johannes wegen eines Verkehrsstaus seinen Arzttermin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arzttermin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tablette",
+    "article": "die",
+    "plural": "Tabletten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ট্যাবলেট, বড়ি",
+      "en": "tablet, pill"
+    },
+    "examples": [
+      {
+        "de": "Hast du deine Tabletten schon genommen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tablette",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Creme",
+    "article": "die",
+    "plural": "Cremes",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "ক্রিম, মলম",
+      "en": "cream (for skin)"
+    },
+    "examples": [
+      {
+        "de": "Meine Hände sind voller Creme."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Creme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflaster",
+    "article": "das",
+    "plural": "Pflaster",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "প্লাস্টার, ব্যান্ড-এইড",
+      "en": "plaster (for a cut)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflaster",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Maske",
+    "article": "die",
+    "plural": "Masken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "মাস্ক",
+      "en": "mask"
+    },
+    "examples": [
+      {
+        "de": "Der Räuber trug eine Maske."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Maske",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Impfung",
+    "article": "die",
+    "plural": "Impfungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "টিকা",
+      "en": "vaccination"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Impfung",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -50,41 +548,19 @@
     ]
   },
   {
-    "word": "Auge",
-    "article": "das",
-    "plural": "Augen",
+    "word": "Bauch",
+    "article": "der",
+    "plural": "Bäuche",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "চোখ",
-      "en": "eye"
-    },
-    "examples": [
-      {
-        "de": "Ich kann das auf die Entfernung mit meinen Augen schlecht sehen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Auge",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Ohr",
-    "article": "das",
-    "plural": "Ohren",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "কান",
-      "en": "ear"
+      "bn": "পেট",
+      "en": "stomach, belly"
     },
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Ohr",
+      "url": "https://de.wiktionary.org/wiki/Bauch",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -92,28 +568,105 @@
     ]
   },
   {
-    "word": "Mund",
+    "word": "Rücken",
     "article": "der",
-    "plural": "Münder",
+    "plural": "Rücken",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "মুখ",
-      "en": "mouth"
+      "bn": "পিঠ",
+      "en": "back"
     },
     "examples": [
       {
-        "de": "Ich atme durch den Mund."
+        "de": "Du schnarchst, wenn du auf dem Rücken schläfst."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Mund",
+      "url": "https://de.wiktionary.org/wiki/R%C3%BCcken",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
       "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fieber",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "জ্বর",
+      "en": "fever"
+    },
+    "examples": [
+      {
+        "de": "Er lag mit 40 (Grad) Fieber im Bett."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fieber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Erkältung",
+    "article": "die",
+    "plural": "Erkältungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "সর্দি-ঠান্ডা",
+      "en": "cold (illness)"
+    },
+    "examples": [
+      {
+        "de": "Als er abends im T-Shirt nach Hause kam, holte er sich eine Erkältung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erk%C3%A4ltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Husten",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "কাশি",
+      "en": "cough"
+    },
+    "examples": [
+      {
+        "de": "Sein Husten wurde immer schlimmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Husten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
     ]
   },
   {
@@ -142,41 +695,24 @@
     ]
   },
   {
-    "word": "Hand",
-    "article": "die",
-    "plural": "Hände",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "হাত",
-      "en": "hand"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Hand",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Arm",
+    "word": "Hals",
     "article": "der",
-    "plural": "Arme",
+    "plural": "Hälse",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "বাহু, হাত",
-      "en": "arm"
+      "bn": "গলা; ঘাড়",
+      "en": "throat; neck"
     },
     "examples": [
       {
-        "de": "So lange Arme hat sie nicht."
+        "de": "Sie reckte den Hals, um zu sehen, was vor sich ging."
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Arm",
+      "url": "https://de.wiktionary.org/wiki/Hals",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -184,49 +720,19 @@
     ]
   },
   {
-    "word": "Bein",
-    "article": "das",
-    "plural": "Beine",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "পা",
-      "en": "leg"
-    },
-    "examples": [
-      {
-        "de": "Das machen nur die Beine von Dolores."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Bein",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Fuß",
+    "word": "Notarzt",
     "article": "der",
-    "plural": "Füße",
+    "plural": "Notärzte",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "পায়ের পাতা, পা",
-      "en": "foot"
+      "bn": "জরুরি ডাক্তার",
+      "en": "emergency doctor"
     },
-    "examples": [
-      {
-        "de": "Der Fuß ist mit dem Unterschenkel gelenkig verbunden."
-      }
-    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Fu%C3%9F",
+      "url": "https://de.wiktionary.org/wiki/Notarzt",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -234,19 +740,24 @@
     ]
   },
   {
-    "word": "Bauch",
+    "word": "Krankenwagen",
     "article": "der",
-    "plural": "Bäuche",
+    "plural": "Krankenwagen",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "পেট",
-      "en": "belly, stomach"
+      "bn": "অ্যাম্বুলেন্স",
+      "en": "ambulance"
     },
+    "examples": [
+      {
+        "de": "Der Krankenwagen fährt dich sofort ins Krankenhaus."
+      }
+    ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Bauch",
+      "url": "https://de.wiktionary.org/wiki/Krankenwagen",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [
@@ -254,185 +765,49 @@
     ]
   },
   {
-    "word": "Arzt",
+    "word": "Versicherung",
+    "article": "die",
+    "plural": "Versicherungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Körper und Gesundheit",
+    "meanings": {
+      "bn": "বিমা",
+      "en": "insurance"
+    },
+    "examples": [
+      {
+        "de": "Ich habe eine Versicherung gegen Diebstahl abgeschlossen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versicherung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahnarzt",
     "article": "der",
-    "plural": "Ärzte",
+    "plural": "Zahnärzte",
     "partOfSpeech": "noun",
     "level": "A1",
     "topic": "Körper und Gesundheit",
     "meanings": {
-      "bn": "ডাক্তার",
-      "en": "doctor, physician, doc"
+      "bn": "দাঁতের ডাক্তার",
+      "en": "dentist (male)"
     },
     "examples": [
       {
-        "de": "Ein Arzt hat gelernt, seinen Patienten zu helfen."
+        "de": "Wer geht schon gerne zum Zahnarzt?"
       }
     ],
     "source": {
       "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Arzt",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Ärztin",
-    "article": "die",
-    "plural": "Ärztinnen",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "ডাক্তার (মহিলা)",
-      "en": "doctor (female)"
-    },
-    "examples": [
-      {
-        "de": "Meine Ärztin hat mir dieses Medikament empfohlen."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/%C3%84rztin",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Krankenhaus",
-    "article": "das",
-    "plural": "Krankenhäuser",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "হাসপাতাল",
-      "en": "hospital"
-    },
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Krankenhaus",
-      "license": "CC BY-SA 4.0"
-    }
-  },
-  {
-    "word": "Apotheke",
-    "article": "die",
-    "plural": "Apotheken",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "ওষুধের দোকান, ফার্মেসি",
-      "en": "pharmacy"
-    },
-    "examples": [
-      {
-        "de": "Fünfhundert Meter weiter auf der rechten Seite befindet sich eine Apotheke."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Apotheke",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "Tablette",
-    "article": "die",
-    "plural": "Tabletten",
-    "partOfSpeech": "noun",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "বড়ি, ট্যাবলেট",
-      "en": "tablet, pill"
-    },
-    "examples": [
-      {
-        "de": "Hast du deine Tabletten schon genommen?"
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/Tablette",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "krank",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "অসুস্থ",
-      "en": "ill, sick"
-    },
-    "examples": [
-      {
-        "de": "Er muss im Bett liegen, weil er krank ist."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/krank",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "gesund",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "সুস্থ",
-      "en": "healthy"
-    },
-    "examples": [
-      {
-        "de": "Ich bin vollkommen gesund."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/gesund",
-      "license": "CC BY-SA 4.0"
-    },
-    "needsReview": [
-      "meanings.bn"
-    ]
-  },
-  {
-    "word": "müde",
-    "partOfSpeech": "adjective",
-    "level": "A1",
-    "topic": "Körper und Gesundheit",
-    "meanings": {
-      "bn": "ক্লান্ত",
-      "en": "sleepy, tired"
-    },
-    "examples": [
-      {
-        "de": "Wenn ich müde bin, gehe ich zu Bett."
-      }
-    ],
-    "source": {
-      "name": "Wiktionary",
-      "url": "https://de.wiktionary.org/wiki/m%C3%BCde",
+      "url": "https://de.wiktionary.org/wiki/Zahnarzt",
       "license": "CC BY-SA 4.0"
     },
     "needsReview": [

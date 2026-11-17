@@ -1,0 +1,1271 @@
+[
+  {
+    "word": "Herd",
+    "article": "der",
+    "plural": "Herde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "চুলা",
+      "en": "stove, cooker"
+    },
+    "examples": [
+      {
+        "de": "Stell den Kessel auf den Herd!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herd",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kühlschrank",
+    "article": "der",
+    "plural": "Kühlschränke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ফ্রিজ",
+      "en": "fridge, refrigerator"
+    },
+    "examples": [
+      {
+        "de": "Immer wenn man die Tür des Kühlschrankes öffnet, brennt darin Licht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spüle",
+    "article": "die",
+    "plural": "Spülen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "রান্নাঘরের সিংক",
+      "en": "kitchen sink"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sp%C3%BCle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Waschmaschine",
+    "article": "die",
+    "plural": "Waschmaschinen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "কাপড় ধোয়ার মেশিন",
+      "en": "washing machine"
+    },
+    "examples": [
+      {
+        "de": "Der Hausmann wäscht die Wäsche in der Waschmaschine."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Waschmaschine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "duschen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "শাওয়ারে গোসল করা",
+      "en": "to shower"
+    },
+    "examples": [
+      {
+        "de": "Sie duscht den Jungen, damit er sauber wird."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "dusche",
+        "du": "duschst",
+        "er": "duscht",
+        "wir": "duschen",
+        "ihr": "duscht",
+        "sie": "duschen"
+      },
+      "praeteritum": "duschte",
+      "partizip2": "geduscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/duschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "putzen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "পরিষ্কার করা",
+      "en": "to clean"
+    },
+    "examples": [
+      {
+        "de": "Ich müsste dringend Fenster putzen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "putze",
+        "du": "putzt",
+        "er": "putzt",
+        "wir": "putzen",
+        "ihr": "putzt",
+        "sie": "putzen"
+      },
+      "praeteritum": "putzte",
+      "partizip2": "geputzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/putzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Föhn",
+    "article": "der",
+    "plural": "Föhne",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "চুল শুকানোর যন্ত্র",
+      "en": "hair dryer"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/F%C3%B6hn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handtuch",
+    "article": "das",
+    "plural": "Handtücher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "তোয়ালে, গামছা",
+      "en": "towel"
+    },
+    "examples": [
+      {
+        "de": "Er nahm ein sauberes Handtuch aus dem Schrank."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handtuch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "waschen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ধোয়া",
+      "en": "to wash"
+    },
+    "examples": [
+      {
+        "de": "Wasch dir die Hände, bevor du zu Tisch gehst!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wasche",
+        "du": "wäschst",
+        "er": "wäscht",
+        "wir": "waschen",
+        "ihr": "wascht",
+        "sie": "waschen"
+      },
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/waschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gerät",
+    "article": "das",
+    "plural": "Geräte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "যন্ত্র",
+      "en": "device, appliance"
+    },
+    "examples": [
+      {
+        "de": "Der Werkzeugschrank ist voll mit Geräten aller Art."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ger%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abwaschen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "থালাবাসন ধোয়া",
+      "en": "to wash up"
+    },
+    "examples": [
+      {
+        "de": "Sie wusch ihrem Sohn den Schmutz vom Gesicht ab."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wasche ab",
+        "du": "wäschst ab",
+        "er": "wäscht ab",
+        "wir": "waschen ab",
+        "ihr": "wascht ab",
+        "sie": "waschen ab"
+      },
+      "praeteritum": "wusch ab",
+      "partizip2": "abgewaschen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abwaschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschirr",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "থালাবাসন",
+      "en": "dishes, crockery"
+    },
+    "examples": [
+      {
+        "de": "Wir haben uns neues Geschirr gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschirr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "spülen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ধুয়ে ফেলা; থালাবাসন ধোয়া",
+      "en": "to rinse; to wash the dishes"
+    },
+    "examples": [
+      {
+        "de": "Man muss das Geschirr nach jedem Essen spülen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spüle",
+        "du": "spülst",
+        "er": "spült",
+        "wir": "spülen",
+        "ihr": "spült",
+        "sie": "spülen"
+      },
+      "praeteritum": "spülte",
+      "partizip2": "gespült"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%BClen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Staubsauger",
+    "article": "der",
+    "plural": "Staubsauger",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ভ্যাকুয়াম ক্লিনার",
+      "en": "vacuum cleaner"
+    },
+    "examples": [
+      {
+        "de": "Unser Staubsauger ist defekt, er saugt nur noch mit halber Kraft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Staubsauger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "saugen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ভ্যাকুয়াম করা",
+      "en": "to vacuum"
+    },
+    "examples": [
+      {
+        "de": "Das Kalb sog heftig am Euter."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sauge",
+        "du": "saugst",
+        "er": "saugt",
+        "wir": "saugen",
+        "ihr": "saugt",
+        "sie": "saugen"
+      },
+      "praeteritum": "saugte",
+      "partizip2": "gesaugt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/saugen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hausarbeit",
+    "article": "die",
+    "plural": "Hausarbeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ঘরের কাজ",
+      "en": "housework"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausarbeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abtrocknen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "মুছে শুকানো",
+      "en": "to dry (the dishes)"
+    },
+    "examples": [
+      {
+        "de": "Er trocknete die gesäuberten Kochtöpfe mit einem Geschirrtuch ab."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trockne ab",
+        "du": "trocknest ab",
+        "er": "trocknet ab",
+        "wir": "trocknen ab",
+        "ihr": "trocknet ab",
+        "sie": "trocknen ab"
+      },
+      "praeteritum": "trocknete ab",
+      "partizip2": "abgetrocknet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abtrocknen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufhängen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ঝুলিয়ে রাখা",
+      "en": "to hang up"
+    },
+    "examples": [
+      {
+        "de": "Hier ist die Garderobe, wo ihr eure Sachen aufhängen könnt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "hänge auf",
+        "du": "hängst auf",
+        "er": "hängt auf",
+        "wir": "hängen auf",
+        "ihr": "hängt auf",
+        "sie": "hängen auf"
+      },
+      "praeteritum": "hängte auf",
+      "partizip2": "aufgehängt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufh%C3%A4ngen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufräumen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "গুছিয়ে রাখা",
+      "en": "to tidy up"
+    },
+    "examples": [
+      {
+        "de": "Räum dein Zimmer auf!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "räume auf",
+        "du": "räumst auf",
+        "er": "räumt auf",
+        "wir": "räumen auf",
+        "ihr": "räumt auf",
+        "sie": "räumen auf"
+      },
+      "praeteritum": "räumte auf",
+      "partizip2": "aufgeräumt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufr%C3%A4umen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besen",
+    "article": "der",
+    "plural": "Besen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ঝাড়ু",
+      "en": "broom"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einräumen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "গুছিয়ে তুলে রাখা",
+      "en": "to put away; to load (the dishwasher)"
+    },
+    "examples": [
+      {
+        "de": "Wir wollen zu zweit das Zimmer einräumen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "räume ein",
+        "du": "räumst ein",
+        "er": "räumt ein",
+        "wir": "räumen ein",
+        "ihr": "räumt ein",
+        "sie": "räumen ein"
+      },
+      "praeteritum": "räumte ein",
+      "partizip2": "eingeräumt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einr%C3%A4umen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haushalt",
+    "article": "der",
+    "plural": "Haushalte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "সংসার, ঘরকন্না",
+      "en": "household; housework"
+    },
+    "examples": [
+      {
+        "de": "Der Haushalt des Betriebes geriet in Schieflage."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haushalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kehren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ঝাড়ু দেওয়া",
+      "en": "to sweep"
+    },
+    "examples": [
+      {
+        "de": "Wir sollten mal den Bürgersteig kehren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kehre",
+        "du": "kehrst",
+        "er": "kehrt",
+        "wir": "kehren",
+        "ihr": "kehrt",
+        "sie": "kehren"
+      },
+      "praeteritum": "kehrte",
+      "partizip2": "gekehrt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kehren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spülmaschine",
+    "article": "die",
+    "plural": "Spülmaschinen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "থালাবাসন ধোয়ার মেশিন",
+      "en": "dishwasher"
+    },
+    "examples": [
+      {
+        "de": "Spülmaschinen werden in vielen Bereichen verwendet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sp%C3%BClmaschine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wäsche",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ধোয়ার কাপড়",
+      "en": "laundry"
+    },
+    "examples": [
+      {
+        "de": "Ich muss noch die Wäsche bügeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/W%C3%A4sche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Ofen",
+    "article": "der",
+    "plural": "Öfen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ওভেন, চুলা",
+      "en": "oven"
+    },
+    "examples": [
+      {
+        "de": "Morgen heizen wir den Ofen an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ofen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pfanne",
+    "article": "die",
+    "plural": "Pfannen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ফ্রাইং প্যান, কড়াই",
+      "en": "frying pan"
+    },
+    "examples": [
+      {
+        "de": "Man kann Eier in der Pfanne braten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pfanne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahnpasta",
+    "article": "die",
+    "plural": "Zahnpasten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "টুথপেস্ট",
+      "en": "toothpaste"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahnpasta",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahnbürste",
+    "article": "die",
+    "plural": "Zahnbürsten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "টুথব্রাশ",
+      "en": "toothbrush"
+    },
+    "examples": [
+      {
+        "de": "Nach drei Monaten Benutzung sollte man seine Zahnbürste austauschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahnb%C3%BCrste",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Seife",
+    "article": "die",
+    "plural": "Seifen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "সাবান",
+      "en": "soap"
+    },
+    "examples": [
+      {
+        "de": "Das Stück Seife ist schon fast aufgebraucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Seife",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Shampoo",
+    "article": "das",
+    "plural": "Shampoos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "শ্যাম্পু",
+      "en": "shampoo"
+    },
+    "examples": [
+      {
+        "de": "Der Friseur wusch der Kundin das Haar mit wohlriechendem Shampoo."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Shampoo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rasierer",
+    "article": "der",
+    "plural": "Rasierer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "রেজার",
+      "en": "razor, shaver"
+    },
+    "examples": [
+      {
+        "de": "Ich bin heute unrasiert, weil gestern mein Rasierer kaputt gegangen ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rasierer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Deo",
+    "article": "das",
+    "plural": "Deos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ডিওডোরেন্ট",
+      "en": "deodorant"
+    },
+    "examples": [
+      {
+        "de": "Sein neues Deo hat einen sehr starken Duft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Deo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Parfüm",
+    "article": "das",
+    "plural": "Parfüms",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "সুগন্ধি, পারফিউম",
+      "en": "perfume"
+    },
+    "examples": [
+      {
+        "de": "Dieses Parfüm ist mir zu aufdringlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Parf%C3%BCm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müll",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ময়লা, আবর্জনা",
+      "en": "rubbish, garbage"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mülltonne",
+    "article": "die",
+    "plural": "Mülltonnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ময়লার বড় ডাস্টবিন",
+      "en": "wheelie bin"
+    },
+    "examples": [
+      {
+        "de": "Hast du die Mülltonne nach draußen gestellt?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BClltonne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Strom",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "বিদ্যুৎ",
+      "en": "electricity"
+    },
+    "examples": [
+      {
+        "de": "Der Strom der Flüchtlinge reißt nicht ab; es fliehen weitere Menschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strom",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Trockner",
+    "article": "der",
+    "plural": "Trockner",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "কাপড় শুকানোর মেশিন",
+      "en": "tumble dryer"
+    },
+    "examples": [
+      {
+        "de": "Nicht alle Kleidungsstücke sind für den Trockner geeignet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trockner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bügeleisen",
+    "article": "das",
+    "plural": "Bügeleisen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ইস্ত্রি",
+      "en": "iron (for clothes)"
+    },
+    "examples": [
+      {
+        "de": "Das Bügeleisen ist heiß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCgeleisen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lappen",
+    "article": "der",
+    "plural": "Lappen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ন্যাকড়া",
+      "en": "cloth, rag"
+    },
+    "examples": [
+      {
+        "de": "Du kannst den Lack mit einem Lappen polieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lappen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Waschmittel",
+    "article": "das",
+    "plural": "Waschmittel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "কাপড় কাচার সাবান",
+      "en": "washing powder, detergent"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Waschmittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mülleimer",
+    "article": "der",
+    "plural": "Mülleimer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "ময়লার ঝুড়ি",
+      "en": "bin"
+    },
+    "examples": [
+      {
+        "de": "Der Mülleimer müsste mal wieder geleert werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BClleimer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mikrowelle",
+    "article": "die",
+    "plural": "Mikrowellen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "মাইক্রোওয়েভ",
+      "en": "microwave"
+    },
+    "examples": [
+      {
+        "de": "Mikrowellen werden häufig zur Wärmeerzeugung eingesetzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mikrowelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wasserkocher",
+    "article": "der",
+    "plural": "Wasserkocher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "কেটলি",
+      "en": "kettle"
+    },
+    "examples": [
+      {
+        "de": "Der neue Wasserkocher steht in der Küche."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wasserkocher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Topf",
+    "article": "der",
+    "plural": "Töpfe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "হাঁড়ি",
+      "en": "pot, saucepan"
+    },
+    "examples": [
+      {
+        "de": "Die Pflanze wächst in einem Topf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Topf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besteck",
+    "article": "das",
+    "plural": "Bestecke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "চামচ, কাঁটাচামচ ও ছুরি",
+      "en": "cutlery"
+    },
+    "examples": [
+      {
+        "de": "Mit sauberem Besteck schmeckt es besser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besteck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reinigung",
+    "article": "die",
+    "plural": "Reinigungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Haushalt",
+    "meanings": {
+      "bn": "পরিষ্কার করা; লন্ড্রি",
+      "en": "cleaning; dry cleaner's"
+    },
+    "examples": [
+      {
+        "de": "Die Reinigung eines Kleides kann teuer sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reinigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

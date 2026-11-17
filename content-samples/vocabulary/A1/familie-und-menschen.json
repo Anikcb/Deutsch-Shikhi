@@ -1,0 +1,1235 @@
+[
+  {
+    "word": "Familie",
+    "article": "die",
+    "plural": "Familien",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "পরিবার",
+      "en": "family"
+    },
+    "examples": [
+      {
+        "de": "Meine Familie ist groß.",
+        "bn": "আমার পরিবার বড়।",
+        "en": "My family is big."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Familie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Freund",
+    "article": "der",
+    "plural": "Freunde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বন্ধু (ছেলে); প্রেমিক",
+      "en": "friend (male); boyfriend"
+    },
+    "examples": [
+      {
+        "de": "Er ist mein bester Freund."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mann",
+    "article": "der",
+    "plural": "Männer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "পুরুষ, লোক; স্বামী",
+      "en": "man; husband"
+    },
+    "examples": [
+      {
+        "de": "Er ist ein kluger Mann."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frau",
+    "article": "die",
+    "plural": "Frauen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস",
+      "en": "woman; wife; Mrs."
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine berufstätige Frau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kind",
+    "article": "das",
+    "plural": "Kinder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "শিশু, বাচ্চা",
+      "en": "child"
+    },
+    "examples": [
+      {
+        "de": "Das Kind spielt im Garten.",
+        "bn": "শিশুটি বাগানে খেলছে।",
+        "en": "The child is playing in the garden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kind",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Baby",
+    "article": "das",
+    "plural": "Babys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ছোট বাচ্চা, শিশু",
+      "en": "baby"
+    },
+    "examples": [
+      {
+        "de": "Ihr habt aber ein sehr süßes Baby!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Baby",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mutter",
+    "article": "die",
+    "plural": "Mütter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "মা",
+      "en": "mother"
+    },
+    "examples": [
+      {
+        "de": "Meine Mutter heißt Anna.",
+        "bn": "আমার মায়ের নাম আনা।",
+        "en": "My mother's name is Anna."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mutter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "examples"
+    ]
+  },
+  {
+    "word": "Vater",
+    "article": "der",
+    "plural": "Väter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বাবা",
+      "en": "father"
+    },
+    "examples": [
+      {
+        "de": "Mein Vater arbeitet in Dhaka.",
+        "bn": "আমার বাবা ঢাকায় কাজ করেন।",
+        "en": "My father works in Dhaka."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vater",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Bruder",
+    "article": "der",
+    "plural": "Brüder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ভাই",
+      "en": "brother"
+    },
+    "examples": [
+      {
+        "de": "Ich habe einen Bruder.",
+        "bn": "আমার একজন ভাই আছে।",
+        "en": "I have a brother."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bruder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "examples"
+    ]
+  },
+  {
+    "word": "Schwester",
+    "article": "die",
+    "plural": "Schwestern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বোন",
+      "en": "sister"
+    },
+    "examples": [
+      {
+        "de": "Meine Schwester ist zehn Jahre alt.",
+        "bn": "আমার বোনের বয়স দশ বছর।",
+        "en": "My sister is ten years old."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schwester",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Oma",
+    "article": "die",
+    "plural": "Omas",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "দাদি, নানি",
+      "en": "grandma"
+    },
+    "examples": [
+      {
+        "de": "Meine Oma arbeitet in einem Supermarkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Oma",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Opa",
+    "article": "der",
+    "plural": "Opas",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "দাদা, নানা",
+      "en": "grandpa"
+    },
+    "examples": [
+      {
+        "de": "Mein Opa arbeitet in einem Supermarkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Opa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bekannte",
+    "article": "der",
+    "plural": "Bekannten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "পরিচিত লোক",
+      "en": "acquaintance (der/die Bekannte)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachbar",
+    "article": "der",
+    "plural": "Nachbarn",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "প্রতিবেশী (পুরুষ)",
+      "en": "neighbour (male)"
+    },
+    "examples": [
+      {
+        "de": "Unsere Nachbarn vertragen sich untereinander sehr gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachbarin",
+    "article": "die",
+    "plural": "Nachbarinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "প্রতিবেশী (নারী)",
+      "en": "neighbour (female)"
+    },
+    "examples": [
+      {
+        "de": "Meine Nachbarin lüftet jeden Morgen um halb neun ihr Schlafzimmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachbarin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Cousine",
+    "article": "die",
+    "plural": "Cousinen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "চাচাতো/মামাতো/খালাতো/ফুফাতো বোন",
+      "en": "cousin (female)"
+    },
+    "examples": [
+      {
+        "de": "Meine Cousine ist auch eine schöne Frau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Cousine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Cousin",
+    "article": "der",
+    "plural": "Cousins",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "চাচাতো/মামাতো/খালাতো/ফুফাতো ভাই",
+      "en": "cousin (male)"
+    },
+    "examples": [
+      {
+        "de": "Mein Cousin Markus B. ist ein toller Mensch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Cousin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hausfrau",
+    "article": "die",
+    "plural": "Hausfrauen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "গৃহিণী",
+      "en": "housewife"
+    },
+    "examples": [
+      {
+        "de": "Hausfrau ist ein sehr anstrengender Beruf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausfrau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hausmann",
+    "article": "der",
+    "plural": "Hausmänner",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ঘরের কাজ করা স্বামী",
+      "en": "househusband"
+    },
+    "examples": [
+      {
+        "de": "Da seine Frau im Krankenhaus liegt, ist er zur Zeit der Hausmann."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausmann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschwister",
+    "article": "das",
+    "plural": "Geschwister",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ভাইবোন",
+      "en": "siblings"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschwister",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Großeltern",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "দাদা-দাদি, নানা-নানি",
+      "en": "grandparents"
+    },
+    "examples": [
+      {
+        "de": "Ich verbringe meine Ferien immer bei meinen Großeltern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Feltern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Enkelkind",
+    "article": "das",
+    "plural": "Enkelkinder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "নাতি-নাতনি",
+      "en": "grandchild"
+    },
+    "examples": [
+      {
+        "de": "Die Enkelkinder freuten sich schon auf den Besuch der Großeltern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Enkelkind",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Enkelsohn",
+    "article": "der",
+    "plural": "Enkelsöhne",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "নাতি",
+      "en": "grandson"
+    },
+    "examples": [
+      {
+        "de": "Mein Enkelsohn geht noch zur Schule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Enkelsohn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Enkeltochter",
+    "article": "die",
+    "plural": "Enkeltöchter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "নাতনি",
+      "en": "granddaughter"
+    },
+    "examples": [
+      {
+        "de": "Meine Enkeltochter geht noch zur Schule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Enkeltochter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geschieden",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "তালাকপ্রাপ্ত",
+      "en": "divorced"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geschieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Großmutter",
+    "article": "die",
+    "plural": "Großmütter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "দাদি, নানি",
+      "en": "grandmother"
+    },
+    "examples": [
+      {
+        "de": "Ich war gestern bei meiner Großmutter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fmutter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Großvater",
+    "article": "der",
+    "plural": "Großväter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "দাদা, নানা",
+      "en": "grandfather"
+    },
+    "examples": [
+      {
+        "de": "Mein Großvater lebt noch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fvater",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Junge",
+    "article": "der",
+    "plural": "Jungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ছেলে",
+      "en": "boy"
+    },
+    "examples": [
+      {
+        "de": "Sie hat drei Jungens aus Wuppertal getroffen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Junge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ledig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "অবিবাহিত",
+      "en": "single, unmarried"
+    },
+    "examples": [
+      {
+        "de": "Noch bin ich ledig, aber Monika und ich planen bald zu heiraten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ledig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mädchen",
+    "article": "das",
+    "plural": "Mädchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "মেয়ে",
+      "en": "girl"
+    },
+    "examples": [
+      {
+        "de": "Meine Bekannte hat ein kleines Mädchen bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%A4dchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Neffe",
+    "article": "der",
+    "plural": "Neffen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ভাতিজা, ভাগ্নে",
+      "en": "nephew"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Neffe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sohn",
+    "article": "der",
+    "plural": "Söhne",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ছেলে, পুত্র",
+      "en": "son"
+    },
+    "examples": [
+      {
+        "de": "Ihr Sohn geht zur Schule.",
+        "bn": "তার ছেলে স্কুলে যায়।",
+        "en": "Her son goes to school."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sohn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "tot",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "মৃত",
+      "en": "dead"
+    },
+    "examples": [
+      {
+        "de": "Newton ist tot."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verheiratet",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বিবাহিত",
+      "en": "married"
+    },
+    "examples": [
+      {
+        "de": "Das seit 10 Jahren verheiratete Paar hat keine Kinder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verheiratet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verwitwet",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বিধবা, বিপত্নীক",
+      "en": "widowed"
+    },
+    "examples": [
+      {
+        "de": "Sie ist schon seit einem Jahr verwitwet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verwitwet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Streit",
+    "article": "der",
+    "plural": "Streite",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ঝগড়া",
+      "en": "argument, quarrel"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Streit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Generation",
+    "article": "die",
+    "plural": "Generationen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "প্রজন্ম",
+      "en": "generation"
+    },
+    "examples": [
+      {
+        "de": "Die Generation nach dem Krieg wird auch Aufbaugeneration genannt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Generation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "männlich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "পুরুষ, পুংলিঙ্গ",
+      "en": "male, masculine"
+    },
+    "examples": [
+      {
+        "de": "Der Wehrpflicht unterliegen nur männliche Staatsbürger."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/m%C3%A4nnlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mensch",
+    "article": "der",
+    "plural": "Menschen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "মানুষ",
+      "en": "person, human being"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mensch",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "weiblich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "নারী, স্ত্রীলিঙ্গ",
+      "en": "female, feminine"
+    },
+    "examples": [
+      {
+        "de": "Das weibliche Rind heißt Kuh."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weiblich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verwandte",
+    "article": "der",
+    "plural": "Verwandten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "আত্মীয়",
+      "en": "relative (der/die Verwandte)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geboren",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "জন্মগ্রহণ করেছে এমন (জন্ম)",
+      "en": "born"
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine geborene Schulz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geboren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zwillingsbruder",
+    "article": "der",
+    "plural": "Zwillingsbrüder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "যমজ ভাই",
+      "en": "twin brother"
+    },
+    "examples": [
+      {
+        "de": "Tom spielt mit seinem Zwillingsbruder Schach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zwillingsbruder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zwillingsschwester",
+    "article": "die",
+    "plural": "Zwillingsschwestern",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "যমজ বোন",
+      "en": "twin sister"
+    },
+    "examples": [
+      {
+        "de": "Max geht mit seiner Zwillingsschwester ins Konzert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zwillingsschwester",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tante",
+    "article": "die",
+    "plural": "Tanten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "খালা, ফুফু, চাচি, মামি",
+      "en": "aunt"
+    },
+    "examples": [
+      {
+        "de": "Meine Tante Martha, die älteste Schwester meiner Mutter, kommt zu Besuch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tante",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mama",
+    "article": "die",
+    "plural": "Mamas",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "আম্মু, মা",
+      "en": "mum"
+    },
+    "examples": [
+      {
+        "de": "Ich will zu meiner Mama!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mama",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freundin",
+    "article": "die",
+    "plural": "Freundinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "বান্ধবী; প্রেমিকা",
+      "en": "friend (female); girlfriend"
+    },
+    "examples": [
+      {
+        "de": "Sie ist meine beste Freundin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freundin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Papa",
+    "article": "der",
+    "plural": "Papas",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "আব্বু, বাবা",
+      "en": "dad"
+    },
+    "examples": [
+      {
+        "de": "Mein Papa hat immer recht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Papa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Person",
+    "article": "die",
+    "plural": "Personen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "ব্যক্তি",
+      "en": "person"
+    },
+    "examples": [
+      {
+        "de": "Die Person kann ich nicht ausstehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Person",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Onkel",
+    "article": "der",
+    "plural": "Onkel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "চাচা, মামা, খালু, ফুফা",
+      "en": "uncle"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Onkel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tochter",
+    "article": "die",
+    "plural": "Töchter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Familie und Menschen",
+    "meanings": {
+      "bn": "মেয়ে, কন্যা",
+      "en": "daughter"
+    },
+    "examples": [
+      {
+        "de": "Meine Tochter lernt Deutsch.",
+        "bn": "আমার মেয়ে জার্মান শিখছে।",
+        "en": "My daughter is learning German."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tochter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  }
+]
