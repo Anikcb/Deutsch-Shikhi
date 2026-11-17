@@ -30,7 +30,9 @@ var content = AddService<Projects.DeutschShikhi_Content_Api>(ServiceNames.Conten
     .WithEnvironment("Content__SeedDirectory",
         Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "../../../content-samples/vocabulary")));
 var assessment = AddService<Projects.DeutschShikhi_Assessment_Api>(ServiceNames.Assessment);
-var learning = AddService<Projects.DeutschShikhi_Learning_Api>(ServiceNames.Learning);
+// Learning validates access tokens with Identity's public keys, found through service discovery.
+var learning = AddService<Projects.DeutschShikhi_Learning_Api>(ServiceNames.Learning)
+    .WithReference(identity);
 var media = AddService<Projects.DeutschShikhi_Media_Api>(ServiceNames.Media)
     .WithReference(blobs).WaitFor(blobs);
 var notification = AddService<Projects.DeutschShikhi_Notification_Api>(ServiceNames.Notification);

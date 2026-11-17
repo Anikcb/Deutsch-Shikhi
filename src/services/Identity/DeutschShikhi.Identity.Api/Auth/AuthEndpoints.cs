@@ -8,6 +8,7 @@ using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Wolverine.EntityFrameworkCore;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Options;
 using JwtClaims = Microsoft.IdentityModel.JsonWebTokens.JwtRegisteredClaimNames;
 
 namespace DeutschShikhi.Identity.Api.Auth;
@@ -21,6 +22,8 @@ public static class AuthEndpoints
     /// <summary>The refresh cookie is only ever sent to these endpoints, never to other APIs.</summary>
     public const string RefreshCookieName = "ds_refresh";
     public const string RefreshCookiePath = "/api/identity/auth";
+
+    private static readonly string[] SigningAlgorithms = ["RS256"];
 
     // Hashing a password for unknown emails too keeps login time the same whether or not
     // the account exists, so response timing does not reveal registered emails.
@@ -37,6 +40,18 @@ public static class AuthEndpoints
         auth.MapPost("/logout", Logout).WithName("Logout");
 
         app.MapGet("/api/identity/me", Me).WithName("GetMe").WithTags("Auth").RequireAuthorization();
+
+        // Minimal OpenID discovery document: other services read the issuer and the key set
+        // location from here, so they can validate access tokens on their own.
+        app.MapGet("/api/identity/.well-known/openid-configuration", (HttpContext http, IOptions<JwtOptions> jwt) =>
+                TypedResults.Ok(new Dictionary<string, object>
+                {
+                    ["issuer"] = jwt.Value.Issuer,
+                    ["jwks_uri"] = $"{http.Request.Scheme}://{http.Request.Host}/api/identity/.well-known/jwks.json",
+                    ["id_token_signing_alg_values_supported"] = SigningAlgorithms,
+                }))
+            .WithName("GetOpenIdConfiguration")
+            .WithTags("Auth");
 
         app.MapGet("/api/identity/.well-known/jwks.json", (SigningKeys keys) => TypedResults.Ok(keys.Jwks()))
             .WithName("GetJwks")

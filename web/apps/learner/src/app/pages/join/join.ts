@@ -127,7 +127,7 @@ export class Join {
     this.pending.set(true);
     this.error.set(null);
     request.pipe(finalize(() => this.pending.set(false))).subscribe({
-      next: (user) => void this.router.navigate(['/levels', user.startLevel]),
+      next: () => void this.router.navigate(['/dashboard']),
       error: (error: unknown) => this.error.set(problemMessage(error)),
     });
   }

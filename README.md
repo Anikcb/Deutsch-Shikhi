@@ -54,6 +54,13 @@ In Development the Content service imports `content-samples/vocabulary` on start
 `/api/content/levels/{level}/vocabulary`; when it runs without the backend it
 falls back to the bundled copy in `web/apps/learner/public/data/vocabulary`.
 
+Review progress works without an account (stored in the browser). Signed-in learners'
+progress is saved by the Learning service and merged with the device's on sign-in;
+`/dashboard` shows words due, reviews per day, the streak and progress per level.
+Services other than Identity validate access tokens with `AddIdentityAuthentication()`
+(from `DeutschShikhi.Common`), which reads Identity's
+`/api/identity/.well-known/openid-configuration` through service discovery.
+
 ## Test
 
 ```bash

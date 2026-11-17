@@ -18,8 +18,9 @@
     </a>
     } }
     <p class="side-foot">
-      Review progress is kept on this device. Syncing across devices comes
-      next.
+      @if (user()) { Your review progress is saved to your account. } @else {
+      Review progress is kept on this device. Log in to keep it on every
+      device. }
     </p>
   </aside>
 

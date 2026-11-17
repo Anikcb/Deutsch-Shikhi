@@ -50,8 +50,10 @@
     </div>
   </div>
   <p class="muted">
-    {{ stats().tomorrow }} cards come back within a day. Progress is saved on
-    this device.
+    {{ stats().tomorrow }} cards come back within a day.
+    @if (signedIn()) { Progress is saved to your account. } @else { Progress is
+    saved on this device. <a routerLink="/join" [queryParams]="{ mode: 'login' }">Log in</a>
+    to keep it on every device. }
   </p>
   <div class="actions">
     <button type="button" class="btn btn-accent" (click)="startSession()">

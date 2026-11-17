@@ -84,6 +84,19 @@ public sealed class AuthEndpointsTests(IdentityApiFactory factory) : IClassFixtu
     }
 
     [Fact]
+    public async Task Discovery_document_tells_other_services_the_issuer_and_key_location()
+    {
+        using var discovery = JsonDocument.Parse(await client.GetStringAsync(
+            new Uri("/api/identity/.well-known/openid-configuration", UriKind.Relative)));
+        var root = discovery.RootElement;
+
+        Assert.Equal("deutsch-shikhi-identity", root.GetProperty("issuer").GetString());
+        var jwksUri = new Uri(root.GetProperty("jwks_uri").GetString()!);
+        Assert.Equal("/api/identity/.well-known/jwks.json", jwksUri.AbsolutePath);
+        Assert.Equal(HttpStatusCode.OK, (await client.GetAsync(new Uri(jwksUri.AbsolutePath, UriKind.Relative))).StatusCode);
+    }
+
+    [Fact]
     public async Task Register_rejects_an_email_that_is_already_used()
     {
         var email = AuthApi.NewEmail();

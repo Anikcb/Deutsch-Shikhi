@@ -1,5 +1,7 @@
 import {
   ApplicationConfig,
+  inject,
+  provideAppInitializer,
   provideBrowserGlobalErrorListeners,
 } from '@angular/core';
 import {
@@ -15,6 +17,7 @@ import {
 } from '@angular/router';
 import { appRoutes } from './app.routes';
 import { offlineVocabularyInterceptor } from './data/vocabulary';
+import { ProgressSync } from './data/progress-sync';
 import {
   provideClientHydration,
   withEventReplay,
@@ -34,5 +37,7 @@ export const appConfig: ApplicationConfig = {
     ),
     provideHttpClient(withFetch(), withInterceptors([authInterceptor, offlineVocabularyInterceptor])),
     provideAuth(),
+    // Starts syncing review progress with the account whenever a learner is signed in.
+    provideAppInitializer(() => void inject(ProgressSync)),
   ],
 };

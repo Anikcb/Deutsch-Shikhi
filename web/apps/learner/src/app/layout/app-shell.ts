@@ -27,6 +27,7 @@ const GROUPS: readonly { title: string; items: NavItem[] }[] = [
   {
     title: 'Learn',
     items: [
+      { label: 'Dashboard', path: '/dashboard', icon: 'home' },
       { label: 'Levels', path: '/levels', icon: 'map' },
       { label: 'Vocabulary', path: '/vocabulary', icon: 'cards' },
       { label: 'Grammar', path: '/grammar', icon: 'book', soon: true },

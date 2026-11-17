@@ -9,9 +9,7 @@
     </nav>
     <div class="actions">
       @if (user(); as user) {
-      <a class="btn btn-board btn-sm" [routerLink]="['/levels', user.startLevel]"
-        >Continue learning</a
-      >
+      <a class="btn btn-board btn-sm" routerLink="/dashboard">Continue learning</a>
       } @else {
       <a
         class="btn btn-board-ghost btn-sm login"

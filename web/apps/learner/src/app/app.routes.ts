@@ -48,6 +48,12 @@ export const appRoutes: Route[] = [
     path: '',
     loadComponent: () => import('./layout/app-shell').then((m) => m.AppShell),
     children: [
+      {
+        path: 'dashboard',
+        title: site('Dashboard'),
+        loadComponent: () =>
+          import('./pages/dashboard/dashboard').then((m) => m.DashboardPage),
+      },
       { path: 'levels', pathMatch: 'full', redirectTo: 'levels/A1' },
       {
         path: 'levels/:code',

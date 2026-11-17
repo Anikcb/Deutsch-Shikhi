@@ -52,7 +52,7 @@ describe('Join', () => {
     http.expectNone('/api/identity/auth/register');
   });
 
-  it('creates the account and opens the chosen level', async () => {
+  it('creates the account and opens the dashboard', async () => {
     const navigate = vi
       .spyOn(TestBed.inject(Router), 'navigate')
       .mockResolvedValue(true);
@@ -86,7 +86,7 @@ describe('Join', () => {
       },
     });
 
-    expect(navigate).toHaveBeenCalledWith(['/levels', 'A1']);
+    expect(navigate).toHaveBeenCalledWith(['/dashboard']);
   });
 
   it('shows the server message when the email is taken', async () => {

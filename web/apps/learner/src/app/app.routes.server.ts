@@ -12,6 +12,7 @@ export const serverRoutes: ServerRoute[] = [
   // device, so these screens render in the browser.
   { path: 'levels/:code/vocabulary', renderMode: RenderMode.Client },
   { path: 'review', renderMode: RenderMode.Client },
+  { path: 'dashboard', renderMode: RenderMode.Client },
   { path: 'articles', renderMode: RenderMode.Client },
   { path: 'status', renderMode: RenderMode.Client },
   // Sign-up vs log-in depends on ?mode= and on the session, both only known in the browser.

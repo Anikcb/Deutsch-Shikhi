@@ -1,0 +1,127 @@
+<div class="page-head">
+  <div>
+    <p class="eyebrow">Dashboard</p>
+    @if (user()) {
+    <h1>{{ greeting() }}, {{ firstName() }}</h1>
+    } @else {
+    <h1>Your dashboard</h1>
+    }
+    <p class="bn-display">আপনার অগ্রগতি</p>
+  </div>
+  <a class="btn btn-accent" routerLink="/review">
+    <ds-icon name="repeat" [size]="18" /> Start review
+  </a>
+</div>
+
+@if (!user()) {
+<section class="card panel prompt">
+  <h2>Log in to see your progress</h2>
+  <p class="muted">
+    Your words due, daily streak and progress per level are saved to your
+    account, so they follow you to every device. Reviews you do before logging
+    in are added to your account.
+  </p>
+  <div class="actions">
+    <a
+      class="btn btn-accent"
+      routerLink="/join"
+      [queryParams]="{ mode: 'login' }"
+      >Log in</a
+    >
+    <a class="btn btn-ghost" routerLink="/join">Create a free account</a>
+  </div>
+</section>
+} @else if (data.error()) {
+<section class="card panel prompt" role="alert">
+  <h2>Your dashboard could not be loaded</h2>
+  <p class="muted">
+    The progress service is not reachable right now. Reviews still work and are
+    saved on this device until it is back.
+  </p>
+  <div class="actions">
+    <button class="btn btn-ghost" type="button" (click)="data.reload()">
+      Try again
+    </button>
+  </div>
+</section>
+} @else if (data.value(); as d) {
+<section class="tiles" aria-label="Today">
+  <div class="card tile due">
+    <span class="label">Due now</span>
+    <strong class="num">{{ d.dueNow }}</strong>
+    <span class="muted">{{ d.dueToday }} by the end of today</span>
+  </div>
+  <div class="card tile">
+    <span class="label">Reviews today</span>
+    <strong class="num">{{ d.reviewsToday }}</strong>
+    <span class="muted" lang="bn">আজকের রিভিউ</span>
+  </div>
+  <div class="card tile">
+    <span class="label">Streak</span>
+    <strong class="num">{{ d.streakDays }}</strong>
+    <span class="muted">{{ d.streakDays === 1 ? 'day' : 'days' }} in a row</span>
+  </div>
+  <div class="card tile">
+    <span class="label">Words learned</span>
+    <strong class="num">{{ d.learned }}</strong>
+    <span class="muted">of {{ d.cardsStudied }} studied</span>
+  </div>
+</section>
+
+@if (d.cardsStudied === 0) {
+<section class="card panel prompt">
+  <h2>Start your first review</h2>
+  <p class="muted">
+    Ten A1 words take about five minutes. Come back tomorrow and the ones you
+    know move further apart.
+  </p>
+  <div class="actions">
+    <a class="btn btn-accent" routerLink="/review">Review 10 words</a>
+    <a class="btn btn-ghost" routerLink="/levels/A1/vocabulary"
+      >Browse A1 words</a
+    >
+  </div>
+</section>
+}
+
+<div class="grid">
+  <section class="card panel">
+    <h2>This week</h2>
+    <p class="muted small">Reviews per day</p>
+    <div class="chart" role="img" [attr.aria-label]="'Reviews per day. ' + weekSummary()">
+      @for (day of week(); track day.label) {
+      <div class="col" [class.today]="day.today">
+        <span class="count">{{ day.reviews || '' }}</span>
+        <span class="track"><span class="fill" [style.height.%]="day.height"></span></span>
+        <span class="day">{{ day.label }}</span>
+      </div>
+      }
+    </div>
+  </section>
+
+  <section class="card panel">
+    <h2>Levels</h2>
+    <p class="muted small">Words studied at least once</p>
+    <ul class="levels">
+      @for (level of levelRows(); track level.code) {
+      <li>
+        <div class="level-head">
+          <a [routerLink]="['/levels', level.code, 'vocabulary']"
+            ><strong>{{ level.code }}</strong></a
+          >
+          <span class="muted"
+            >{{ level.studied }} / {{ level.total }} · {{ level.learned }}
+            learned</span
+          >
+        </div>
+        <div class="bar" role="progressbar" [attr.aria-valuenow]="level.percent" aria-valuemin="0" aria-valuemax="100" [attr.aria-label]="level.code + ' progress'">
+          <span [style.width.%]="level.percent"></span>
+        </div>
+      </li>
+      }
+    </ul>
+  </section>
+</div>
+} @else {
+<p class="muted" role="status">Loading your progress…</p>
+}

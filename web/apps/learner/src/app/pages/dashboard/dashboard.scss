@@ -1,0 +1,149 @@
+:host {
+  display: grid;
+  gap: 24px;
+}
+
+.prompt {
+  display: grid;
+  gap: 10px;
+  max-width: 720px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.tile {
+  display: grid;
+  gap: 4px;
+  padding: 18px;
+}
+
+.tile .label {
+  font-family: var(--f-board);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tile strong {
+  font-family: var(--f-display);
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.tile.due {
+  border-color: var(--accent);
+}
+
+.tile.due strong {
+  color: var(--accent);
+}
+
+.small {
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+  height: 180px;
+}
+
+.col {
+  display: grid;
+  grid-template-rows: 20px 1fr 22px;
+  justify-items: center;
+  gap: 4px;
+}
+
+.count {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.track {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 34px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.fill {
+  width: 100%;
+  min-height: 0;
+  background: var(--green);
+  border-radius: 8px;
+}
+
+.day {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.today .day {
+  color: var(--fg);
+  font-weight: 700;
+}
+
+.today .fill {
+  background: var(--accent);
+}
+
+.levels {
+  display: grid;
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.levels li {
+  display: grid;
+  gap: 6px;
+}
+
+.level-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.level-head a {
+  color: inherit;
+}

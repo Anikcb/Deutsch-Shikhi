@@ -9,6 +9,8 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ReviewStore, cardKey } from '../../data/review-store';
+import { ProgressSync } from '../../data/progress-sync';
+import { AuthService } from '@deutsch-shikhi/shared/api';
 import { DAY, Grade, buildSession, nextLabel } from '../../data/srs';
 import {
   VocabularyEntry,
@@ -24,7 +26,7 @@ const GRADES: readonly { id: Grade; label: string; key: string }[] = [
   { id: 'easy', label: 'Easy', key: '4' },
 ];
 
-/** Flashcard review with spaced repetition. Progress stays on this device for now. */
+/** Flashcard review with spaced repetition. Progress syncs to the account when signed in. */
 @Component({
   selector: 'ds-review',
   imports: [RouterLink, Icon],
@@ -35,6 +37,8 @@ const GRADES: readonly { id: Grade; label: string; key: string }[] = [
 })
 export class Review {
   private readonly store = inject(ReviewStore);
+  private readonly sync = inject(ProgressSync);
+  protected readonly signedIn = inject(AuthService).user;
 
   protected readonly level = signal<'A1' | 'A2'>('A1');
   protected readonly words = httpResource<VocabularyEntry[]>(() =>
@@ -111,7 +115,8 @@ export class Review {
   protected rate(grade: Grade): void {
     const card = this.card();
     if (!card || !this.flipped()) return;
-    this.store.grade(cardKey(card), grade);
+    const state = this.store.grade(cardKey(card), grade);
+    this.sync.record(card, grade, state);
     this.counts.update((c) => ({ ...c, [grade]: c[grade] + 1 }));
     this.flipped.set(false);
     this.index.update((i) => i + 1);
