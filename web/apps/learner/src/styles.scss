@@ -1,0 +1,436 @@
+// ---------------------------------------------------------------
+// Deutsch-Shikhi design system
+// Concept: the learner's journey from Dhaka to Deutschland, told with
+// departure boards and an S-Bahn line. Colours come from both flags:
+// the red they share, German gold and Bangladesh green.
+// ---------------------------------------------------------------
+:root {
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-2: #ecf0f5;
+  --line: #dae1ea;
+  --fg: #0e1828;
+  --muted: #536173;
+  --brand: #14365a;
+  --on-brand: #ffffff;
+  --accent: #d93a46;
+  --on-accent: #ffffff;
+  --accent-soft: #fce7e9;
+  --gold: #8f6200;
+  --gold-soft: #fff3d4;
+  --green: #0a7a55;
+  --green-soft: #ddf3ea;
+  --der: #2462cf;
+  --die: #ce2e3e;
+  --das: #08865c;
+
+  // The departure board keeps one look in both themes.
+  --board: #0a1420;
+  --board-2: #132232;
+  --board-line: #22364b;
+  --board-fg: #f6c445;
+  --board-text: #e8eef5;
+  --board-dim: #8ea3ba;
+
+  --shadow: 0 1px 2px rgb(14 24 40 / 6%), 0 8px 24px rgb(14 24 40 / 7%);
+  --shadow-lg: 0 24px 60px rgb(10 20 32 / 18%);
+  --f-display: 'Bricolage Grotesque', 'Hind Siliguri', system-ui, sans-serif;
+  --f-body:
+    'Instrument Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  --f-board: 'Barlow Condensed', 'Arial Narrow', 'Hind Siliguri', sans-serif;
+  --f-bn: 'Baloo Da 2', 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  --f-bn-text: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  --r: 14px;
+  --measure: 1200px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a111b;
+    --surface: #111b28;
+    --surface-2: #182536;
+    --line: #24354a;
+    --fg: #e8eef6;
+    --muted: #9aabc0;
+    --brand: #a9cbf0;
+    --on-brand: #0a111b;
+    --accent: #ff7079;
+    --on-accent: #1e0507;
+    --accent-soft: #3a1a20;
+    --gold: #f5c55b;
+    --gold-soft: #33290f;
+    --green: #45c995;
+    --green-soft: #12301f;
+    --der: #79a6f5;
+    --die: #ff7b88;
+    --das: #4ccb98;
+    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 30%);
+    color-scheme: dark;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--f-display);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--brand);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+[lang='bn'] {
+  font-family: var(--f-bn-text);
+  letter-spacing: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--board-fg);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.bn-display {
+  font-family: var(--f-bn);
+  letter-spacing: 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+// ---------- Buttons ----------
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn-brand {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--fg);
+  border-color: var(--line);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-2);
+}
+
+.btn-board {
+  background: var(--board-fg);
+  color: var(--board);
+}
+
+.btn-board-ghost {
+  background: transparent;
+  color: var(--board-text);
+  border-color: rgb(232 238 245 / 30%);
+}
+
+.btn-sm {
+  min-height: 38px;
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.btn-lg {
+  min-height: 54px;
+  padding: 12px 28px;
+  font-size: 16px;
+}
+
+// ---------- Chips, cards, labels ----------
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.c-gold {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+.c-green {
+  background: var(--green-soft);
+  color: var(--green);
+}
+.c-red {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.c-blue {
+  background: var(--surface-2);
+  color: var(--brand);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+
+.panel {
+  padding: 22px;
+}
+
+.panel h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  font-family: var(--f-board);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.bar {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--green);
+}
+
+.der {
+  color: var(--der);
+}
+.die {
+  color: var(--die);
+}
+.das {
+  color: var(--das);
+}
+
+// ---------- App page building blocks ----------
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.page-head h1 {
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.page-head .bn-display {
+  color: var(--muted);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.crumbs {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.crumbs a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.crumbs a:hover {
+  color: var(--fg);
+}
+
+.seg {
+  display: inline-grid;
+  grid-auto-flow: column;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--surface-2);
+}
+
+.seg button,
+.seg a {
+  min-height: 40px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-grid;
+  place-items: center;
+}
+
+.seg [aria-pressed='true'],
+.seg [aria-current='page'] {
+  background: var(--surface);
+  color: var(--fg);
+  font-weight: 700;
+  box-shadow: var(--shadow);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.field input,
+.field select,
+.input {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--fg);
+  width: 100%;
+}
+
+// der / die / das answer buttons (home teaser and trainer)
+.art-btns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.art-btn {
+  min-height: 64px;
+  border-radius: 14px;
+  border: 2px solid currentColor;
+  background: transparent;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.art-btn:hover {
+  transform: translateY(-2px);
+}
+
+.art-btn.is-right {
+  background: currentColor;
+}
+
+.art-btn.is-right span {
+  color: var(--surface);
+}
+
+.art-btn.is-wrong {
+  opacity: 0.35;
+  text-decoration: line-through;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

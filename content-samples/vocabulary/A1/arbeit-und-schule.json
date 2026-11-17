@@ -1,0 +1,547 @@
+[
+  {
+    "word": "Arbeit",
+    "article": "die",
+    "plural": "Arbeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "কাজ, চাকরি",
+      "en": "work, job"
+    },
+    "examples": [
+      {
+        "de": "Seine Arbeit macht ihm Spaß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beruf",
+    "article": "der",
+    "plural": "Berufe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "পেশা",
+      "en": "profession, job"
+    },
+    "examples": [
+      {
+        "de": "Ich bin Bergmann von Beruf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beruf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Büro",
+    "article": "das",
+    "plural": "Büros",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "অফিস",
+      "en": "office, bureau"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Firma",
+    "article": "die",
+    "plural": "Firmen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "কোম্পানি, প্রতিষ্ঠান",
+      "en": "company, firm"
+    },
+    "examples": [
+      {
+        "de": "Der Rechtsformzusatz ist Bestandteil der Firma."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Firma",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chef",
+    "article": "der",
+    "plural": "Chefs",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "বস, প্রধান",
+      "en": "boss, manager"
+    },
+    "examples": [
+      {
+        "de": "Ihr Chef ist ein sehr umgänglicher Mensch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chef",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kollege",
+    "article": "der",
+    "plural": "Kollegen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "সহকর্মী",
+      "en": "colleague"
+    },
+    "examples": [
+      {
+        "de": "Frag doch mal deine Kollegen, ob sie zum Grillabend kommen wollen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kollege",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schule",
+    "article": "die",
+    "plural": "Schulen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "স্কুল, বিদ্যালয়",
+      "en": "school"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe zur Schule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lehrer",
+    "article": "der",
+    "plural": "Lehrer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "শিক্ষক",
+      "en": "teacher"
+    },
+    "examples": [
+      {
+        "de": "Der Lehrer erklärt mir die Grundrechenarten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lehrer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lehrerin",
+    "article": "die",
+    "plural": "Lehrerinnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "শিক্ষিকা",
+      "en": "teacher (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Lehrerin erklärt mir die Grundrechenarten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lehrerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schüler",
+    "article": "der",
+    "plural": "Schüler",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "ছাত্র, শিক্ষার্থী",
+      "en": "pupil, school student"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sch%C3%BCler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Student",
+    "article": "der",
+    "plural": "Studenten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "বিশ্ববিদ্যালয়ের শিক্ষার্থী",
+      "en": "student"
+    },
+    "examples": [
+      {
+        "de": "Sind Sie Student dieser Universität?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Student",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kurs",
+    "article": "der",
+    "plural": "Kurse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "কোর্স",
+      "en": "course"
+    },
+    "examples": [
+      {
+        "de": "Kurs Südsüdost liegt an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kurs",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Prüfung",
+    "article": "die",
+    "plural": "Prüfungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "পরীক্ষা",
+      "en": "exam, test"
+    },
+    "examples": [
+      {
+        "de": "Wir äußern uns erst nach gründlicher Prüfung des Sachverhaltes."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pr%C3%BCfung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Buch",
+    "article": "das",
+    "plural": "Bücher",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "বই",
+      "en": "book"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Buch",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Heft",
+    "article": "das",
+    "plural": "Hefte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "খাতা",
+      "en": "notebook"
+    },
+    "examples": [
+      {
+        "de": "Der Lehrer sammelte die Hefte ein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kugelschreiber",
+    "article": "der",
+    "plural": "Kugelschreiber",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "বলপেন",
+      "en": "ballpoint pen"
+    },
+    "examples": [
+      {
+        "de": "In der Schule dürfen wir nicht mit Kugelschreibern schreiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kugelschreiber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Computer",
+    "article": "der",
+    "plural": "Computer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "কম্পিউটার",
+      "en": "computer"
+    },
+    "examples": [
+      {
+        "de": "Dieser Computer ist nicht leistungsfähig genug für neue Computerspiele."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Computer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Telefon",
+    "article": "das",
+    "plural": "Telefone",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "টেলিফোন",
+      "en": "telephone, phone"
+    },
+    "examples": [
+      {
+        "de": "Mensch, geh doch mal ans Telefon!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Telefon",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Handy",
+    "article": "das",
+    "plural": "Handys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "মোবাইল",
+      "en": "mobile phone"
+    },
+    "examples": [
+      {
+        "de": "Dank meines neuen Handys bin ich jetzt überall erreichbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handy",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Sprache",
+    "article": "die",
+    "plural": "Sprachen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "ভাষা",
+      "en": "language"
+    },
+    "examples": [
+      {
+        "de": "Ihm ist die Sprache durch den Schlaganfall abhandengekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sprache",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Wort",
+    "article": "das",
+    "plural": "Wörter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "শব্দ",
+      "en": "word"
+    },
+    "examples": [
+      {
+        "de": "Wörter kann man zählen, nach Worten muss man ringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wort",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Frage",
+    "article": "die",
+    "plural": "Fragen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "প্রশ্ন",
+      "en": "question"
+    },
+    "examples": [
+      {
+        "de": "Ich stellte ihr eine Frage."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Antwort",
+    "article": "die",
+    "plural": "Antworten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Arbeit und Schule",
+    "meanings": {
+      "bn": "উত্তর",
+      "en": "answer"
+    },
+    "examples": [
+      {
+        "de": "Ich erwarte eine Antwort auf meine Frage!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Antwort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

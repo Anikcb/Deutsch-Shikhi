@@ -1,0 +1,716 @@
+[
+  {
+    "word": "Tag",
+    "article": "der",
+    "plural": "Tage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দিন",
+      "en": "day"
+    },
+    "examples": [
+      {
+        "de": "Während des Tages scheint die Sonne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tag",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Woche",
+    "article": "die",
+    "plural": "Wochen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সপ্তাহ",
+      "en": "week"
+    },
+    "examples": [
+      {
+        "de": "In zwei Wochen habe ich meine mündliche Prüfung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Woche",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Monat",
+    "article": "der",
+    "plural": "Monate",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "মাস",
+      "en": "month"
+    },
+    "examples": [
+      {
+        "de": "Jeden Monat suche ich mehrere Beispiele zusammen und trage sie nach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Monat",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Jahr",
+    "article": "das",
+    "plural": "Jahre",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "বছর",
+      "en": "year"
+    },
+    "examples": [
+      {
+        "de": "Der Bau des Hauses dauerte 2 Jahre."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jahr",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Morgen",
+    "article": "der",
+    "plural": "Morgen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সকাল",
+      "en": "morning"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Morgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittag",
+    "article": "der",
+    "plural": "Mittage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "দুপুর",
+      "en": "noon, midday"
+    },
+    "examples": [
+      {
+        "de": "Eines Mittags stand er am Zaun."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abend",
+    "article": "der",
+    "plural": "Abende",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সন্ধ্যা",
+      "en": "evening"
+    },
+    "examples": [
+      {
+        "de": "Gegen Abend werden wir uns sehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nacht",
+    "article": "die",
+    "plural": "Nächte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "রাত",
+      "en": "night"
+    },
+    "examples": [
+      {
+        "de": "Ich habe die ganze Nacht kein Auge zugetan."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nacht",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Stunde",
+    "article": "die",
+    "plural": "Stunden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ঘণ্টা",
+      "en": "hour"
+    },
+    "examples": [
+      {
+        "de": "Eine Stunde hat 60 Minuten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Minute",
+    "article": "die",
+    "plural": "Minuten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "মিনিট",
+      "en": "minute"
+    },
+    "examples": [
+      {
+        "de": "Ich werde in fünf Minuten zurück sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Minute",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Uhr",
+    "article": "die",
+    "plural": "Uhren",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "ঘড়ি",
+      "en": "clock, watch"
+    },
+    "examples": [
+      {
+        "de": "Ach du Schreck, meine Uhr ist stehen geblieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Uhr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wochenende",
+    "article": "das",
+    "plural": "Wochenenden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সপ্তাহান্ত",
+      "en": "weekend"
+    },
+    "examples": [
+      {
+        "de": "Kommst du am Wochenende mit ins Kino?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wochenende",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Montag",
+    "article": "der",
+    "plural": "Montage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সোমবার",
+      "en": "Monday"
+    },
+    "examples": [
+      {
+        "de": "Letzten Montag war ich im Kino."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Montag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dienstag",
+    "article": "der",
+    "plural": "Dienstage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "মঙ্গলবার",
+      "en": "Tuesday"
+    },
+    "examples": [
+      {
+        "de": "Am Dienstag gehen wir immer ins Kino."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dienstag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittwoch",
+    "article": "der",
+    "plural": "Mittwoche",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "বুধবার",
+      "en": "Wednesday"
+    },
+    "examples": [
+      {
+        "de": "Der Mittwoch ist der klassische Ausgehtag der Deutschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittwoch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Donnerstag",
+    "article": "der",
+    "plural": "Donnerstage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "বৃহস্পতিবার",
+      "en": "Thursday"
+    },
+    "examples": [
+      {
+        "de": "Am Donnerstag ist immer besonders viel los."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Donnerstag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Freitag",
+    "article": "der",
+    "plural": "Freitage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "শুক্রবার",
+      "en": "Friday"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freitag",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Samstag",
+    "article": "der",
+    "plural": "Samstage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "শনিবার",
+      "en": "Saturday"
+    },
+    "examples": [
+      {
+        "de": "Wie jeden Samstag schaut er auch heute die Sportschau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Samstag",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Sonntag",
+    "article": "der",
+    "plural": "Sonntage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "রবিবার",
+      "en": "Sunday"
+    },
+    "examples": [
+      {
+        "de": "Neuere Arbeitsgesetze lassen für den Sonntag wieder mehr und mehr Ausnahmen zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonntag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geburtstag",
+    "article": "der",
+    "plural": "Geburtstage",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "জন্মদিন",
+      "en": "birthday, day of birth"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geburtstag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Termin",
+    "article": "der",
+    "plural": "Termine",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়",
+      "en": "appointment"
+    },
+    "examples": [
+      {
+        "de": "Der Termin für die Tagung ist der 31. Oktober."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Termin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heute",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আজ",
+      "en": "today"
+    },
+    "examples": [
+      {
+        "de": "Heute gab es mal wieder ganz schönes Wetter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heute",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "morgen",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "আগামীকাল",
+      "en": "tomorrow"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen morgen ins Kino."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/morgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gestern",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "গতকাল",
+      "en": "yesterday"
+    },
+    "examples": [
+      {
+        "de": "Wir haben gestern eine Fahrradtour gemacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gestern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jetzt",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "এখন",
+      "en": "now, right now"
+    },
+    "examples": [
+      {
+        "de": "Ich habe jetzt keine Zeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jetzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "später",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "পরে",
+      "en": "later"
+    },
+    "examples": [
+      {
+        "de": "Ich habe heute später Feierabend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4ter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bald",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "শিগগির",
+      "en": "soon"
+    },
+    "examples": [
+      {
+        "de": "Bald nun ist Weihnachtszeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bald",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "immer",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "সবসময়",
+      "en": "always"
+    },
+    "examples": [
+      {
+        "de": "Er blieb ihr immer treu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/immer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "oft",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "প্রায়ই",
+      "en": "often, frequently"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "manchmal",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "মাঝে মাঝে",
+      "en": "sometimes"
+    },
+    "examples": [
+      {
+        "de": "Ja, manchmal fahre ich bei ihr vorbei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/manchmal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nie",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Zeit",
+    "meanings": {
+      "bn": "কখনো না",
+      "en": "never"
+    },
+    "examples": [
+      {
+        "de": "Ich werde nie mit dir ins Kino gehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

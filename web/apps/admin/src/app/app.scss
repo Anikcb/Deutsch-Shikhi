@@ -1,0 +1,42 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.topbar {
+  border-bottom: 1px solid var(--ds-border);
+  background: var(--ds-surface);
+  padding: 0.75rem 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: var(--ds-accent);
+  color: #fff;
+  font-size: 0.8125rem;
+}
+
+.brand-bn,
+.brand-tag {
+  margin-left: 0.25rem;
+  font-weight: 400;
+  color: var(--ds-text-muted);
+}
+
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}

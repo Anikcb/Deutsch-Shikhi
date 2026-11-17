@@ -1,0 +1,148 @@
+.board {
+  background: var(--board-2);
+  border: 1px solid var(--board-line);
+  border-radius: 18px;
+  padding: 18px;
+  color: var(--board-text);
+  box-shadow:
+    var(--shadow-lg),
+    inset 0 1px 0 rgb(255 255 255 / 5%);
+}
+
+.board-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 0 4px 14px;
+  border-bottom: 1px solid var(--board-line);
+  font-family: var(--f-board);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--board-dim);
+}
+
+.board-head strong {
+  color: var(--board-fg);
+  font-size: 20px;
+  letter-spacing: 0.12em;
+}
+
+.flaps {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 22px 0 6px;
+}
+
+.flap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(20px, 3.1vw, 34px);
+  height: clamp(32px, 4.6vw, 50px);
+  border-radius: 5px;
+  background: #050c14;
+  color: var(--board-fg);
+  font-family: var(--f-board);
+  font-weight: 700;
+  font-size: clamp(20px, 3vw, 32px);
+  white-space: pre;
+  overflow: hidden;
+}
+
+.flap::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgb(0 0 0 / 70%);
+}
+
+.meaning {
+  min-height: 44px;
+  text-align: center;
+  font-family: var(--f-bn);
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.english {
+  text-align: center;
+  color: var(--board-dim);
+  font-size: 14px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  font-family: var(--f-board);
+  font-size: 17px;
+  letter-spacing: 0.03em;
+}
+
+th {
+  padding: 6px 8px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--board-dim);
+}
+
+td {
+  padding: 9px 8px;
+  border-top: 1px solid var(--board-line);
+}
+
+td b {
+  font-weight: 600;
+}
+
+.dim {
+  color: var(--board-dim);
+}
+
+.code {
+  width: 52px;
+  color: var(--board-fg);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.st {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.st-board {
+  color: var(--board-fg);
+  animation: blink 1.6s steps(2, start) infinite;
+}
+
+.st-ok {
+  color: #6ee7b7;
+}
+
+.st-soon {
+  color: var(--board-dim);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.35;
+  }
+}

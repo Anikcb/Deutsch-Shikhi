@@ -1,0 +1,475 @@
+[
+  {
+    "word": "Haus",
+    "article": "das",
+    "plural": "Häuser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "বাড়ি",
+      "en": "house"
+    },
+    "examples": [
+      {
+        "de": "Das Haus ist groß.",
+        "bn": "বাড়িটা বড়।",
+        "en": "The house is big."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Wohnung",
+    "article": "die",
+    "plural": "Wohnungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "ফ্ল্যাট, বাসা",
+      "en": "flat, apartment, accommodation"
+    },
+    "examples": [
+      {
+        "de": "Die Wohnung hat drei Zimmer.",
+        "bn": "ফ্ল্যাটটিতে তিনটি ঘর আছে।",
+        "en": "The flat has three rooms."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wohnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Zimmer",
+    "article": "das",
+    "plural": "Zimmer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "ঘর, কক্ষ",
+      "en": "room, chamber"
+    },
+    "examples": [
+      {
+        "de": "Mein Zimmer ist klein.",
+        "bn": "আমার ঘরটা ছোট।",
+        "en": "My room is small."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zimmer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Küche",
+    "article": "die",
+    "plural": "Küchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "রান্নাঘর",
+      "en": "kitchen"
+    },
+    "examples": [
+      {
+        "de": "Die Küche ist neu.",
+        "bn": "রান্নাঘরটা নতুন।",
+        "en": "The kitchen is new."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BCche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Bad",
+    "article": "das",
+    "plural": "Bäder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "বাথরুম, গোসলখানা",
+      "en": "bathroom, bath"
+    },
+    "examples": [
+      {
+        "de": "Nimm doch wieder mal ein Bad."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schlafzimmer",
+    "article": "das",
+    "plural": "Schlafzimmer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "শয়নকক্ষ",
+      "en": "bedroom"
+    },
+    "examples": [
+      {
+        "de": "Unser Schlafzimmer ist uns eigentlich zu klein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schlafzimmer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Tisch",
+    "article": "der",
+    "plural": "Tische",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "টেবিল",
+      "en": "table"
+    },
+    "examples": [
+      {
+        "de": "Das Buch liegt auf dem Tisch.",
+        "bn": "বইটা টেবিলের উপর আছে।",
+        "en": "The book is on the table."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Stuhl",
+    "article": "der",
+    "plural": "Stühle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "চেয়ার",
+      "en": "chair"
+    },
+    "examples": [
+      {
+        "de": "Der Stuhl ist bequem.",
+        "bn": "চেয়ারটা আরামদায়ক।",
+        "en": "The chair is comfortable."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stuhl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Bett",
+    "article": "das",
+    "plural": "Betten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "বিছানা",
+      "en": "bed"
+    },
+    "examples": [
+      {
+        "de": "Wir haben uns ein neues Bett gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bett",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Schrank",
+    "article": "der",
+    "plural": "Schränke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "আলমারি",
+      "en": "cupboard, wardrobe"
+    },
+    "examples": [
+      {
+        "de": "Sie öffnete den Schrank und nahm ein Handtuch heraus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schrank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lampe",
+    "article": "die",
+    "plural": "Lampen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "বাতি",
+      "en": "lamp"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lampe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fenster",
+    "article": "das",
+    "plural": "Fenster",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "জানালা",
+      "en": "window"
+    },
+    "examples": [
+      {
+        "de": "Schließe bitte das Fenster, wenn du den Raum verlässt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fenster",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Tür",
+    "article": "die",
+    "plural": "Türen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "দরজা",
+      "en": "door"
+    },
+    "examples": [
+      {
+        "de": "Plötzlich klopft es an die Tür."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%BCr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Garten",
+    "article": "der",
+    "plural": "Gärten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "বাগান",
+      "en": "garden"
+    },
+    "examples": [
+      {
+        "de": "Das Arbeiten im Garten lässt einen den Berufsstress vergessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Garten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Miete",
+    "article": "die",
+    "plural": "Mieten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "ভাড়া",
+      "en": "rent"
+    },
+    "examples": [
+      {
+        "de": "Wir zahlen monatlich 1200 Euro Miete."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Miete",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Straße",
+    "article": "die",
+    "plural": "Straßen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "রাস্তা",
+      "en": "street, road"
+    },
+    "examples": [
+      {
+        "de": "Das Auto ist von der Straße abgekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stra%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadt",
+    "article": "die",
+    "plural": "Städte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "শহর",
+      "en": "city, town"
+    },
+    "examples": [
+      {
+        "de": "In Deutschland gibt es kleine und große Städte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadt",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Dorf",
+    "article": "das",
+    "plural": "Dörfer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "গ্রাম",
+      "en": "village"
+    },
+    "examples": [
+      {
+        "de": "Im Zentrum des Dorfes steht die Kirche."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dorf",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Adresse",
+    "article": "die",
+    "plural": "Adressen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wohnen",
+    "meanings": {
+      "bn": "ঠিকানা",
+      "en": "address"
+    },
+    "examples": [
+      {
+        "de": "Die Adresse beinhaltet im Allgemeinen Straßennamen, Postleitzahl und Ortsnamen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Adresse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

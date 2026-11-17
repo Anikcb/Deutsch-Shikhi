@@ -1,0 +1,464 @@
+[
+  {
+    "word": "Stelle",
+    "article": "die",
+    "plural": "Stellen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরি, পদ",
+      "en": "job, position"
+    },
+    "examples": [
+      {
+        "de": "Haben Sie sich für diese Stelle beworben?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewerbung",
+    "article": "die",
+    "plural": "Bewerbungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরির আবেদন",
+      "en": "job application"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewerbung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lebenslauf",
+    "article": "der",
+    "plural": "Lebensläufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "জীবনবৃত্তান্ত, সিভি",
+      "en": "CV, résumé"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lebenslauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gehalt",
+    "article": "das",
+    "plural": "Gehälter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বেতন",
+      "en": "salary"
+    },
+    "examples": [
+      {
+        "de": "Sie bekommt ein gutes Gehalt.",
+        "bn": "সে ভালো বেতন পায়।",
+        "en": "She gets a good salary."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gehalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "article",
+      "plural",
+      "examples"
+    ]
+  },
+  {
+    "word": "Vertrag",
+    "article": "der",
+    "plural": "Verträge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চুক্তি",
+      "en": "agreement, contract"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besprechung",
+    "article": "die",
+    "plural": "Besprechungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "মিটিং, আলোচনা",
+      "en": "meeting, discussion"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Abschluss des Bauprojektes erfolgte eine ausführliche Besprechung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besprechung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erfahrung",
+    "article": "die",
+    "plural": "Erfahrungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "অভিজ্ঞতা",
+      "en": "experience"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erfahrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Praktikum",
+    "article": "das",
+    "plural": "Praktika",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "ইন্টার্নশিপ",
+      "en": "internship"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Praktikum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausbildung",
+    "article": "die",
+    "plural": "Ausbildungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বৃত্তিমূলক প্রশিক্ষণ",
+      "en": "vocational training, apprenticeship"
+    },
+    "examples": [
+      {
+        "de": "Die Ausbildung schließt mit einer staatlichen Prüfung ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abteilung",
+    "article": "die",
+    "plural": "Abteilungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বিভাগ",
+      "en": "department"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abteilung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feierabend",
+    "article": "der",
+    "plural": "Feierabende",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "কাজ শেষের সময়",
+      "en": "end of the working day"
+    },
+    "examples": [
+      {
+        "de": "Ich hab schon mittags Feierabend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feierabend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich bewerben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "আবেদন করা",
+      "en": "apply"
+    },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bewerbe mich",
+        "du": "bewirbst dich",
+        "er": "bewirbt sich",
+        "wir": "bewerben uns",
+        "ihr": "bewerbt euch",
+        "sie": "bewerben sich"
+      },
+      "praeteritum": "bewarb",
+      "partizip2": "beworben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bewerben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verdienen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "উপার্জন করা",
+      "en": "earn"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verdiene",
+        "du": "verdienst",
+        "er": "verdient",
+        "wir": "verdienen",
+        "ihr": "verdient",
+        "sie": "verdienen"
+      },
+      "praeteritum": "verdiente",
+      "partizip2": "verdient"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verdienen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kündigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "চাকরি ছাড়া, বাতিল করা",
+      "en": "quit (a job), cancel"
+    },
+    "examples": [
+      {
+        "de": "Kündige doch das Abonnement dieser Zeitschrift zum Jahresende!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kündige",
+        "du": "kündigst",
+        "er": "kündigt",
+        "wir": "kündigen",
+        "ihr": "kündigt",
+        "sie": "kündigen"
+      },
+      "praeteritum": "kündigte",
+      "partizip2": "gekündigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BCndigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erledigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সেরে ফেলা",
+      "en": "get done, finish"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erledige",
+        "du": "erledigst",
+        "er": "erledigt",
+        "wir": "erledigen",
+        "ihr": "erledigt",
+        "sie": "erledigen"
+      },
+      "praeteritum": "erledigte",
+      "partizip2": "erledigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erledigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unterschreiben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "সই করা",
+      "en": "sign"
+    },
+    "examples": [
+      {
+        "de": "Ich habe den Vertrag jetzt unterschrieben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "unterschreibe",
+        "du": "unterschreibst",
+        "er": "unterschreibt",
+        "wir": "unterschreiben",
+        "ihr": "unterschreibt",
+        "sie": "unterschreiben"
+      },
+      "praeteritum": "unterschrieb",
+      "partizip2": "unterschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unterschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "arbeitslos",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বেকার",
+      "en": "unemployed"
+    },
+    "examples": [
+      {
+        "de": "Viele Leute sind in den letzten Jahren arbeitslos geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/arbeitslos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selbstständig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্বনির্ভর, নিজের ব্যবসায় নিয়োজিত",
+      "en": "self-employed, independent"
+    },
+    "examples": [
+      {
+        "de": "Der Kleine ist inzwischen schon ganz schön selbstständig geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selbstst%C3%A4ndig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

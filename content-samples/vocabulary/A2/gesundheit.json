@@ -1,0 +1,565 @@
+[
+  {
+    "word": "Krankheit",
+    "article": "die",
+    "plural": "Krankheiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অসুখ, রোগ",
+      "en": "illness, sickness, disease"
+    },
+    "examples": [
+      {
+        "de": "Diese Krankheit wird auch vorübergehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schmerz",
+    "article": "der",
+    "plural": "Schmerzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ব্যথা",
+      "en": "pain"
+    },
+    "examples": [
+      {
+        "de": "Der Täter fügte seinem Opfer mit einem Stock erhebliche Schmerzen zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schmerz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fieber",
+    "article": "das",
+    "plural": "Fieber",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জ্বর",
+      "en": "fever"
+    },
+    "examples": [
+      {
+        "de": "Er lag mit 40 (Grad) Fieber im Bett."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fieber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erkältung",
+    "article": "die",
+    "plural": "Erkältungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সর্দি",
+      "en": "cold"
+    },
+    "examples": [
+      {
+        "de": "Als er abends im T-Shirt nach Hause kam, holte er sich eine Erkältung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erk%C3%A4ltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Husten",
+    "article": "der",
+    "plural": "Husten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "কাশি",
+      "en": "cough"
+    },
+    "examples": [
+      {
+        "de": "Sein Husten wurde immer schlimmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Husten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grippe",
+    "article": "die",
+    "plural": "Grippen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ফ্লু",
+      "en": "flu"
+    },
+    "examples": [
+      {
+        "de": "Grippe wird durch Viren verursacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grippe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Krankenkasse",
+    "article": "die",
+    "plural": "Krankenkassen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্যবিমা প্রতিষ্ঠান",
+      "en": "health insurance fund"
+    },
+    "examples": [
+      {
+        "de": "Ich muss den Antrag noch zur Krankenkasse schicken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankenkasse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Versicherung",
+    "article": "die",
+    "plural": "Versicherungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিমা",
+      "en": "insurance"
+    },
+    "examples": [
+      {
+        "de": "Ich habe eine Versicherung gegen Diebstahl abgeschlossen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versicherung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahn",
+    "article": "der",
+    "plural": "Zähne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "দাঁত",
+      "en": "tooth"
+    },
+    "examples": [
+      {
+        "de": "Der Zahnarzt entfernte ihr drei Zähne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahn",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Zahnarzt",
+    "article": "der",
+    "plural": "Zahnärzte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "দাঁতের ডাক্তার",
+      "en": "dentist"
+    },
+    "examples": [
+      {
+        "de": "Wer geht schon gerne zum Zahnarzt?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahnarzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rücken",
+    "article": "der",
+    "plural": "Rücken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পিঠ",
+      "en": "back"
+    },
+    "examples": [
+      {
+        "de": "Du schnarchst, wenn du auf dem Rücken schläfst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/R%C3%BCcken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hals",
+    "article": "der",
+    "plural": "Hälse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "গলা",
+      "en": "neck"
+    },
+    "examples": [
+      {
+        "de": "Sie reckte den Hals, um zu sehen, was vor sich ging."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hals",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herz",
+    "article": "das",
+    "plural": "Herzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হৃৎপিণ্ড, হৃদয়",
+      "en": "heart"
+    },
+    "examples": [
+      {
+        "de": "Das Herz pochte in seiner Brust."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Medikament",
+    "article": "das",
+    "plural": "Medikamente",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ওষুধ",
+      "en": "medicine"
+    },
+    "examples": [
+      {
+        "de": "Medikamente dürfen nicht zu hoch dosiert werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Medikament",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wehtun",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ব্যথা করা",
+      "en": "hurt"
+    },
+    "examples": [
+      {
+        "de": "Hör auf damit, du tust deiner Schwester weh!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "weh",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tu weh",
+        "du": "tust weh",
+        "er": "tut weh",
+        "wir": "tun weh",
+        "ihr": "tut weh",
+        "sie": "tun weh"
+      },
+      "praeteritum": "tat weh",
+      "partizip2": "wehgetan"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wehtun",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich erholen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সেরে ওঠা, বিশ্রাম নেওয়া",
+      "en": "recover, relax"
+    },
+    "examples": [
+      {
+        "de": "Ich erhole mich vom Stress der letzten Tage."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erhole mich",
+        "du": "erholst dich",
+        "er": "erholt sich",
+        "wir": "erholen uns",
+        "ihr": "erholt euch",
+        "sie": "erholen sich"
+      },
+      "praeteritum": "erholte",
+      "partizip2": "erholt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erholen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "untersuchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পরীক্ষা করা",
+      "en": "examine"
+    },
+    "examples": [
+      {
+        "de": "Der Kommissar untersuchte den Tatort, um Hinweise auf den Täter zu finden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "untersuche",
+        "du": "untersuchst",
+        "er": "untersucht",
+        "wir": "untersuchen",
+        "ihr": "untersucht",
+        "sie": "untersuchen"
+      },
+      "praeteritum": "untersuchte",
+      "partizip2": "untersucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/untersuchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verletzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আঘাত পাওয়া",
+      "en": "hurt oneself"
+    },
+    "examples": [
+      {
+        "de": "Der Vogel hat sich seinen Flügel verletzt, wir sollten ihn zum Tierarzt bringen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verletze mich",
+        "du": "verletzt dich",
+        "er": "verletzt sich",
+        "wir": "verletzen uns",
+        "ihr": "verletzt euch",
+        "sie": "verletzen sich"
+      },
+      "praeteritum": "verletzte",
+      "partizip2": "verletzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verletzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwach",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "দুর্বল",
+      "en": "weak, feeble"
+    },
+    "examples": [
+      {
+        "de": "In einem schwachen Moment hat sie dann doch zugestimmt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stark",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শক্তিশালী",
+      "en": "powerful, strong"
+    },
+    "examples": [
+      {
+        "de": "Er hat viele Muskeln – er ist stark."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stark",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gefährlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিপজ্জনক",
+      "en": "dangerous, hazardous, perilous"
+    },
+    "examples": [
+      {
+        "de": "Die Kreuzung erwies sich immer wieder als sehr gefährlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gef%C3%A4hrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

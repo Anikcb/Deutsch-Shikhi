@@ -1,0 +1,516 @@
+[
+  {
+    "word": "Kunde",
+    "article": "der",
+    "plural": "Kunden",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ক্রেতা, গ্রাহক",
+      "en": "customer"
+    },
+    "examples": [
+      {
+        "de": "Du musst zu Kunden immer nett sein, auch wenn du sie nicht ausstehen kannst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verkäufer",
+    "article": "der",
+    "plural": "Verkäufer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিক্রেতা",
+      "en": "seller, shop assistant"
+    },
+    "examples": [
+      {
+        "de": "Der Verkäufer wusste schon, warum er den Wagen loswerden wollte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verk%C3%A4ufer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Angebot",
+    "article": "das",
+    "plural": "Angebote",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "অফার, প্রস্তাব",
+      "en": "offer, offering"
+    },
+    "examples": [
+      {
+        "de": "Er machte ihr ein attraktives Angebot."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Angebot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Quittung",
+    "article": "die",
+    "plural": "Quittungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "রসিদ",
+      "en": "receipt"
+    },
+    "examples": [
+      {
+        "de": "Die Quittungen sollte man für spätere Garantieansprüche sorgfältig aufbewahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Quittung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Größe",
+    "article": "die",
+    "plural": "Größen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "মাপ, আকার",
+      "en": "size"
+    },
+    "examples": [
+      {
+        "de": "Das Paket hat eine Größe von 20 cm × 30 cm × 40 cm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gr%C3%B6%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bank",
+    "article": "die",
+    "plural": "Banken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ব্যাংক",
+      "en": "bank"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe heute zur Bank.",
+        "bn": "আমি আজ ব্যাংকে যাচ্ছি।",
+        "en": "I'm going to the bank today."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural",
+      "examples"
+    ]
+  },
+  {
+    "word": "Konto",
+    "article": "das",
+    "plural": "Konten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "অ্যাকাউন্ট, হিসাব",
+      "en": "account"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konto",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreditkarte",
+    "article": "die",
+    "plural": "Kreditkarten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ক্রেডিট কার্ড",
+      "en": "credit card"
+    },
+    "examples": [
+      {
+        "de": "Er bezahlte die Rechnung für das Dinner mit Kreditkarte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreditkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bargeld",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "নগদ টাকা",
+      "en": "cash, currency, bar money"
+    },
+    "examples": [
+      {
+        "de": "Tut mir leid, ich habe kein Bargeld im Haus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bargeld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rabatt",
+    "article": "der",
+    "plural": "Rabatte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "ছাড়, ডিসকাউন্ট",
+      "en": "discount"
+    },
+    "examples": [
+      {
+        "de": "Auf die Hose gibt es zehn Prozent Rabatt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rabatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anprobieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "পরে দেখা (জামাকাপড়)",
+      "en": "try"
+    },
+    "examples": [
+      {
+        "de": "Schuhe sollte man immer anprobieren, bevor man sie kauft."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "probiere an",
+        "du": "probierst an",
+        "er": "probiert an",
+        "wir": "probieren an",
+        "ihr": "probiert an",
+        "sie": "probieren an"
+      },
+      "praeteritum": "probierte an",
+      "partizip2": "anprobiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anprobieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umtauschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বদলে নেওয়া",
+      "en": "exchange"
+    },
+    "examples": [
+      {
+        "de": "Ich möchte diese Jacke umtauschen, sie passt nicht."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tausche um",
+        "du": "tauschst um",
+        "er": "tauscht um",
+        "wir": "tauschen um",
+        "ihr": "tauscht um",
+        "sie": "tauschen um"
+      },
+      "praeteritum": "tauschte um",
+      "partizip2": "umgetauscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umtauschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zahlen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "টাকা দেওয়া",
+      "en": "pay"
+    },
+    "examples": [
+      {
+        "de": "Ich glaube, da habe ich zu viel gezahlt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zahle",
+        "du": "zahlst",
+        "er": "zahlt",
+        "wir": "zahlen",
+        "ihr": "zahlt",
+        "sie": "zahlen"
+      },
+      "praeteritum": "zahlte",
+      "partizip2": "gezahlt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zahlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausgeben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "খরচ করা",
+      "en": "spend"
+    },
+    "examples": [
+      {
+        "de": "Ich gebe rund 40&nbsp;% meines Netto-Einkommens für die Wohnungsmiete aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gebe aus",
+        "du": "gibst aus",
+        "er": "gibt aus",
+        "wir": "geben aus",
+        "ihr": "gebt aus",
+        "sie": "geben aus"
+      },
+      "praeteritum": "gab aus",
+      "partizip2": "ausgegeben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausgeben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sparen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সঞ্চয় করা",
+      "en": "save, put aside"
+    },
+    "examples": [
+      {
+        "de": "Mein Neffe hat schon 100 Euro gespart."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spare",
+        "du": "sparst",
+        "er": "spart",
+        "wir": "sparen",
+        "ihr": "spart",
+        "sie": "sparen"
+      },
+      "praeteritum": "sparte",
+      "partizip2": "gespart"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sparen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verkaufen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিক্রি করা",
+      "en": "sell"
+    },
+    "examples": [
+      {
+        "de": "Ich verkaufe mein Auto."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verkaufe",
+        "du": "verkaufst",
+        "er": "verkauft",
+        "wir": "verkaufen",
+        "ihr": "verkauft",
+        "sie": "verkaufen"
+      },
+      "praeteritum": "verkaufte",
+      "partizip2": "verkauft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verkaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "günstig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "সস্তা, সাশ্রয়ী",
+      "en": "cheap, good value"
+    },
+    "examples": [
+      {
+        "de": "Diese Äpfel sind heute besonders günstig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/g%C3%BCnstig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kostenlos",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": {
+      "bn": "বিনামূল্যে",
+      "en": "free, free of charge, gratuitous"
+    },
+    "examples": [
+      {
+        "de": "Informationsprospekte sind kostenlos erhältlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kostenlos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

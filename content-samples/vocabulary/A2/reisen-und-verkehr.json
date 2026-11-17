@@ -1,0 +1,735 @@
+[
+  {
+    "word": "Fahrplan",
+    "article": "der",
+    "plural": "Fahrpläne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সময়সূচি",
+      "en": "timetable"
+    },
+    "examples": [
+      {
+        "de": "Manchmal kann die Bahn ihren Fahrplan nicht einhalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gleis",
+    "article": "das",
+    "plural": "Gleise",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "প্ল্যাটফর্ম, রেললাইন",
+      "en": "platform, track"
+    },
+    "examples": [
+      {
+        "de": "Verzweigungen von Gleisen werden mit Eisenbahnweichen realisiert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gleis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abfahrt",
+    "article": "die",
+    "plural": "Abfahrten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ছাড়ার সময়, প্রস্থান",
+      "en": "departure, start"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ankunft",
+    "article": "die",
+    "plural": "Ankünfte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "আগমন",
+      "en": "arrival"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ankunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verspätung",
+    "article": "die",
+    "plural": "Verspätungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "দেরি, বিলম্ব",
+      "en": "delay"
+    },
+    "examples": [
+      {
+        "de": "Der Flieger nach Berlin hat schon wieder Verspätung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versp%C3%A4tung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausweis",
+    "article": "der",
+    "plural": "Ausweise",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পরিচয়পত্র",
+      "en": "ID card"
+    },
+    "examples": [
+      {
+        "de": "Ich habe meinen Ausweis zu Hause liegen lassen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausweis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pass",
+    "article": "der",
+    "plural": "Pässe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পাসপোর্ট",
+      "en": "passport"
+    },
+    "examples": [
+      {
+        "de": "Für die Reise benötigen wir einen Pass."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gepäck",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মালপত্র, লাগেজ",
+      "en": "luggage"
+    },
+    "examples": [
+      {
+        "de": "So viel Gepäck können wir kaum unterbringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gep%C3%A4ck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Rucksack",
+    "article": "der",
+    "plural": "Rucksäcke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ব্যাকপ্যাক",
+      "en": "backpack"
+    },
+    "examples": [
+      {
+        "de": "In deinem Rucksack ist Wasser ausgelaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rucksack",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterkunft",
+    "article": "die",
+    "plural": "Unterkünfte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "থাকার জায়গা",
+      "en": "accommodation"
+    },
+    "examples": [
+      {
+        "de": "Bei dieser Arbeit wird eine Unterkunft kostenlos zur Verfügung gestellt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterkunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Strand",
+    "article": "der",
+    "plural": "Strände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সমুদ্রসৈকত",
+      "en": "beach, shore, strand"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen an den Strand."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meer",
+    "article": "das",
+    "plural": "Meere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সাগর",
+      "en": "sea"
+    },
+    "examples": [
+      {
+        "de": "Ich fahre nächste Woche ans Meer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Meer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Berg",
+    "article": "der",
+    "plural": "Berge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পর্বত",
+      "en": "mountain, hill"
+    },
+    "examples": [
+      {
+        "de": "Die Berge grüßen uns."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Berg",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Ausflug",
+    "article": "der",
+    "plural": "Ausflüge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া",
+      "en": "excursion, outing"
+    },
+    "examples": [
+      {
+        "de": "Sonntags machen wir oft mit der ganzen Familie einen Ausflug aufs Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausflug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadtplan",
+    "article": "der",
+    "plural": "Stadtpläne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "শহরের মানচিত্র",
+      "en": "city map"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadtplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ampel",
+    "article": "die",
+    "plural": "Ampeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্রাফিক বাতি",
+      "en": "traffic light"
+    },
+    "examples": [
+      {
+        "de": "Die Ampel ist rot.",
+        "bn": "ট্রাফিক বাতিটা লাল।",
+        "en": "The traffic light is red."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ampel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Kreuzung",
+    "article": "die",
+    "plural": "Kreuzungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মোড়, চৌরাস্তা",
+      "en": "crossroads, junction"
+    },
+    "examples": [
+      {
+        "de": "Der Straßenbelag der Kreuzung wurde erneuert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreuzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brücke",
+    "article": "die",
+    "plural": "Brücken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সেতু",
+      "en": "bridge"
+    },
+    "examples": [
+      {
+        "de": "In der Stadt gibt es eine Brücke über den Fluss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%BCcke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grenze",
+    "article": "die",
+    "plural": "Grenzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সীমান্ত",
+      "en": "border, borderline, boundary"
+    },
+    "examples": [
+      {
+        "de": "An der Grenze gibt es eine Zollstation."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grenze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausland",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বিদেশ",
+      "en": "abroad, foreign countries"
+    },
+    "examples": [
+      {
+        "de": "Wir machen unseren nächsten Urlaub im Ausland."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausland",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umsteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "যানবাহন বদলানো",
+      "en": "change (trains, buses)"
+    },
+    "examples": [
+      {
+        "de": "Ich steige dreimal um, wenn ich den Zug zur Arbeit nehme."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige um",
+        "du": "steigst um",
+        "er": "steigt um",
+        "wir": "steigen um",
+        "ihr": "steigt um",
+        "sie": "steigen um"
+      },
+      "praeteritum": "stieg um",
+      "partizip2": "umgestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umsteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einsteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "(যানবাহনে) ওঠা",
+      "en": "board, get in"
+    },
+    "examples": [
+      {
+        "de": "Der Zug ist da, wir können schon mal einsteigen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige ein",
+        "du": "steigst ein",
+        "er": "steigt ein",
+        "wir": "steigen ein",
+        "ihr": "steigt ein",
+        "sie": "steigen ein"
+      },
+      "praeteritum": "stieg ein",
+      "partizip2": "eingestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einsteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aussteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "(যানবাহন থেকে) নামা",
+      "en": "get off, get out, alight"
+    },
+    "examples": [
+      {
+        "de": "Wir sind an der Endstation und müssen jetzt aussteigen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige aus",
+        "du": "steigst aus",
+        "er": "steigt aus",
+        "wir": "steigen aus",
+        "ihr": "steigt aus",
+        "sie": "steigen aus"
+      },
+      "praeteritum": "stieg aus",
+      "partizip2": "ausgestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aussteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "buchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বুক করা",
+      "en": "book"
+    },
+    "examples": [
+      {
+        "de": "Er buchte die Ein- und Ausgänge."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "buche",
+        "du": "buchst",
+        "er": "bucht",
+        "wir": "buchen",
+        "ihr": "bucht",
+        "sie": "buchen"
+      },
+      "praeteritum": "buchte",
+      "partizip2": "gebucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/buchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "übernachten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "রাত কাটানো",
+      "en": "sleep over, spend the night"
+    },
+    "examples": [
+      {
+        "de": "Wenn man unterwegs ist, gibt es viele Möglichkeiten zu übernachten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "übernachte",
+        "du": "übernachtest",
+        "er": "übernachtet",
+        "wir": "übernachten",
+        "ihr": "übernachtet",
+        "sie": "übernachten"
+      },
+      "praeteritum": "übernachtete",
+      "partizip2": "übernachtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCbernachten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "packen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গোছানো, প্যাক করা",
+      "en": "pack"
+    },
+    "examples": [
+      {
+        "de": "Ich habe keine Zeit, ich muss noch packen!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "packe",
+        "du": "packst",
+        "er": "packt",
+        "wir": "packen",
+        "ihr": "packt",
+        "sie": "packen"
+      },
+      "praeteritum": "packte",
+      "partizip2": "gepackt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/packen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verpassen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মিস করা, ধরতে না পারা",
+      "en": "miss"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verpasse",
+        "du": "verpasst",
+        "er": "verpasst",
+        "wir": "verpassen",
+        "ihr": "verpasst",
+        "sie": "verpassen"
+      },
+      "praeteritum": "verpasste",
+      "partizip2": "verpasst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verpassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

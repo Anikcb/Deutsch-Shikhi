@@ -1,0 +1,578 @@
+[
+  {
+    "word": "Bahnhof",
+    "article": "der",
+    "plural": "Bahnhöfe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "রেলস্টেশন",
+      "en": "train station"
+    },
+    "examples": [
+      {
+        "de": "Der Zug endet im Bahnhof Köln Hauptbahnhof."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bahnhof",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zug",
+    "article": "der",
+    "plural": "Züge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ট্রেন",
+      "en": "train"
+    },
+    "examples": [
+      {
+        "de": "Viele Kinder schauen gerne Zügen zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bus",
+    "article": "der",
+    "plural": "Busse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "বাস",
+      "en": "bus"
+    },
+    "examples": [
+      {
+        "de": "Ich habe leider den Bus verpasst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bus",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Auto",
+    "article": "das",
+    "plural": "Autos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "গাড়ী",
+      "en": "car"
+    },
+    "examples": [
+      {
+        "de": "Ich fahre mit dem Auto nach Italien."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auto",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Fahrrad",
+    "article": "das",
+    "plural": "Fahrräder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "সাইকেল",
+      "en": "bicycle"
+    },
+    "examples": [
+      {
+        "de": "Er hat ein neues Fahrrad geschenkt bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrrad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flughafen",
+    "article": "der",
+    "plural": "Flughäfen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "বিমানবন্দর",
+      "en": "airport"
+    },
+    "examples": [
+      {
+        "de": "Für uns am nächsten ist der Flughafen Hannover."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Flughafen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flugzeug",
+    "article": "das",
+    "plural": "Flugzeuge",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "বিমান, উড়োজাহাজ",
+      "en": "airplane"
+    },
+    "examples": [
+      {
+        "de": "Flugzeuge gehören zu den sichersten Verkehrsmitteln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Flugzeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrkarte",
+    "article": "die",
+    "plural": "Fahrkarten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "টিকিট",
+      "en": "ticket"
+    },
+    "examples": [
+      {
+        "de": "Vor einer Fahrt mit dem Zug muss man sich eine Fahrkarte kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haltestelle",
+    "article": "die",
+    "plural": "Haltestellen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "স্টপ (বাস বা ট্রামের)",
+      "en": "stop (bus, tram)"
+    },
+    "examples": [
+      {
+        "de": "Die Haltestelle befindet sich nur 100 Meter von hier entfernt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haltestelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taxi",
+    "article": "das",
+    "plural": "Taxis",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ট্যাক্সি",
+      "en": "taxi, cab"
+    },
+    "examples": [
+      {
+        "de": "Wenn du betrunken bist, fahre bitte mit dem Taxi nach Hause!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taxi",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hotel",
+    "article": "das",
+    "plural": "Hotels",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "হোটেল",
+      "en": "hotel"
+    },
+    "examples": [
+      {
+        "de": "In der Ferienzeit sind die meisten Hotels ausgebucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hotel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reise",
+    "article": "die",
+    "plural": "Reisen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ভ্রমণ, যাত্রা",
+      "en": "journey, trip"
+    },
+    "examples": [
+      {
+        "de": "Die Reise nach New York war kurzweilig und angenehm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Koffer",
+    "article": "der",
+    "plural": "Koffer",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "স্যুটকেস",
+      "en": "suitcase"
+    },
+    "examples": [
+      {
+        "de": "Die Koffer sind bereits gepackt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Koffer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Urlaub",
+    "article": "der",
+    "plural": "Urlaube",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ছুটি",
+      "en": "holiday, vacation"
+    },
+    "examples": [
+      {
+        "de": "Für den Umzug nehme ich mir Urlaub."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Urlaub",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Land",
+    "article": "das",
+    "plural": "Länder",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "দেশ",
+      "en": "country"
+    },
+    "examples": [
+      {
+        "de": "Einige Schildkröten leben nur auf dem Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Land",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weg",
+    "article": "der",
+    "plural": "Wege",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "পথ, রাস্তা",
+      "en": "way, path"
+    },
+    "examples": [
+      {
+        "de": "Dieser Weg ist mir zu holprig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fahren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "(যানবাহনে) যাওয়া, চালানো",
+      "en": "go (by vehicle), drive"
+    },
+    "examples": [
+      {
+        "de": "Ich fahre morgen nach Paris."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie": "fahren"
+      },
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fliegen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "উড়ে যাওয়া, বিমানে যাওয়া",
+      "en": "fly"
+    },
+    "examples": [
+      {
+        "de": "Ein Adler kann fliegen, ein Pinguin kann nicht fliegen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fliege",
+        "du": "fliegst",
+        "er": "fliegt",
+        "wir": "fliegen",
+        "ihr": "fliegt",
+        "sie": "fliegen"
+      },
+      "praeteritum": "flog",
+      "partizip2": "geflogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fliegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ankommen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "পৌঁছানো",
+      "en": "arrive"
+    },
+    "examples": [
+      {
+        "de": "Ich kam gestern in Bremen an."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "komme an",
+        "du": "kommst an",
+        "er": "kommt an",
+        "wir": "kommen an",
+        "ihr": "kommt an",
+        "sie": "kommen an"
+      },
+      "praeteritum": "kam an",
+      "partizip2": "angekommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ankommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abfahren",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ছেড়ে যাওয়া, রওনা দেওয়া",
+      "en": "depart, leave"
+    },
+    "examples": [
+      {
+        "de": "Der Zug fährt am Hauptbahnhof ab."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fahre ab",
+        "du": "fährst ab",
+        "er": "fährt ab",
+        "wir": "fahren ab",
+        "ihr": "fahrt ab",
+        "sie": "fahren ab"
+      },
+      "praeteritum": "fuhr ab",
+      "partizip2": "abgefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abfahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reisen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Verkehr und Reisen",
+    "meanings": {
+      "bn": "ভ্রমণ করা",
+      "en": "travel"
+    },
+    "examples": [
+      {
+        "de": "Statt hier zu bleiben würden wir lieber weiter reisen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "reise",
+        "du": "reist",
+        "er": "reist",
+        "wir": "reisen",
+        "ihr": "reist",
+        "sie": "reisen"
+      },
+      "praeteritum": "reiste",
+      "partizip2": "gereist"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reisen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

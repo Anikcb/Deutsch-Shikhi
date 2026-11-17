@@ -1,0 +1,138 @@
+<div class="join">
+  <div class="art">
+    <div class="pass" aria-label="Sample boarding pass">
+      <div class="pass-top">
+        <span>Deutsch-Shikhi</span><span>Boarding pass</span>
+      </div>
+      <div class="pass-mid">
+        <div class="codes">
+          <b>DAC</b><ds-icon name="plane" [size]="34" /><b>DE</b>
+        </div>
+        <dl class="pass-grid">
+          <div>
+            <dt>Passenger</dt>
+            <dd>You</dd>
+          </div>
+          <div>
+            <dt>Level</dt>
+            <dd>A1</dd>
+          </div>
+          <div>
+            <dt>Gate</dt>
+            <dd>Familie</dd>
+          </div>
+          <div>
+            <dt>Goal</dt>
+            <dd>Ausbildung</dd>
+          </div>
+          <div>
+            <dt>Seat</dt>
+            <dd lang="bn">বাংলা</dd>
+          </div>
+          <div>
+            <dt>Fare</dt>
+            <dd>Free</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="stub">
+        <span class="barcode" aria-hidden="true"></span><b>Gute Reise</b>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-side">
+    <form (submit)="submit($event)" novalidate>
+      <div>
+        <h1>
+          {{ mode() === 'signup' ? 'Get your boarding pass' : 'Welcome back' }}
+        </h1>
+        <p class="bn-display sub">
+          {{ mode() === 'signup' ? 'বিনামূল্যে অ্যাকাউন্ট খুলুন' : 'আবার স্বাগতম' }}
+        </p>
+      </div>
+      <div class="seg" role="group" aria-label="Account">
+        <button
+          type="button"
+          [attr.aria-pressed]="mode() === 'signup'"
+          (click)="setMode('signup')"
+        >
+          Sign up
+        </button>
+        <button
+          type="button"
+          [attr.aria-pressed]="mode() === 'login'"
+          (click)="setMode('login')"
+        >
+          Log in
+        </button>
+      </div>
+
+      @if (mode() === 'signup') {
+      <label class="field"
+        >Full name<input id="name" name="name" autocomplete="name"
+      /></label>
+      <label class="field"
+        >Email<input id="email" name="email" type="email" autocomplete="email"
+      /></label>
+      <label class="field"
+        >Password<input
+          id="password"
+          name="password"
+          type="password"
+          autocomplete="new-password"
+          placeholder="At least 8 characters"
+      /></label>
+      <div class="two">
+        <label class="field"
+          >Why German?
+          <select id="goal" name="goal">
+            <option>Ausbildung</option>
+            <option>University</option>
+            <option>Work visa</option>
+            <option>Family</option>
+            <option>Exam only</option>
+          </select>
+        </label>
+        <label class="field"
+          >Start at
+          <select id="start" name="start">
+            <option>A1 · Anfänger</option>
+            <option>A2 · Grundstufe</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn btn-accent btn-lg" type="submit">
+        Create free account
+      </button>
+      } @else {
+      <label class="field"
+        >Email<input
+          id="login-email"
+          name="login-email"
+          type="email"
+          autocomplete="email"
+      /></label>
+      <label class="field"
+        >Password<input
+          id="login-password"
+          name="login-password"
+          type="password"
+          autocomplete="current-password"
+      /></label>
+      <button class="btn btn-accent btn-lg" type="submit">Log in</button>
+      } @if (submitted()) {
+      <div class="notice" role="status">
+        <strong>Accounts open with the next update.</strong>
+        <p>
+          Nothing was saved. Until then, every learning tool works without an
+          account, and your review progress is kept on this device.
+        </p>
+        <a class="btn btn-brand btn-sm" routerLink="/review"
+          >Start reviewing words</a
+        >
+      </div>
+      }
+    </form>
+  </div>
+</div>

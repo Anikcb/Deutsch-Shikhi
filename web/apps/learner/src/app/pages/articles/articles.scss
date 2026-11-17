@@ -1,0 +1,74 @@
+:host {
+  display: grid;
+  gap: 22px;
+}
+
+.trainer {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 22px;
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.art-btns {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.counter {
+  font-weight: 600;
+}
+
+.word {
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: clamp(40px, 6vw, 64px);
+  letter-spacing: -0.03em;
+}
+
+.bn {
+  color: var(--brand);
+  font-size: 24px;
+}
+
+.tip {
+  min-height: 76px;
+  margin: 14px 0 6px;
+  font-size: 15px;
+}
+
+.verdict {
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.verdict.right {
+  color: var(--green);
+}
+
+.score {
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 56px;
+}
+
+.rules {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}

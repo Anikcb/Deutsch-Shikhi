@@ -1,0 +1,312 @@
+[
+  {
+    "word": "Freizeit",
+    "article": "die",
+    "plural": "Freizeiten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "অবসর সময়",
+      "en": "free time"
+    },
+    "examples": [
+      {
+        "de": "Zeitung lesen kannst du in deiner Freizeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Freizeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hobby",
+    "article": "das",
+    "plural": "Hobbys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "শখ",
+      "en": "hobby"
+    },
+    "examples": [
+      {
+        "de": "In der Pension kann er endlich seinen Hobbys nachgehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hobby",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sport",
+    "article": "der",
+    "plural": "Sporte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "খেলাধুলা",
+      "en": "sport, sports"
+    },
+    "examples": [
+      {
+        "de": "Viel Sport fördert die Gesundheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sport",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fußball",
+    "article": "der",
+    "plural": "Fußbälle",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "ফুটবল",
+      "en": "football, soccer"
+    },
+    "examples": [
+      {
+        "de": "Er spielt für sein Leben gern Fußball."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fball",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Musik",
+    "article": "die",
+    "plural": "Musiken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সংগীত, গান",
+      "en": "music"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Musik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Film",
+    "article": "der",
+    "plural": "Filme",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সিনেমা, চলচ্চিত্র",
+      "en": "film, movie"
+    },
+    "examples": [
+      {
+        "de": "Auf der Straße war ein Film von Öl, der mich von der Straße abbrachte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Film",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kino",
+    "article": "das",
+    "plural": "Kinos",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সিনেমা হল",
+      "en": "cinema"
+    },
+    "examples": [
+      {
+        "de": "In unserem Kino läuft ein spannender Film."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kino",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Party",
+    "article": "die",
+    "plural": "Partys",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "পার্টি",
+      "en": "party"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Party",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spiel",
+    "article": "das",
+    "plural": "Spiele",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "খেলা",
+      "en": "game"
+    },
+    "examples": [
+      {
+        "de": "Wir dachten uns immer neue Spiele aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spiel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwimmen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "সাঁতার কাটা",
+      "en": "swim"
+    },
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "schwimme",
+        "du": "schwimmst",
+        "er": "schwimmt",
+        "wir": "schwimmen",
+        "ihr": "schwimmt",
+        "sie": "schwimmen"
+      },
+      "praeteritum": "schwamm",
+      "partizip2": "geschwommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwimmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tanzen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "নাচা",
+      "en": "dance"
+    },
+    "examples": [
+      {
+        "de": "Sie tanzt wunderschön."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tanze",
+        "du": "tanzt",
+        "er": "tanzt",
+        "wir": "tanzen",
+        "ihr": "tanzt",
+        "sie": "tanzen"
+      },
+      "praeteritum": "tanzte",
+      "partizip2": "getanzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tanzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "singen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Freizeit",
+    "meanings": {
+      "bn": "গান গাওয়া",
+      "en": "sing"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "singe",
+        "du": "singst",
+        "er": "singt",
+        "wir": "singen",
+        "ihr": "singt",
+        "sie": "singen"
+      },
+      "praeteritum": "sang",
+      "partizip2": "gesungen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/singen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

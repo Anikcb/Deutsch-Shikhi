@@ -1,0 +1,234 @@
+[
+  {
+    "word": "Kleidung",
+    "article": "die",
+    "plural": "Kleidungen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "পোশাক, জামাকাপড়",
+      "en": "clothes, clothing"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleidung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hose",
+    "article": "die",
+    "plural": "Hosen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "প্যান্ট",
+      "en": "trousers, pants"
+    },
+    "examples": [
+      {
+        "de": "Die Hosen stehen dir sehr gut. / Die Hose steht dir sehr gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hemd",
+    "article": "das",
+    "plural": "Hemden",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "শার্ট",
+      "en": "shirt"
+    },
+    "examples": [
+      {
+        "de": "Sie sucht eine passende Krawatte zu seinem Hemd aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hemd",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bluse",
+    "article": "die",
+    "plural": "Blusen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "ব্লাউজ",
+      "en": "blouse"
+    },
+    "examples": [
+      {
+        "de": "Zum seriösen dunklen Hosenanzug passt eine schlichte weiße Bluse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bluse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jacke",
+    "article": "die",
+    "plural": "Jacken",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "জ্যাকেট",
+      "en": "jacket"
+    },
+    "examples": [
+      {
+        "de": "Ziehe dir eine Jacke über, es ist Herbst!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jacke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mantel",
+    "article": "der",
+    "plural": "Mäntel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "কোট (লম্বা)",
+      "en": "coat"
+    },
+    "examples": [
+      {
+        "de": "Ich brauche für den Winter einen neuen Mantel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mantel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleid",
+    "article": "das",
+    "plural": "Kleider",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "মেয়েদের পোশাক (ড্রেস)",
+      "en": "dress"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleid",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rock",
+    "article": "der",
+    "plural": "Röcke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "স্কার্ট",
+      "en": "skirt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rock",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schuh",
+    "article": "der",
+    "plural": "Schuhe",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "জুতা, জুতো",
+      "en": "shoe"
+    },
+    "examples": [
+      {
+        "de": "Zieh dir die Schuhe an!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schuh",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Pullover",
+    "article": "der",
+    "plural": "Pullover",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Kleidung",
+    "meanings": {
+      "bn": "সোয়েটার",
+      "en": "pullover, sweater"
+    },
+    "examples": [
+      {
+        "de": "Er zog sich einen warmen Pullover an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pullover",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

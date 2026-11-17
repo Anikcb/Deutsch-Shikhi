@@ -1,0 +1,4676 @@
+[
+  {
+    "word": "Möbel",
+    "article": "das",
+    "plural": "Möbel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "আসবাবপত্র", "en": "furniture" },
+    "examples": [{ "de": "Wir brauchen mal wieder neue Möbel." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%B6bel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Sofa",
+    "article": "das",
+    "plural": "Sofas",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "সোফা", "en": "sofa" },
+    "examples": [{ "de": "Auf dem Sofa saßen schon meine Tanten." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sofa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Regal",
+    "article": "das",
+    "plural": "Regale",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "তাক, শেলফ", "en": "shelf" },
+    "examples": [
+      {
+        "de": "Meine Regale reichen für die Bücher schon lange nicht mehr aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Teppich",
+    "article": "der",
+    "plural": "Teppiche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "কার্পেট, গালিচা", "en": "carpet, rug" },
+    "examples": [{ "de": "Ich muss heute noch den Teppich ausklopfen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teppich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Kühlschrank",
+    "article": "der",
+    "plural": "Kühlschränke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "ফ্রিজ, রেফ্রিজারেটর", "en": "fridge" },
+    "examples": [
+      {
+        "de": "Immer wenn man die Tür des Kühlschrankes öffnet, brennt darin Licht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Herd",
+    "article": "der",
+    "plural": "Herde",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "চুলা", "en": "stove, cooker" },
+    "examples": [
+      {
+        "de": "Der Topf steht auf dem Herd.",
+        "bn": "পাত্রটা চুলার উপর আছে।",
+        "en": "The pot is on the stove."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herd",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "Waschmaschine",
+    "article": "die",
+    "plural": "Waschmaschinen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "ওয়াশিং মেশিন", "en": "washing machine" },
+    "examples": [
+      { "de": "Der Hausmann wäscht die Wäsche in der Waschmaschine." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Waschmaschine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Heizung",
+    "article": "die",
+    "plural": "Heizungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "হিটার, ঘর গরম রাখার ব্যবস্থা", "en": "heating" },
+    "examples": [
+      { "de": "Der Hausmeister soll endlich die Heizung im Flur reparieren." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heizung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Balkon",
+    "article": "der",
+    "plural": "Balkons",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "বারান্দা, ব্যালকনি", "en": "balcony" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Balkon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Keller",
+    "article": "der",
+    "plural": "Keller",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "ভূগর্ভস্থ ঘর", "en": "basement, cellar" },
+    "examples": [{ "de": "Im Keller ist es oft dunkel." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Keller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Treppe",
+    "article": "die",
+    "plural": "Treppen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "সিঁড়ি", "en": "stairs" },
+    "examples": [{ "de": "Wer kommt denn da die Treppe herauf?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Treppe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Aufzug",
+    "article": "der",
+    "plural": "Aufzüge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "লিফট", "en": "lift, elevator" },
+    "examples": [{ "de": "Wir sind mit dem Aufzug steckengeblieben." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufzug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Nachbar",
+    "article": "der",
+    "plural": "Nachbarn",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "প্রতিবেশী", "en": "neighbour" },
+    "examples": [
+      { "de": "Unsere Nachbarn vertragen sich untereinander sehr gut." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Vermieter",
+    "article": "der",
+    "plural": "Vermieter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "বাড়িওয়ালা", "en": "landlord" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vermieter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Schlüssel",
+    "article": "der",
+    "plural": "Schlüssel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "চাবি", "en": "key" },
+    "examples": [{ "de": "Ich finde meine Schlüssel nicht." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Wand",
+    "article": "die",
+    "plural": "Wände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "দেয়াল", "en": "wall" },
+    "examples": [
+      { "de": "Walters Kopf schlug gegen die vordere Wand der Kiste." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Boden",
+    "article": "der",
+    "plural": "Böden",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "মেঝে", "en": "floor, ground" },
+    "examples": [
+      {
+        "de": "Das Buch liegt auf dem Boden.",
+        "bn": "বইটা মেঝেতে পড়ে আছে।",
+        "en": "The book is lying on the floor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Boden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "umziehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "বাসা বদলানো", "en": "move (house)" },
+    "examples": [{ "de": "Sie zieht in eine andere Stadt um." }],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "ziehe um",
+        "du": "ziehst um",
+        "er": "zieht um",
+        "wir": "ziehen um",
+        "ihr": "zieht um",
+        "sie": "ziehen um"
+      },
+      "praeteritum": "zog um",
+      "partizip2": "umgezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "putzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "পরিষ্কার করা", "en": "clean" },
+    "examples": [{ "de": "Ich müsste dringend Fenster putzen." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "putze",
+        "du": "putzt",
+        "er": "putzt",
+        "wir": "putzen",
+        "ihr": "putzt",
+        "sie": "putzen"
+      },
+      "praeteritum": "putzte",
+      "partizip2": "geputzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/putzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "aufräumen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "গুছিয়ে রাখা", "en": "tidy up, clean up" },
+    "examples": [{ "de": "Räum dein Zimmer auf!" }],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "räume auf",
+        "du": "räumst auf",
+        "er": "räumt auf",
+        "wir": "räumen auf",
+        "ihr": "räumt auf",
+        "sie": "räumen auf"
+      },
+      "praeteritum": "räumte auf",
+      "partizip2": "aufgeräumt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufr%C3%A4umen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "waschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "ধোয়া", "en": "wash" },
+    "examples": [{ "de": "Wasch dir die Hände, bevor du zu Tisch gehst!" }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wasche",
+        "du": "wäschst",
+        "er": "wäscht",
+        "wir": "waschen",
+        "ihr": "wascht",
+        "sie": "waschen"
+      },
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/waschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "mieten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": { "bn": "ভাড়া নেওয়া", "en": "rent" },
+    "examples": [{ "de": "Ich werde mir für den Urlaub ein Auto mieten." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "miete",
+        "du": "mietest",
+        "er": "mietet",
+        "wir": "mieten",
+        "ihr": "mietet",
+        "sie": "mieten"
+      },
+      "praeteritum": "mietete",
+      "partizip2": "gemietet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Speisekarte",
+    "article": "die",
+    "plural": "Speisekarten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "খাবারের তালিকা, মেনু", "en": "menu" },
+    "examples": [
+      {
+        "de": "Auf der Speisekarte der Pizzeria standen gerade mal 9 verschiedene Pizzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Speisekarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Rechnung",
+    "article": "die",
+    "plural": "Rechnungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "বিল", "en": "bill" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rechnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Kellner",
+    "article": "der",
+    "plural": "Kellner",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "ওয়েটার", "en": "waiter" },
+    "examples": [{ "de": "Der Kellner hat heute aber viel zu tun." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kellner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Getränk",
+    "article": "das",
+    "plural": "Getränke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "পানীয়", "en": "drink" },
+    "examples": [{ "de": "Welches Getränk möchten Sie zum Essen?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Getr%C3%A4nk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Nachtisch",
+    "article": "der",
+    "plural": "Nachtische",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "মিষ্টান্ন, ডেজার্ট", "en": "dessert" },
+    "examples": [{ "de": "Zum Nachtisch gibt es Götterspeise." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachtisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Gabel",
+    "article": "die",
+    "plural": "Gabeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "কাঁটাচামচ", "en": "fork" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gabel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Messer",
+    "article": "das",
+    "plural": "Messer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "ছুরি", "en": "knife" },
+    "examples": [{ "de": "Das Messer hat eine scharfe Klinge." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Messer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Löffel",
+    "article": "der",
+    "plural": "Löffel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "চামচ", "en": "spoon" },
+    "examples": [{ "de": "Er hat die Suppe mit dem Löffel gegessen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/L%C3%B6ffel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Teller",
+    "article": "der",
+    "plural": "Teller",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "প্লেট, থালা", "en": "plate" },
+    "examples": [
+      { "de": "Er füllte sich einen riesigen Berg auf den Teller." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Glas",
+    "article": "das",
+    "plural": "Gläser",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "গ্লাস", "en": "glass" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Glas",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Tasse",
+    "article": "die",
+    "plural": "Tassen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "কাপ", "en": "cup" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tasse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Rezept",
+    "article": "das",
+    "plural": "Rezepte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "রান্নার প্রণালী, রেসিপি", "en": "recipe" },
+    "examples": [{ "de": "Ich werde diesmal nicht nach Rezept kochen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rezept",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Zwiebel",
+    "article": "die",
+    "plural": "Zwiebeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "পেঁয়াজ", "en": "onion" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zwiebel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Knoblauch",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "রসুন", "en": "garlic" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Knoblauch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Pfeffer",
+    "article": "der",
+    "plural": "Pfeffer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "গোলমরিচ", "en": "pepper" },
+    "examples": [
+      { "de": "Pfeffer sind fast überall in den Tropen verbreitet." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pfeffer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Öl",
+    "article": "das",
+    "plural": "Öle",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "তেল", "en": "oil" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%96l",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Nudel",
+    "article": "die",
+    "plural": "Nudeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "নুডলস, পাস্তা", "en": "noodle, pasta" },
+    "examples": [{ "de": "Die längste Nudel der Welt war 180 Meter lang." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nudel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Hähnchen",
+    "article": "das",
+    "plural": "Hähnchen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "মুরগি", "en": "chicken" },
+    "examples": [
+      { "de": "Während der BSE-Krise haben die Leute mehr Hähnchen gegessen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4hnchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "bestellen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "অর্ডার করা", "en": "order" },
+    "examples": [{ "de": "Ich habe mir eben eine Pizza bestellt." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bestelle",
+        "du": "bestellst",
+        "er": "bestellt",
+        "wir": "bestellen",
+        "ihr": "bestellt",
+        "sie": "bestellen"
+      },
+      "praeteritum": "bestellte",
+      "partizip2": "bestellt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bestellen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schmecken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "স্বাদ লাগা", "en": "taste" },
+    "examples": [
+      { "de": "Seit dem Schlag auf den Kopf kann sie nicht mehr schmecken." }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schmecke",
+        "du": "schmeckst",
+        "er": "schmeckt",
+        "wir": "schmecken",
+        "ihr": "schmeckt",
+        "sie": "schmecken"
+      },
+      "praeteritum": "schmeckte",
+      "partizip2": "geschmeckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "probieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "চেখে দেখা, চেষ্টা করা", "en": "try, taste" },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "probiere",
+        "du": "probierst",
+        "er": "probiert",
+        "wir": "probieren",
+        "ihr": "probiert",
+        "sie": "probieren"
+      },
+      "praeteritum": "probierte",
+      "partizip2": "probiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/probieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "backen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "সেঁকা, বেক করা", "en": "bake" },
+    "examples": [{ "de": "Ich backe gerade Brot." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "backe",
+        "du": "bäckst",
+        "er": "bäckt",
+        "wir": "backen",
+        "ihr": "backt",
+        "sie": "backen"
+      },
+      "praeteritum": "backte",
+      "partizip2": "gebacken"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/backen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "verb"]
+  },
+  {
+    "word": "lecker",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "সুস্বাদু", "en": "delicious, tasty, yummy" },
+    "examples": [{ "de": "Schmeckt es dir? Ja, danke, es ist sehr lecker!" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lecker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "scharf",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "ঝাল", "en": "spicy, hot; sharp" },
+    "examples": [
+      { "de": "Das Messer ist so scharf, dass es ein Seidentuch zerschneidet." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/scharf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "süß",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "মিষ্টি", "en": "sweet" },
+    "examples": [{ "de": "Honig ist süß." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/s%C3%BC%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "satt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Essen und Restaurant",
+    "meanings": { "bn": "পেট ভরা", "en": "full, satiated, replete" },
+    "examples": [
+      { "de": "Möchtest du noch etwas? Nein, danke. Ich bin satt." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/satt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Kunde",
+    "article": "der",
+    "plural": "Kunden",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "ক্রেতা, গ্রাহক", "en": "customer" },
+    "examples": [
+      {
+        "de": "Du musst zu Kunden immer nett sein, auch wenn du sie nicht ausstehen kannst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Verkäufer",
+    "article": "der",
+    "plural": "Verkäufer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "বিক্রেতা", "en": "seller, shop assistant" },
+    "examples": [
+      {
+        "de": "Der Verkäufer wusste schon, warum er den Wagen loswerden wollte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verk%C3%A4ufer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Angebot",
+    "article": "das",
+    "plural": "Angebote",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "অফার, প্রস্তাব", "en": "offer, offering" },
+    "examples": [{ "de": "Er machte ihr ein attraktives Angebot." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Angebot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Quittung",
+    "article": "die",
+    "plural": "Quittungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "রসিদ", "en": "receipt" },
+    "examples": [
+      {
+        "de": "Die Quittungen sollte man für spätere Garantieansprüche sorgfältig aufbewahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Quittung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Größe",
+    "article": "die",
+    "plural": "Größen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "মাপ, আকার", "en": "size" },
+    "examples": [
+      { "de": "Das Paket hat eine Größe von 20 cm × 30 cm × 40 cm." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gr%C3%B6%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Bank",
+    "article": "die",
+    "plural": "Banken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "ব্যাংক", "en": "bank" },
+    "examples": [
+      {
+        "de": "Ich gehe heute zur Bank.",
+        "bn": "আমি আজ ব্যাংকে যাচ্ছি।",
+        "en": "I'm going to the bank today."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "plural", "examples"]
+  },
+  {
+    "word": "Konto",
+    "article": "das",
+    "plural": "Konten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "অ্যাকাউন্ট, হিসাব", "en": "account" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konto",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Kreditkarte",
+    "article": "die",
+    "plural": "Kreditkarten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "ক্রেডিট কার্ড", "en": "credit card" },
+    "examples": [
+      { "de": "Er bezahlte die Rechnung für das Dinner mit Kreditkarte." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreditkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Bargeld",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "নগদ টাকা", "en": "cash, currency, bar money" },
+    "examples": [{ "de": "Tut mir leid, ich habe kein Bargeld im Haus." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bargeld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Rabatt",
+    "article": "der",
+    "plural": "Rabatte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "ছাড়, ডিসকাউন্ট", "en": "discount" },
+    "examples": [{ "de": "Auf die Hose gibt es zehn Prozent Rabatt." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rabatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "anprobieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "পরে দেখা (জামাকাপড়)", "en": "try" },
+    "examples": [
+      { "de": "Schuhe sollte man immer anprobieren, bevor man sie kauft." }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "probiere an",
+        "du": "probierst an",
+        "er": "probiert an",
+        "wir": "probieren an",
+        "ihr": "probiert an",
+        "sie": "probieren an"
+      },
+      "praeteritum": "probierte an",
+      "partizip2": "anprobiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anprobieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "umtauschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "বদলে নেওয়া", "en": "exchange" },
+    "examples": [
+      { "de": "Ich möchte diese Jacke umtauschen, sie passt nicht." }
+    ],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tausche um",
+        "du": "tauschst um",
+        "er": "tauscht um",
+        "wir": "tauschen um",
+        "ihr": "tauscht um",
+        "sie": "tauschen um"
+      },
+      "praeteritum": "tauschte um",
+      "partizip2": "umgetauscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umtauschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "zahlen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "টাকা দেওয়া", "en": "pay" },
+    "examples": [{ "de": "Ich glaube, da habe ich zu viel gezahlt." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zahle",
+        "du": "zahlst",
+        "er": "zahlt",
+        "wir": "zahlen",
+        "ihr": "zahlt",
+        "sie": "zahlen"
+      },
+      "praeteritum": "zahlte",
+      "partizip2": "gezahlt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zahlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "ausgeben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "খরচ করা", "en": "spend" },
+    "examples": [
+      {
+        "de": "Ich gebe rund 40&nbsp;% meines Netto-Einkommens für die Wohnungsmiete aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gebe aus",
+        "du": "gibst aus",
+        "er": "gibt aus",
+        "wir": "geben aus",
+        "ihr": "gebt aus",
+        "sie": "geben aus"
+      },
+      "praeteritum": "gab aus",
+      "partizip2": "ausgegeben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausgeben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sparen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "সঞ্চয় করা", "en": "save, put aside" },
+    "examples": [{ "de": "Mein Neffe hat schon 100 Euro gespart." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spare",
+        "du": "sparst",
+        "er": "spart",
+        "wir": "sparen",
+        "ihr": "spart",
+        "sie": "sparen"
+      },
+      "praeteritum": "sparte",
+      "partizip2": "gespart"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sparen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "verkaufen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "বিক্রি করা", "en": "sell" },
+    "examples": [{ "de": "Ich verkaufe mein Auto." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verkaufe",
+        "du": "verkaufst",
+        "er": "verkauft",
+        "wir": "verkaufen",
+        "ihr": "verkauft",
+        "sie": "verkaufen"
+      },
+      "praeteritum": "verkaufte",
+      "partizip2": "verkauft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verkaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "günstig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "সস্তা, সাশ্রয়ী", "en": "cheap, good value" },
+    "examples": [{ "de": "Diese Äpfel sind heute besonders günstig." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/g%C3%BCnstig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "kostenlos",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Einkaufen und Geld",
+    "meanings": { "bn": "বিনামূল্যে", "en": "free, free of charge, gratuitous" },
+    "examples": [{ "de": "Informationsprospekte sind kostenlos erhältlich." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kostenlos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fahrplan",
+    "article": "der",
+    "plural": "Fahrpläne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "সময়সূচি", "en": "timetable" },
+    "examples": [
+      { "de": "Manchmal kann die Bahn ihren Fahrplan nicht einhalten." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Gleis",
+    "article": "das",
+    "plural": "Gleise",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "প্ল্যাটফর্ম, রেললাইন", "en": "platform, track" },
+    "examples": [
+      {
+        "de": "Verzweigungen von Gleisen werden mit Eisenbahnweichen realisiert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gleis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Abfahrt",
+    "article": "die",
+    "plural": "Abfahrten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "ছাড়ার সময়, প্রস্থান", "en": "departure, start" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ankunft",
+    "article": "die",
+    "plural": "Ankünfte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "আগমন", "en": "arrival" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ankunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Verspätung",
+    "article": "die",
+    "plural": "Verspätungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "দেরি, বিলম্ব", "en": "delay" },
+    "examples": [
+      { "de": "Der Flieger nach Berlin hat schon wieder Verspätung." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versp%C3%A4tung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ausweis",
+    "article": "der",
+    "plural": "Ausweise",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "পরিচয়পত্র", "en": "ID card" },
+    "examples": [{ "de": "Ich habe meinen Ausweis zu Hause liegen lassen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausweis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Pass",
+    "article": "der",
+    "plural": "Pässe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "পাসপোর্ট", "en": "passport" },
+    "examples": [{ "de": "Für die Reise benötigen wir einen Pass." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Gepäck",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "মালপত্র, লাগেজ", "en": "luggage" },
+    "examples": [{ "de": "So viel Gepäck können wir kaum unterbringen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gep%C3%A4ck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "plural"]
+  },
+  {
+    "word": "Rucksack",
+    "article": "der",
+    "plural": "Rucksäcke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "ব্যাকপ্যাক", "en": "backpack" },
+    "examples": [{ "de": "In deinem Rucksack ist Wasser ausgelaufen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rucksack",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Unterkunft",
+    "article": "die",
+    "plural": "Unterkünfte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "থাকার জায়গা", "en": "accommodation" },
+    "examples": [
+      {
+        "de": "Bei dieser Arbeit wird eine Unterkunft kostenlos zur Verfügung gestellt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterkunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Strand",
+    "article": "der",
+    "plural": "Strände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "সমুদ্রসৈকত", "en": "beach, shore, strand" },
+    "examples": [{ "de": "Wir gehen an den Strand." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Meer",
+    "article": "das",
+    "plural": "Meere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "সাগর", "en": "sea" },
+    "examples": [{ "de": "Ich fahre nächste Woche ans Meer." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Meer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Berg",
+    "article": "der",
+    "plural": "Berge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "পর্বত", "en": "mountain, hill" },
+    "examples": [{ "de": "Die Berge grüßen uns." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Berg",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Ausflug",
+    "article": "der",
+    "plural": "Ausflüge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া", "en": "excursion, outing" },
+    "examples": [
+      {
+        "de": "Sonntags machen wir oft mit der ganzen Familie einen Ausflug aufs Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausflug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Stadtplan",
+    "article": "der",
+    "plural": "Stadtpläne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "শহরের মানচিত্র", "en": "city map" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadtplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ampel",
+    "article": "die",
+    "plural": "Ampeln",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "ট্রাফিক বাতি", "en": "traffic light" },
+    "examples": [
+      {
+        "de": "Die Ampel ist rot.",
+        "bn": "ট্রাফিক বাতিটা লাল।",
+        "en": "The traffic light is red."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ampel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "Kreuzung",
+    "article": "die",
+    "plural": "Kreuzungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "মোড়, চৌরাস্তা", "en": "crossroads, junction" },
+    "examples": [{ "de": "Der Straßenbelag der Kreuzung wurde erneuert." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreuzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Brücke",
+    "article": "die",
+    "plural": "Brücken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "সেতু", "en": "bridge" },
+    "examples": [{ "de": "In der Stadt gibt es eine Brücke über den Fluss." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%BCcke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Grenze",
+    "article": "die",
+    "plural": "Grenzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "সীমান্ত", "en": "border, borderline, boundary" },
+    "examples": [{ "de": "An der Grenze gibt es eine Zollstation." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grenze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ausland",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "বিদেশ", "en": "abroad, foreign countries" },
+    "examples": [{ "de": "Wir machen unseren nächsten Urlaub im Ausland." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausland",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "umsteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "যানবাহন বদলানো", "en": "change (trains, buses)" },
+    "examples": [
+      { "de": "Ich steige dreimal um, wenn ich den Zug zur Arbeit nehme." }
+    ],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige um",
+        "du": "steigst um",
+        "er": "steigt um",
+        "wir": "steigen um",
+        "ihr": "steigt um",
+        "sie": "steigen um"
+      },
+      "praeteritum": "stieg um",
+      "partizip2": "umgestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umsteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "einsteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "(যানবাহনে) ওঠা", "en": "board, get in" },
+    "examples": [{ "de": "Der Zug ist da, wir können schon mal einsteigen." }],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige ein",
+        "du": "steigst ein",
+        "er": "steigt ein",
+        "wir": "steigen ein",
+        "ihr": "steigt ein",
+        "sie": "steigen ein"
+      },
+      "praeteritum": "stieg ein",
+      "partizip2": "eingestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einsteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "aussteigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "(যানবাহন থেকে) নামা",
+      "en": "get off, get out, alight"
+    },
+    "examples": [
+      { "de": "Wir sind an der Endstation und müssen jetzt aussteigen." }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "steige aus",
+        "du": "steigst aus",
+        "er": "steigt aus",
+        "wir": "steigen aus",
+        "ihr": "steigt aus",
+        "sie": "steigen aus"
+      },
+      "praeteritum": "stieg aus",
+      "partizip2": "ausgestiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aussteigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "buchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "বুক করা", "en": "book" },
+    "examples": [{ "de": "Er buchte die Ein- und Ausgänge." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "buche",
+        "du": "buchst",
+        "er": "bucht",
+        "wir": "buchen",
+        "ihr": "bucht",
+        "sie": "buchen"
+      },
+      "praeteritum": "buchte",
+      "partizip2": "gebucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/buchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "übernachten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "রাত কাটানো", "en": "sleep over, spend the night" },
+    "examples": [
+      {
+        "de": "Wenn man unterwegs ist, gibt es viele Möglichkeiten zu übernachten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "übernachte",
+        "du": "übernachtest",
+        "er": "übernachtet",
+        "wir": "übernachten",
+        "ihr": "übernachtet",
+        "sie": "übernachten"
+      },
+      "praeteritum": "übernachtete",
+      "partizip2": "übernachtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCbernachten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "packen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "গোছানো, প্যাক করা", "en": "pack" },
+    "examples": [{ "de": "Ich habe keine Zeit, ich muss noch packen!" }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "packe",
+        "du": "packst",
+        "er": "packt",
+        "wir": "packen",
+        "ihr": "packt",
+        "sie": "packen"
+      },
+      "praeteritum": "packte",
+      "partizip2": "gepackt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/packen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "verpassen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Reisen und Verkehr",
+    "meanings": { "bn": "মিস করা, ধরতে না পারা", "en": "miss" },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verpasse",
+        "du": "verpasst",
+        "er": "verpasst",
+        "wir": "verpassen",
+        "ihr": "verpasst",
+        "sie": "verpassen"
+      },
+      "praeteritum": "verpasste",
+      "partizip2": "verpasst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verpassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Stelle",
+    "article": "die",
+    "plural": "Stellen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "চাকরি, পদ", "en": "job, position" },
+    "examples": [{ "de": "Haben Sie sich für diese Stelle beworben?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Bewerbung",
+    "article": "die",
+    "plural": "Bewerbungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "চাকরির আবেদন", "en": "job application" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewerbung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Lebenslauf",
+    "article": "der",
+    "plural": "Lebensläufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "জীবনবৃত্তান্ত, সিভি", "en": "CV, résumé" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lebenslauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Gehalt",
+    "article": "das",
+    "plural": "Gehälter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "বেতন", "en": "salary" },
+    "examples": [
+      {
+        "de": "Sie bekommt ein gutes Gehalt.",
+        "bn": "সে ভালো বেতন পায়।",
+        "en": "She gets a good salary."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gehalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "article", "plural", "examples"]
+  },
+  {
+    "word": "Vertrag",
+    "article": "der",
+    "plural": "Verträge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "চুক্তি", "en": "agreement, contract" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Besprechung",
+    "article": "die",
+    "plural": "Besprechungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "মিটিং, আলোচনা", "en": "meeting, discussion" },
+    "examples": [
+      {
+        "de": "Nach dem Abschluss des Bauprojektes erfolgte eine ausführliche Besprechung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besprechung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Erfahrung",
+    "article": "die",
+    "plural": "Erfahrungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "অভিজ্ঞতা", "en": "experience" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erfahrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Praktikum",
+    "article": "das",
+    "plural": "Praktika",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "ইন্টার্নশিপ", "en": "internship" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Praktikum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ausbildung",
+    "article": "die",
+    "plural": "Ausbildungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "বৃত্তিমূলক প্রশিক্ষণ",
+      "en": "vocational training, apprenticeship"
+    },
+    "examples": [
+      { "de": "Die Ausbildung schließt mit einer staatlichen Prüfung ab." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Abteilung",
+    "article": "die",
+    "plural": "Abteilungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "বিভাগ", "en": "department" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abteilung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Feierabend",
+    "article": "der",
+    "plural": "Feierabende",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "কাজ শেষের সময়", "en": "end of the working day" },
+    "examples": [{ "de": "Ich hab schon mittags Feierabend." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feierabend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich bewerben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "আবেদন করা", "en": "apply" },
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bewerbe mich",
+        "du": "bewirbst dich",
+        "er": "bewirbt sich",
+        "wir": "bewerben uns",
+        "ihr": "bewerbt euch",
+        "sie": "bewerben sich"
+      },
+      "praeteritum": "bewarb",
+      "partizip2": "beworben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bewerben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "verdienen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "উপার্জন করা", "en": "earn" },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verdiene",
+        "du": "verdienst",
+        "er": "verdient",
+        "wir": "verdienen",
+        "ihr": "verdient",
+        "sie": "verdienen"
+      },
+      "praeteritum": "verdiente",
+      "partizip2": "verdient"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verdienen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "kündigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "চাকরি ছাড়া, বাতিল করা", "en": "quit (a job), cancel" },
+    "examples": [
+      { "de": "Kündige doch das Abonnement dieser Zeitschrift zum Jahresende!" }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kündige",
+        "du": "kündigst",
+        "er": "kündigt",
+        "wir": "kündigen",
+        "ihr": "kündigt",
+        "sie": "kündigen"
+      },
+      "praeteritum": "kündigte",
+      "partizip2": "gekündigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BCndigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "erledigen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "সেরে ফেলা", "en": "get done, finish" },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erledige",
+        "du": "erledigst",
+        "er": "erledigt",
+        "wir": "erledigen",
+        "ihr": "erledigt",
+        "sie": "erledigen"
+      },
+      "praeteritum": "erledigte",
+      "partizip2": "erledigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erledigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "unterschreiben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "সই করা", "en": "sign" },
+    "examples": [{ "de": "Ich habe den Vertrag jetzt unterschrieben." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "unterschreibe",
+        "du": "unterschreibst",
+        "er": "unterschreibt",
+        "wir": "unterschreiben",
+        "ihr": "unterschreibt",
+        "sie": "unterschreiben"
+      },
+      "praeteritum": "unterschrieb",
+      "partizip2": "unterschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unterschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "arbeitslos",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": { "bn": "বেকার", "en": "unemployed" },
+    "examples": [
+      { "de": "Viele Leute sind in den letzten Jahren arbeitslos geworden." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/arbeitslos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "selbstständig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Arbeit und Beruf",
+    "meanings": {
+      "bn": "স্বনির্ভর, নিজের ব্যবসায় নিয়োজিত",
+      "en": "self-employed, independent"
+    },
+    "examples": [
+      {
+        "de": "Der Kleine ist inzwischen schon ganz schön selbstständig geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selbstst%C3%A4ndig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Krankheit",
+    "article": "die",
+    "plural": "Krankheiten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "অসুখ, রোগ", "en": "illness, sickness, disease" },
+    "examples": [{ "de": "Diese Krankheit wird auch vorübergehen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Schmerz",
+    "article": "der",
+    "plural": "Schmerzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "ব্যথা", "en": "pain" },
+    "examples": [
+      {
+        "de": "Der Täter fügte seinem Opfer mit einem Stock erhebliche Schmerzen zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schmerz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fieber",
+    "article": "das",
+    "plural": "Fieber",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "জ্বর", "en": "fever" },
+    "examples": [{ "de": "Er lag mit 40 (Grad) Fieber im Bett." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fieber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Erkältung",
+    "article": "die",
+    "plural": "Erkältungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "সর্দি", "en": "cold" },
+    "examples": [
+      {
+        "de": "Als er abends im T-Shirt nach Hause kam, holte er sich eine Erkältung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erk%C3%A4ltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Husten",
+    "article": "der",
+    "plural": "Husten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "কাশি", "en": "cough" },
+    "examples": [{ "de": "Sein Husten wurde immer schlimmer." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Husten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Grippe",
+    "article": "die",
+    "plural": "Grippen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "ফ্লু", "en": "flu" },
+    "examples": [{ "de": "Grippe wird durch Viren verursacht." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grippe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Krankenkasse",
+    "article": "die",
+    "plural": "Krankenkassen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "স্বাস্থ্যবিমা প্রতিষ্ঠান", "en": "health insurance fund" },
+    "examples": [
+      { "de": "Ich muss den Antrag noch zur Krankenkasse schicken." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Krankenkasse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Versicherung",
+    "article": "die",
+    "plural": "Versicherungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "বিমা", "en": "insurance" },
+    "examples": [
+      { "de": "Ich habe eine Versicherung gegen Diebstahl abgeschlossen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versicherung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Zahn",
+    "article": "der",
+    "plural": "Zähne",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "দাঁত", "en": "tooth" },
+    "examples": [{ "de": "Der Zahnarzt entfernte ihr drei Zähne." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahn",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Zahnarzt",
+    "article": "der",
+    "plural": "Zahnärzte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "দাঁতের ডাক্তার", "en": "dentist" },
+    "examples": [{ "de": "Wer geht schon gerne zum Zahnarzt?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahnarzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Rücken",
+    "article": "der",
+    "plural": "Rücken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "পিঠ", "en": "back" },
+    "examples": [{ "de": "Du schnarchst, wenn du auf dem Rücken schläfst." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/R%C3%BCcken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Hals",
+    "article": "der",
+    "plural": "Hälse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "গলা", "en": "neck" },
+    "examples": [
+      { "de": "Sie reckte den Hals, um zu sehen, was vor sich ging." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hals",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Herz",
+    "article": "das",
+    "plural": "Herzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "হৃৎপিণ্ড, হৃদয়", "en": "heart" },
+    "examples": [{ "de": "Das Herz pochte in seiner Brust." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Medikament",
+    "article": "das",
+    "plural": "Medikamente",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "ওষুধ", "en": "medicine" },
+    "examples": [{ "de": "Medikamente dürfen nicht zu hoch dosiert werden." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Medikament",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wehtun",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "ব্যথা করা", "en": "hurt" },
+    "examples": [{ "de": "Hör auf damit, du tust deiner Schwester weh!" }],
+    "verb": {
+      "separablePrefix": "weh",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tu weh",
+        "du": "tust weh",
+        "er": "tut weh",
+        "wir": "tun weh",
+        "ihr": "tut weh",
+        "sie": "tun weh"
+      },
+      "praeteritum": "tat weh",
+      "partizip2": "wehgetan"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wehtun",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich erholen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "সেরে ওঠা, বিশ্রাম নেওয়া", "en": "recover, relax" },
+    "examples": [{ "de": "Ich erhole mich vom Stress der letzten Tage." }],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erhole mich",
+        "du": "erholst dich",
+        "er": "erholt sich",
+        "wir": "erholen uns",
+        "ihr": "erholt euch",
+        "sie": "erholen sich"
+      },
+      "praeteritum": "erholte",
+      "partizip2": "erholt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erholen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "untersuchen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "পরীক্ষা করা", "en": "examine" },
+    "examples": [
+      {
+        "de": "Der Kommissar untersuchte den Tatort, um Hinweise auf den Täter zu finden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "untersuche",
+        "du": "untersuchst",
+        "er": "untersucht",
+        "wir": "untersuchen",
+        "ihr": "untersucht",
+        "sie": "untersuchen"
+      },
+      "praeteritum": "untersuchte",
+      "partizip2": "untersucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/untersuchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich verletzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "আঘাত পাওয়া", "en": "hurt oneself" },
+    "examples": [
+      {
+        "de": "Der Vogel hat sich seinen Flügel verletzt, wir sollten ihn zum Tierarzt bringen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verletze mich",
+        "du": "verletzt dich",
+        "er": "verletzt sich",
+        "wir": "verletzen uns",
+        "ihr": "verletzt euch",
+        "sie": "verletzen sich"
+      },
+      "praeteritum": "verletzte",
+      "partizip2": "verletzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verletzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schwach",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "দুর্বল", "en": "weak, feeble" },
+    "examples": [
+      { "de": "In einem schwachen Moment hat sie dann doch zugestimmt." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "stark",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "শক্তিশালী", "en": "powerful, strong" },
+    "examples": [{ "de": "Er hat viele Muskeln – er ist stark." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stark",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "gefährlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gesundheit",
+    "meanings": { "bn": "বিপজ্জনক", "en": "dangerous, hazardous, perilous" },
+    "examples": [
+      { "de": "Die Kreuzung erwies sich immer wieder als sehr gefährlich." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gef%C3%A4hrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Brief",
+    "article": "der",
+    "plural": "Briefe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "চিঠি", "en": "letter" },
+    "examples": [{ "de": "Ich schreibe dir einen Brief." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brief",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Nachricht",
+    "article": "die",
+    "plural": "Nachrichten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "খবর, বার্তা", "en": "news, message" },
+    "examples": [
+      { "de": "Es gibt noch keine Nachricht über seinen Verbleib." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachricht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Internet",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ইন্টারনেট", "en": "Internet, Net" },
+    "examples": [
+      { "de": "Das Internet verbindet viele Computer auf der Welt." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Internet",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Zeitung",
+    "article": "die",
+    "plural": "Zeitungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "সংবাদপত্র", "en": "newspaper" },
+    "examples": [{ "de": "Ich lese wenig Zeitung." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Zeitschrift",
+    "article": "die",
+    "plural": "Zeitschriften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "পত্রিকা, ম্যাগাজিন", "en": "magazine, journal" },
+    "examples": [
+      { "de": "An einem Kiosk kann man allerlei Zeitschriften kaufen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitschrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fernseher",
+    "article": "der",
+    "plural": "Fernseher",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "টেলিভিশন", "en": "TV set" },
+    "examples": [{ "de": "Mach mal endlich den Fernseher aus." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fernseher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Radio",
+    "article": "das",
+    "plural": "Radios",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "রেডিও", "en": "radio" },
+    "examples": [
+      { "de": "Ich kam in Paris an und schaltete als erstes das Radio an." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radio",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Sendung",
+    "article": "die",
+    "plural": "Sendungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "অনুষ্ঠান", "en": "programme, show" },
+    "examples": [
+      {
+        "de": "Die Sendung beginnt um acht Uhr.",
+        "bn": "অনুষ্ঠানটি আটটায় শুরু হয়।",
+        "en": "The programme starts at eight."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sendung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "Anruf",
+    "article": "der",
+    "plural": "Anrufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ফোন কল", "en": "phone call, call" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anruf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Paket",
+    "article": "das",
+    "plural": "Pakete",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "পার্সেল", "en": "parcel, package" },
+    "examples": [{ "de": "Ich mache ein Paket fertig." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Paket",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Post",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ডাকঘর, ডাক", "en": "post office, mail" },
+    "examples": [{ "de": "Am einfachsten geht der Versand per Post." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Post",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "plural"]
+  },
+  {
+    "word": "Briefmarke",
+    "article": "die",
+    "plural": "Briefmarken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ডাকটিকিট", "en": "postage stamp, stamp" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Briefmarke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schicken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "পাঠানো", "en": "send, consign" },
+    "examples": [
+      {
+        "de": "Ich kann es ihr nicht direkt sagen. Ich schicke ihr einen Liebesbrief."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schicke",
+        "du": "schickst",
+        "er": "schickt",
+        "wir": "schicken",
+        "ihr": "schickt",
+        "sie": "schicken"
+      },
+      "praeteritum": "schickte",
+      "partizip2": "geschickt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schicken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "bekommen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "পাওয়া", "en": "get, receive, be given" },
+    "examples": [{ "de": "Wir bekommen Post." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bekomme",
+        "du": "bekommst",
+        "er": "bekommt",
+        "wir": "bekommen",
+        "ihr": "bekommt",
+        "sie": "bekommen"
+      },
+      "praeteritum": "bekam",
+      "partizip2": "bekommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bekommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "erzählen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "গল্প বলা, বর্ণনা করা", "en": "tell" },
+    "examples": [
+      { "de": "Siegfried Lenz kann sehr gut Geschichten erzählen." }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erzähle",
+        "du": "erzählst",
+        "er": "erzählt",
+        "wir": "erzählen",
+        "ihr": "erzählt",
+        "sie": "erzählen"
+      },
+      "praeteritum": "erzählte",
+      "partizip2": "erzählt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erz%C3%A4hlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "erklären",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ব্যাখ্যা করা", "en": "explain" },
+    "examples": [{ "de": "Kannst du mir das nochmal erklären?" }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erkläre",
+        "du": "erklärst",
+        "er": "erklärt",
+        "wir": "erklären",
+        "ihr": "erklärt",
+        "sie": "erklären"
+      },
+      "praeteritum": "erklärte",
+      "partizip2": "erklärt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erkl%C3%A4ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "diskutieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "আলোচনা করা", "en": "discuss" },
+    "examples": [{ "de": "Über dieses Thema müssen wir diskutieren." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "diskutiere",
+        "du": "diskutierst",
+        "er": "diskutiert",
+        "wir": "diskutieren",
+        "ihr": "diskutiert",
+        "sie": "diskutieren"
+      },
+      "praeteritum": "diskutierte",
+      "partizip2": "diskutiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/diskutieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "telefonieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": { "bn": "ফোনে কথা বলা", "en": "make a phone call" },
+    "examples": [{ "de": "Sei gefälligst still, ich telefoniere gerade!" }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "telefoniere",
+        "du": "telefonierst",
+        "er": "telefoniert",
+        "wir": "telefonieren",
+        "ihr": "telefoniert",
+        "sie": "telefonieren"
+      },
+      "praeteritum": "telefonierte",
+      "partizip2": "telefoniert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/telefonieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Konzert",
+    "article": "das",
+    "plural": "Konzerte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "কনসার্ট", "en": "concert" },
+    "examples": [{ "de": "Paul geht regelmäßig zu Konzerten." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konzert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Theater",
+    "article": "das",
+    "plural": "Theater",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "থিয়েটার, নাট্যশালা", "en": "theatre, theater" },
+    "examples": [{ "de": "Das Theater wird renoviert." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Theater",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Museum",
+    "article": "das",
+    "plural": "Museen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "জাদুঘর", "en": "museum" },
+    "examples": [{ "de": "Ein Besuch des Museums lohnt sich immer." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Museum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ausstellung",
+    "article": "die",
+    "plural": "Ausstellungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "প্রদর্শনী", "en": "exhibition, exposition" },
+    "examples": [{ "de": "Die Ausstellung zeigt Bilder von Fernando Botero." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausstellung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Verein",
+    "article": "der",
+    "plural": "Vereine",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "ক্লাব, সমিতি", "en": "club, association" },
+    "examples": [{ "de": "Viele Leute sind Mitglieder in Vereinen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Mannschaft",
+    "article": "die",
+    "plural": "Mannschaften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "দল", "en": "team, crew" },
+    "examples": [{ "de": "Einer von der Mannschaft blieb immer an Bord." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mannschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Spaziergang",
+    "article": "der",
+    "plural": "Spaziergänge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "হাঁটাহাঁটি", "en": "walk" },
+    "examples": [
+      {
+        "de": "Viele Menschen machen am Sonntag einen Spaziergang mit ihrer Familie."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spaziergang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fest",
+    "article": "das",
+    "plural": "Feste",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "উৎসব", "en": "festival, celebration" },
+    "examples": [{ "de": "Wir feiern heute ein Fest." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Feier",
+    "article": "die",
+    "plural": "Feiern",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "অনুষ্ঠান, পার্টি", "en": "party, celebration" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Einladung",
+    "article": "die",
+    "plural": "Einladungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "আমন্ত্রণ", "en": "invitation" },
+    "examples": [
+      { "de": "Ich schreibe die Einladungen für meine Geburtstagsfeier." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einladung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Geschenk",
+    "article": "das",
+    "plural": "Geschenke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "উপহার", "en": "gift, present" },
+    "examples": [{ "de": "Das Auto war ein Geschenk meiner Eltern." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschenk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Ferien",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": {
+      "bn": "ছুটি (স্কুল বা বিশ্ববিদ্যালয়ের)",
+      "en": "holidays, vacations, vacation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ferien",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "einladen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "আমন্ত্রণ জানানো", "en": "invite" },
+    "examples": [{ "de": "Ich möchte Sie zu unserer Feier einladen." }],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lade ein",
+        "du": "lädst ein",
+        "er": "lädt ein",
+        "wir": "laden ein",
+        "ihr": "ladet ein",
+        "sie": "laden ein"
+      },
+      "praeteritum": "lud ein",
+      "partizip2": "eingeladen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einladen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "feiern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "উদযাপন করা", "en": "celebrate" },
+    "examples": [{ "de": "Ich wurde befördert! Es darf gefeiert werden!" }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "feiere",
+        "du": "feierst",
+        "er": "feiert",
+        "wir": "feiern",
+        "ihr": "feiert",
+        "sie": "feiern"
+      },
+      "praeteritum": "feierte",
+      "partizip2": "gefeiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/feiern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schenken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "উপহার দেওয়া", "en": "give (as a present)" },
+    "examples": [{ "de": "Sie schenkte ihm zum Geburtstag ein Buch." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schenke",
+        "du": "schenkst",
+        "er": "schenkt",
+        "wir": "schenken",
+        "ihr": "schenkt",
+        "sie": "schenken"
+      },
+      "praeteritum": "schenkte",
+      "partizip2": "geschenkt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schenken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wandern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "প্রকৃতিতে লম্বা হাঁটা", "en": "hike" },
+    "examples": [
+      { "de": "Mein Großvater ist als Geselle nach Magdeburg gewandert." }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wandere",
+        "du": "wanderst",
+        "er": "wandert",
+        "wir": "wandern",
+        "ihr": "wandert",
+        "sie": "wandern"
+      },
+      "praeteritum": "wanderte",
+      "partizip2": "gewandert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wandern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "fotografieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "ছবি তোলা", "en": "take a photo" },
+    "examples": [
+      { "de": "Ich fotografierte mich selbst mit angeschaltetem Blitzlicht." }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fotografiere",
+        "du": "fotografierst",
+        "er": "fotografiert",
+        "wir": "fotografieren",
+        "ihr": "fotografiert",
+        "sie": "fotografieren"
+      },
+      "praeteritum": "fotografierte",
+      "partizip2": "fotografiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fotografieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich treffen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "দেখা করা", "en": "meet" },
+    "examples": [{ "de": "Sie am Wochenende zu treffen ist schwierig." }],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "treffe mich",
+        "du": "triffst dich",
+        "er": "trifft sich",
+        "wir": "treffen uns",
+        "ihr": "trefft euch",
+        "sie": "treffen sich"
+      },
+      "praeteritum": "traf",
+      "partizip2": "getroffen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/treffen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich freuen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "খুশি হওয়া", "en": "be happy, be pleased, rejoice" },
+    "examples": [{ "de": "Maria freut sich, Peter endlich wiederzusehen." }],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "freue mich",
+        "du": "freust dich",
+        "er": "freut sich",
+        "wir": "freuen uns",
+        "ihr": "freut euch",
+        "sie": "freuen sich"
+      },
+      "praeteritum": "freute",
+      "partizip2": "gefreut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/freuen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich interessieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Freizeit und Feste",
+    "meanings": { "bn": "আগ্রহী হওয়া", "en": "be interested" },
+    "examples": [
+      { "de": "Es gelang ihm, Peter für das Projekt zu interessieren." }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "interessiere mich",
+        "du": "interessierst dich",
+        "er": "interessiert sich",
+        "wir": "interessieren uns",
+        "ihr": "interessiert euch",
+        "sie": "interessieren sich"
+      },
+      "praeteritum": "interessierte",
+      "partizip2": "interessiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/interessieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Natur",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "প্রকৃতি", "en": "nature" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Natur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "plural"]
+  },
+  {
+    "word": "Umwelt",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "পরিবেশ", "en": "environment" },
+    "examples": [
+      { "de": "Diese Tierart ist perfekt an ihre Umwelt angepasst." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umwelt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "plural"]
+  },
+  {
+    "word": "Tier",
+    "article": "das",
+    "plural": "Tiere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "প্রাণী", "en": "animal, beast" },
+    "examples": [{ "de": "Der Löwe ist der König der Tiere." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Pflanze",
+    "article": "die",
+    "plural": "Pflanzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "উদ্ভিদ, চারাগাছ", "en": "plant" },
+    "examples": [
+      { "de": "Nach heutiger Auffassung sind Pilze keine Pflanzen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflanze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Baum",
+    "article": "der",
+    "plural": "Bäume",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "গাছ, বৃক্ষ", "en": "tree" },
+    "examples": [
+      { "de": "Die Verliebten haben ein Herz in den Baum geritzt." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Baum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Blume",
+    "article": "die",
+    "plural": "Blumen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "ফুল", "en": "flower" },
+    "examples": [{ "de": "Eine schöne Blume, die du da gepflückt hast." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blume",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Wald",
+    "article": "der",
+    "plural": "Wälder",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "বন", "en": "forest, wood" },
+    "examples": [{ "de": "Ich gehe gern im Wald spazieren." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wald",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fluss",
+    "article": "der",
+    "plural": "Flüsse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "নদী", "en": "river" },
+    "examples": [
+      {
+        "de": "Die größten Flüsse Deutschlands sind der Rhein, die Donau und die Elbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fluss",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Himmel",
+    "article": "der",
+    "plural": "Himmel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "আকাশ", "en": "sky, firmament" },
+    "examples": [
+      { "de": "Wir mussten die Nacht unter freiem Himmel verbringen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Himmel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Wolke",
+    "article": "die",
+    "plural": "Wolken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "মেঘ", "en": "cloud" },
+    "examples": [{ "de": "Der Himmel ist mit Wolken bedeckt." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wolke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Gewitter",
+    "article": "das",
+    "plural": "Gewitter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "বজ্রঝড়", "en": "thunderstorm" },
+    "examples": [{ "de": "Am Abend zog ein Gewitter auf." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewitter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Temperatur",
+    "article": "die",
+    "plural": "Temperaturen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "তাপমাত্রা", "en": "temperature" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Temperatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Müll",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "আবর্জনা, ময়লা", "en": "garbage, refuse, rubbish" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "scheinen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": { "bn": "আলো দেওয়া, মনে হওয়া", "en": "shine; seem" },
+    "examples": [{ "de": "Die Sonne hat den ganzen Tag geschienen." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "scheine",
+        "du": "scheinst",
+        "er": "scheint",
+        "wir": "scheinen",
+        "ihr": "scheint",
+        "sie": "scheinen"
+      },
+      "praeteritum": "schien",
+      "partizip2": "geschienen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/scheinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Unterricht",
+    "article": "der",
+    "plural": "Unterrichte",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "পাঠদান, ক্লাস", "en": "lessons, classes" },
+    "examples": [
+      {
+        "de": "Der Unterricht in Hauswirtschaft ist bei den Jungen meist nicht sehr beliebt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterricht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Hausaufgabe",
+    "article": "die",
+    "plural": "Hausaufgaben",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "বাড়ির কাজ", "en": "homework" },
+    "examples": [{ "de": "Hast du deine Hausaufgaben schon gemacht?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausaufgabe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fehler",
+    "article": "der",
+    "plural": "Fehler",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "ভুল", "en": "error, mistake" },
+    "examples": [{ "de": "In der Physikarbeit hat er drei Fehler gemacht." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fehler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Note",
+    "article": "die",
+    "plural": "Noten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "নম্বর, গ্রেড", "en": "grade, mark" },
+    "examples": [
+      {
+        "de": "Ich habe eine gute Note bekommen.",
+        "bn": "আমি ভালো নম্বর পেয়েছি।",
+        "en": "I got a good grade."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Note",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "Zeugnis",
+    "article": "das",
+    "plural": "Zeugnisse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "রিপোর্ট কার্ড", "en": "school report" },
+    "examples": [
+      {
+        "de": "Im Juli bekommen die Kinder ihr Zeugnis.",
+        "bn": "জুলাই মাসে শিশুরা তাদের রিপোর্ট কার্ড পায়।",
+        "en": "In July the children get their school report."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeugnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn", "examples"]
+  },
+  {
+    "word": "Wörterbuch",
+    "article": "das",
+    "plural": "Wörterbücher",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "অভিধান", "en": "dictionary, wordbook" },
+    "examples": [{ "de": "Er nutzt ein Wörterbuch für Korrekturen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/W%C3%B6rterbuch",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Übung",
+    "article": "die",
+    "plural": "Übungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "অনুশীলন", "en": "exercise, practice" },
+    "examples": [{ "de": "Die Übungen in Turnen entspannen sehr." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cbung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Universität",
+    "article": "die",
+    "plural": "Universitäten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "বিশ্ববিদ্যালয়", "en": "university" },
+    "examples": [{ "de": "Alex studiert an der Universität in Magdeburg." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Universit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Fach",
+    "article": "das",
+    "plural": "Fächer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "বিষয়", "en": "subject" },
+    "examples": [{ "de": "Das Fach wird mit Lehm gefüllt." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "Klasse",
+    "article": "die",
+    "plural": "Klassen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "শ্রেণি, ক্লাস", "en": "class" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klasse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "üben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "অনুশীলন করা", "en": "practise" },
+    "examples": [{ "de": "Ich übe jeden Tag zwei Stunden Klavier." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "übe",
+        "du": "übst",
+        "er": "übt",
+        "wir": "üben",
+        "ihr": "übt",
+        "sie": "üben"
+      },
+      "praeteritum": "übte",
+      "partizip2": "geübt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wiederholen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "পুনরাবৃত্তি করা", "en": "repeat" },
+    "examples": [{ "de": "Wiederhole deine Prüfung." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wiederhole",
+        "du": "wiederholst",
+        "er": "wiederholt",
+        "wir": "wiederholen",
+        "ihr": "wiederholt",
+        "sie": "wiederholen"
+      },
+      "praeteritum": "wiederholte",
+      "partizip2": "wiederholt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wiederholen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "studieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "(বিশ্ববিদ্যালয়ে) পড়াশোনা করা", "en": "study" },
+    "examples": [{ "de": "Ich habe Medizin studiert." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "studiere",
+        "du": "studierst",
+        "er": "studiert",
+        "wir": "studieren",
+        "ihr": "studiert",
+        "sie": "studieren"
+      },
+      "praeteritum": "studierte",
+      "partizip2": "studiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/studieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "vergessen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "ভুলে যাওয়া", "en": "forget" },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vergesse",
+        "du": "vergisst",
+        "er": "vergisst",
+        "wir": "vergessen",
+        "ihr": "vergesst",
+        "sie": "vergessen"
+      },
+      "praeteritum": "vergaß",
+      "partizip2": "vergessen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vergessen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sich erinnern",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "মনে করা", "en": "remember" },
+    "examples": [{ "de": "Ich erinnere mich an dich." }],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erinnere mich",
+        "du": "erinnerst dich",
+        "er": "erinnert sich",
+        "wir": "erinnern uns",
+        "ihr": "erinnert euch",
+        "sie": "erinnern sich"
+      },
+      "praeteritum": "erinnerte",
+      "partizip2": "erinnert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erinnern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "bestehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "পাস করা", "en": "pass (an exam)" },
+    "examples": [{ "de": "Er hat die Prüfung bestanden." }],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bestehe",
+        "du": "bestehst",
+        "er": "besteht",
+        "wir": "bestehen",
+        "ihr": "besteht",
+        "sie": "bestehen"
+      },
+      "praeteritum": "bestand",
+      "partizip2": "bestanden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bestehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "fleißig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "পরিশ্রমী", "en": "hard-working" },
+    "examples": [
+      { "de": "Ein fleißiger Mitarbeiter wird auch bald befördert." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/flei%C3%9Fig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schwierig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "কঠিন", "en": "difficult" },
+    "examples": [{ "de": "Die Schulaufgabe ist schwierig." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwierig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "einfach",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Schule und Lernen",
+    "meanings": { "bn": "সহজ", "en": "easy, simple" },
+    "examples": [
+      { "de": "Die Klassenarbeit in Französisch war sehr einfach." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einfach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "freundlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "বন্ধুসুলভ", "en": "friendly" },
+    "examples": [{ "de": "Der Verkäufer ist freundlich." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/freundlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "nett",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "ভালো, সদয়", "en": "nice, kind" },
+    "examples": [
+      { "de": "Die Tochter des neuen Nachbars ist ein nettes Mädchen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "lustig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "মজার", "en": "funny" },
+    "examples": [{ "de": "Ich kenne einen lustigen Witz." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lustig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "traurig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "দুঃখিত", "en": "sad, unhappy" },
+    "examples": [{ "de": "Warum bist Du heute so traurig?" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/traurig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "nervös",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "নার্ভাস, উদ্বিগ্ন", "en": "nervous" },
+    "examples": [
+      {
+        "de": "Klar, in der Stunde vor Bekanntgabe der Prüfungsergebnisse ist jeder nervös!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nerv%C3%B6s",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "zufrieden",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "সন্তুষ্ট", "en": "satisfied, content" },
+    "examples": [
+      { "de": "Er arbeitete unermüdlich, nur damit sein Chef zufrieden sei." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zufrieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "stolz",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "গর্বিত", "en": "proud" },
+    "examples": [{ "de": "Die bestandene Prüfung machte ihn sehr stolz." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stolz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "ruhig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "শান্ত", "en": "quiet, calm" },
+    "examples": [{ "de": "Wir verleben einen ruhigen Nachmittag." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ruhig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "laut",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "জোরে, উচ্চস্বরে", "en": "loud" },
+    "examples": [{ "de": "Dreh bitte mal das Radio lauter!" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/laut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "höflich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "ভদ্র, বিনয়ী", "en": "polite" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%B6flich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "ehrlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "সৎ", "en": "honest" },
+    "examples": [{ "de": "Es lag ehrliche Trauer in ihrer Stimme." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ehrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "interessant",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "আকর্ষণীয়", "en": "interesting" },
+    "examples": [{ "de": "Indien ist ein sehr interessantes Land." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/interessant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "langweilig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "বিরক্তিকর", "en": "boring, dull" },
+    "examples": [{ "de": "Das ist ein langweiliges Buch." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langweilig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wichtig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "গুরুত্বপূর্ণ", "en": "important" },
+    "examples": [{ "de": "Es ist ihm wichtig, dass du es weißt." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wichtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "möglich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "সম্ভব", "en": "possible" },
+    "examples": [
+      { "de": "Es ist für uns einfach nicht möglich, die Zeit zurückzudrehen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/m%C3%B6glich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sicher",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "নিরাপদ, নিশ্চিত", "en": "safe, sure" },
+    "examples": [{ "de": "Sie verstauten das Geld an einem sicheren Ort." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sicher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "bequem",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "আরামদায়ক", "en": "comfortable, comfy" },
+    "examples": [{ "de": "Das Sofa ist sehr bequem." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bequem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sauber",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "পরিষ্কার", "en": "clean" },
+    "examples": [{ "de": "Das Hemd ist sauber." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sauber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schmutzig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "নোংরা", "en": "dirty, filthy" },
+    "examples": [{ "de": "Die Tischdecke war schmutzig." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmutzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "frei",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "মুক্ত, খালি", "en": "free" },
+    "examples": [
+      { "de": "Ich bin ein freier Mann und mache, was ich machen kann." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/frei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "besetzt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "খালি নেই, দখলকৃত", "en": "occupied, taken" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besetzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "pünktlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "সময়মতো", "en": "punctual" },
+    "examples": [
+      {
+        "de": "Du musst unbedingt pünktlich kommen, sonst verpasse ich den Höhepunkt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/p%C3%BCnktlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "spät",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "দেরিতে", "en": "late, tardy" },
+    "examples": [{ "de": "Wir feierten bis in die späte Nacht." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "früh",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": { "bn": "তাড়াতাড়ি, ভোরে", "en": "early" },
+    "examples": [
+      {
+        "de": "Nach der sehr langen Feier gingen die Gäste erst am frühen Morgen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "zuerst",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "প্রথমে", "en": "first" },
+    "examples": [{ "de": "Die Erdbeertörtchen waren zuerst alle." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuerst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "danach",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "তারপর", "en": "afterwards" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "dann",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "তখন, তারপর", "en": "then" },
+    "examples": [
+      {
+        "de": "Wir kommen heute etwas später, dann wird es draußen schon dunkel sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "endlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "অবশেষে", "en": "finally" },
+    "examples": [
+      { "de": "Nach vielen Jahren des Wartens war es endlich soweit." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/endlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "plötzlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "হঠাৎ", "en": "suddenly" },
+    "examples": [{ "de": "Plötzlich kam ein alter Mann in den Laden." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pl%C3%B6tzlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "schon",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "ইতিমধ্যে", "en": "already" },
+    "examples": [{ "de": "Er konnte schon mit 5 Jahren lesen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "noch",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "এখনো", "en": "still, yet" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/noch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wieder",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "আবার", "en": "again" },
+    "examples": [{ "de": "Wieder stehst du in der Tür." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wieder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "sofort",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "এখনই, সঙ্গে সঙ্গে", "en": "immediately" },
+    "examples": [{ "de": "Bitte schließe sofort diese Tür." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sofort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "meistens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "বেশিরভাগ সময়", "en": "mostly" },
+    "examples": [{ "de": "Nachts schlafe ich meistens." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/meistens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "selten",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "কদাচিৎ", "en": "rarely, seldom" },
+    "examples": [
+      { "de": "Mondgestein ist auf der Erde ein seltenes Material." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "vorher",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "আগে", "en": "before, previously" },
+    "examples": [{ "de": "Wenn ich das nur vorher gewusst hätte!" }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "gleich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "এক্ষুনি", "en": "right away" },
+    "examples": [{ "de": "Der Baum wird gleich fallen." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gleich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "deshalb",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "সেজন্য", "en": "hence, thus, therefore" },
+    "examples": [
+      { "de": "Er war vermögend und hatte deshalb großen Einfluss." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/deshalb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "trotzdem",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "তবুও", "en": "nevertheless" },
+    "examples": [
+      { "de": "Es regnete draußen. Trotzdem habe ich das Fahrrad genommen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trotzdem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "weil",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "কারণ", "en": "because, as, for" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "dass",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "যে", "en": "that" },
+    "examples": [
+      { "de": "Sie schlug ihn so, dass er ins Krankenhaus musste." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "wenn",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "যখন, যদি", "en": "when, if" },
+    "examples": [
+      { "de": "Wenn es Abend wird, werden wir aufhören zu arbeiten." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "ob",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "কিনা", "en": "if, whether" },
+    "examples": [
+      { "de": "Fragesatz: Er wollte wissen, ob wir einen Hund besitzen." }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ob",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "aber",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "কিন্তু", "en": "but" },
+    "examples": [{ "de": "Ich gehe, aber du bleibst hier." }],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "oder",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "অথবা", "en": "or" },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  },
+  {
+    "word": "denn",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": { "bn": "কেননা", "en": "because, for" },
+    "examples": [
+      {
+        "de": "Max geht es schlecht, denn er hat einen ganzen Kuchen gegessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/denn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": ["meanings.bn"]
+  }
+]

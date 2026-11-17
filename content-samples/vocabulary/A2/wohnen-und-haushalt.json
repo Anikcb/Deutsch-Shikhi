@@ -1,0 +1,605 @@
+[
+  {
+    "word": "Möbel",
+    "article": "das",
+    "plural": "Möbel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "আসবাবপত্র",
+      "en": "furniture"
+    },
+    "examples": [
+      {
+        "de": "Wir brauchen mal wieder neue Möbel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%B6bel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sofa",
+    "article": "das",
+    "plural": "Sofas",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "সোফা",
+      "en": "sofa"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Sofa saßen schon meine Tanten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sofa",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Regal",
+    "article": "das",
+    "plural": "Regale",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "তাক, শেলফ",
+      "en": "shelf"
+    },
+    "examples": [
+      {
+        "de": "Meine Regale reichen für die Bücher schon lange nicht mehr aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teppich",
+    "article": "der",
+    "plural": "Teppiche",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "কার্পেট, গালিচা",
+      "en": "carpet, rug"
+    },
+    "examples": [
+      {
+        "de": "Ich muss heute noch den Teppich ausklopfen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teppich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kühlschrank",
+    "article": "der",
+    "plural": "Kühlschränke",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "ফ্রিজ, রেফ্রিজারেটর",
+      "en": "fridge"
+    },
+    "examples": [
+      {
+        "de": "Immer wenn man die Tür des Kühlschrankes öffnet, brennt darin Licht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herd",
+    "article": "der",
+    "plural": "Herde",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "চুলা",
+      "en": "stove, cooker"
+    },
+    "examples": [
+      {
+        "de": "Der Topf steht auf dem Herd.",
+        "bn": "পাত্রটা চুলার উপর আছে।",
+        "en": "The pot is on the stove."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herd",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Waschmaschine",
+    "article": "die",
+    "plural": "Waschmaschinen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "ওয়াশিং মেশিন",
+      "en": "washing machine"
+    },
+    "examples": [
+      {
+        "de": "Der Hausmann wäscht die Wäsche in der Waschmaschine."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Waschmaschine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heizung",
+    "article": "die",
+    "plural": "Heizungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "হিটার, ঘর গরম রাখার ব্যবস্থা",
+      "en": "heating"
+    },
+    "examples": [
+      {
+        "de": "Der Hausmeister soll endlich die Heizung im Flur reparieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heizung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Balkon",
+    "article": "der",
+    "plural": "Balkons",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "বারান্দা, ব্যালকনি",
+      "en": "balcony"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Balkon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Keller",
+    "article": "der",
+    "plural": "Keller",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "ভূগর্ভস্থ ঘর",
+      "en": "basement, cellar"
+    },
+    "examples": [
+      {
+        "de": "Im Keller ist es oft dunkel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Keller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Treppe",
+    "article": "die",
+    "plural": "Treppen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "সিঁড়ি",
+      "en": "stairs"
+    },
+    "examples": [
+      {
+        "de": "Wer kommt denn da die Treppe herauf?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Treppe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufzug",
+    "article": "der",
+    "plural": "Aufzüge",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "লিফট",
+      "en": "lift, elevator"
+    },
+    "examples": [
+      {
+        "de": "Wir sind mit dem Aufzug steckengeblieben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufzug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachbar",
+    "article": "der",
+    "plural": "Nachbarn",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "প্রতিবেশী",
+      "en": "neighbour"
+    },
+    "examples": [
+      {
+        "de": "Unsere Nachbarn vertragen sich untereinander sehr gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vermieter",
+    "article": "der",
+    "plural": "Vermieter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "বাড়িওয়ালা",
+      "en": "landlord"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vermieter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schlüssel",
+    "article": "der",
+    "plural": "Schlüssel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "চাবি",
+      "en": "key"
+    },
+    "examples": [
+      {
+        "de": "Ich finde meine Schlüssel nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wand",
+    "article": "die",
+    "plural": "Wände",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "দেয়াল",
+      "en": "wall"
+    },
+    "examples": [
+      {
+        "de": "Walters Kopf schlug gegen die vordere Wand der Kiste."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Boden",
+    "article": "der",
+    "plural": "Böden",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "মেঝে",
+      "en": "floor, ground"
+    },
+    "examples": [
+      {
+        "de": "Das Buch liegt auf dem Boden.",
+        "bn": "বইটা মেঝেতে পড়ে আছে।",
+        "en": "The book is lying on the floor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Boden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "umziehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "বাসা বদলানো",
+      "en": "move (house)"
+    },
+    "examples": [
+      {
+        "de": "Sie zieht in eine andere Stadt um."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "um",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "ziehe um",
+        "du": "ziehst um",
+        "er": "zieht um",
+        "wir": "ziehen um",
+        "ihr": "zieht um",
+        "sie": "ziehen um"
+      },
+      "praeteritum": "zog um",
+      "partizip2": "umgezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "putzen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "পরিষ্কার করা",
+      "en": "clean"
+    },
+    "examples": [
+      {
+        "de": "Ich müsste dringend Fenster putzen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "putze",
+        "du": "putzt",
+        "er": "putzt",
+        "wir": "putzen",
+        "ihr": "putzt",
+        "sie": "putzen"
+      },
+      "praeteritum": "putzte",
+      "partizip2": "geputzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/putzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufräumen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "গুছিয়ে রাখা",
+      "en": "tidy up, clean up"
+    },
+    "examples": [
+      {
+        "de": "Räum dein Zimmer auf!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "räume auf",
+        "du": "räumst auf",
+        "er": "räumt auf",
+        "wir": "räumen auf",
+        "ihr": "räumt auf",
+        "sie": "räumen auf"
+      },
+      "praeteritum": "räumte auf",
+      "partizip2": "aufgeräumt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufr%C3%A4umen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "waschen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "ধোয়া",
+      "en": "wash"
+    },
+    "examples": [
+      {
+        "de": "Wasch dir die Hände, bevor du zu Tisch gehst!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wasche",
+        "du": "wäschst",
+        "er": "wäscht",
+        "wir": "waschen",
+        "ihr": "wascht",
+        "sie": "waschen"
+      },
+      "praeteritum": "wusch",
+      "partizip2": "gewaschen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/waschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mieten",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Wohnen und Haushalt",
+    "meanings": {
+      "bn": "ভাড়া নেওয়া",
+      "en": "rent"
+    },
+    "examples": [
+      {
+        "de": "Ich werde mir für den Urlaub ein Auto mieten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "miete",
+        "du": "mietest",
+        "er": "mietet",
+        "wir": "mieten",
+        "ihr": "mietet",
+        "sie": "mieten"
+      },
+      "praeteritum": "mietete",
+      "partizip2": "gemietet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

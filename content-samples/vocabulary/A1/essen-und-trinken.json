@@ -1,0 +1,866 @@
+[
+  {
+    "word": "Essen",
+    "article": "das",
+    "plural": "Essen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "খাবার",
+      "en": "food, meal"
+    },
+    "examples": [
+      {
+        "de": "Das war ein leckeres Essen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Essen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brot",
+    "article": "das",
+    "plural": "Brote",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "রুটি",
+      "en": "bread"
+    },
+    "examples": [
+      {
+        "de": "Er sitzt nur bei Wasser und Brot."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brot",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Brötchen",
+    "article": "das",
+    "plural": "Brötchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "ছোট রুটি, বান",
+      "en": "bread roll"
+    },
+    "examples": [
+      {
+        "de": "Ich hätte gerne zwei Brötchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Butter",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "মাখন",
+      "en": "butter"
+    },
+    "examples": [
+      {
+        "de": "Iss hin und wieder Butter!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Butter",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Käse",
+    "article": "der",
+    "plural": "Käse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "পনির",
+      "en": "cheese"
+    },
+    "examples": [
+      {
+        "de": "Sie mag lieber Käse als Wurst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4se",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wurst",
+    "article": "die",
+    "plural": "Würste",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "সসেজ",
+      "en": "sausage"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wurst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fleisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "মাংস",
+      "en": "meat"
+    },
+    "examples": [
+      {
+        "de": "Das Fleisch wird noch vom restlichen Fell befreit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fleisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fisch",
+    "article": "der",
+    "plural": "Fische",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "মাছ",
+      "en": "fish"
+    },
+    "examples": [
+      {
+        "de": "Der Wal ist kein Fisch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fisch",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Ei",
+    "article": "das",
+    "plural": "Eier",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "ডিম",
+      "en": "egg"
+    },
+    "examples": [
+      {
+        "de": "Nur eine Spermazelle kann ein Ei befruchten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reis",
+    "article": "der",
+    "plural": "Reise",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "ভাত, চাল",
+      "en": "rice"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kartoffel",
+    "article": "die",
+    "plural": "Kartoffeln",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "আলু",
+      "en": "potato"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kartoffel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gemüse",
+    "article": "das",
+    "plural": "Gemüse",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "সবজি",
+      "en": "vegetable, vegetables"
+    },
+    "examples": [
+      {
+        "de": "Obst und Gemüse enthalten viele Vitamine."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gem%C3%BCse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Obst",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "ফল",
+      "en": "fruit"
+    },
+    "examples": [
+      {
+        "de": "Obst und Gemüse enthalten viele Vitamine und Mineralstoffe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Obst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Apfel",
+    "article": "der",
+    "plural": "Äpfel",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "আপেল",
+      "en": "apple"
+    },
+    "examples": [
+      {
+        "de": "Der Apfel ist eine Obstart."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Apfel",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Banane",
+    "article": "die",
+    "plural": "Bananen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "কলা",
+      "en": "banana"
+    },
+    "examples": [
+      {
+        "de": "Hier werden fast nur Bananen angebaut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Banane",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tomate",
+    "article": "die",
+    "plural": "Tomaten",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "টমেটো",
+      "en": "tomato"
+    },
+    "examples": [
+      {
+        "de": "Tomaten vertragen keinen kalten Regen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tomate",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Salat",
+    "article": "der",
+    "plural": "Salate",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "সালাদ",
+      "en": "salad, lettuce"
+    },
+    "examples": [
+      {
+        "de": "Wegen der Schnecken pflanzen wir keinen Salat."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Salat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Suppe",
+    "article": "die",
+    "plural": "Suppen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "স্যুপ",
+      "en": "soup"
+    },
+    "examples": [
+      {
+        "de": "Vor dem Hauptgang servierte uns der Kellner eine schmackhafte Suppe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Suppe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kuchen",
+    "article": "der",
+    "plural": "Kuchen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "কেক",
+      "en": "cake"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kuchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zucker",
+    "article": "der",
+    "plural": "Zucker",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "চিনি",
+      "en": "sugar"
+    },
+    "examples": [
+      {
+        "de": "Ich trinke meinen Kaffee immer mit Zucker."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zucker",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Salz",
+    "article": "das",
+    "plural": "Salze",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "লবণ",
+      "en": "salt"
+    },
+    "examples": [
+      {
+        "de": "Eine Prise Salz in die Suppe kann nicht schaden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Salz",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Wasser",
+    "article": "das",
+    "plural": "Wasser",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "পানি, জল",
+      "en": "water"
+    },
+    "examples": [
+      {
+        "de": "Wenn es heiß ist, trinke ich gern Wasser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wasser",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Kaffee",
+    "article": "der",
+    "plural": "Kaffees",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "কফি",
+      "en": "coffee"
+    },
+    "examples": [
+      {
+        "de": "Ich trinke eine Tasse Kaffee."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kaffee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tee",
+    "article": "der",
+    "plural": "Tees",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "চা",
+      "en": "tea"
+    },
+    "examples": [
+      {
+        "de": "Der Tee hat in China eine vieltausendjährige Geschichte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tee",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Milch",
+    "article": "die",
+    "plural": "Milche",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "দুধ",
+      "en": "milk"
+    },
+    "examples": [
+      {
+        "de": "Nimmst du den Kaffee mit Milch und Zucker?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Milch",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Saft",
+    "article": "der",
+    "plural": "Säfte",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "জুস, রস",
+      "en": "juice"
+    },
+    "examples": [
+      {
+        "de": "Im Frühling steigt der Saft in die Bäume."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Saft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frühstück",
+    "article": "das",
+    "plural": "Frühstücke",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "সকালের নাশতা",
+      "en": "breakfast"
+    },
+    "examples": [
+      {
+        "de": "Zum Frühstück isst Jutta täglich eine Schüssel Müsli."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittagessen",
+    "article": "das",
+    "plural": "Mittagessen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "দুপুরের খাবার",
+      "en": "lunch"
+    },
+    "examples": [
+      {
+        "de": "Heute gab es Fischsuppe zum Mittagessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittagessen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abendessen",
+    "article": "das",
+    "plural": "Abendessen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "রাতের খাবার",
+      "en": "dinner"
+    },
+    "examples": [
+      {
+        "de": "Zum Abendessen gibt es heute einen besonders guten Wein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abendessen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Restaurant",
+    "article": "das",
+    "plural": "Restaurants",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "রেস্তোরাঁ",
+      "en": "restaurant"
+    },
+    "examples": [
+      {
+        "de": "Ach, an der Ecke ist ein Restaurant."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Restaurant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hunger",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "খিদে, ক্ষুধা",
+      "en": "hunger"
+    },
+    "examples": [
+      {
+        "de": "Mama, ich habe Hunger!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hunger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Durst",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "তৃষ্ণা, পিপাসা",
+      "en": "thirst"
+    },
+    "examples": [
+      {
+        "de": "Mama, ich habe Durst!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Durst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "essen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "খাওয়া",
+      "en": "eat"
+    },
+    "examples": [
+      {
+        "de": "Wir essen um acht Uhr.",
+        "bn": "আমরা আটটায় খাই।",
+        "en": "We eat at eight o'clock."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "esse",
+        "du": "isst",
+        "er": "isst",
+        "wir": "essen",
+        "ihr": "esst",
+        "sie": "essen"
+      },
+      "praeteritum": "aß",
+      "partizip2": "gegessen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/essen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "trinken",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "পান করা",
+      "en": "drink"
+    },
+    "examples": [
+      {
+        "de": "Ich trinke ein Glas Wasser."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trinke",
+        "du": "trinkst",
+        "er": "trinkt",
+        "wir": "trinken",
+        "ihr": "trinkt",
+        "sie": "trinken"
+      },
+      "praeteritum": "trank",
+      "partizip2": "getrunken"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trinken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kochen",
+    "partOfSpeech": "verb",
+    "level": "A1",
+    "topic": "Essen und Trinken",
+    "meanings": {
+      "bn": "রান্না করা",
+      "en": "cook"
+    },
+    "examples": [
+      {
+        "de": "Wir kochen uns eine Gemüsesuppe."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "koche",
+        "du": "kochst",
+        "er": "kocht",
+        "wir": "kochen",
+        "ihr": "kocht",
+        "sie": "kochen"
+      },
+      "praeteritum": "kochte",
+      "partizip2": "gekocht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kochen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

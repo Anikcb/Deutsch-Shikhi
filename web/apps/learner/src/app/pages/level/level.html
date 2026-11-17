@@ -1,0 +1,77 @@
+@if (level(); as level) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> / {{ level.code }}
+</nav>
+
+<section class="card panel line-card">
+  <ds-route-line [current]="level.code" />
+</section>
+
+<div class="page-head">
+  <div>
+    <h1>{{ level.code }} · {{ level.de }}</h1>
+    <p class="bn-display">{{ level.nameBn }} · {{ level.name }}</p>
+  </div>
+  @if (level.hasVocabulary) {
+  <a class="btn btn-brand" [routerLink]="['/levels', level.code, 'vocabulary']"
+    >Open {{ level.code }} vocabulary</a
+  >
+  } @else {
+  <span class="chip c-gold big-chip">Coming next</span>
+  }
+</div>
+<p class="summary">{{ level.summary }}</p>
+
+<div class="tiles">
+  @for (section of sections; track section.id) {
+  <a class="card panel tile section-tile" [routerLink]="sectionLink(section)">
+    <div class="tile-head">
+      <span class="tile-icon"
+        ><ds-icon [name]="section.icon" [size]="26"
+      /></span>
+      <div>
+        <h2>{{ section.title }}</h2>
+        <span class="bn-display tile-bn">{{ section.titleBn }}</span>
+      </div>
+    </div>
+    <p class="muted">{{ section.summary }}</p>
+    @if (isAvailable(section)) {
+    <span class="chip c-green">Available now</span>
+    } @else {
+    <span class="chip c-gold">Coming soon</span>
+    }
+  </a>
+  }
+</div>
+
+<section class="card panel prep">
+  <div>
+    <h2>Prepares you for</h2>
+    <p class="muted">
+      Goethe-Institut {{ level.code }} · telc {{ level.code }} · ÖSD {{
+      level.code }}. Official exams are taken at a test centre.
+    </p>
+  </div>
+  <a class="btn btn-ghost" routerLink="/exams">Exam preparation</a>
+</section>
+
+<div class="pager">
+  @if (previous(); as prev) {
+  <a class="btn btn-ghost" [routerLink]="['/levels', prev.code]"
+    >← {{ prev.code }} {{ prev.de }}</a
+  >
+  } @else {
+  <span></span>
+  } @if (next(); as nxt) {
+  <a class="btn btn-brand" [routerLink]="['/levels', nxt.code]"
+    >{{ nxt.code }} {{ nxt.de }} →</a
+  >
+  }
+</div>
+} @else {
+<section class="card panel not-found">
+  <h1>Level not found</h1>
+  <p class="muted">Choose one of the six levels from A1 to C2.</p>
+  <a routerLink="/levels/A1" class="btn btn-accent">Go to A1</a>
+</section>
+}

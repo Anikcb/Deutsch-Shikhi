@@ -1,0 +1,488 @@
+[
+  {
+    "word": "zuerst",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "প্রথমে",
+      "en": "first"
+    },
+    "examples": [
+      {
+        "de": "Die Erdbeertörtchen waren zuerst alle."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuerst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "danach",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "তারপর",
+      "en": "afterwards"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dann",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "তখন, তারপর",
+      "en": "then"
+    },
+    "examples": [
+      {
+        "de": "Wir kommen heute etwas später, dann wird es draußen schon dunkel sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dann",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "endlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "অবশেষে",
+      "en": "finally"
+    },
+    "examples": [
+      {
+        "de": "Nach vielen Jahren des Wartens war es endlich soweit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/endlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "plötzlich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "হঠাৎ",
+      "en": "suddenly"
+    },
+    "examples": [
+      {
+        "de": "Plötzlich kam ein alter Mann in den Laden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pl%C3%B6tzlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schon",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "ইতিমধ্যে",
+      "en": "already"
+    },
+    "examples": [
+      {
+        "de": "Er konnte schon mit 5 Jahren lesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "noch",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "এখনো",
+      "en": "still, yet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/noch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wieder",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আবার",
+      "en": "again"
+    },
+    "examples": [
+      {
+        "de": "Wieder stehst du in der Tür."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wieder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sofort",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "এখনই, সঙ্গে সঙ্গে",
+      "en": "immediately"
+    },
+    "examples": [
+      {
+        "de": "Bitte schließe sofort diese Tür."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sofort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "meistens",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "বেশিরভাগ সময়",
+      "en": "mostly"
+    },
+    "examples": [
+      {
+        "de": "Nachts schlafe ich meistens."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/meistens",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selten",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "কদাচিৎ",
+      "en": "rarely, seldom"
+    },
+    "examples": [
+      {
+        "de": "Mondgestein ist auf der Erde ein seltenes Material."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/selten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorher",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "আগে",
+      "en": "before, previously"
+    },
+    "examples": [
+      {
+        "de": "Wenn ich das nur vorher gewusst hätte!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vorher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gleich",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "এক্ষুনি",
+      "en": "right away"
+    },
+    "examples": [
+      {
+        "de": "Der Baum wird gleich fallen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gleich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "deshalb",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "সেজন্য",
+      "en": "hence, thus, therefore"
+    },
+    "examples": [
+      {
+        "de": "Er war vermögend und hatte deshalb großen Einfluss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/deshalb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "trotzdem",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "তবুও",
+      "en": "nevertheless"
+    },
+    "examples": [
+      {
+        "de": "Es regnete draußen. Trotzdem habe ich das Fahrrad genommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trotzdem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weil",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "কারণ",
+      "en": "because, as, for"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dass",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "যে",
+      "en": "that"
+    },
+    "examples": [
+      {
+        "de": "Sie schlug ihn so, dass er ins Krankenhaus musste."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wenn",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "যখন, যদি",
+      "en": "when, if"
+    },
+    "examples": [
+      {
+        "de": "Wenn es Abend wird, werden wir aufhören zu arbeiten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ob",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "কিনা",
+      "en": "if, whether"
+    },
+    "examples": [
+      {
+        "de": "Fragesatz: Er wollte wissen, ob wir einen Hund besitzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ob",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aber",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "কিন্তু",
+      "en": "but"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe, aber du bleibst hier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "oder",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "অথবা",
+      "en": "or"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/oder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "denn",
+    "partOfSpeech": "conjunction",
+    "level": "A2",
+    "topic": "Zeit und Verbindungen",
+    "meanings": {
+      "bn": "কেননা",
+      "en": "because, for"
+    },
+    "examples": [
+      {
+        "de": "Max geht es schlecht, denn er hat einen ganzen Kuchen gegessen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/denn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

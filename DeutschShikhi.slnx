@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/aspire/">
+    <Project Path="src/aspire/DeutschShikhi.AppHost/DeutschShikhi.AppHost.csproj" />
+    <Project Path="src/aspire/DeutschShikhi.ServiceDefaults/DeutschShikhi.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/building-blocks/">
+    <Project Path="src/building-blocks/DeutschShikhi.Common/DeutschShikhi.Common.csproj" />
+    <Project Path="src/building-blocks/DeutschShikhi.Contracts/DeutschShikhi.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/gateway/">
+    <Project Path="src/gateway/DeutschShikhi.Gateway/DeutschShikhi.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/services/" />
+  <Folder Name="/services/Assessment/">
+    <Project Path="src/services/Assessment/DeutschShikhi.Assessment.Api/DeutschShikhi.Assessment.Api.csproj" />
+    <Project Path="src/services/Assessment/DeutschShikhi.Assessment.Tests/DeutschShikhi.Assessment.Tests.csproj" />
+  </Folder>
+  <Folder Name="/services/Content/">
+    <Project Path="src/services/Content/DeutschShikhi.Content.Api/DeutschShikhi.Content.Api.csproj" />
+    <Project Path="src/services/Content/DeutschShikhi.Content.Tests/DeutschShikhi.Content.Tests.csproj" />
+  </Folder>
+  <Folder Name="/services/Identity/">
+    <Project Path="src/services/Identity/DeutschShikhi.Identity.Api/DeutschShikhi.Identity.Api.csproj" />
+    <Project Path="src/services/Identity/DeutschShikhi.Identity.Tests/DeutschShikhi.Identity.Tests.csproj" />
+  </Folder>
+  <Folder Name="/services/Learning/">
+    <Project Path="src/services/Learning/DeutschShikhi.Learning.Api/DeutschShikhi.Learning.Api.csproj" />
+    <Project Path="src/services/Learning/DeutschShikhi.Learning.Tests/DeutschShikhi.Learning.Tests.csproj" />
+  </Folder>
+  <Folder Name="/services/Media/">
+    <Project Path="src/services/Media/DeutschShikhi.Media.Api/DeutschShikhi.Media.Api.csproj" />
+    <Project Path="src/services/Media/DeutschShikhi.Media.Tests/DeutschShikhi.Media.Tests.csproj" />
+  </Folder>
+  <Folder Name="/services/Notification/">
+    <Project Path="src/services/Notification/DeutschShikhi.Notification.Api/DeutschShikhi.Notification.Api.csproj" />
+    <Project Path="src/services/Notification/DeutschShikhi.Notification.Tests/DeutschShikhi.Notification.Tests.csproj" />
+  </Folder>
+</Solution>

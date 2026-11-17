@@ -1,0 +1,1034 @@
+{
+  "_comment": "Curated values that fill gaps in, or replace, Wiktionary data. Bengali meanings here differ from Wiktionary (or Wiktionary has none) and are flagged needsReview in the output.",
+  "Abend": {
+    "bn": "সন্ধ্যা",
+    "en": "evening"
+  },
+  "Abendessen": {
+    "bn": "রাতের খাবার",
+    "en": "dinner"
+  },
+  "Adresse": {
+    "bn": "ঠিকানা"
+  },
+  "Antwort": {
+    "bn": "উত্তর"
+  },
+  "Apotheke": {
+    "bn": "ওষুধের দোকান, ফার্মেসি",
+    "en": "pharmacy"
+  },
+  "Arbeit": {
+    "bn": "কাজ, চাকরি",
+    "en": "work, job"
+  },
+  "Arm": {
+    "bn": "বাহু, হাত"
+  },
+  "Arzt": {
+    "bn": "ডাক্তার"
+  },
+  "Auto": {
+    "en": "car"
+  },
+  "Baby": {
+    "bn": "ছোট বাচ্চা",
+    "en": "baby"
+  },
+  "Bad": {
+    "bn": "বাথরুম, গোসলখানা",
+    "en": "bathroom, bath"
+  },
+  "Bahnhof": {
+    "bn": "রেলস্টেশন",
+    "en": "train station"
+  },
+  "Banane": {
+    "bn": "কলা",
+    "en": "banana"
+  },
+  "Bauch": {
+    "bn": "পেট",
+    "en": "belly, stomach"
+  },
+  "Bein": {
+    "bn": "পা"
+  },
+  "Beruf": {
+    "bn": "পেশা",
+    "en": "profession, job"
+  },
+  "Bluse": {
+    "bn": "ব্লাউজ"
+  },
+  "Bruder": {
+    "examples": [
+      {
+        "de": "Ich habe einen Bruder.",
+        "bn": "আমার একজন ভাই আছে।",
+        "en": "I have a brother."
+      }
+    ]
+  },
+  "Brötchen": {
+    "bn": "ছোট রুটি, বান",
+    "en": "bread roll"
+  },
+  "Bus": {
+    "en": "bus"
+  },
+  "Büro": {
+    "bn": "অফিস"
+  },
+  "Chef": {
+    "bn": "বস, প্রধান"
+  },
+  "Computer": {
+    "bn": "কম্পিউটার"
+  },
+  "Dienstag": {
+    "bn": "মঙ্গলবার"
+  },
+  "Donnerstag": {
+    "bn": "বৃহস্পতিবার"
+  },
+  "Durst": {
+    "bn": "তৃষ্ণা, পিপাসা"
+  },
+  "Ei": {
+    "bn": "ডিম",
+    "en": "egg"
+  },
+  "Eltern": {
+    "bn": "বাবা-মা",
+    "en": "parents",
+    "examples": [
+      {
+        "de": "Meine Eltern wohnen in Sylhet.",
+        "bn": "আমার বাবা-মা সিলেটে থাকেন।",
+        "en": "My parents live in Sylhet."
+      }
+    ]
+  },
+  "Essen": {
+    "bn": "খাবার",
+    "en": "food, meal"
+  },
+  "Euro": {
+    "bn": "ইউরো"
+  },
+  "Fahrkarte": {
+    "bn": "টিকিট"
+  },
+  "Fahrrad": {
+    "bn": "সাইকেল",
+    "en": "bicycle"
+  },
+  "Familie": {
+    "bn": "পরিবার",
+    "examples": [
+      {
+        "de": "Meine Familie ist groß.",
+        "bn": "আমার পরিবার বড়।",
+        "en": "My family is big."
+      }
+    ]
+  },
+  "Film": {
+    "bn": "সিনেমা, চলচ্চিত্র",
+    "en": "film, movie"
+  },
+  "Firma": {
+    "bn": "কোম্পানি, প্রতিষ্ঠান",
+    "en": "company, firm"
+  },
+  "Flasche": {
+    "bn": "বোতল"
+  },
+  "Fleisch": {
+    "bn": "মাংস",
+    "en": "meat"
+  },
+  "Flughafen": {
+    "bn": "বিমানবন্দর"
+  },
+  "Flugzeug": {
+    "bn": "বিমান, উড়োজাহাজ",
+    "en": "airplane"
+  },
+  "Frage": {
+    "bn": "প্রশ্ন"
+  },
+  "Frau": {
+    "bn": "মহিলা, স্ত্রী",
+    "en": "woman, wife"
+  },
+  "Freizeit": {
+    "bn": "অবসর সময়",
+    "en": "free time"
+  },
+  "Freund": {
+    "bn": "বন্ধু"
+  },
+  "Freundin": {
+    "bn": "বান্ধবী",
+    "en": "friend (female), girlfriend"
+  },
+  "Frühstück": {
+    "bn": "সকালের নাশতা"
+  },
+  "Fuß": {
+    "bn": "পায়ের পাতা, পা"
+  },
+  "Garten": {
+    "bn": "বাগান"
+  },
+  "Geburtstag": {
+    "bn": "জন্মদিন"
+  },
+  "Geld": {
+    "bn": "টাকা, অর্থ",
+    "en": "money"
+  },
+  "Gemüse": {
+    "bn": "সবজি"
+  },
+  "Geschäft": {
+    "bn": "দোকান",
+    "en": "shop, store"
+  },
+  "Grad": {
+    "bn": "ডিগ্রি"
+  },
+  "Großmutter": {
+    "bn": "দাদি, নানি",
+    "en": "grandmother"
+  },
+  "Großvater": {
+    "bn": "দাদা, নানা",
+    "en": "grandfather"
+  },
+  "Haltestelle": {
+    "bn": "স্টপ (বাস বা ট্রামের)",
+    "en": "stop (bus, tram)"
+  },
+  "Handy": {
+    "en": "mobile phone"
+  },
+  "Haus": {
+    "bn": "বাড়ি",
+    "examples": [
+      {
+        "de": "Das Haus ist groß.",
+        "bn": "বাড়িটা বড়।",
+        "en": "The house is big."
+      }
+    ]
+  },
+  "Heft": {
+    "bn": "খাতা"
+  },
+  "Hemd": {
+    "bn": "শার্ট"
+  },
+  "Hobby": {
+    "bn": "শখ"
+  },
+  "Hose": {
+    "bn": "প্যান্ট",
+    "en": "trousers, pants"
+  },
+  "Hotel": {
+    "bn": "হোটেল"
+  },
+  "Hunger": {
+    "bn": "খিদে, ক্ষুধা",
+    "en": "hunger"
+  },
+  "Jacke": {
+    "bn": "জ্যাকেট",
+    "en": "jacket"
+  },
+  "Kaffee": {
+    "bn": "কফি"
+  },
+  "Kartoffel": {
+    "bn": "আলু"
+  },
+  "Kasse": {
+    "bn": "ক্যাশ কাউন্টার",
+    "en": "checkout, till"
+  },
+  "Kilo": {
+    "bn": "কেজি"
+  },
+  "Kind": {
+    "bn": "শিশু, সন্তান",
+    "en": "child",
+    "examples": [
+      {
+        "de": "Das Kind spielt im Garten.",
+        "bn": "শিশুটি বাগানে খেলছে।",
+        "en": "The child is playing in the garden."
+      }
+    ]
+  },
+  "Kino": {
+    "bn": "সিনেমা হল",
+    "en": "cinema"
+  },
+  "Kleid": {
+    "bn": "মেয়েদের পোশাক (ড্রেস)"
+  },
+  "Kleidung": {
+    "bn": "পোশাক, জামাকাপড়",
+    "en": "clothes, clothing"
+  },
+  "Koffer": {
+    "bn": "স্যুটকেস"
+  },
+  "Kollege": {
+    "bn": "সহকর্মী",
+    "en": "colleague"
+  },
+  "Kopf": {
+    "bn": "মাথা"
+  },
+  "Krankenhaus": {
+    "en": "hospital"
+  },
+  "Kuchen": {
+    "bn": "কেক",
+    "en": "cake"
+  },
+  "Kugelschreiber": {
+    "bn": "বলপেন"
+  },
+  "Kurs": {
+    "bn": "কোর্স"
+  },
+  "Käse": {
+    "bn": "পনির"
+  },
+  "Körper": {
+    "bn": "শরীর, দেহ"
+  },
+  "Küche": {
+    "bn": "রান্নাঘর",
+    "examples": [
+      {
+        "de": "Die Küche ist neu.",
+        "bn": "রান্নাঘরটা নতুন।",
+        "en": "The kitchen is new."
+      }
+    ]
+  },
+  "Lampe": {
+    "bn": "বাতি"
+  },
+  "Land": {
+    "bn": "দেশ",
+    "en": "country"
+  },
+  "Lehrer": {
+    "bn": "শিক্ষক",
+    "en": "teacher"
+  },
+  "Lehrerin": {
+    "bn": "শিক্ষিকা",
+    "en": "teacher (female)"
+  },
+  "Liter": {
+    "bn": "লিটার"
+  },
+  "Mann": {
+    "bn": "পুরুষ, স্বামী",
+    "en": "man, husband"
+  },
+  "Mantel": {
+    "bn": "কোট (লম্বা)",
+    "en": "coat"
+  },
+  "Markt": {
+    "bn": "বাজার"
+  },
+  "Miete": {
+    "bn": "ভাড়া",
+    "en": "rent"
+  },
+  "Minute": {
+    "bn": "মিনিট"
+  },
+  "Mittag": {
+    "bn": "দুপুর",
+    "en": "noon, midday"
+  },
+  "Mittagessen": {
+    "bn": "দুপুরের খাবার"
+  },
+  "Mittwoch": {
+    "bn": "বুধবার"
+  },
+  "Montag": {
+    "bn": "সোমবার"
+  },
+  "Morgen": {
+    "bn": "সকাল"
+  },
+  "Mund": {
+    "bn": "মুখ"
+  },
+  "Musik": {
+    "bn": "সংগীত, গান"
+  },
+  "Mutter": {
+    "examples": [
+      {
+        "de": "Meine Mutter heißt Anna.",
+        "bn": "আমার মায়ের নাম আনা।",
+        "en": "My mother's name is Anna."
+      }
+    ]
+  },
+  "Name": {
+    "bn": "নাম"
+  },
+  "Nase": {
+    "bn": "নাক"
+  },
+  "Obst": {
+    "bn": "ফল"
+  },
+  "Ohr": {
+    "bn": "কান",
+    "en": "ear"
+  },
+  "Party": {
+    "bn": "পার্টি",
+    "en": "party"
+  },
+  "Preis": {
+    "bn": "দাম"
+  },
+  "Prüfung": {
+    "bn": "পরীক্ষা",
+    "en": "exam, test"
+  },
+  "Pullover": {
+    "bn": "সোয়েটার",
+    "en": "pullover, sweater"
+  },
+  "Reis": {
+    "bn": "ভাত, চাল"
+  },
+  "Reise": {
+    "bn": "ভ্রমণ, যাত্রা",
+    "en": "journey, trip"
+  },
+  "Restaurant": {
+    "bn": "রেস্তোরাঁ"
+  },
+  "Rock": {
+    "bn": "স্কার্ট",
+    "en": "skirt"
+  },
+  "Saft": {
+    "bn": "জুস, রস"
+  },
+  "Salat": {
+    "bn": "সালাদ",
+    "en": "salad, lettuce"
+  },
+  "Schnee": {
+    "bn": "তুষার, বরফ"
+  },
+  "Schrank": {
+    "bn": "আলমারি",
+    "en": "cupboard, wardrobe"
+  },
+  "Schule": {
+    "bn": "স্কুল, বিদ্যালয়"
+  },
+  "Schwester": {
+    "bn": "বোন",
+    "en": "sister",
+    "examples": [
+      {
+        "de": "Meine Schwester ist zehn Jahre alt.",
+        "bn": "আমার বোনের বয়স দশ বছর।",
+        "en": "My sister is ten years old."
+      }
+    ]
+  },
+  "Schüler": {
+    "bn": "ছাত্র, শিক্ষার্থী",
+    "en": "pupil, school student"
+  },
+  "Sohn": {
+    "bn": "ছেলে, পুত্র",
+    "examples": [
+      {
+        "de": "Ihr Sohn geht zur Schule.",
+        "bn": "তার ছেলে স্কুলে যায়।",
+        "en": "Her son goes to school."
+      }
+    ]
+  },
+  "Sonne": {
+    "en": "sun"
+  },
+  "Sonntag": {
+    "bn": "রবিবার"
+  },
+  "Spiel": {
+    "bn": "খেলা",
+    "en": "game"
+  },
+  "Sport": {
+    "bn": "খেলাধুলা"
+  },
+  "Sprache": {
+    "en": "language"
+  },
+  "Straße": {
+    "bn": "রাস্তা"
+  },
+  "Student": {
+    "bn": "বিশ্ববিদ্যালয়ের শিক্ষার্থী"
+  },
+  "Stuhl": {
+    "bn": "চেয়ার",
+    "examples": [
+      {
+        "de": "Der Stuhl ist bequem.",
+        "bn": "চেয়ারটা আরামদায়ক।",
+        "en": "The chair is comfortable."
+      }
+    ]
+  },
+  "Stunde": {
+    "bn": "ঘণ্টা"
+  },
+  "Supermarkt": {
+    "bn": "সুপারমার্কেট"
+  },
+  "Suppe": {
+    "bn": "স্যুপ"
+  },
+  "Tablette": {
+    "bn": "বড়ি, ট্যাবলেট",
+    "en": "tablet, pill"
+  },
+  "Taxi": {
+    "bn": "ট্যাক্সি"
+  },
+  "Termin": {
+    "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়",
+    "en": "appointment"
+  },
+  "Tisch": {
+    "bn": "টেবিল",
+    "examples": [
+      {
+        "de": "Das Buch liegt auf dem Tisch.",
+        "bn": "বইটা টেবিলের উপর আছে।",
+        "en": "The book is on the table."
+      }
+    ]
+  },
+  "Tochter": {
+    "bn": "মেয়ে, কন্যা",
+    "en": "daughter",
+    "examples": [
+      {
+        "de": "Meine Tochter lernt Deutsch.",
+        "bn": "আমার মেয়ে জার্মান শিখছে।",
+        "en": "My daughter is learning German."
+      }
+    ]
+  },
+  "Tomate": {
+    "bn": "টমেটো",
+    "en": "tomato"
+  },
+  "Tür": {
+    "bn": "দরজা"
+  },
+  "Uhr": {
+    "bn": "ঘড়ি",
+    "en": "clock, watch"
+  },
+  "Urlaub": {
+    "bn": "ছুটি",
+    "en": "holiday, vacation"
+  },
+  "Vater": {
+    "bn": "বাবা",
+    "en": "father",
+    "examples": [
+      {
+        "de": "Mein Vater arbeitet in Dhaka.",
+        "bn": "আমার বাবা ঢাকায় কাজ করেন।",
+        "en": "My father works in Dhaka."
+      }
+    ]
+  },
+  "Weg": {
+    "bn": "পথ, রাস্তা",
+    "en": "way, path"
+  },
+  "Wetter": {
+    "bn": "আবহাওয়া"
+  },
+  "Wochenende": {
+    "bn": "সপ্তাহান্ত"
+  },
+  "Wohnung": {
+    "bn": "ফ্ল্যাট, বাসা",
+    "examples": [
+      {
+        "de": "Die Wohnung hat drei Zimmer.",
+        "bn": "ফ্ল্যাটটিতে তিনটি ঘর আছে।",
+        "en": "The flat has three rooms."
+      }
+    ]
+  },
+  "Wort": {
+    "en": "word"
+  },
+  "Wurst": {
+    "bn": "সসেজ",
+    "en": "sausage"
+  },
+  "Zimmer": {
+    "bn": "ঘর, কক্ষ",
+    "examples": [
+      {
+        "de": "Mein Zimmer ist klein.",
+        "bn": "আমার ঘরটা ছোট।",
+        "en": "My room is small."
+      }
+    ]
+  },
+  "Zug": {
+    "bn": "ট্রেন"
+  },
+  "abfahren": {
+    "bn": "ছেড়ে যাওয়া, রওনা দেওয়া",
+    "en": "depart, leave"
+  },
+  "alt": {
+    "bn": "পুরোনো, বয়স্ক"
+  },
+  "ankommen": {
+    "bn": "পৌঁছানো"
+  },
+  "anrufen": {
+    "bn": "ফোন করা",
+    "en": "call (on the phone)"
+  },
+  "antworten": {
+    "bn": "উত্তর দেওয়া"
+  },
+  "arbeiten": {
+    "bn": "কাজ করা",
+    "examples": [
+      {
+        "de": "Er arbeitet im Krankenhaus.",
+        "bn": "সে হাসপাতালে কাজ করে।",
+        "en": "He works in the hospital."
+      }
+    ]
+  },
+  "auch": {
+    "bn": "-ও, এছাড়াও"
+  },
+  "aufstehen": {
+    "bn": "ঘুম থেকে ওঠা",
+    "examples": [
+      {
+        "de": "Ich stehe um sieben Uhr auf.",
+        "bn": "আমি সাতটায় ঘুম থেকে উঠি।",
+        "en": "I get up at seven o'clock."
+      }
+    ]
+  },
+  "bald": {
+    "bn": "শিগগির"
+  },
+  "beginnen": {
+    "bn": "শুরু করা"
+  },
+  "besuchen": {
+    "bn": "দেখা করতে যাওয়া"
+  },
+  "bezahlen": {
+    "bn": "দাম দেওয়া, পরিশোধ করা"
+  },
+  "billig": {
+    "bn": "সস্তা",
+    "en": "cheap"
+  },
+  "bitte": {
+    "bn": "দয়া করে"
+  },
+  "blau": {
+    "bn": "নীল"
+  },
+  "bleiben": {
+    "bn": "থেকে যাওয়া"
+  },
+  "brauchen": {
+    "bn": "দরকার হওয়া"
+  },
+  "bringen": {
+    "bn": "আনা, নিয়ে যাওয়া",
+    "en": "bring"
+  },
+  "danke": {
+    "bn": "ধন্যবাদ"
+  },
+  "dort": {
+    "bn": "ওখানে, সেখানে"
+  },
+  "duschen": {
+    "bn": "গোসল করা (শাওয়ারে)",
+    "en": "take a shower"
+  },
+  "einkaufen": {
+    "bn": "কেনাকাটা করা"
+  },
+  "essen": {
+    "bn": "খাওয়া",
+    "examples": [
+      {
+        "de": "Wir essen um acht Uhr.",
+        "bn": "আমরা আটটায় খাই।",
+        "en": "We eat at eight o'clock."
+      }
+    ]
+  },
+  "fahren": {
+    "bn": "(যানবাহনে) যাওয়া, চালানো",
+    "en": "go (by vehicle), drive"
+  },
+  "falsch": {
+    "bn": "ভুল"
+  },
+  "finden": {
+    "bn": "খুঁজে পাওয়া"
+  },
+  "fliegen": {
+    "bn": "উড়ে যাওয়া, বিমানে যাওয়া"
+  },
+  "fragen": {
+    "bn": "জিজ্ঞাসা করা"
+  },
+  "geben": {
+    "bn": "দেওয়া"
+  },
+  "gehen": {
+    "bn": "যাওয়া, হাঁটা",
+    "en": "go, walk"
+  },
+  "gelb": {
+    "bn": "হলুদ"
+  },
+  "gern": {
+    "bn": "সানন্দে, খুশি মনে",
+    "en": "gladly"
+  },
+  "gestern": {
+    "bn": "গতকাল"
+  },
+  "gesund": {
+    "bn": "সুস্থ",
+    "en": "healthy"
+  },
+  "glücklich": {
+    "bn": "খুশি, সুখী",
+    "en": "happy"
+  },
+  "groß": {
+    "bn": "বড়"
+  },
+  "gut": {
+    "bn": "ভালো",
+    "en": "good"
+  },
+  "haben": {
+    "bn": "থাকা (কারও কিছু আছে)"
+  },
+  "hallo": {
+    "bn": "হ্যালো",
+    "en": "hello"
+  },
+  "heiß": {
+    "bn": "গরম"
+  },
+  "heißen": {
+    "bn": "নাম হওয়া",
+    "en": "be called",
+    "examples": [
+      {
+        "de": "Ich heiße Rahim.",
+        "bn": "আমার নাম রহিম।",
+        "en": "My name is Rahim."
+      }
+    ]
+  },
+  "helfen": {
+    "bn": "সাহায্য করা"
+  },
+  "heute": {
+    "bn": "আজ"
+  },
+  "hier": {
+    "bn": "এখানে"
+  },
+  "hören": {
+    "bn": "শোনা"
+  },
+  "immer": {
+    "bn": "সবসময়"
+  },
+  "ja": {
+    "bn": "হ্যাঁ"
+  },
+  "jetzt": {
+    "bn": "এখন"
+  },
+  "jung": {
+    "bn": "তরুণ, অল্পবয়সী"
+  },
+  "kalt": {
+    "bn": "ঠান্ডা",
+    "en": "cold"
+  },
+  "kaufen": {
+    "bn": "কেনা"
+  },
+  "kennen": {
+    "bn": "চেনা"
+  },
+  "klein": {
+    "bn": "ছোট"
+  },
+  "kochen": {
+    "bn": "রান্না করা",
+    "en": "cook"
+  },
+  "kommen": {
+    "bn": "আসা",
+    "en": "come"
+  },
+  "kosten": {
+    "bn": "দাম হওয়া"
+  },
+  "krank": {
+    "bn": "অসুস্থ"
+  },
+  "kurz": {
+    "bn": "ছোট, সংক্ষিপ্ত"
+  },
+  "können": {
+    "bn": "পারা"
+  },
+  "lang": {
+    "bn": "লম্বা, দীর্ঘ"
+  },
+  "langsam": {
+    "bn": "ধীর"
+  },
+  "leben": {
+    "bn": "বেঁচে থাকা, জীবনযাপন করা"
+  },
+  "leer": {
+    "bn": "খালি"
+  },
+  "leicht": {
+    "bn": "হালকা, সহজ",
+    "en": "light, easy"
+  },
+  "lernen": {
+    "bn": "শেখা"
+  },
+  "lesen": {
+    "bn": "পড়া"
+  },
+  "lieben": {
+    "bn": "ভালোবাসা"
+  },
+  "machen": {
+    "bn": "করা, বানানো",
+    "en": "make, do"
+  },
+  "manchmal": {
+    "bn": "মাঝে মাঝে"
+  },
+  "morgen": {
+    "bn": "আগামীকাল"
+  },
+  "mögen": {
+    "bn": "পছন্দ করা",
+    "en": "like"
+  },
+  "müde": {
+    "bn": "ক্লান্ত"
+  },
+  "müssen": {
+    "bn": "করতেই হওয়া, বাধ্য হওয়া"
+  },
+  "nehmen": {
+    "bn": "নেওয়া",
+    "en": "take"
+  },
+  "nein": {
+    "bn": "না"
+  },
+  "neu": {
+    "bn": "নতুন"
+  },
+  "nie": {
+    "bn": "কখনো না"
+  },
+  "oft": {
+    "bn": "প্রায়ই"
+  },
+  "reisen": {
+    "bn": "ভ্রমণ করা"
+  },
+  "richtig": {
+    "bn": "সঠিক",
+    "en": "right, correct"
+  },
+  "rot": {
+    "bn": "লাল"
+  },
+  "sagen": {
+    "bn": "বলা"
+  },
+  "schlafen": {
+    "bn": "ঘুমানো"
+  },
+  "schlecht": {
+    "bn": "খারাপ"
+  },
+  "schnell": {
+    "bn": "দ্রুত",
+    "en": "fast, quick"
+  },
+  "schreiben": {
+    "bn": "লেখা"
+  },
+  "schwarz": {
+    "bn": "কালো"
+  },
+  "schwer": {
+    "bn": "ভারী, কঠিন",
+    "en": "heavy, difficult"
+  },
+  "schwimmen": {
+    "bn": "সাঁতার কাটা"
+  },
+  "schön": {
+    "bn": "সুন্দর"
+  },
+  "sehen": {
+    "bn": "দেখা"
+  },
+  "sehr": {
+    "bn": "খুব",
+    "en": "very"
+  },
+  "sein": {
+    "bn": "হওয়া"
+  },
+  "singen": {
+    "bn": "গান গাওয়া"
+  },
+  "spielen": {
+    "bn": "খেলা"
+  },
+  "sprechen": {
+    "bn": "কথা বলা",
+    "en": "speak, talk"
+  },
+  "später": {
+    "bn": "পরে"
+  },
+  "suchen": {
+    "bn": "খোঁজা",
+    "en": "look for"
+  },
+  "tanzen": {
+    "bn": "নাচা"
+  },
+  "teuer": {
+    "bn": "দামি"
+  },
+  "trinken": {
+    "bn": "পান করা"
+  },
+  "tschüss": {
+    "bn": "বিদায়",
+    "en": "bye"
+  },
+  "verstehen": {
+    "bn": "বোঝা"
+  },
+  "viel": {
+    "bn": "অনেক"
+  },
+  "voll": {
+    "bn": "পূর্ণ, ভরা"
+  },
+  "warm": {
+    "bn": "উষ্ণ"
+  },
+  "warten": {
+    "bn": "অপেক্ষা করা"
+  },
+  "weiß": {
+    "bn": "সাদা"
+  },
+  "wenig": {
+    "bn": "কম, অল্প"
+  },
+  "werden": {
+    "bn": "হয়ে ওঠা",
+    "en": "become"
+  },
+  "wissen": {
+    "bn": "জানা"
+  },
+  "wohnen": {
+    "bn": "বাস করা, থাকা",
+    "en": "live (reside)",
+    "examples": [
+      {
+        "de": "Ich wohne in Berlin.",
+        "bn": "আমি বার্লিনে থাকি।",
+        "en": "I live in Berlin."
+      }
+    ]
+  },
+  "wollen": {
+    "bn": "চাওয়া",
+    "en": "want"
+  },
+  "zeigen": {
+    "bn": "দেখানো",
+    "en": "show"
+  },
+  "zusammen": {
+    "bn": "একসাথে"
+  },
+  "Ärztin": {
+    "bn": "ডাক্তার (মহিলা)",
+    "en": "doctor (female)"
+  },
+  "öffnen": {
+    "bn": "খোলা"
+  }
+}

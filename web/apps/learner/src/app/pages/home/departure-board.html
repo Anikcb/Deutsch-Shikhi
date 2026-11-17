@@ -1,0 +1,39 @@
+<div class="board" aria-label="Departure board">
+  <div class="board-head">
+    <strong>Abflug</strong>
+    <span>Departures · <span lang="bn">প্রস্থান</span></span>
+  </div>
+  <div class="flaps" aria-hidden="true">
+    @for (cell of cells(); track $index) {
+    <span #flap class="flap">{{ cell }}</span>
+    }
+  </div>
+  <p class="sr-only" aria-live="polite">
+    {{ cells().join('').trim() }}: {{ english() }}
+  </p>
+  <p class="meaning" lang="bn">{{ meaning() }}</p>
+  <p class="english">{{ english() }}</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col">Ziel · Destination</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (row of rows; track row.code) {
+        <tr>
+          <td class="code">{{ row.code }}</td>
+          <td>
+            <b>{{ row.de }}</b>
+            <span lang="bn" class="dim">· {{ row.bn }}</span>
+          </td>
+          <td class="st {{ row.cls }}">{{ row.status }}</td>
+        </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,684 @@
+[
+  {
+    "word": "groß",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "বড়",
+      "en": "big, large"
+    },
+    "examples": [
+      {
+        "de": "Der Baum ist aber nicht sehr groß für sein Alter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gro%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klein",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ছোট",
+      "en": "small, little"
+    },
+    "examples": [
+      {
+        "de": "Das ist ein kleines Haus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gut",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভালো",
+      "en": "good"
+    },
+    "examples": [
+      {
+        "de": "Es geht mir gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schlecht",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "খারাপ",
+      "en": "bad, shoddy"
+    },
+    "examples": [
+      {
+        "de": "Die Messer sind von schlechter Qualität, sie schneiden nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schlecht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neu",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নতুন",
+      "en": "new"
+    },
+    "examples": [
+      {
+        "de": "Die Schuhe sind neu und ungetragen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/neu",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "পুরোনো, বয়স্ক",
+      "en": "old"
+    },
+    "examples": [
+      {
+        "de": "Die Schuhe sind alt und durchgetreten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/alt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jung",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "তরুণ, অল্পবয়সী",
+      "en": "young"
+    },
+    "examples": [
+      {
+        "de": "Das ist aber ein junger Mensch!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schön",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সুন্দর",
+      "en": "beautiful, nice"
+    },
+    "examples": [
+      {
+        "de": "Sie hat schönes Haar. Das Musikstück ist schön."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%B6n",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "teuer",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "দামি",
+      "en": "expensive"
+    },
+    "examples": [
+      {
+        "de": "Er hat ihr einen sehr teuren Ring geschenkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/teuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "billig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সস্তা",
+      "en": "cheap"
+    },
+    "examples": [
+      {
+        "de": "Es ist nur billig, so zu entscheiden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/billig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "warm",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "উষ্ণ",
+      "en": "warm"
+    },
+    "examples": [
+      {
+        "de": "Der Sommer war recht warm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/warm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kalt",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ঠান্ডা",
+      "en": "cold"
+    },
+    "examples": [
+      {
+        "de": "Ein kalter Wind wehte von Osten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heiß",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "গরম",
+      "en": "hot"
+    },
+    "examples": [
+      {
+        "de": "Jetzt ist mir aber heiß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hei%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schnell",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "দ্রুত",
+      "en": "fast, quick"
+    },
+    "examples": [
+      {
+        "de": "Heute nehme ich den schnelleren Zug."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schnell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "langsam",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ধীর",
+      "en": "slow"
+    },
+    "examples": [
+      {
+        "de": "Eine Schnecke bewegt sich im Vergleich zu einem Verkehrsflugzeug sehr langsam."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "richtig",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সঠিক",
+      "en": "right, correct"
+    },
+    "examples": [
+      {
+        "de": "Das ist richtig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/richtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "falsch",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভুল",
+      "en": "wrong"
+    },
+    "examples": [
+      {
+        "de": "Was habe ich denn falsch gemacht?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/falsch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leicht",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "হালকা, সহজ",
+      "en": "light, easy"
+    },
+    "examples": [
+      {
+        "de": "Das ist aber ein sehr leichtes Fahrrad. Das wiegt ja fast nichts!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwer",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ভারী, কঠিন",
+      "en": "heavy, difficult"
+    },
+    "examples": [
+      {
+        "de": "Der Amboss war extrem schwer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lang",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "লম্বা, দীর্ঘ",
+      "en": "long"
+    },
+    "examples": [
+      {
+        "de": "Der Fastnachtszug war dieses Jahr besonders lang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kurz",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "ছোট, সংক্ষিপ্ত",
+      "en": "short"
+    },
+    "examples": [
+      {
+        "de": "Es ist ein kurzer Weg bis nach München."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kurz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "voll",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "পূর্ণ, ভরা",
+      "en": "full"
+    },
+    "examples": [
+      {
+        "de": "Ein voller Bus hält nicht mehr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/voll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leer",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "খালি",
+      "en": "empty"
+    },
+    "examples": [
+      {
+        "de": "Die Flasche ist leer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "glücklich",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "খুশি, সুখী",
+      "en": "happy"
+    },
+    "examples": [
+      {
+        "de": "In Erzählungen enden die meisten Abenteuer glücklich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gl%C3%BCcklich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rot",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "লাল",
+      "en": "red"
+    },
+    "examples": [
+      {
+        "de": "Der rote Knopf ist für den Notfall."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blau",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "নীল",
+      "en": "blue"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "grün",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সবুজ",
+      "en": "green"
+    },
+    "examples": [
+      {
+        "de": "Er mischte grüne und rote Farbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gr%C3%BCn",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "gelb",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "হলুদ",
+      "en": "yellow"
+    },
+    "examples": [
+      {
+        "de": "Das gelbe Auto gehört mir."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gelb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwarz",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "কালো",
+      "en": "black"
+    },
+    "examples": [
+      {
+        "de": "Mir fehlt die schwarze Druckerpatrone."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwarz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weiß",
+    "partOfSpeech": "adjective",
+    "level": "A1",
+    "topic": "Eigenschaften",
+    "meanings": {
+      "bn": "সাদা",
+      "en": "white"
+    },
+    "examples": [
+      {
+        "de": "Schnee ist weiß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wei%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-shikhi.local/schemas/vocabulary.schema.json",
+  "title": "Deutsch-Shikhi vocabulary file",
+  "description": "An array of vocabulary entries imported by the Content service.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/entry"
+  },
+  "$defs": {
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "example": {
+      "type": "object",
+      "required": [
+        "de"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "verb": {
+      "type": "object",
+      "required": [
+        "auxiliary",
+        "praesens",
+        "praeteritum",
+        "partizip2"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "reflexive": {
+          "type": "boolean",
+          "description": "Learned with 'sich'; present-tense forms include the pronoun."
+        },
+        "separablePrefix": {
+          "type": "string"
+        },
+        "auxiliary": {
+          "enum": [
+            "haben",
+            "sein"
+          ]
+        },
+        "praesens": {
+          "type": "object",
+          "required": [
+            "ich",
+            "du",
+            "er",
+            "wir",
+            "ihr",
+            "sie"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "ich": {
+              "type": "string"
+            },
+            "du": {
+              "type": "string"
+            },
+            "er": {
+              "type": "string"
+            },
+            "wir": {
+              "type": "string"
+            },
+            "ihr": {
+              "type": "string"
+            },
+            "sie": {
+              "type": "string"
+            }
+          }
+        },
+        "praeteritum": {
+          "type": "string"
+        },
+        "partizip2": {
+          "type": "string"
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "word",
+        "partOfSpeech",
+        "level",
+        "topic",
+        "meanings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "word": {
+          "type": "string",
+          "minLength": 1
+        },
+        "article": {
+          "enum": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        "plural": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pluralOnly": {
+          "type": "boolean"
+        },
+        "partOfSpeech": {
+          "enum": [
+            "noun",
+            "verb",
+            "adjective",
+            "adverb",
+            "preposition",
+            "pronoun",
+            "conjunction",
+            "phrase",
+            "other"
+          ]
+        },
+        "level": {
+          "$ref": "#/$defs/level"
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meanings": {
+          "type": "object",
+          "required": [
+            "bn"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "bn": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/example"
+          }
+        },
+        "verb": {
+          "$ref": "#/$defs/verb"
+        },
+        "audio": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Media asset id, filled after import."
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "name",
+            "url",
+            "license"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "license": {
+              "type": "string"
+            }
+          }
+        },
+        "needsReview": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Fields an editor should check, e.g. meanings.bn written without a reviewed source."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "partOfSpeech": {
+                "const": "noun"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "article"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "partOfSpeech": {
+                "const": "verb"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "verb"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

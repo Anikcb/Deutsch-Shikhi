@@ -1,0 +1,506 @@
+[
+  {
+    "word": "Brief",
+    "article": "der",
+    "plural": "Briefe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "চিঠি",
+      "en": "letter"
+    },
+    "examples": [
+      {
+        "de": "Ich schreibe dir einen Brief."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brief",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Nachricht",
+    "article": "die",
+    "plural": "Nachrichten",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "খবর, বার্তা",
+      "en": "news, message"
+    },
+    "examples": [
+      {
+        "de": "Es gibt noch keine Nachricht über seinen Verbleib."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachricht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Internet",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ইন্টারনেট",
+      "en": "Internet, Net"
+    },
+    "examples": [
+      {
+        "de": "Das Internet verbindet viele Computer auf der Welt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Internet",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Zeitung",
+    "article": "die",
+    "plural": "Zeitungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "সংবাদপত্র",
+      "en": "newspaper"
+    },
+    "examples": [
+      {
+        "de": "Ich lese wenig Zeitung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeitschrift",
+    "article": "die",
+    "plural": "Zeitschriften",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "পত্রিকা, ম্যাগাজিন",
+      "en": "magazine, journal"
+    },
+    "examples": [
+      {
+        "de": "An einem Kiosk kann man allerlei Zeitschriften kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitschrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fernseher",
+    "article": "der",
+    "plural": "Fernseher",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "টেলিভিশন",
+      "en": "TV set"
+    },
+    "examples": [
+      {
+        "de": "Mach mal endlich den Fernseher aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fernseher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Radio",
+    "article": "das",
+    "plural": "Radios",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "রেডিও",
+      "en": "radio"
+    },
+    "examples": [
+      {
+        "de": "Ich kam in Paris an und schaltete als erstes das Radio an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radio",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sendung",
+    "article": "die",
+    "plural": "Sendungen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "অনুষ্ঠান",
+      "en": "programme, show"
+    },
+    "examples": [
+      {
+        "de": "Die Sendung beginnt um acht Uhr.",
+        "bn": "অনুষ্ঠানটি আটটায় শুরু হয়।",
+        "en": "The programme starts at eight."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sendung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "examples"
+    ]
+  },
+  {
+    "word": "Anruf",
+    "article": "der",
+    "plural": "Anrufe",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ফোন কল",
+      "en": "phone call, call"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anruf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Paket",
+    "article": "das",
+    "plural": "Pakete",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "পার্সেল",
+      "en": "parcel, package"
+    },
+    "examples": [
+      {
+        "de": "Ich mache ein Paket fertig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Paket",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Post",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ডাকঘর, ডাক",
+      "en": "post office, mail"
+    },
+    "examples": [
+      {
+        "de": "Am einfachsten geht der Versand per Post."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Post",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Briefmarke",
+    "article": "die",
+    "plural": "Briefmarken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ডাকটিকিট",
+      "en": "postage stamp, stamp"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Briefmarke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schicken",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "পাঠানো",
+      "en": "send, consign"
+    },
+    "examples": [
+      {
+        "de": "Ich kann es ihr nicht direkt sagen. Ich schicke ihr einen Liebesbrief."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schicke",
+        "du": "schickst",
+        "er": "schickt",
+        "wir": "schicken",
+        "ihr": "schickt",
+        "sie": "schicken"
+      },
+      "praeteritum": "schickte",
+      "partizip2": "geschickt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schicken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bekommen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "পাওয়া",
+      "en": "get, receive, be given"
+    },
+    "examples": [
+      {
+        "de": "Wir bekommen Post."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bekomme",
+        "du": "bekommst",
+        "er": "bekommt",
+        "wir": "bekommen",
+        "ihr": "bekommt",
+        "sie": "bekommen"
+      },
+      "praeteritum": "bekam",
+      "partizip2": "bekommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bekommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erzählen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "গল্প বলা, বর্ণনা করা",
+      "en": "tell"
+    },
+    "examples": [
+      {
+        "de": "Siegfried Lenz kann sehr gut Geschichten erzählen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erzähle",
+        "du": "erzählst",
+        "er": "erzählt",
+        "wir": "erzählen",
+        "ihr": "erzählt",
+        "sie": "erzählen"
+      },
+      "praeteritum": "erzählte",
+      "partizip2": "erzählt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erz%C3%A4hlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erklären",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ব্যাখ্যা করা",
+      "en": "explain"
+    },
+    "examples": [
+      {
+        "de": "Kannst du mir das nochmal erklären?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erkläre",
+        "du": "erklärst",
+        "er": "erklärt",
+        "wir": "erklären",
+        "ihr": "erklärt",
+        "sie": "erklären"
+      },
+      "praeteritum": "erklärte",
+      "partizip2": "erklärt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erkl%C3%A4ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "diskutieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "আলোচনা করা",
+      "en": "discuss"
+    },
+    "examples": [
+      {
+        "de": "Über dieses Thema müssen wir diskutieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "diskutiere",
+        "du": "diskutierst",
+        "er": "diskutiert",
+        "wir": "diskutieren",
+        "ihr": "diskutiert",
+        "sie": "diskutieren"
+      },
+      "praeteritum": "diskutierte",
+      "partizip2": "diskutiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/diskutieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "telefonieren",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Kommunikation und Medien",
+    "meanings": {
+      "bn": "ফোনে কথা বলা",
+      "en": "make a phone call"
+    },
+    "examples": [
+      {
+        "de": "Sei gefälligst still, ich telefoniere gerade!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "telefoniere",
+        "du": "telefonierst",
+        "er": "telefoniert",
+        "wir": "telefonieren",
+        "ihr": "telefoniert",
+        "sie": "telefonieren"
+      },
+      "praeteritum": "telefonierte",
+      "partizip2": "telefoniert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/telefonieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

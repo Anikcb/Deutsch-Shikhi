@@ -1,0 +1,138 @@
+<div class="page-head">
+  <div>
+    <h1>Daily review</h1>
+    <p class="bn-display">
+      প্রতিদিনের রিভিউ · {{ stats().learned }} learned · {{ stats().due }} due
+      now
+    </p>
+  </div>
+  <div class="seg" role="group" aria-label="Level">
+    <button
+      type="button"
+      [attr.aria-pressed]="level() === 'A1'"
+      (click)="setLevel('A1')"
+    >
+      A1
+    </button>
+    <button
+      type="button"
+      [attr.aria-pressed]="level() === 'A2'"
+      (click)="setLevel('A2')"
+    >
+      A2
+    </button>
+  </div>
+</div>
+
+@if (words.isLoading()) {
+<p class="muted">Loading {{ level() }} words…</p>
+} @else if (words.error()) {
+<div class="card panel">
+  <h2>Words could not be loaded</h2>
+  <p class="muted">Check your connection and reload the page.</p>
+</div>
+} @else if (finished()) {
+<section class="card panel done">
+  <h2 class="bn-display">দারুণ! রিভিউ শেষ।</h2>
+  <p class="muted">Session complete · {{ session()?.length }} cards</p>
+  <div class="tally">
+    <div>
+      <strong class="t-again">{{ counts().again }}</strong><span>Again</span>
+    </div>
+    <div>
+      <strong class="t-hard">{{ counts().hard }}</strong><span>Hard</span>
+    </div>
+    <div>
+      <strong class="t-good">{{ counts().good }}</strong><span>Good</span>
+    </div>
+    <div>
+      <strong class="t-easy">{{ counts().easy }}</strong><span>Easy</span>
+    </div>
+  </div>
+  <p class="muted">
+    {{ stats().tomorrow }} cards come back within a day. Progress is saved on
+    this device.
+  </p>
+  <div class="actions">
+    <button type="button" class="btn btn-accent" (click)="startSession()">
+      Review 10 more
+    </button>
+    <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'vocabulary']"
+      >Browse the word list</a
+    >
+  </div>
+</section>
+} @else if (card(); as w) {
+<div class="progress">
+  <span class="muted num"
+    >Card {{ index() + 1 }} of {{ session()?.length }}</span
+  >
+  <div class="bar"><span [style.width.%]="progress()"></span></div>
+</div>
+
+<div class="stage">
+  <button
+    type="button"
+    class="fc"
+    [class.flipped]="flipped()"
+    (click)="flip()"
+    [attr.aria-label]="flipped() ? 'Show the German side' : 'Show the meaning'"
+  >
+    <span class="face front">
+      <span class="chip c-blue">{{ w.level }} · {{ w.topic }}</span>
+      <span class="word" lang="de">
+        @if (w.article) {
+        <span class="{{ w.article }}">{{ w.article }}</span>
+        } {{ w.word }}
+      </span>
+      <span class="muted"
+        >{{ w.plural ? 'Pl. die ' + w.plural : w.partOfSpeech === 'verb' ?
+        'Verb' : '' }}</span
+      >
+      <span class="muted hint"
+        >Do you know the Bengali meaning? Tap or press Space.</span
+      >
+    </span>
+    <span class="face back">
+      <span class="bn" lang="bn">{{ w.meanings.bn }}</span>
+      <span class="en">{{ w.meanings.en }}</span>
+      @if (w.examples?.[0]; as ex) {
+      <span class="ex">
+        <span lang="de" class="ex-de">{{ ex.de }}</span>
+        @if (ex.bn) {
+        <span lang="bn">{{ ex.bn }}</span>
+        }
+      </span>
+      }
+    </span>
+  </button>
+</div>
+
+@if (flipped()) {
+<div class="rate" role="group" aria-label="How well did you know it?">
+  @for (g of grades; track g.id) {
+  <button type="button" class="r-{{ g.id }}" (click)="rate(g.id)">
+    {{ g.label }}<small>{{ label(g.id) }} · key {{ g.key }}</small>
+  </button>
+  }
+</div>
+<div class="center">
+  <button type="button" class="btn btn-ghost btn-sm" (click)="speak(w, $event)">
+    <ds-icon name="volume" [size]="18" />Listen
+  </button>
+</div>
+} @else {
+<div class="center">
+  <button type="button" class="btn btn-brand btn-lg" (click)="flip()">
+    Show answer
+  </button>
+</div>
+} } @else {
+<section class="card panel done">
+  <h2>Nothing to review right now</h2>
+  <p class="muted">Every {{ level() }} card is scheduled for later.</p>
+  <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'vocabulary']"
+    >Browse the word list</a
+  >
+</section>
+}

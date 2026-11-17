@@ -1,0 +1,10 @@
+{
+  "name": "shared-api",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/api/src",
+  "prefix": "ds",
+  "projectType": "library",
+  "tags": ["scope:shared", "type:data-access"],
+  "// targets": "to see all targets run: nx show project shared-api --web",
+  "targets": {}
+}

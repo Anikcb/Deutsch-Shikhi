@@ -1,0 +1,287 @@
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="route-tag"
+        ><b>DAC → DE</b> Deine Route nach Deutschland</span
+      >
+      <h1>Von Dhaka<br />nach <em>Deutschland.</em></h1>
+      <p class="bn-line">জার্মান শিখুন, ধাপে ধাপে, বাংলায়।</p>
+      <p class="lead">
+        Vocabulary, grammar, video lessons and mock exams, explained in Bengali
+        and English. Built for Ausbildung, study and work in Germany.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-board btn-lg" routerLink="/join"
+          >Start free · বিনামূল্যে শুরু</a
+        >
+        <a class="btn btn-board-ghost btn-lg" routerLink="/levels/A1/vocabulary"
+          >Browse 545 words</a
+        >
+      </div>
+      <div class="proof">
+        <span><b>545</b> A1 + A2 words live</span>
+        <span><b lang="bn">বাংলা</b> + English explanations</span>
+        <span><b>Goethe · telc · ÖSD</b> exam formats</span>
+      </div>
+    </div>
+    <ds-departure-board />
+  </div>
+</section>
+
+<section class="band" aria-labelledby="route-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Your route · তোমার পথ</span>
+      <h2 id="route-title">Six stops from your first word to fluency.</h2>
+      <p class="bn-display">প্রথম শব্দ থেকে সাবলীলতা পর্যন্ত ছয়টি স্টেশন।</p>
+    </div>
+    <ds-route-line current="A1" />
+  </div>
+</section>
+
+<section class="band band-alt" aria-labelledby="try-title">
+  <div class="wrap try">
+    <div>
+      <span class="eyebrow">Try it now</span>
+      <h2 id="try-title" class="big">der, die oder das?</h2>
+      <p class="bn-display sub">জার্মান শেখার সবচেয়ে কঠিন অংশ, সহজ নিয়মে।</p>
+      <p class="muted body">
+        Every German noun has a gender. The trainer teaches the patterns that
+        explain many of them, then drills the rest.
+      </p>
+      <a class="btn btn-brand" routerLink="/articles">Open the full trainer</a>
+    </div>
+    <div class="try-card">
+      <p class="muted counter">
+        Noun {{ teaserIndex() + 1 }} of {{ teaserCount }}
+      </p>
+      <p class="try-word" lang="de">{{ noun().word }}</p>
+      <p class="bn-display try-bn">{{ noun().bn }}</p>
+      <div class="art-btns">
+        @for (a of articles; track a) {
+        <button
+          type="button"
+          class="art-btn {{ buttonClass(a) }}"
+          (click)="pick(a)"
+        >
+          <span>{{ a }}</span>
+        </button>
+        }
+      </div>
+      <div class="try-tip" role="status">
+        @if (picked(); as p) {
+        <p class="verdict" [class.right]="p === noun().article">
+          {{ p === noun().article ? 'Richtig!' : 'Fast! It is' }}
+          <span lang="de">{{ noun().article }} {{ noun().word }}</span>
+        </p>
+        <p>{{ rule().en }}</p>
+        <p lang="bn">{{ rule().bn }}</p>
+        } @else {
+        <p class="muted">
+          Tap an article. Every answer comes with the rule in বাংলা.
+        </p>
+        }
+      </div>
+      @if (picked()) {
+      <button type="button" class="btn btn-ghost btn-sm" (click)="next()">
+        Next noun →
+      </button>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="tickets-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Every level, four tickets</span>
+      <h2 id="tickets-title">Learn it, see it, practise it, prove it.</h2>
+      <p class="bn-display">প্রতিটি লেভেলে চারটি অংশ।</p>
+    </div>
+    <div class="tickets">
+      <a class="ticket" routerLink="/levels/A1/vocabulary">
+        <span class="tk-no">Ticket 01</span>
+        <h3>Vocabulary</h3>
+        <span class="bn-display tk-bn">শব্দভান্ডার</span>
+        <p>
+          Words by topic with article, plural, Bengali meaning, audio and verb
+          tables.
+        </p>
+        <span class="tk-foot"
+          ><span class="chip c-green">Live · 545 words</span
+          ><ds-icon name="arrow"
+        /></span>
+      </a>
+      <a class="ticket" routerLink="/grammar">
+        <span class="tk-no">Ticket 02</span>
+        <h3>Grammar</h3>
+        <span class="bn-display tk-bn">ব্যাকরণ</span>
+        <p>
+          One topic at a time, explained in Bengali first, with tables, examples
+          and practice.
+        </p>
+        <span class="tk-foot"
+          ><span class="chip c-gold">Coming soon</span><ds-icon name="arrow"
+        /></span>
+      </a>
+      <a class="ticket" routerLink="/tutorials">
+        <span class="tk-no">Ticket 03</span>
+        <h3>Tutorials</h3>
+        <span class="bn-display tk-bn">টিউটোরিয়াল</span>
+        <p>
+          Short video lessons from real situations, with notes, transcript and a
+          quiz.
+        </p>
+        <span class="tk-foot"
+          ><span class="chip c-gold">Coming soon</span><ds-icon name="arrow"
+        /></span>
+      </a>
+      <a class="ticket" routerLink="/tests">
+        <span class="tk-no">Ticket 04</span>
+        <h3>Tests</h3>
+        <span class="bn-display tk-bn">পরীক্ষা</span>
+        <p>
+          Mock exams in Goethe, telc and ÖSD format. Teachers review writing and
+          speaking.
+        </p>
+        <span class="tk-foot"
+          ><span class="chip c-gold">Coming soon</span><ds-icon name="arrow"
+        /></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-dark" aria-labelledby="exam-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow gold">Exam preparation</span>
+      <h2 id="exam-title">Walk into the exam room knowing the format.</h2>
+      <p class="bn-display">Goethe, telc ও ÖSD পরীক্ষার প্রস্তুতি।</p>
+    </div>
+    <div class="exams">
+      <div class="exam-card">
+        <h3>Goethe-Institut</h3>
+        <p>
+          Germany’s cultural institute. Its exams from A1 to C2 are widely
+          accepted for visas, study and work.
+        </p>
+      </div>
+      <div class="exam-card">
+        <h3>telc</h3>
+        <p>
+          A non-profit test provider with general, job-oriented and university
+          exams.
+        </p>
+      </div>
+      <div class="exam-card">
+        <h3>ÖSD</h3>
+        <p>
+          The Austrian German Language Diploma, recognised in Germany, Austria
+          and Switzerland.
+        </p>
+      </div>
+    </div>
+    <div class="parts">
+      <span>Lesen · পড়া</span><span>Hören · শোনা</span
+      ><span>Schreiben · লেখা</span><span>Sprechen · বলা</span>
+    </div>
+    <p class="disclaimer">
+      Deutsch-Shikhi prepares you for these exams and does not issue
+      certificates. You sit the official exam at a test centre.
+    </p>
+    <a class="btn btn-board" routerLink="/exams">Exam preparation</a>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="dest-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Where are you headed?</span>
+      <h2 id="dest-title">Pick your destination. We plan the route.</h2>
+    </div>
+    <div class="journeys">
+      <div class="journey">
+        <span class="tag">B1+</span>
+        <h3>Ausbildung</h3>
+        <p class="muted">
+          Vocational training in nursing, IT, hospitality and trades. Many
+          programmes ask for B1 or B2.
+        </p>
+      </div>
+      <div class="journey">
+        <span class="tag">B2+</span>
+        <h3>Studium</h3>
+        <p class="muted">
+          University study taught in German. Check your programme for the exact
+          level.
+        </p>
+      </div>
+      <div class="journey">
+        <span class="tag">A2–B1</span>
+        <h3>Arbeit</h3>
+        <p class="muted">
+          Skilled-worker jobs and everyday life at work: emails, meetings, phone
+          calls.
+        </p>
+      </div>
+      <div class="journey">
+        <span class="tag">A1</span>
+        <h3>Familie</h3>
+        <p class="muted">
+          Joining family in Germany often starts with an A1 certificate.
+        </p>
+      </div>
+    </div>
+    <p class="muted fine">
+      Requirements vary by programme and embassy. Always confirm the level you
+      need.
+    </p>
+  </div>
+</section>
+
+<section class="band band-alt" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Questions</span>
+      <h2 id="faq-title">Before you board.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is Deutsch-Shikhi free?</summary>
+        <p>Yes. Everything available today is free.</p>
+      </details>
+      <details>
+        <summary>Do I need to know English?</summary>
+        <p>
+          No. Explanations are written in Bengali, with English alongside for
+          people who prefer it.
+        </p>
+      </details>
+      <details>
+        <summary>Will I get a certificate?</summary>
+        <p>
+          No. We prepare you for the official exam. The certificate comes from
+          the Goethe-Institut, telc or ÖSD test centre where you sit it.
+        </p>
+      </details>
+      <details>
+        <summary>Does it work on my phone?</summary>
+        <p>
+          Yes. Every screen is built for phones first, so you can review words
+          on the bus.
+        </p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Your boarding pass is ready.</h2>
+      <p class="bn-display">আজই জার্মান শেখা শুরু করুন।</p>
+    </div>
+    <a class="btn btn-lg cta-btn" routerLink="/join">Create free account</a>
+  </div>
+</section>

@@ -1,0 +1,47 @@
+<div class="app">
+  <aside class="side" aria-label="Learning">
+    <ds-logo [showBengali]="false" />
+    @for (group of groups; track group.title) {
+    <p class="side-label">{{ group.title }}</p>
+    @for (item of group.items; track item.path) {
+    <a
+      class="nav"
+      [routerLink]="item.path"
+      [class.active]="activePath() === item.path"
+      [attr.aria-current]="activePath() === item.path ? 'page' : null"
+    >
+      <ds-icon [name]="item.icon" [size]="20" />
+      <span>{{ item.label }}</span>
+      @if (item.soon) {
+      <span class="soon">Soon</span>
+      }
+    </a>
+    } }
+    <p class="side-foot">
+      Progress is kept on this device until accounts arrive.
+    </p>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <form class="search" role="search" (submit)="search($event, q.value)">
+        <label for="top-search" class="sr-only">Search words</label>
+        <ds-icon name="search" [size]="20" />
+        <input
+          #q
+          id="top-search"
+          type="search"
+          placeholder="Search Haus, বাড়ি, house…"
+          autocomplete="off"
+        />
+      </form>
+      <div class="top-right">
+        <a class="btn btn-ghost btn-sm" routerLink="/">Home</a>
+        <a class="btn btn-accent btn-sm" routerLink="/join">Start free</a>
+      </div>
+    </header>
+    <main class="content">
+      <router-outlet />
+    </main>
+  </div>
+</div>

@@ -1,0 +1,544 @@
+[
+  {
+    "word": "freundlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বন্ধুসুলভ",
+      "en": "friendly"
+    },
+    "examples": [
+      {
+        "de": "Der Verkäufer ist freundlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/freundlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nett",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভালো, সদয়",
+      "en": "nice, kind"
+    },
+    "examples": [
+      {
+        "de": "Die Tochter des neuen Nachbars ist ein nettes Mädchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lustig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মজার",
+      "en": "funny"
+    },
+    "examples": [
+      {
+        "de": "Ich kenne einen lustigen Witz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lustig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "traurig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দুঃখিত",
+      "en": "sad, unhappy"
+    },
+    "examples": [
+      {
+        "de": "Warum bist Du heute so traurig?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/traurig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nervös",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নার্ভাস, উদ্বিগ্ন",
+      "en": "nervous"
+    },
+    "examples": [
+      {
+        "de": "Klar, in der Stunde vor Bekanntgabe der Prüfungsergebnisse ist jeder nervös!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nerv%C3%B6s",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zufrieden",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সন্তুষ্ট",
+      "en": "satisfied, content"
+    },
+    "examples": [
+      {
+        "de": "Er arbeitete unermüdlich, nur damit sein Chef zufrieden sei."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zufrieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stolz",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "গর্বিত",
+      "en": "proud"
+    },
+    "examples": [
+      {
+        "de": "Die bestandene Prüfung machte ihn sehr stolz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stolz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ruhig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "শান্ত",
+      "en": "quiet, calm"
+    },
+    "examples": [
+      {
+        "de": "Wir verleben einen ruhigen Nachmittag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ruhig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "laut",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "জোরে, উচ্চস্বরে",
+      "en": "loud"
+    },
+    "examples": [
+      {
+        "de": "Dreh bitte mal das Radio lauter!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/laut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "höflich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "ভদ্র, বিনয়ী",
+      "en": "polite"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/h%C3%B6flich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ehrlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সৎ",
+      "en": "honest"
+    },
+    "examples": [
+      {
+        "de": "Es lag ehrliche Trauer in ihrer Stimme."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ehrlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "interessant",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আকর্ষণীয়",
+      "en": "interesting"
+    },
+    "examples": [
+      {
+        "de": "Indien ist ein sehr interessantes Land."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/interessant",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "langweilig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "বিরক্তিকর",
+      "en": "boring, dull"
+    },
+    "examples": [
+      {
+        "de": "Das ist ein langweiliges Buch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/langweilig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wichtig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "গুরুত্বপূর্ণ",
+      "en": "important"
+    },
+    "examples": [
+      {
+        "de": "Es ist ihm wichtig, dass du es weißt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wichtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "möglich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সম্ভব",
+      "en": "possible"
+    },
+    "examples": [
+      {
+        "de": "Es ist für uns einfach nicht möglich, die Zeit zurückzudrehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/m%C3%B6glich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sicher",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নিরাপদ, নিশ্চিত",
+      "en": "safe, sure"
+    },
+    "examples": [
+      {
+        "de": "Sie verstauten das Geld an einem sicheren Ort."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sicher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bequem",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "আরামদায়ক",
+      "en": "comfortable, comfy"
+    },
+    "examples": [
+      {
+        "de": "Das Sofa ist sehr bequem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bequem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sauber",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "পরিষ্কার",
+      "en": "clean"
+    },
+    "examples": [
+      {
+        "de": "Das Hemd ist sauber."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sauber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schmutzig",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "নোংরা",
+      "en": "dirty, filthy"
+    },
+    "examples": [
+      {
+        "de": "Die Tischdecke war schmutzig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmutzig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "frei",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "মুক্ত, খালি",
+      "en": "free"
+    },
+    "examples": [
+      {
+        "de": "Ich bin ein freier Mann und mache, was ich machen kann."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/frei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besetzt",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "খালি নেই, দখলকৃত",
+      "en": "occupied, taken"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besetzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pünktlich",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "সময়মতো",
+      "en": "punctual"
+    },
+    "examples": [
+      {
+        "de": "Du musst unbedingt pünktlich kommen, sonst verpasse ich den Höhepunkt!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/p%C3%BCnktlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spät",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "দেরিতে",
+      "en": "late, tardy"
+    },
+    "examples": [
+      {
+        "de": "Wir feierten bis in die späte Nacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "früh",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "topic": "Gefühle und Eigenschaften",
+    "meanings": {
+      "bn": "তাড়াতাড়ি, ভোরে",
+      "en": "early"
+    },
+    "examples": [
+      {
+        "de": "Nach der sehr langen Feier gingen die Gäste erst am frühen Morgen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

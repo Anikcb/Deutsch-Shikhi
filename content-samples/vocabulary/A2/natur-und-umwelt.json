@@ -1,0 +1,347 @@
+[
+  {
+    "word": "Natur",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "প্রকৃতি",
+      "en": "nature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Natur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Umwelt",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "পরিবেশ",
+      "en": "environment"
+    },
+    "examples": [
+      {
+        "de": "Diese Tierart ist perfekt an ihre Umwelt angepasst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umwelt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn",
+      "plural"
+    ]
+  },
+  {
+    "word": "Tier",
+    "article": "das",
+    "plural": "Tiere",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "প্রাণী",
+      "en": "animal, beast"
+    },
+    "examples": [
+      {
+        "de": "Der Löwe ist der König der Tiere."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflanze",
+    "article": "die",
+    "plural": "Pflanzen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "উদ্ভিদ, চারাগাছ",
+      "en": "plant"
+    },
+    "examples": [
+      {
+        "de": "Nach heutiger Auffassung sind Pilze keine Pflanzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflanze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Baum",
+    "article": "der",
+    "plural": "Bäume",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "গাছ, বৃক্ষ",
+      "en": "tree"
+    },
+    "examples": [
+      {
+        "de": "Die Verliebten haben ein Herz in den Baum geritzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Baum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blume",
+    "article": "die",
+    "plural": "Blumen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "ফুল",
+      "en": "flower"
+    },
+    "examples": [
+      {
+        "de": "Eine schöne Blume, die du da gepflückt hast."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blume",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wald",
+    "article": "der",
+    "plural": "Wälder",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "বন",
+      "en": "forest, wood"
+    },
+    "examples": [
+      {
+        "de": "Ich gehe gern im Wald spazieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wald",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fluss",
+    "article": "der",
+    "plural": "Flüsse",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "নদী",
+      "en": "river"
+    },
+    "examples": [
+      {
+        "de": "Die größten Flüsse Deutschlands sind der Rhein, die Donau und die Elbe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fluss",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Himmel",
+    "article": "der",
+    "plural": "Himmel",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "আকাশ",
+      "en": "sky, firmament"
+    },
+    "examples": [
+      {
+        "de": "Wir mussten die Nacht unter freiem Himmel verbringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Himmel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wolke",
+    "article": "die",
+    "plural": "Wolken",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "মেঘ",
+      "en": "cloud"
+    },
+    "examples": [
+      {
+        "de": "Der Himmel ist mit Wolken bedeckt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wolke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewitter",
+    "article": "das",
+    "plural": "Gewitter",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "বজ্রঝড়",
+      "en": "thunderstorm"
+    },
+    "examples": [
+      {
+        "de": "Am Abend zog ein Gewitter auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewitter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Temperatur",
+    "article": "die",
+    "plural": "Temperaturen",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "তাপমাত্রা",
+      "en": "temperature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Temperatur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müll",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "আবর্জনা, ময়লা",
+      "en": "garbage, refuse, rubbish"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "scheinen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "topic": "Natur und Umwelt",
+    "meanings": {
+      "bn": "আলো দেওয়া, মনে হওয়া",
+      "en": "shine; seem"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne hat den ganzen Tag geschienen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "scheine",
+        "du": "scheinst",
+        "er": "scheint",
+        "wir": "scheinen",
+        "ihr": "scheint",
+        "sie": "scheinen"
+      },
+      "praeteritum": "schien",
+      "partizip2": "geschienen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/scheinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

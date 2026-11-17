@@ -1,0 +1,143 @@
+[
+  {
+    "word": "Wetter",
+    "article": "das",
+    "plural": "Wetter",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "আবহাওয়া",
+      "en": "weather"
+    },
+    "examples": [
+      {
+        "de": "Morgen wird schönes Wetter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonne",
+    "article": "die",
+    "plural": "Sonnen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "সূর্য",
+      "en": "sun"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne geht auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonne",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Regen",
+    "article": "der",
+    "plural": "Regen",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "বৃষ্টি",
+      "en": "rain"
+    },
+    "examples": [
+      {
+        "de": "Morgen wird es Regen geben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regen",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Schnee",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "তুষার, বরফ",
+      "en": "snow"
+    },
+    "examples": [
+      {
+        "de": "Es liegt viel Schnee in den Alpen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schnee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wind",
+    "article": "der",
+    "plural": "Winde",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "বাতাস",
+      "en": "wind"
+    },
+    "examples": [
+      {
+        "de": "Am Wind segeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wind",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Grad",
+    "article": "der",
+    "plural": "Grade",
+    "partOfSpeech": "noun",
+    "level": "A1",
+    "topic": "Wetter",
+    "meanings": {
+      "bn": "ডিগ্রি",
+      "en": "degree"
+    },
+    "examples": [
+      {
+        "de": "Die Beispiele unterscheiden sich im Grad der Dummheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

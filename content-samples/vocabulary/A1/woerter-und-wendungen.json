@@ -1,0 +1,304 @@
+[
+  {
+    "word": "ja",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "হ্যাঁ",
+      "en": "yes"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ja",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nein",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "না",
+      "en": "no, nope, nay"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bitte",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "দয়া করে",
+      "en": "please"
+    },
+    "examples": [
+      {
+        "de": "Gibst du mir das Buch bitte wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bitte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "danke",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ধন্যবাদ",
+      "en": "thank you, thanks, cheers"
+    },
+    "examples": [
+      {
+        "de": "Danke für das Wiktionary!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/danke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hallo",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "হ্যালো",
+      "en": "hello"
+    },
+    "examples": [
+      {
+        "de": "Hallo, bist du vollkommen bescheuert?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hallo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tschüss",
+    "partOfSpeech": "other",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "বিদায়",
+      "en": "bye"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tsch%C3%BCss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hier",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "এখানে",
+      "en": "here"
+    },
+    "examples": [
+      {
+        "de": "Ich bin hier geboren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dort",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "ওখানে, সেখানে",
+      "en": "there"
+    },
+    "examples": [
+      {
+        "de": "Den Tisch dort möchten wir kaufen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dort",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sehr",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "খুব",
+      "en": "very"
+    },
+    "examples": [
+      {
+        "de": "Das ist sehr nett."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sehr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "auch",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "-ও, এছাড়াও",
+      "en": "also, too, as well"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/auch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gern",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "সানন্দে, খুশি মনে",
+      "en": "gladly"
+    },
+    "examples": [
+      {
+        "de": "Ich spiele gern Schach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "viel",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "অনেক",
+      "en": "a lot, much, many"
+    },
+    "examples": [
+      {
+        "de": "Sie kaufte viel Obst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/viel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wenig",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "কম, অল্প",
+      "en": "little, a few"
+    },
+    "examples": [
+      {
+        "de": "Die Aktion hatte wenig Effekt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zusammen",
+    "partOfSpeech": "adverb",
+    "level": "A1",
+    "topic": "Wörter und Wendungen",
+    "meanings": {
+      "bn": "একসাথে",
+      "en": "together"
+    },
+    "examples": [
+      {
+        "de": "Die Nachbarskinder spielten zusammen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zusammen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

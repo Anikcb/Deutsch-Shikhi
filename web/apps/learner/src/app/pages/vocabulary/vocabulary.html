@@ -1,0 +1,224 @@
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> / @if (level(); as lv) {
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> / } Vocabulary
+</nav>
+
+<div class="page-head">
+  <div>
+    <h1>{{ level()?.code ?? '' }} Vocabulary</h1>
+    @if (all().length) {
+    <p class="bn-display">
+      শব্দভান্ডার · {{ all().length }} words in {{ topics().length }} topics
+    </p>
+    } @else {
+    <p class="bn-display">শব্দভান্ডার</p>
+    }
+  </div>
+  <nav class="seg" aria-label="Level">
+    <a
+      [routerLink]="['/levels', 'A1', 'vocabulary']"
+      routerLinkActive
+      ariaCurrentWhenActive="page"
+      >A1 · 296</a
+    >
+    <a
+      [routerLink]="['/levels', 'A2', 'vocabulary']"
+      routerLinkActive
+      ariaCurrentWhenActive="page"
+      >A2 · 249</a
+    >
+  </nav>
+</div>
+
+<div class="quick">
+  <a class="btn btn-accent" routerLink="/review"
+    ><ds-icon name="repeat" [size]="20" />Review words</a
+  >
+  <a class="btn btn-ghost" routerLink="/articles"
+    ><ds-icon name="tag" [size]="20" />der · die · das drill</a
+  >
+</div>
+
+<section class="vocab">
+  <div>
+    @if (!level()) {
+    <div class="card empty">
+      <h2>Level not found</h2>
+      <a routerLink="/levels" class="btn btn-accent">See all levels</a>
+    </div>
+    } @else if (words.isLoading()) {
+    <p class="muted loading">Loading words…</p>
+    } @else if (words.error() || !all().length) {
+    <div class="card empty">
+      <span class="chip c-gold">Coming soon</span>
+      <h2>{{ level()!.code }} vocabulary is being prepared</h2>
+      <p class="muted">Start with the A1 list while we add more words.</p>
+      <a [routerLink]="['/levels', 'A1', 'vocabulary']" class="btn btn-accent"
+        >A1 vocabulary</a
+      >
+    </div>
+    } @else {
+    <div class="layout">
+      <aside class="topics" aria-label="Topics">
+        <h2>Topics</h2>
+        <ul>
+          <li>
+            <button
+              type="button"
+              [class.active]="topic() === null"
+              (click)="selectTopic(null)"
+            >
+              All topics <span>{{ all().length }}</span>
+            </button>
+          </li>
+          @for (t of topics(); track t.name) {
+          <li>
+            <button
+              type="button"
+              [class.active]="topic() === t.name"
+              (click)="selectTopic(t.name)"
+            >
+              {{ t.name }} <span>{{ t.count }}</span>
+            </button>
+          </li>
+          }
+        </ul>
+      </aside>
+
+      <div class="results">
+        <div class="toolbar card">
+          <label class="search">
+            <ds-icon name="search" [size]="20" />
+            <span class="sr-only">Search words</span>
+            <input
+              type="search"
+              placeholder="Search in German, বাংলা or English"
+              [value]="query()"
+              (input)="onSearch($event)"
+            />
+          </label>
+          <div class="types" role="group" aria-label="Word type">
+            @for (f of typeFilters; track f.id) {
+            <button
+              type="button"
+              [class.active]="type() === f.id"
+              [attr.aria-pressed]="type() === f.id"
+              (click)="selectType(f.id)"
+            >
+              {{ f.label }}
+            </button>
+            }
+          </div>
+        </div>
+
+        <div class="result-bar">
+          <span>
+            <strong>{{ filtered().length }}</strong>
+            {{ filtered().length === 1 ? 'word' : 'words' }} @if (topic()) { in
+            {{ topic() }} }
+          </span>
+          <span class="legend" aria-label="Article colours">
+            <span class="art der">der</span>
+            <span class="art die">die</span>
+            <span class="art das">das</span>
+          </span>
+        </div>
+
+        @if (filtered().length) {
+        <div class="words">
+          @for (entry of filtered(); track entry.word + entry.partOfSpeech) {
+          <article
+            class="card word"
+            [attr.data-article]="entry.article ?? null"
+          >
+            <header>
+              <h3 lang="de">
+                @if (entry.article) {
+                <span class="art {{ entry.article }}">{{ entry.article }}</span>
+                } {{ entry.word }}
+              </h3>
+              @if (canSpeak) {
+              <button
+                type="button"
+                class="speak"
+                (click)="speak(entry)"
+                [attr.aria-label]="'Listen to ' + entry.word"
+              >
+                <ds-icon name="volume" [size]="20" />
+              </button>
+              }
+            </header>
+
+            @if (entry.partOfSpeech === 'noun') {
+            <p class="plural" lang="de">
+              @if (entry.pluralOnly) { plural only } @else if (entry.plural) {
+              Pl. die {{ entry.plural }} } @else { no plural }
+            </p>
+            }
+
+            <p class="meaning" lang="bn">{{ entry.meanings.bn }}</p>
+            @if (entry.meanings.en) {
+            <p class="english">{{ entry.meanings.en }}</p>
+            } @if (entry.examples?.[0]; as ex) {
+            <blockquote>
+              <p lang="de">{{ ex.de }}</p>
+              @if (ex.bn) {
+              <p lang="bn">{{ ex.bn }}</p>
+              }
+            </blockquote>
+            } @if (entry.verb; as verb) {
+            <details>
+              <summary>Conjugation</summary>
+              <table>
+                <tbody>
+                  @for (p of persons; track p) {
+                  <tr>
+                    <th scope="row">{{ personLabel[p] }}</th>
+                    <td lang="de">{{ verb.praesens[p] }}</td>
+                  </tr>
+                  }
+                </tbody>
+              </table>
+              <p class="tenses" lang="de">
+                <span><em>Präteritum</em> {{ verb.praeteritum }}</span>
+                <span><em>Perfekt</em> {{ perfect(entry) }}</span>
+              </p>
+            </details>
+            }
+
+            <footer>
+              <span class="badge badge-navy"
+                >{{ posLabel[entry.partOfSpeech] }}</span
+              >
+              <span class="topic">{{ entry.topic }}</span>
+            </footer>
+          </article>
+          }
+        </div>
+        } @else {
+        <div class="card empty">
+          <h2>No words match</h2>
+          <p class="muted">Try another spelling, or clear the filters.</p>
+          <button type="button" class="btn btn-ghost" (click)="clearFilters()">
+            Clear filters
+          </button>
+        </div>
+        }
+
+        <p class="attribution">
+          Word data from
+          <a href="https://de.wiktionary.org" target="_blank" rel="noopener"
+            >Wiktionary</a
+          >, licensed
+          <a
+            href="https://creativecommons.org/licenses/by-sa/4.0/"
+            target="_blank"
+            rel="noopener"
+            >CC BY-SA 4.0</a
+          >, with Bengali meanings added by Deutsch-Shikhi.
+        </p>
+      </div>
+    </div>
+    }
+  </div>
+</section>

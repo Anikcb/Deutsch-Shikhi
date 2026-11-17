@@ -1,1 +1,64 @@
-# Deutsch-Shikhi
+# Deutsch-Shikhi · ডয়েচ শিখি
+
+A platform for Bengali speakers to learn German from A1 to C2 and prepare for
+Goethe, telc and ÖSD exams. Every level has four sections: Vocabulary, Grammar,
+Tutorial and Test, with explanations in Bengali and English.
+
+## Architecture
+
+- **Backend:** .NET 10 microservices orchestrated with .NET Aspire
+  - `Identity` · `Content` · `Assessment` · `Learning` · `Media` · `Notification`
+  - Each service owns its PostgreSQL database; services exchange events over RabbitMQ
+  - A YARP **gateway** is the only entry point; it routes `/api/{service}/…`
+- **Frontend:** Angular in an Nx workspace (`web/`)
+  - `learner` app (SSR) and `admin` app
+  - shared libraries: `@deutsch-shikhi/shared/ui`, `@deutsch-shikhi/shared/api`
+- **Infrastructure (local, via Aspire):** PostgreSQL, Redis, RabbitMQ, MinIO
+
+```
+src/
+  aspire/            AppHost (starts everything) + ServiceDefaults (telemetry, health, resilience)
+  gateway/           YARP reverse proxy, CORS, rate limiting
+  building-blocks/   Common (API conventions) + Contracts (integration events)
+  services/<Name>/   DeutschShikhi.<Name>.Api + DeutschShikhi.<Name>.Tests
+web/                 Nx workspace: apps/learner, apps/admin, libs/shared/*
+content-samples/     sample A1 vocabulary + JSON schema for imports
+```
+
+## Prerequisites
+
+- .NET SDK 10 (see `global.json`)
+- Node.js 22
+- A Docker-compatible container runtime (OrbStack or Docker Desktop), running
+
+## Run everything
+
+```bash
+cd web && npm install && cd ..
+dotnet run --project src/aspire/DeutschShikhi.AppHost
+```
+
+The Aspire dashboard link is printed in the console. It shows every service,
+container, log and trace. The apps run on:
+
+- Learner app: http://localhost:4200
+- Admin app: http://localhost:4300
+
+Both home pages show a **System status** card that calls every service
+through the gateway.
+
+## Test
+
+```bash
+dotnet test DeutschShikhi.slnx
+```
+
+```bash
+cd web && npx nx run-many -t lint test build
+```
+
+## Conventions
+
+- Service endpoints live under `/api/{service}/…`; `GET /api/{service}/info` reports name and version
+- Package versions are managed centrally in `Directory.Packages.props`
+- Integration events derive from `IntegrationEvent` in `DeutschShikhi.Contracts` and are named in the past tense

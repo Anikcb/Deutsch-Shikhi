@@ -1,0 +1,59 @@
+<header class="head">
+  <div class="wrap head-inner">
+    <ds-logo />
+    <nav class="links" aria-label="Main">
+      <a routerLink="/levels">Levels</a>
+      <a routerLink="/levels/A1/vocabulary">Vocabulary</a>
+      <a routerLink="/review">Review</a>
+      <a routerLink="/exams">Exam prep</a>
+    </nav>
+    <div class="actions">
+      <a class="btn btn-board-ghost btn-sm login" routerLink="/join">Log in</a>
+      <a class="btn btn-board btn-sm" routerLink="/join">Start free</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="about">
+      <ds-logo />
+      <p lang="bn">
+        বাংলাভাষীদের জন্য জার্মান শেখার প্ল্যাটফর্ম। A1 থেকে C2, বাংলা ও ইংরেজি
+        ব্যাখ্যাসহ।
+      </p>
+    </div>
+    <div>
+      <h2>Learn</h2>
+      <a routerLink="/levels/A1/vocabulary">Vocabulary</a>
+      <a routerLink="/review">Flashcard review</a>
+      <a routerLink="/articles">der · die · das trainer</a>
+      <a routerLink="/exams">Exam preparation</a>
+    </div>
+    <div>
+      <h2>Levels</h2>
+      <a routerLink="/levels/A1">A1 Anfänger</a>
+      <a routerLink="/levels/A2">A2 Grundstufe</a>
+      <a routerLink="/levels/B1">B1 – C2</a>
+    </div>
+    <div>
+      <h2>Account</h2>
+      <a routerLink="/join">Sign up free</a>
+      <a routerLink="/join">Log in</a>
+      <a routerLink="/status">System status</a>
+    </div>
+  </div>
+  <div class="legal">
+    <div class="wrap legal-inner">
+      <span>© {{ year }} Deutsch-Shikhi</span>
+      <span
+        >Exam preparation only. Certificates come from Goethe-Institut, telc and
+        ÖSD test centres.</span
+      >
+    </div>
+  </div>
+</footer>
