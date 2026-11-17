@@ -12,6 +12,7 @@ import {
   RouterLink,
   RouterOutlet,
 } from '@angular/router';
+import { AuthService } from '@deutsch-shikhi/shared/api';
 import { Icon, IconName } from '../shared/icon';
 import { Logo } from '../shared/logo';
 
@@ -59,6 +60,8 @@ const GROUPS: readonly { title: string; items: NavItem[] }[] = [
 export class AppShell {
   protected readonly groups = GROUPS;
   private readonly router = inject(Router);
+  private readonly auth = inject(AuthService);
+  protected readonly user = this.auth.user;
 
   private readonly url = toSignal(
     this.router.events.pipe(
@@ -75,6 +78,10 @@ export class AppShell {
     if (path.startsWith('/levels')) return '/levels';
     return '/' + (path.split('/')[1] ?? '');
   });
+
+  protected logout(): void {
+    this.auth.logout().subscribe();
+  }
 
   /** Enter in the top search opens the vocabulary list filtered by the query. */
   protected search(event: Event, value: string): void {

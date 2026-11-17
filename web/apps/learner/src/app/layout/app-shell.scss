@@ -109,7 +109,17 @@
 
 .top-right {
   display: flex;
+  align-items: center;
   gap: 8px;
+}
+
+.who {
+  max-width: 160px;
+  overflow: hidden;
+  padding: 0 4px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .content {

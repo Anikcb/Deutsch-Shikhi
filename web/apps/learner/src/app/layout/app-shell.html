@@ -18,7 +18,8 @@
     </a>
     } }
     <p class="side-foot">
-      Progress is kept on this device until accounts arrive.
+      Review progress is kept on this device. Syncing across devices comes
+      next.
     </p>
   </aside>
 
@@ -37,7 +38,14 @@
       </form>
       <div class="top-right">
         <a class="btn btn-ghost btn-sm" routerLink="/">Home</a>
+        @if (user(); as user) {
+        <span class="who" [title]="user.email">{{ user.displayName }}</span>
+        <button class="btn btn-ghost btn-sm" type="button" (click)="logout()">
+          Log out
+        </button>
+        } @else {
         <a class="btn btn-accent btn-sm" routerLink="/join">Start free</a>
+        }
       </div>
     </header>
     <main class="content">

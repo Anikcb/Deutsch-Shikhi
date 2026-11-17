@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { AuthService } from '@deutsch-shikhi/shared/api';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { Logo } from '../shared/logo';
 
@@ -12,4 +13,5 @@ import { Logo } from '../shared/logo';
 })
 export class PublicLayout {
   protected readonly year = new Date().getFullYear();
+  protected readonly user = inject(AuthService).user;
 }

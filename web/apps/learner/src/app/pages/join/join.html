@@ -11,7 +11,7 @@
         <dl class="pass-grid">
           <div>
             <dt>Passenger</dt>
-            <dd>You</dd>
+            <dd>{{ user()?.displayName ?? 'You' }}</dd>
           </div>
           <div>
             <dt>Level</dt>
@@ -42,97 +42,160 @@
   </div>
 
   <div class="form-side">
+    @if (user(); as user) {
+    <div class="signed-in">
+      <h1>You're on board, {{ user.displayName }}</h1>
+      <p class="bn-display sub">আপনি লগ ইন করেছেন</p>
+      <p>Signed in as {{ user.email }}.</p>
+      <div class="row">
+        <a class="btn btn-accent btn-lg" [routerLink]="['/levels', user.startLevel]"
+          >Continue at {{ user.startLevel }}</a
+        >
+        <button class="btn btn-ghost btn-lg" type="button" (click)="logout()">
+          Log out
+        </button>
+      </div>
+    </div>
+    } @else {
     <form (submit)="submit($event)" novalidate>
       <div>
         <h1>
-          {{ mode() === 'signup' ? 'Get your boarding pass' : 'Welcome back' }}
+          {{ tab() === 'signup' ? 'Get your boarding pass' : 'Welcome back' }}
         </h1>
         <p class="bn-display sub">
-          {{ mode() === 'signup' ? 'বিনামূল্যে অ্যাকাউন্ট খুলুন' : 'আবার স্বাগতম' }}
+          {{ tab() === 'signup' ? 'বিনামূল্যে অ্যাকাউন্ট খুলুন' : 'আবার স্বাগতম' }}
         </p>
       </div>
       <div class="seg" role="group" aria-label="Account">
         <button
           type="button"
-          [attr.aria-pressed]="mode() === 'signup'"
+          [attr.aria-pressed]="tab() === 'signup'"
           (click)="setMode('signup')"
         >
           Sign up
         </button>
         <button
           type="button"
-          [attr.aria-pressed]="mode() === 'login'"
+          [attr.aria-pressed]="tab() === 'login'"
           (click)="setMode('login')"
         >
           Log in
         </button>
       </div>
 
-      @if (mode() === 'signup') {
-      <label class="field"
-        >Full name<input id="name" name="name" autocomplete="name"
-      /></label>
-      <label class="field"
-        >Email<input id="email" name="email" type="email" autocomplete="email"
-      /></label>
-      <label class="field"
-        >Password<input
-          id="password"
-          name="password"
-          type="password"
-          autocomplete="new-password"
-          placeholder="At least 8 characters"
-      /></label>
-      <div class="two">
+      @if (tab() === 'signup') {
+      <ng-container [formGroup]="signupForm">
         <label class="field"
-          >Why German?
-          <select id="goal" name="goal">
-            <option>Ausbildung</option>
-            <option>University</option>
-            <option>Work visa</option>
-            <option>Family</option>
-            <option>Exam only</option>
-          </select>
+          >Full name<input
+            id="name"
+            formControlName="name"
+            autocomplete="name"
+            [attr.aria-invalid]="invalid(signupForm.controls.name)"
+            aria-describedby="name-error"
+          />
+          @if (invalid(signupForm.controls.name)) {
+          <small id="name-error" class="field-error">Please enter your name.</small>
+          }
         </label>
         <label class="field"
-          >Start at
-          <select id="start" name="start">
-            <option>A1 · Anfänger</option>
-            <option>A2 · Grundstufe</option>
-          </select>
+          >Email<input
+            id="email"
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            [attr.aria-invalid]="invalid(signupForm.controls.email)"
+            aria-describedby="email-error"
+          />
+          @if (invalid(signupForm.controls.email)) {
+          <small id="email-error" class="field-error"
+            >Please enter a valid email address.</small
+          >
+          }
         </label>
-      </div>
-      <button class="btn btn-accent btn-lg" type="submit">
-        Create free account
+        <label class="field"
+          >Password<input
+            id="password"
+            type="password"
+            formControlName="password"
+            autocomplete="new-password"
+            placeholder="At least 8 characters"
+            [attr.aria-invalid]="invalid(signupForm.controls.password)"
+            aria-describedby="password-error"
+          />
+          @if (invalid(signupForm.controls.password)) {
+          <small id="password-error" class="field-error"
+            >Use at least 8 characters.</small
+          >
+          }
+        </label>
+        <div class="two">
+          <label class="field"
+            >Why German?
+            <select id="goal" formControlName="goal">
+              @for (goal of goals; track goal.value) {
+              <option [value]="goal.value">{{ goal.label }}</option>
+              }
+            </select>
+          </label>
+          <label class="field"
+            >Start at
+            <select id="start" formControlName="start">
+              @for (level of levels; track level.value) {
+              <option [value]="level.value">{{ level.label }}</option>
+              }
+            </select>
+          </label>
+        </div>
+      </ng-container>
+      <button class="btn btn-accent btn-lg" type="submit" [disabled]="pending()">
+        {{ pending() ? 'Creating your account…' : 'Create free account' }}
       </button>
       } @else {
-      <label class="field"
-        >Email<input
-          id="login-email"
-          name="login-email"
-          type="email"
-          autocomplete="email"
-      /></label>
-      <label class="field"
-        >Password<input
-          id="login-password"
-          name="login-password"
-          type="password"
-          autocomplete="current-password"
-      /></label>
-      <button class="btn btn-accent btn-lg" type="submit">Log in</button>
-      } @if (submitted()) {
-      <div class="notice" role="status">
-        <strong>Accounts open with the next update.</strong>
-        <p>
-          Nothing was saved. Until then, every learning tool works without an
-          account, and your review progress is kept on this device.
-        </p>
-        <a class="btn btn-brand btn-sm" routerLink="/review"
-          >Start reviewing words</a
-        >
+      <ng-container [formGroup]="loginForm">
+        <label class="field"
+          >Email<input
+            id="login-email"
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            [attr.aria-invalid]="invalid(loginForm.controls.email)"
+            aria-describedby="login-email-error"
+          />
+          @if (invalid(loginForm.controls.email)) {
+          <small id="login-email-error" class="field-error"
+            >Please enter a valid email address.</small
+          >
+          }
+        </label>
+        <label class="field"
+          >Password<input
+            id="login-password"
+            type="password"
+            formControlName="password"
+            autocomplete="current-password"
+            [attr.aria-invalid]="invalid(loginForm.controls.password)"
+            aria-describedby="login-password-error"
+          />
+          @if (invalid(loginForm.controls.password)) {
+          <small id="login-password-error" class="field-error"
+            >Please enter your password.</small
+          >
+          }
+        </label>
+      </ng-container>
+      <button class="btn btn-accent btn-lg" type="submit" [disabled]="pending()">
+        {{ pending() ? 'Logging in…' : 'Log in' }}
+      </button>
+      } @if (error(); as message) {
+      <div class="notice error" role="alert">
+        <strong>{{ message }}</strong>
       </div>
       }
+      <p class="small">
+        Your password is stored only as a secure hash. Review progress stays on
+        this device until progress sync arrives.
+      </p>
     </form>
+    }
   </div>
 </div>

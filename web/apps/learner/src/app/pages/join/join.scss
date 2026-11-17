@@ -146,3 +146,35 @@ h1 {
   background: var(--gold-soft);
   color: var(--fg);
 }
+
+.notice.error {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+}
+
+.field-error {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input[aria-invalid='true'] {
+  border-color: var(--accent);
+}
+
+.small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.signed-in {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 460px);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

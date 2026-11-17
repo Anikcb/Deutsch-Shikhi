@@ -8,8 +8,19 @@
       <a routerLink="/exams">Exam prep</a>
     </nav>
     <div class="actions">
-      <a class="btn btn-board-ghost btn-sm login" routerLink="/join">Log in</a>
+      @if (user(); as user) {
+      <a class="btn btn-board btn-sm" [routerLink]="['/levels', user.startLevel]"
+        >Continue learning</a
+      >
+      } @else {
+      <a
+        class="btn btn-board-ghost btn-sm login"
+        routerLink="/join"
+        [queryParams]="{ mode: 'login' }"
+        >Log in</a
+      >
       <a class="btn btn-board btn-sm" routerLink="/join">Start free</a>
+      }
     </div>
   </div>
 </header>
@@ -43,7 +54,7 @@
     <div>
       <h2>Account</h2>
       <a routerLink="/join">Sign up free</a>
-      <a routerLink="/join">Log in</a>
+      <a routerLink="/join" [queryParams]="{ mode: 'login' }">Log in</a>
       <a routerLink="/status">System status</a>
     </div>
   </div>

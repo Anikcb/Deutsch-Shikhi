@@ -17,3 +17,7 @@ dotnet_sort_system_directives_first = true
 # Test names read as sentences: Info_endpoint_reports_service_name
 [**/*.Tests/**.cs]
 dotnet_diagnostic.CA1707.severity = none
+
+# EF Core migrations are generated; analyzers skip them.
+[**/Migrations/*.cs]
+generated_code = true

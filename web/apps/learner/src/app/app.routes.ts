@@ -31,10 +31,10 @@ export const appRoutes: Route[] = [
       },
       {
         path: 'join',
-        title: site('Sign up'),
+        title: site('Sign up or log in'),
         loadComponent: () => import('./pages/join/join').then((m) => m.Join),
       },
-      { path: 'login', redirectTo: 'join' },
+      { path: 'login', redirectTo: '/join?mode=login' },
       { path: 'register', redirectTo: 'join' },
       {
         path: 'status',
