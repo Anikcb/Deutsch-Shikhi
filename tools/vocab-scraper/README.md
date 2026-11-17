@@ -17,7 +17,8 @@ python3 scrape_wiktionary.py --level A2
 
 Output:
 
-- `content-samples/vocabulary/<LEVEL>/<topic>.json` — one file per topic, valid against `vocabulary.schema.json`
+- `content-samples/vocabulary/<LEVEL>/<NN>-<topic>.json` — one file per topic, valid against `vocabulary.schema.json`,
+  numbered in the order the topics are declared in the word list (the learning order)
 - `web/apps/learner/public/data/vocabulary/<LEVEL>.json` — all entries in one file for the learner app
 
 `<level>_words.txt` is the source for each level (an older `<level>_headwords.json` format is still read if a level has no `.txt` list). Phrases are never

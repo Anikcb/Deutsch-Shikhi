@@ -40,9 +40,10 @@ public sealed class VocabularyImporterTests(EmptyContentApiFactory factory) : IC
         return target;
     }
 
-    private static void Edit(string directory, string file, Action<JsonArray> change)
+    /// <summary>Changes the A1 topic file whose name ends with <paramref name="topic"/>, e.g. "zahlen".</summary>
+    private static void Edit(string directory, string topic, Action<JsonArray> change)
     {
-        var path = Path.Combine(directory, "A1", file);
+        var path = Directory.GetFiles(Path.Combine(directory, "A1"), $"*{topic}.json").Single();
         var entries = JsonNode.Parse(File.ReadAllText(path))!.AsArray();
         change(entries);
         File.WriteAllText(path, entries.ToJsonString());
@@ -71,8 +72,10 @@ public sealed class VocabularyImporterTests(EmptyContentApiFactory factory) : IC
         var idsBefore = await IdsAsync();
         // Change a word in one file and remove the last word of the last file, so no other
         // entry moves position (a moved entry counts as updated too).
-        Edit(directory, "zahlen.json", entries => entries[0]!["meanings"]!["en"] = "one (changed)");
-        Edit(directory, "zeit.json", entries => entries.RemoveAt(entries.Count - 1));
+        var lastTopic = Path.GetFileNameWithoutExtension(
+            Directory.GetFiles(Path.Combine(directory, "A1"), "*.json").Order(StringComparer.Ordinal).Last());
+        Edit(directory, "zahlen", entries => entries[0]!["meanings"]!["en"] = "one (changed)");
+        Edit(directory, lastTopic, entries => entries.RemoveAt(entries.Count - 1));
 
         var report = await ImportAsync(directory);
         var idsAfter = await IdsAsync();
@@ -86,7 +89,7 @@ public sealed class VocabularyImporterTests(EmptyContentApiFactory factory) : IC
     public async Task C_files_that_break_the_schema_are_reported_and_nothing_is_written()
     {
         var directory = CopyOfA1();
-        Edit(directory, "zahlen.json", entries => entries[2]!["meanings"]!.AsObject().Remove("bn"));
+        Edit(directory, "zahlen", entries => entries[2]!["meanings"]!.AsObject().Remove("bn"));
         var idsBefore = await IdsAsync();
 
         var report = await ImportAsync(directory);
@@ -101,7 +104,7 @@ public sealed class VocabularyImporterTests(EmptyContentApiFactory factory) : IC
     public async Task D_the_same_word_twice_is_reported()
     {
         var directory = CopyOfA1();
-        Edit(directory, "zahlen.json", entries => entries.Add(entries[0]!.DeepClone()));
+        Edit(directory, "zahlen", entries => entries.Add(entries[0]!.DeepClone()));
 
         var report = await ImportAsync(directory);
 

@@ -510,8 +510,10 @@ def main() -> int:
     for old in out_dir.glob("*.json"):
         old.unlink()
     by_topic = {topic: entries for topic, entries in by_topic.items() if entries}
-    for topic, entries in by_topic.items():
-        path = out_dir / f"{slug(topic)}.json"
+    # Numbered file names keep the learning order (greetings first): the Content service
+    # imports a level's files in name order, and new review sessions follow that order.
+    for number, (topic, entries) in enumerate(by_topic.items(), 1):
+        path = out_dir / f"{number:02d}-{slug(topic)}.json"
         path.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     combined = [entry for entries in by_topic.values() for entry in entries]

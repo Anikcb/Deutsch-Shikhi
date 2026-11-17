@@ -44,6 +44,14 @@ public sealed class VocabularyEndpointsTests(ContentApiFactory factory) : IClass
     }
 
     [Fact]
+    public async Task Levels_start_with_greetings_like_the_numbered_topic_files()
+    {
+        var entries = await LevelAsync("A1/vocabulary");
+
+        Assert.Equal(("Hallo", "Begrüßung und Kontakt"), (entries![0].Word, entries[0].Topic));
+    }
+
+    [Fact]
     public async Task Responses_leave_out_empty_fields_like_the_vocabulary_files()
     {
         var response = await client.GetStringAsync(new Uri("/api/content/levels/A1/vocabulary?partOfSpeech=phrase", UriKind.Relative));

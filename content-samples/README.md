@@ -4,8 +4,10 @@ Sample content used for development and as the reference format for imports.
 
 ## Vocabulary
 
-`vocabulary/<LEVEL>/<topic>.json` — each file is an array of entries that must
+`vocabulary/<LEVEL>/<NN>-<topic>.json` — each file is an array of entries that must
 validate against [`vocabulary/vocabulary.schema.json`](vocabulary/vocabulary.schema.json).
+The number sets the learning order: the Content service imports a level's files in
+name order, and new review sessions follow it (`01-begruessung-und-kontakt.json` first).
 
 | Field | Required | Notes |
 | --- | --- | --- |
