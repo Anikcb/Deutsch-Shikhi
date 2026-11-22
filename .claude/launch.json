@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "learner",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "cd web && npx nx serve learner"],
+      "port": 4200
+    }
+  ]
+}

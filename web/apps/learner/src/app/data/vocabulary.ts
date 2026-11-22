@@ -1,7 +1,4 @@
-import {
-  HttpErrorResponse,
-  HttpInterceptorFn,
-} from '@angular/common/http';
+import { HttpErrorResponse, HttpInterceptorFn } from '@angular/common/http';
 import { catchError, throwError } from 'rxjs';
 
 /** One vocabulary entry, as defined by content-samples/vocabulary/vocabulary.schema.json. */
@@ -39,6 +36,15 @@ export type PartOfSpeech =
   | 'phrase'
   | 'other';
 
+/** Word count per level, from GET /api/content/levels (levels without words are left out). */
+export interface LevelSummary {
+  code: string;
+  entries: number;
+}
+
+/** Levels with published vocabulary and their word counts, from the Content service. */
+export const levelsUrl = '/api/content/levels';
+
 /** A level's vocabulary from the Content service, through the gateway. */
 export function vocabularyUrl(level: string): string {
   return `/api/content/levels/${level.toUpperCase()}/vocabulary`;
@@ -55,7 +61,10 @@ const LEVEL_VOCABULARY = /^\/api\/content\/levels\/([A-Za-z0-9]+)\/vocabulary$/;
  * Falls back to the bundled vocabulary when the Content service cannot be reached
  * (network error or a 5xx from the gateway), e.g. when the learner app runs on its own.
  */
-export const offlineVocabularyInterceptor: HttpInterceptorFn = (request, next) => {
+export const offlineVocabularyInterceptor: HttpInterceptorFn = (
+  request,
+  next,
+) => {
   const level = LEVEL_VOCABULARY.exec(request.url)?.[1];
   if (!level) return next(request);
   return next(request).pipe(

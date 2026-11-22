@@ -15,11 +15,15 @@
           >Start free · বিনামূল্যে শুরু</a
         >
         <a class="btn btn-board-ghost btn-lg" routerLink="/levels/A1/vocabulary"
-          >Browse 545 words</a
+          >@if (wordCount(); as count) { Browse {{ count | number }} words }
+          @else { Browse the words }</a
         >
       </div>
       <div class="proof">
-        <span><b>545</b> A1 + A2 words live</span>
+        <span class="word-count"
+          >@if (wordCount(); as count) { <b>{{ count | number }}</b> } {{
+          liveLevels() }} words live</span
+        >
         <span><b lang="bn">বাংলা</b> + English explanations</span>
         <span><b>Goethe · telc · ÖSD</b> exam formats</span>
       </div>
@@ -108,7 +112,9 @@
           tables.
         </p>
         <span class="tk-foot"
-          ><span class="chip c-green">Live · 545 words</span
+          ><span class="chip c-green"
+            >Live@if (wordCount(); as count) { · {{ count | number }} words
+            }</span
           ><ds-icon name="arrow"
         /></span>
       </a>

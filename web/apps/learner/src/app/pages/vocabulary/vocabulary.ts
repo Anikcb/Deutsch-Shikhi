@@ -13,8 +13,10 @@ import { isPlatformBrowser } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { findLevel } from '../../data/levels';
 import {
+  LevelSummary,
   PartOfSpeech,
   VocabularyEntry,
+  levelsUrl,
   spokenForm,
   vocabularyUrl,
 } from '../../data/vocabulary';
@@ -73,8 +75,8 @@ export class VocabularyPage {
   protected readonly levelCodes = ['A1', 'A2'] as const;
 
   /** Word counts per level from the Content service; the switch shows none while offline. */
-  private readonly levelSummaries = httpResource<{ code: string; entries: number }[]>(
-    () => '/api/content/levels',
+  private readonly levelSummaries = httpResource<LevelSummary[]>(
+    () => levelsUrl,
   );
 
   protected levelCount(code: string): number | undefined {

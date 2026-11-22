@@ -1,21 +1,72 @@
+import { provideHttpClient } from '@angular/common/http';
+import {
+  HttpTestingController,
+  provideHttpClientTesting,
+} from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { Home } from './home';
 import { boardCells } from './departure-board';
 
+type LevelsReply = { code: string; entries: number }[] | 'offline';
+
+/** Creates the home page and answers its word-count request to the Content service. */
+async function createHome(levels: LevelsReply = [{ code: 'A1', entries: 10 }]) {
+  const fixture = TestBed.createComponent(Home);
+  TestBed.tick();
+  const request = TestBed.inject(HttpTestingController).expectOne(
+    '/api/content/levels',
+  );
+  if (levels === 'offline') {
+    request.flush(null, { status: 503, statusText: 'Service Unavailable' });
+  } else {
+    request.flush(levels);
+  }
+  await fixture.whenStable();
+  return { fixture, el: fixture.nativeElement as HTMLElement };
+}
+
 describe('Home', () => {
   beforeEach(() =>
-    TestBed.configureTestingModule({ providers: [provideRouter([])] }),
+    TestBed.configureTestingModule({
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+      ],
+    }),
   );
 
+  it('shows the live word count from the Content service', async () => {
+    const { el } = await createHome([
+      { code: 'A1', entries: 1259 },
+      { code: 'A2', entries: 1102 },
+    ]);
+
+    expect(el.querySelector('.word-count')?.textContent).toMatch(
+      /2,361\s+A1 \+ A2 words live/,
+    );
+    expect(el.querySelector('.hero-cta')?.textContent).toContain(
+      'Browse 2,361 words',
+    );
+  });
+
+  it('shows no word count when the Content service is unreachable', async () => {
+    const { el } = await createHome('offline');
+
+    expect(el.querySelector('.word-count')?.textContent?.trim()).toMatch(
+      /^A1 \+ A2 words live$/,
+    );
+    expect(el.querySelector('.hero-cta')?.textContent).toContain(
+      'Browse the words',
+    );
+  });
+
   it('draws the six levels as stops linking to their pages', async () => {
-    const fixture = TestBed.createComponent(Home);
-    await fixture.whenStable();
-    const stops = Array.from(
-      (fixture.nativeElement as HTMLElement).querySelectorAll(
-        'ds-route-line a.stop',
-      ),
-    ).map((a) => a.getAttribute('href'));
+    const { el } = await createHome();
+    const stops = Array.from(el.querySelectorAll('ds-route-line a.stop')).map(
+      (a) => a.getAttribute('href'),
+    );
 
     expect(stops).toEqual([
       '/levels/A1',
@@ -28,9 +79,7 @@ describe('Home', () => {
   });
 
   it('explains the article rule after a guess in the teaser', async () => {
-    const fixture = TestBed.createComponent(Home);
-    await fixture.whenStable();
-    const el = fixture.nativeElement as HTMLElement;
+    const { fixture, el } = await createHome();
     const die = Array.from(
       el.querySelectorAll<HTMLButtonElement>('.try-card .art-btn'),
     ).find((b) => b.textContent?.trim() === 'die');
