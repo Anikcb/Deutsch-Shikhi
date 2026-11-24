@@ -1,0 +1,98 @@
+{
+  "slug": "regular-verbs-present",
+  "level": "A1",
+  "title": {
+    "en": "Regular verbs in the present tense",
+    "bn": "বর্তমান কালে নিয়মিত ক্রিয়া"
+  },
+  "summary": {
+    "en": "wohnen, kommen, lernen: stem + ending. One pattern for hundreds of verbs.",
+    "bn": "wohnen, kommen, lernen: মূল অংশ + শেষাংশ। একটি নিয়মে শত শত ক্রিয়া।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "Take the infinitive, remove -en, and you have the stem: wohnen → **wohn-**. Then add the ending for the person.",
+      "bn": "ক্রিয়ার মূল রূপ থেকে -en বাদ দিলে স্টেম পাবেন: wohnen → **wohn-**। তারপর ব্যক্তি অনুযায়ী শেষাংশ যোগ করুন।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Endings: wohnen (to live)", "bn": "শেষাংশ: wohnen (বাস করা)" },
+      "head": ["Person", "Ending", "wohnen"],
+      "rows": [
+        ["ich", "-e", "wohne"],
+        ["du", "-st", "wohnst"],
+        ["er / sie / es", "-t", "wohnt"],
+        ["wir", "-en", "wohnen"],
+        ["ihr", "-t", "wohnt"],
+        ["sie / Sie", "-en", "wohnen"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Stems ending in -t or -d add an extra e: arbeiten → du **arbeitest**, er **arbeitet**. Stems ending in -s, -ß or -z only add -t for du: heißen → du **heißt**.",
+      "bn": "যে স্টেমের শেষে -t বা -d, সেখানে বাড়তি e লাগে: arbeiten → du **arbeitest**, er **arbeitet**। শেষে -s, -ß বা -z থাকলে du-এর সাথে শুধু -t: heißen → du **heißt**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **wohne** in Dhaka.", "en": "I live in Dhaka.", "bn": "আমি ঢাকায় থাকি।" },
+        { "de": "**Kommst** du aus Sylhet?", "en": "Are you from Sylhet?", "bn": "তুমি কি সিলেটের?" },
+        { "de": "Er **lernt** jeden Tag Deutsch.", "en": "He learns German every day.", "bn": "সে প্রতিদিন জার্মান শেখে।" },
+        { "de": "Wir **arbeiten** in einem Restaurant.", "en": "We work in a restaurant.", "bn": "আমরা একটা রেস্টুরেন্টে কাজ করি।" },
+        { "de": "Wie **heißt** du?", "en": "What is your name?", "bn": "তোমার নাম কী?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich ___ Deutsch.",
+      "options": ["lerne", "lernst", "lernt"],
+      "answer": 0,
+      "explain": { "en": "ich → stem + **-e**.", "bn": "ich → স্টেম + **-e**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "Du ___ aus Chittagong. (kommen)",
+      "answers": ["kommst"],
+      "explain": { "en": "du → stem + **-st**: kommst.", "bn": "du → স্টেম + **-st**: kommst।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "Maria ___ in Hamburg. (wohnen)",
+      "answers": ["wohnt"],
+      "explain": { "en": "Maria = sie → stem + **-t**.", "bn": "Maria = sie → স্টেম + **-t**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Er ___ bei Siemens.",
+      "options": ["arbeitet", "arbeitt", "arbeiten"],
+      "answer": 0,
+      "explain": {
+        "en": "The stem arbeit- ends in -t, so an extra e comes in: **arbeitet**.",
+        "bn": "স্টেম arbeit- শেষে -t, তাই বাড়তি e বসে: **arbeitet**।"
+      }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "Wir ___ am Sonntag Fußball. (spielen)",
+      "answers": ["spielen"],
+      "explain": { "en": "wir → **-en**, the same as the infinitive.", "bn": "wir → **-en**, মূল রূপের মতোই।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie ___ du?",
+      "options": ["heißt", "heißst", "heiße"],
+      "answer": 0,
+      "explain": {
+        "en": "The stem heiß- ends in ß, so du only adds -t: **heißt**.",
+        "bn": "স্টেম heiß- শেষে ß, তাই du-এর সাথে শুধু -t: **heißt**।"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

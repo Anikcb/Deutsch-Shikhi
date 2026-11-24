@@ -1,0 +1,120 @@
+using System.Text.Json.Nodes;
+using DeutschShikhi.Content.Api.Data;
+using DeutschShikhi.Content.Api.Importing;
+using DeutschShikhi.Content.Api.Lessons;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace DeutschShikhi.Content.Tests;
+
+/// <summary>Lesson import on a database of its own. The tests run in order and build on each other.</summary>
+[TestCaseOrderer("DeutschShikhi.Content.Tests.ByName", "DeutschShikhi.Content.Tests")]
+public sealed class LessonImporterTests(EmptyContentApiFactory factory) : IClassFixture<EmptyContentApiFactory>, IDisposable
+{
+    private readonly string workDirectory = Directory.CreateTempSubdirectory("ds-lessons-").FullName;
+
+    private async Task<ImportReport> ImportAsync(string kind, string directory)
+    {
+        await using var scope = factory.Services.CreateAsyncScope();
+        return await scope.ServiceProvider.GetRequiredService<LessonImporter>().ImportAsync(kind, directory, CancellationToken.None);
+    }
+
+    private async Task<Dictionary<string, Guid>> IdsAsync(string kind)
+    {
+        await using var scope = factory.Services.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<ContentDbContext>();
+        return await db.Lessons.Where(l => l.Kind == kind).ToDictionaryAsync(l => l.Slug, l => l.Id);
+    }
+
+    /// <summary>A copy of one kind's schema and A1 lessons in a temp folder the test may change.</summary>
+    private string CopyOf(string kind)
+    {
+        var source = Path.Combine(Repository.ContentDirectory, kind);
+        var target = Path.Combine(workDirectory, Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(Path.Combine(target, "A1"));
+        File.Copy(Path.Combine(source, LessonImporter.SchemaFileName(kind)), Path.Combine(target, LessonImporter.SchemaFileName(kind)));
+        foreach (var file in Directory.GetFiles(Path.Combine(source, "A1")))
+        {
+            File.Copy(file, Path.Combine(target, "A1", Path.GetFileName(file)));
+        }
+
+        return target;
+    }
+
+    private static void Edit(string directory, string slug, Action<JsonObject> change)
+    {
+        var path = Directory.GetFiles(Path.Combine(directory, "A1"), $"*-{slug}.json").Single();
+        var lesson = JsonNode.Parse(File.ReadAllText(path))!.AsObject();
+        change(lesson);
+        File.WriteAllText(path, lesson.ToJsonString());
+    }
+
+    [Fact]
+    public async Task A_first_import_adds_every_lesson_and_a_second_changes_nothing()
+    {
+        var directory = CopyOf(LessonKinds.Grammar);
+        var files = Directory.GetFiles(Path.Combine(directory, "A1")).Length;
+
+        var first = await ImportAsync(LessonKinds.Grammar, directory);
+        var second = await ImportAsync(LessonKinds.Grammar, directory);
+
+        Assert.True(first.Succeeded);
+        Assert.Equal(files, first.Added);
+        Assert.Equal((0, 0, 0, files), (second.Added, second.Updated, second.Removed, second.Unchanged));
+    }
+
+    [Fact]
+    public async Task B_a_changed_lesson_keeps_its_id_and_a_removed_one_is_deleted()
+    {
+        var directory = CopyOf(LessonKinds.Grammar);
+        await ImportAsync(LessonKinds.Grammar, directory);
+        var before = await IdsAsync(LessonKinds.Grammar);
+
+        Edit(directory, "plural", lesson => lesson["title"]!["en"] = "Plural, rewritten");
+        File.Delete(Directory.GetFiles(Path.Combine(directory, "A1"), "*-perfect-tense.json").Single());
+        var report = await ImportAsync(LessonKinds.Grammar, directory);
+        var after = await IdsAsync(LessonKinds.Grammar);
+
+        Assert.Equal((1, 1), (report.Updated, report.Removed));
+        Assert.Equal(before["plural"], after["plural"]);
+        Assert.DoesNotContain("perfect-tense", after.Keys);
+    }
+
+    [Fact]
+    public async Task C_an_answer_without_its_option_is_reported_and_nothing_is_written()
+    {
+        var directory = CopyOf(LessonKinds.Grammar);
+        await ImportAsync(LessonKinds.Grammar, directory);
+        Edit(directory, "plural", lesson =>
+        {
+            lesson["title"]!["en"] = "Should not be saved";
+            lesson["exercises"]![0]!["answer"] = 3;
+        });
+
+        var report = await ImportAsync(LessonKinds.Grammar, directory);
+
+        var problem = Assert.Single(report.Problems);
+        Assert.Equal("/exercises/0/answer", problem.Location);
+        await using var scope = factory.Services.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<ContentDbContext>();
+        Assert.NotEqual("Should not be saved", (await db.Lessons.SingleAsync(l => l.Slug == "plural")).TitleEn);
+    }
+
+    [Fact]
+    public async Task D_schema_errors_and_unknown_speakers_are_reported()
+    {
+        var grammar = CopyOf(LessonKinds.Grammar);
+        Edit(grammar, "plural", lesson => lesson.Remove("exercises"));
+        var listening = CopyOf(LessonKinds.Listening);
+        Edit(listening, "am-bahnhof", lesson => lesson["lines"]![0]!["speaker"] = "nobody");
+
+        var grammarReport = await ImportAsync(LessonKinds.Grammar, grammar);
+        var listeningReport = await ImportAsync(LessonKinds.Listening, listening);
+
+        Assert.Contains(grammarReport.Problems, p => p.File.EndsWith("-plural.json", StringComparison.Ordinal));
+        var speaker = Assert.Single(listeningReport.Problems);
+        Assert.Equal("/lines/0/speaker", speaker.Location);
+    }
+
+    public void Dispose() => Directory.Delete(workDirectory, recursive: true);
+}

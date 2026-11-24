@@ -1,0 +1,233 @@
+import { provideHttpClient } from '@angular/common/http';
+import {
+  HttpTestingController,
+  provideHttpClientTesting,
+} from '@angular/common/http/testing';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter, withComponentInputBinding } from '@angular/router';
+import { RouterTestingHarness } from '@angular/router/testing';
+import { LessonProgress, lessonKey } from '../../data/lesson-progress';
+import {
+  GrammarLesson,
+  LessonSummary,
+  ListeningLesson,
+} from '../../data/lessons';
+import { GrammarLessonPage } from '../grammar/grammar-lesson';
+import { ListeningLessonPage } from '../listening/listening-lesson';
+import { LessonListPage } from './lesson-list';
+
+const text = (en: string) => ({ en, bn: en + ' (bn)' });
+
+const LIST: LessonSummary[] = [
+  {
+    slug: 'plural',
+    level: 'A1',
+    title: text('Plural'),
+    summary: text('…'),
+    exercises: 6,
+  },
+  {
+    slug: 'accusative',
+    level: 'A1',
+    title: text('Accusative'),
+    summary: text('…'),
+    exercises: 6,
+  },
+];
+
+const GRAMMAR: GrammarLesson = {
+  slug: 'plural',
+  level: 'A1',
+  title: text('Plural of nouns'),
+  summary: text('Five endings.'),
+  blocks: [
+    { type: 'text', en: 'Learn the **plural**.', bn: 'বহুবচন শিখুন।' },
+    {
+      type: 'table',
+      head: ['Singular', 'Plural'],
+      rows: [['das Kind', 'die Kinder']],
+    },
+    {
+      type: 'examples',
+      items: [{ de: 'zwei **Kinder**', en: 'two children', bn: 'দুটি শিশু' }],
+    },
+  ],
+  exercises: [
+    {
+      type: 'choice',
+      prompt: 'das Kind → zwei ___',
+      options: ['Kinder', 'Kinde'],
+      answer: 0,
+      explain: text('die Kinder'),
+    },
+  ],
+  needsReview: ['bn'],
+};
+
+const LISTENING: ListeningLesson = {
+  slug: 'im-cafe',
+  level: 'A1',
+  title: text('In a café'),
+  summary: text('Ordering.'),
+  situation: text('Rafi orders tea.'),
+  speakers: [
+    { id: 'k', name: 'Kellnerin', voice: 'female' },
+    { id: 'r', name: 'Rafi', voice: 'male' },
+  ],
+  lines: [
+    {
+      speaker: 'k',
+      de: 'Was möchten Sie?',
+      en: 'What would you like?',
+      bn: 'কী নেবেন?',
+    },
+    {
+      speaker: 'r',
+      de: 'Einen Tee, bitte.',
+      en: 'A tea, please.',
+      bn: 'এক কাপ চা।',
+    },
+  ],
+  questions: [
+    {
+      type: 'choice',
+      prompt: 'Was trinkt Rafi?',
+      options: ['Tee', 'Kaffee'],
+      answer: 0,
+      explain: text('Tee'),
+    },
+  ],
+};
+
+describe('lesson pages', () => {
+  let harness: RouterTestingHarness;
+  let http: HttpTestingController;
+  const el = () => harness.routeNativeElement as HTMLElement;
+
+  beforeEach(async () => {
+    localStorage.clear();
+    TestBed.configureTestingModule({
+      providers: [
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        provideRouter(
+          [
+            {
+              path: 'levels/:code/grammar',
+              component: LessonListPage,
+              data: { kind: 'grammar' },
+            },
+            {
+              path: 'levels/:code/grammar/:slug',
+              component: GrammarLessonPage,
+            },
+            {
+              path: 'levels/:code/listening/:slug',
+              component: ListeningLessonPage,
+            },
+          ],
+          withComponentInputBinding(),
+        ),
+      ],
+    });
+    harness = await RouterTestingHarness.create();
+    http = TestBed.inject(HttpTestingController);
+  });
+
+  afterEach(() => http.verify());
+
+  it("lists a level's grammar lessons and marks the finished ones", async () => {
+    TestBed.inject(LessonProgress).record(
+      lessonKey('grammar', 'A1', 'accusative'),
+      5,
+      6,
+    );
+    await harness.navigateByUrl('/levels/A1/grammar');
+    http.expectOne('/api/content/levels/A1/grammar').flush(LIST);
+    await harness.fixture.whenStable();
+
+    const links = Array.from(el().querySelectorAll('a.lesson'));
+    expect(links.map((a) => a.getAttribute('href'))).toEqual([
+      '/levels/A1/grammar/plural',
+      '/levels/A1/grammar/accusative',
+    ]);
+    expect(links[1].classList).toContain('done');
+    expect(links[1].textContent).toContain('5/6');
+    expect(el().textContent).toContain('1 of 2 done');
+  });
+
+  it('says a level without lessons is being prepared', async () => {
+    await harness.navigateByUrl('/levels/B1/grammar');
+    http.expectOne('/api/content/levels/B1/grammar').flush([]);
+    await harness.fixture.whenStable();
+
+    expect(el().textContent).toContain('B1 Grammar is being prepared');
+  });
+
+  it('shows a grammar lesson and records the result when the exercises are done', async () => {
+    await harness.navigateByUrl('/levels/A1/grammar/plural');
+    http.expectOne('/api/content/levels/A1/grammar/plural').flush(GRAMMAR);
+    http.expectOne('/api/content/levels/A1/grammar').flush(LIST);
+    await harness.fixture.whenStable();
+
+    expect(el().querySelector('h1')?.textContent).toContain('Plural of nouns');
+    expect(el().querySelector('.text b')?.textContent).toBe('plural');
+    expect(el().querySelector('td')?.textContent).toBe('das Kind');
+    expect(el().textContent).toContain(
+      'waiting for review by a native speaker',
+    );
+    expect(el().querySelector('.pager .btn-brand')?.getAttribute('href')).toBe(
+      '/levels/A1/grammar/accusative',
+    );
+
+    el().querySelector<HTMLButtonElement>('.option')?.click();
+    await harness.fixture.whenStable();
+    el().querySelector<HTMLButtonElement>('.feedback .btn')?.click();
+    await harness.fixture.whenStable();
+
+    expect(
+      TestBed.inject(LessonProgress).get(lessonKey('grammar', 'A1', 'plural'))
+        ?.best,
+    ).toBe(1);
+  });
+
+  it('keeps the transcript of a recording hidden until asked for', async () => {
+    // A device with a German voice: the transcript starts hidden.
+    Object.defineProperty(window, 'speechSynthesis', {
+      configurable: true,
+      value: {
+        getVoices: () => [],
+        addEventListener: () => undefined,
+        cancel: () => undefined,
+        speak: () => undefined,
+      },
+    });
+    onTestFinished(() => {
+      delete (window as { speechSynthesis?: unknown }).speechSynthesis;
+    });
+    await harness.navigateByUrl('/levels/A1/listening/im-cafe');
+    http.expectOne('/api/content/levels/A1/listening/im-cafe').flush(LISTENING);
+    http.expectOne('/api/content/levels/A1/listening').flush([]);
+    await harness.fixture.whenStable();
+
+    expect(el().textContent).toContain('Rafi orders tea.');
+    expect(el().querySelector('.transcript')).toBeNull();
+    expect(el().querySelector('.questions')?.textContent).toContain(
+      'Was trinkt Rafi?',
+    );
+
+    const show = Array.from(
+      el().querySelectorAll<HTMLButtonElement>('.toggles button'),
+    ).find((b) => b.textContent?.includes('transcript'));
+    show?.click();
+    await harness.fixture.whenStable();
+
+    const lines = Array.from(el().querySelectorAll('.transcript .de')).map(
+      (p) => p.textContent,
+    );
+    expect(lines).toEqual(['Was möchten Sie?', 'Einen Tee, bitte.']);
+    expect(el().querySelector('.transcript .who')?.textContent).toBe(
+      'Kellnerin',
+    );
+  });
+});

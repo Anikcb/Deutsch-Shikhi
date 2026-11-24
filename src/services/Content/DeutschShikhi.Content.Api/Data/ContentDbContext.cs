@@ -3,10 +3,12 @@ using Microsoft.EntityFrameworkCore.Design;
 
 namespace DeutschShikhi.Content.Api.Data;
 
-/// <summary>The Content service's own database: vocabulary today, grammar and lessons later.</summary>
+/// <summary>The Content service's own database: vocabulary, grammar and listening lessons.</summary>
 public sealed class ContentDbContext(DbContextOptions<ContentDbContext> options) : DbContext(options)
 {
     public DbSet<VocabularyEntry> Vocabulary => Set<VocabularyEntry>();
+
+    public DbSet<Lesson> Lessons => Set<Lesson>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -33,6 +35,23 @@ public sealed class ContentDbContext(DbContextOptions<ContentDbContext> options)
                 verb.OwnsOne(v => v.Praesens);
             });
             entry.OwnsOne(e => e.Source, source => source.ToJson());
+        });
+
+        modelBuilder.Entity<Lesson>(lesson =>
+        {
+            lesson.ToTable("lessons");
+            lesson.Property(l => l.Kind).HasMaxLength(20);
+            lesson.Property(l => l.Level).HasMaxLength(2);
+            lesson.Property(l => l.Slug).HasMaxLength(80);
+            lesson.Property(l => l.TitleEn).HasMaxLength(200);
+            lesson.Property(l => l.TitleBn).HasMaxLength(200);
+            lesson.Property(l => l.SummaryEn).HasMaxLength(500);
+            lesson.Property(l => l.SummaryBn).HasMaxLength(500);
+            lesson.Property(l => l.Body).HasColumnType("jsonb");
+            lesson.Property(l => l.ContentHash).HasMaxLength(64);
+
+            lesson.HasIndex(l => new { l.Kind, l.Slug }).IsUnique();
+            lesson.HasIndex(l => new { l.Kind, l.Level, l.SortOrder });
         });
     }
 }

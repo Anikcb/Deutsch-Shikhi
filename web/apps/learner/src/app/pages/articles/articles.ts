@@ -4,12 +4,14 @@ import {
   Component,
   computed,
   effect,
+  inject,
   input,
   linkedSignal,
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Article, articleRule } from '../../data/articles';
+import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { findLevel } from '../../data/levels';
 import { VocabularyEntry, vocabularyUrl } from '../../data/vocabulary';
 
@@ -44,6 +46,7 @@ export class Articles {
   /** Bound from the :code route parameter. */
   readonly code = input<string>();
 
+  private readonly progress = inject(LessonProgress);
   protected readonly level = computed(() => findLevel(this.code()));
   protected readonly words = httpResource<VocabularyEntry[]>(() => {
     const level = this.level();
@@ -93,6 +96,16 @@ export class Articles {
   protected next(): void {
     this.index.update((i) => i + 1);
     this.picked.set(null);
+    // The best round per level counts towards the Reisepass.
+    const deck = this.deck();
+    const level = this.level();
+    if (this.finished() && deck?.length && level) {
+      this.progress.record(
+        lessonKey('articles', level.code),
+        this.score(),
+        deck.length,
+      );
+    }
   }
 
   protected buttonClass(article: Article): string {

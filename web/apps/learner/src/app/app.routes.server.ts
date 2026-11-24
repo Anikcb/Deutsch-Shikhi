@@ -21,7 +21,14 @@ export const serverRoutes: ServerRoute[] = [
   { path: 'levels/:code/vocabulary', renderMode: RenderMode.Client },
   { path: 'levels/:code/flashcards', renderMode: RenderMode.Client },
   { path: 'levels/:code/articles', renderMode: RenderMode.Client },
+  // Lessons come from the Content API and results live on the device.
+  { path: 'levels/:code/grammar', renderMode: RenderMode.Client },
+  { path: 'levels/:code/grammar/:slug', renderMode: RenderMode.Client },
+  { path: 'levels/:code/listening', renderMode: RenderMode.Client },
+  { path: 'levels/:code/listening/:slug', renderMode: RenderMode.Client },
   { path: 'dashboard', renderMode: RenderMode.Client },
+  // Stamps come from progress kept on the device.
+  { path: 'passport', renderMode: RenderMode.Client },
   { path: 'status', renderMode: RenderMode.Client },
   // Sign-up vs log-in depends on ?mode= and on the session, both only known in the browser.
   { path: 'join', renderMode: RenderMode.Client },

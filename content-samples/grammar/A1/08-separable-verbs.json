@@ -1,0 +1,90 @@
+{
+  "slug": "separable-verbs",
+  "level": "A1",
+  "title": {
+    "en": "Separable verbs: aufstehen, einkaufen, anrufen",
+    "bn": "বিভাজ্য ক্রিয়া: aufstehen, einkaufen, anrufen"
+  },
+  "summary": {
+    "en": "The prefix jumps to the end of the sentence.",
+    "bn": "উপসর্গটি লাফিয়ে বাক্যের শেষে চলে যায়।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "Many verbs start with a prefix like **auf-, an-, ein-, aus-, mit-** or **zurück-**. In the present tense the prefix separates and goes to the end.",
+      "bn": "অনেক ক্রিয়ার সামনে **auf-, an-, ein-, aus-, mit-** বা **zurück-** এর মতো উপসর্গ থাকে। বর্তমান কালে উপসর্গটি আলাদা হয়ে বাক্যের শেষে যায়।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "The verb bracket", "bn": "ক্রিয়ার বন্ধনী" },
+      "head": ["Position 1", "Verb", "Middle", "Prefix (end)"],
+      "rows": [
+        ["Ich", "stehe", "um sechs Uhr", "auf."],
+        ["Wir", "kaufen", "am Samstag", "ein."],
+        ["Wann", "rufst", "du mich", "an?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "With a modal verb, the separable verb stays in one piece at the end: Ich muss früh **aufstehen**.",
+      "bn": "Modal ক্রিয়া থাকলে বিভাজ্য ক্রিয়াটি একসাথেই শেষে থাকে: Ich muss früh **aufstehen**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Zug **fährt** um 9:15 Uhr **ab**.", "en": "The train leaves at 9:15.", "bn": "ট্রেনটি ৯টা ১৫ মিনিটে ছাড়ে।" },
+        { "de": "**Kommst** du heute Abend **mit**?", "en": "Are you coming along tonight?", "bn": "তুমি কি আজ সন্ধ্যায় সাথে আসবে?" },
+        { "de": "Sie **sieht** heute müde **aus**.", "en": "She looks tired today.", "bn": "তাকে আজ ক্লান্ত দেখাচ্ছে।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "instruction": { "en": "aufstehen = to get up", "bn": "aufstehen = ঘুম থেকে ওঠা" },
+      "prompt": "Ich ___ jeden Tag um 7 Uhr auf.",
+      "options": ["stehe", "aufstehe", "steht"],
+      "answer": 0,
+      "explain": { "en": "The prefix auf is already at the end, so only **stehe** goes in position 2.", "bn": "উপসর্গ auf আগেই শেষে আছে, তাই দ্বিতীয় স্থানে শুধু **stehe**।" }
+    },
+    {
+      "type": "choice",
+      "instruction": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+      "prompt": "We are going shopping today.",
+      "options": ["Wir einkaufen heute.", "Wir kaufen heute ein.", "Wir kaufen ein heute."],
+      "answer": 1,
+      "explain": { "en": "kaufen in position 2, **ein** at the very end.", "bn": "kaufen দ্বিতীয় স্থানে, **ein** একদম শেষে।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "anrufen = to call (by phone)", "bn": "anrufen = ফোন করা" },
+      "prompt": "Ich rufe dich morgen ___.",
+      "answers": ["an"],
+      "explain": { "en": "The prefix **an** goes to the end.", "bn": "উপসর্গ **an** শেষে যায়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich muss heute ___.",
+      "options": ["einkaufen", "kaufe ein", "ein kaufen"],
+      "answer": 0,
+      "explain": { "en": "With müssen the verb stays together: **einkaufen**.", "bn": "müssen থাকলে ক্রিয়া একসাথে থাকে: **einkaufen**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "abfahren = to depart", "bn": "abfahren = ছেড়ে যাওয়া" },
+      "prompt": "Der Bus ___ um 8 Uhr ab.",
+      "answers": ["fährt"],
+      "explain": { "en": "er / es → **fährt** (a → ä).", "bn": "er / es → **fährt** (a → ä)।" }
+    },
+    {
+      "type": "choice",
+      "instruction": { "en": "mitkommen = to come along", "bn": "mitkommen = সাথে আসা" },
+      "prompt": "___ du mit?",
+      "options": ["Kommst", "Mitkommst", "Komm"],
+      "answer": 0,
+      "explain": { "en": "A yes/no question starts with the verb; **mit** stays at the end.", "bn": "হ্যাঁ/না প্রশ্ন ক্রিয়া দিয়ে শুরু হয়; **mit** শেষে থাকে।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

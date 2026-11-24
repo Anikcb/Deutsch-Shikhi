@@ -1,0 +1,117 @@
+{
+  "slug": "word-order-and-questions",
+  "level": "A1",
+  "title": {
+    "en": "Word order: the verb in position 2",
+    "bn": "বাক্যের গঠন: ক্রিয়া দ্বিতীয় স্থানে"
+  },
+  "summary": {
+    "en": "Statements, W-questions and yes/no questions: where the verb goes.",
+    "bn": "বিবৃতি, W-প্রশ্ন আর হ্যাঁ/না প্রশ্ন: ক্রিয়া কোথায় বসে।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "In Bengali the verb usually comes at the end: আমি ঢাকায় থাকি. In a German statement the verb is always the **second** element.",
+      "bn": "বাংলায় ক্রিয়া সাধারণত শেষে বসে: আমি ঢাকায় থাকি। জার্মান বিবৃতিতে ক্রিয়া সবসময় **দ্বিতীয়** স্থানে থাকে।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Position of the verb", "bn": "ক্রিয়ার অবস্থান" },
+      "head": ["Position 1", "Verb (2)", "Rest"],
+      "rows": [
+        ["Ich", "wohne", "in Dhaka."],
+        ["Heute", "lerne", "ich Deutsch."],
+        ["Wo", "wohnst", "du?"]
+      ]
+    },
+    {
+      "type": "text",
+      "en": "If something other than the subject comes first (Heute, Morgen, In Berlin), the subject moves behind the verb. Position 2 is still the verb.",
+      "bn": "কর্তা ছাড়া অন্য কিছু প্রথমে এলে (Heute, Morgen, In Berlin), কর্তা ক্রিয়ার পরে চলে যায়। দ্বিতীয় স্থানে ক্রিয়াই থাকে।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Question words", "bn": "প্রশ্নবোধক শব্দ" },
+      "head": ["Deutsch", "English", "বাংলা"],
+      "rows": [
+        ["Wer?", "Who?", "কে?"],
+        ["Was?", "What?", "কী?"],
+        ["Wo?", "Where?", "কোথায়?"],
+        ["Woher?", "Where from?", "কোথা থেকে?"],
+        ["Wohin?", "Where to?", "কোথায় (যাচ্ছ)?"],
+        ["Wann?", "When?", "কখন?"],
+        ["Wie?", "How?", "কীভাবে / কেমন?"],
+        ["Warum?", "Why?", "কেন?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Yes/no questions start with the verb: **Wohnst** du in Dhaka? – Ja. / Nein.",
+      "bn": "হ্যাঁ/না প্রশ্ন ক্রিয়া দিয়ে শুরু হয়: **Wohnst** du in Dhaka? – Ja. / Nein."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Morgen **fahre** ich nach Berlin.", "en": "Tomorrow I am going to Berlin.", "bn": "আগামীকাল আমি বার্লিনে যাব।" },
+        { "de": "Woher **kommen** Sie?", "en": "Where are you from?", "bn": "আপনি কোথা থেকে এসেছেন?" },
+        { "de": "**Sprichst** du Englisch?", "en": "Do you speak English?", "bn": "তুমি কি ইংরেজি বলো?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Heute ___ .",
+      "options": ["ich arbeite", "arbeite ich", "ich arbeiten"],
+      "answer": 1,
+      "explain": {
+        "en": "Heute is in position 1, so the verb comes next and ich follows: Heute **arbeite** ich.",
+        "bn": "Heute প্রথম স্থানে, তাই এরপর ক্রিয়া আর তারপর ich: Heute **arbeite** ich।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ wohnst du? – In Köln.",
+      "options": ["Wo", "Woher", "Wer"],
+      "answer": 0,
+      "explain": { "en": "The answer is a place → **Wo?**", "bn": "উত্তরে একটি জায়গা → **Wo?**" }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ kommst du? – Aus Bangladesch.",
+      "options": ["Wohin", "Woher", "Wann"],
+      "answer": 1,
+      "explain": { "en": "aus … = where from → **Woher?**", "bn": "aus … = কোথা থেকে → **Woher?**" }
+    },
+    {
+      "type": "choice",
+      "instruction": { "en": "Choose the correct yes/no question.", "bn": "সঠিক হ্যাঁ/না প্রশ্নটি বেছে নিন।" },
+      "prompt": "Do you speak German?",
+      "options": ["Du sprichst Deutsch?", "Sprichst du Deutsch?", "Deutsch du sprichst?"],
+      "answer": 1,
+      "explain": { "en": "Yes/no questions start with the verb.", "bn": "হ্যাঁ/না প্রশ্ন ক্রিয়া দিয়ে শুরু হয়।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "Am Montag ___ wir Deutsch. (lernen)",
+      "answers": ["lernen"],
+      "explain": {
+        "en": "Am Montag is position 1 → the verb **lernen** is position 2, wir follows.",
+        "bn": "Am Montag প্রথম স্থানে → ক্রিয়া **lernen** দ্বিতীয় স্থানে, তারপর wir।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ heißt du?",
+      "options": ["Wie", "Was", "Wo"],
+      "answer": 0,
+      "explain": {
+        "en": "**Wie** heißt du? = What is your name? (literally: how are you called?)",
+        "bn": "**Wie** heißt du? = তোমার নাম কী? (আক্ষরিক অর্থে: তোমাকে কী বলে ডাকে?)"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

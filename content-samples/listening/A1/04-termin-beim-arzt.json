@@ -1,0 +1,60 @@
+{
+  "slug": "termin-beim-arzt",
+  "level": "A1",
+  "title": { "en": "A doctor's appointment", "bn": "ডাক্তারের অ্যাপয়েন্টমেন্ট" },
+  "summary": {
+    "en": "Calling a practice: symptoms, times and what to bring.",
+    "bn": "ক্লিনিকে ফোন করা: উপসর্গ, সময় আর কী সাথে আনতে হবে।"
+  },
+  "situation": {
+    "en": "Mr Hossain is ill. He calls the practice of Dr Schneider.",
+    "bn": "জনাব হোসেন অসুস্থ। তিনি ডা. শ্নাইডারের ক্লিনিকে ফোন করেন।"
+  },
+  "speakers": [
+    { "id": "praxis", "name": "Praxis", "voice": "female" },
+    { "id": "hossain", "name": "Herr Hossain", "voice": "male" }
+  ],
+  "lines": [
+    { "speaker": "praxis", "de": "Praxis Doktor Schneider, guten Morgen.", "en": "Dr Schneider's practice, good morning.", "bn": "ডা. শ্নাইডারের ক্লিনিক, শুভ সকাল।" },
+    { "speaker": "hossain", "de": "Guten Morgen, hier ist Hossain. Ich brauche bitte einen Termin.", "en": "Good morning, this is Hossain. I need an appointment, please.", "bn": "শুভ সকাল, আমি হোসেন বলছি। আমার একটা অ্যাপয়েন্টমেন্ট দরকার।" },
+    { "speaker": "praxis", "de": "Was haben Sie denn?", "en": "What's the problem?", "bn": "আপনার কী হয়েছে?" },
+    { "speaker": "hossain", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "en": "I've had a sore throat and a fever for three days.", "bn": "তিন দিন ধরে আমার গলা ব্যথা আর জ্বর।" },
+    { "speaker": "praxis", "de": "Können Sie heute um 15 Uhr kommen?", "en": "Can you come today at 3 pm?", "bn": "আপনি কি আজ বিকেল ৩টায় আসতে পারবেন?" },
+    { "speaker": "hossain", "de": "Heute um 15 Uhr arbeite ich leider. Geht es auch morgen?", "en": "Unfortunately I'm working today at 3 pm. Is tomorrow possible too?", "bn": "দুঃখিত, আজ ৩টায় আমার কাজ আছে। কাল কি হবে?" },
+    { "speaker": "praxis", "de": "Morgen früh um 8:30 Uhr ist noch ein Termin frei.", "en": "There is still a free appointment tomorrow morning at 8:30.", "bn": "কাল সকাল ৮টা ৩০-এ একটা সময় খালি আছে।" },
+    { "speaker": "hossain", "de": "Ja, das passt gut.", "en": "Yes, that suits me well.", "bn": "হ্যাঁ, সেটা ঠিক আছে।" },
+    { "speaker": "praxis", "de": "Bringen Sie bitte Ihre Versichertenkarte mit.", "en": "Please bring your health insurance card.", "bn": "অনুগ্রহ করে আপনার স্বাস্থ্যবিমা কার্ড সাথে আনবেন।" },
+    { "speaker": "hossain", "de": "Mache ich. Vielen Dank, auf Wiederhören!", "en": "I will. Thank you, goodbye!", "bn": "আনব। অনেক ধন্যবাদ, রাখছি!" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was hat Herr Hossain?",
+      "options": ["Kopfschmerzen", "Halsschmerzen und Fieber", "Bauchschmerzen"],
+      "answer": 1,
+      "explain": { "en": "\"Ich habe … Halsschmerzen und Fieber.\"", "bn": "\"Ich habe … Halsschmerzen und Fieber.\" (গলা ব্যথা আর জ্বর)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Seit wann ist er krank?",
+      "options": ["Seit drei Tagen", "Seit einer Woche", "Seit heute"],
+      "answer": 0,
+      "explain": { "en": "\"seit drei Tagen\" = for three days.", "bn": "\"seit drei Tagen\" = তিন দিন ধরে।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann ist der Termin?",
+      "options": ["Heute um 15 Uhr", "Morgen um 8:30 Uhr", "Morgen um 15 Uhr"],
+      "answer": 1,
+      "explain": { "en": "He works today at 15:00, so he takes tomorrow at 8:30.", "bn": "আজ ৩টায় তার কাজ, তাই সে কাল ৮:৩০ নেয়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was soll er mitbringen?",
+      "options": ["Seinen Pass", "Seine Versichertenkarte", "Geld"],
+      "answer": 1,
+      "explain": { "en": "\"Bringen Sie bitte Ihre Versichertenkarte mit.\"", "bn": "\"Bringen Sie bitte Ihre Versichertenkarte mit.\" (স্বাস্থ্যবিমা কার্ড)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

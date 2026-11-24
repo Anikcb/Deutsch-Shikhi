@@ -1,0 +1,94 @@
+{
+  "slug": "articles-ein-kein",
+  "level": "A1",
+  "title": {
+    "en": "der, die, das – ein, eine – kein",
+    "bn": "der, die, das – ein, eine – kein"
+  },
+  "summary": {
+    "en": "Definite and indefinite articles, and how to say 'no' or 'not a' with kein.",
+    "bn": "নির্দিষ্ট ও অনির্দিষ্ট আর্টিকেল, আর kein দিয়ে 'কোনো … নেই/নয়' বলা।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "Every noun has a gender: masculine (**der**), feminine (**die**) or neuter (**das**). Always learn a noun together with its article.",
+      "bn": "প্রতিটি বিশেষ্যের একটি লিঙ্গ আছে: পুংলিঙ্গ (**der**), স্ত্রীলিঙ্গ (**die**) বা ক্লীবলিঙ্গ (**das**)। তাই প্রতিটি শব্দ আর্টিকেলসহ শিখুন।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Articles in the nominative", "bn": "Nominativ-এ আর্টিকেল" },
+      "head": ["", "masculine", "feminine", "neuter", "plural"],
+      "rows": [
+        ["the", "der Tisch", "die Lampe", "das Buch", "die Bücher"],
+        ["a / an", "ein Tisch", "eine Lampe", "ein Buch", "– Bücher"],
+        ["no / not a", "kein Tisch", "keine Lampe", "kein Buch", "keine Bücher"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Use der / die / das for something known or specific, ein / eine for something new: Da ist **ein** Café. **Das** Café ist gut.",
+      "bn": "জানা বা নির্দিষ্ট কিছুর জন্য der / die / das, নতুন কিছুর জন্য ein / eine: Da ist **ein** Café. **Das** Café ist gut."
+    },
+    {
+      "type": "tip",
+      "en": "**kein** negates a noun with ein or with no article: Ich habe **kein** Auto. Use **nicht** for everything else: Das Auto ist **nicht** neu.",
+      "bn": "ein-যুক্ত বা আর্টিকেলহীন বিশেষ্যকে না-বাচক করতে **kein**: Ich habe **kein** Auto। বাকি সব ক্ষেত্রে **nicht**: Das Auto ist **nicht** neu।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Das ist **ein** Bahnhof. **Der** Bahnhof ist groß.", "en": "That is a station. The station is big.", "bn": "এটা একটা রেলস্টেশন। স্টেশনটা বড়।" },
+        { "de": "Hier ist **keine** Apotheke.", "en": "There is no pharmacy here.", "bn": "এখানে কোনো ফার্মেসি নেই।" },
+        { "de": "Ich habe **keine** Zeit.", "en": "I have no time.", "bn": "আমার সময় নেই।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Das ist ___ Handy. (a)",
+      "options": ["ein", "eine", "einen"],
+      "answer": 0,
+      "explain": { "en": "das Handy is neuter → **ein**.", "bn": "das Handy ক্লীবলিঙ্গ → **ein**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ Frau heißt Anna.",
+      "options": ["Der", "Die", "Das"],
+      "answer": 1,
+      "explain": { "en": "Frau is feminine → **die** Frau.", "bn": "Frau স্ত্রীলিঙ্গ → **die** Frau।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich habe ___ Zeit. (no)",
+      "options": ["kein", "keine", "nicht"],
+      "answer": 1,
+      "explain": { "en": "die Zeit is feminine → **keine**.", "bn": "die Zeit স্ত্রীলিঙ্গ → **keine**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Das ist ___ mein Kaffee.",
+      "options": ["kein", "nicht", "keine"],
+      "answer": 1,
+      "explain": {
+        "en": "mein Kaffee already has a word in front (mein), so use **nicht**.",
+        "bn": "mein Kaffee-এর আগে আগেই একটি শব্দ (mein) আছে, তাই **nicht**।"
+      }
+    },
+    {
+      "type": "fill",
+      "prompt": "Das ist ___ Tisch, das ist ein Stuhl. (not a)",
+      "answers": ["kein"],
+      "explain": { "en": "der Tisch → **kein** Tisch.", "bn": "der Tisch → **kein** Tisch।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ Kind spielt im Park.",
+      "options": ["Der", "Die", "Das"],
+      "answer": 2,
+      "explain": { "en": "Kind is neuter → **das** Kind.", "bn": "Kind ক্লীবলিঙ্গ → **das** Kind।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

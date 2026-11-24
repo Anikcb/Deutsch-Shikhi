@@ -1,0 +1,89 @@
+{
+  "slug": "perfect-tense",
+  "level": "A1",
+  "title": {
+    "en": "Talking about the past: the Perfekt",
+    "bn": "অতীতের কথা: Perfekt"
+  },
+  "summary": {
+    "en": "haben or sein + participle at the end: the everyday past tense of spoken German.",
+    "bn": "haben বা sein + শেষে Partizip: কথ্য জার্মানে প্রতিদিনের অতীত কাল।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "To talk about the past in conversation, put **haben** or **sein** in position 2 and the past participle (Partizip II) at the end.",
+      "bn": "কথাবার্তায় অতীতের কথা বলতে দ্বিতীয় স্থানে **haben** বা **sein** আর শেষে Partizip II ব্যবহার করুন।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Forming the participle", "bn": "Partizip II তৈরি" },
+      "head": ["Type", "Infinitive", "Partizip II"],
+      "rows": [
+        ["regular: ge- … -t", "machen, lernen", "gemacht, gelernt"],
+        ["irregular: ge- … -en", "sehen, schreiben", "gesehen, geschrieben"],
+        ["separable: prefix + ge-", "einkaufen, aufstehen", "eingekauft, aufgestanden"],
+        ["no ge- with be-, ver-, -ieren", "besuchen, studieren", "besucht, studiert"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Most verbs use **haben**. Use **sein** for movement from A to B (gehen, fahren, fliegen, kommen), a change of state (aufstehen, einschlafen), and with sein and bleiben.",
+      "bn": "বেশিরভাগ ক্রিয়া **haben** নেয়। এক জায়গা থেকে অন্য জায়গায় যাওয়া (gehen, fahren, fliegen, kommen), অবস্থার পরিবর্তন (aufstehen, einschlafen), আর sein ও bleiben-এর সাথে **sein**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **habe** Deutsch **gelernt**.", "en": "I learned German.", "bn": "আমি জার্মান শিখেছি।" },
+        { "de": "Wir **sind** nach München **gefahren**.", "en": "We went to Munich.", "bn": "আমরা মিউনিখে গিয়েছিলাম।" },
+        { "de": "**Hast** du schon **gegessen**?", "en": "Have you eaten already?", "bn": "তুমি কি খেয়েছ?" },
+        { "de": "Er **ist** um sechs Uhr **aufgestanden**.", "en": "He got up at six.", "bn": "সে ছয়টায় উঠেছিল।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich ___ einen Film gesehen.",
+      "options": ["habe", "bin", "hat"],
+      "answer": 0,
+      "explain": { "en": "sehen is not movement → **habe**.", "bn": "sehen গতি নয় → **habe**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sie ___ nach Berlin geflogen.",
+      "options": ["hat", "ist", "haben"],
+      "answer": 1,
+      "explain": { "en": "fliegen = movement from A to B → **ist**.", "bn": "fliegen = এক জায়গা থেকে অন্য জায়গায় যাওয়া → **ist**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "lernen → Partizip II",
+      "options": ["gelernt", "gelernen", "gelernet"],
+      "answer": 0,
+      "explain": { "en": "Regular: ge- + lern + -t = **gelernt**.", "bn": "নিয়মিত: ge- + lern + -t = **gelernt**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "einkaufen = to go shopping", "bn": "einkaufen = কেনাকাটা করা" },
+      "prompt": "Wir haben am Samstag ___.",
+      "answers": ["eingekauft"],
+      "explain": { "en": "Separable: ein + ge + kauft = **eingekauft**.", "bn": "বিভাজ্য: ein + ge + kauft = **eingekauft**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ___ du gestern gemacht?",
+      "options": ["hast", "bist", "hat"],
+      "answer": 0,
+      "explain": { "en": "machen → haben; du → **hast**.", "bn": "machen → haben; du → **hast**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "studieren = to study (at university)", "bn": "studieren = বিশ্ববিদ্যালয়ে পড়া" },
+      "prompt": "Er hat in Dhaka ___.",
+      "answers": ["studiert"],
+      "explain": { "en": "Verbs in -ieren have no ge-: **studiert**.", "bn": "-ieren দিয়ে শেষ হওয়া ক্রিয়ায় ge- নেই: **studiert**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

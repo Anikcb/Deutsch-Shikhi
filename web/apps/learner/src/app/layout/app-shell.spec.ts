@@ -22,8 +22,6 @@ describe('navGroups', () => {
       '/levels/A2/tests',
     ]);
     expect(level.items.filter((i) => i.soon).map((i) => i.label)).toEqual([
-      'Grammar',
-      'Listening',
       'Tutorials',
       'Mock exams',
     ]);

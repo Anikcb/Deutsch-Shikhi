@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy,
   Component,
   computed,
+  effect,
   inject,
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -14,6 +15,7 @@ import {
 } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
 import { CurrentLevel } from '../data/current-level';
+import { Passport } from '../data/passport';
 import { LevelCode, findLevel } from '../data/levels';
 import { SECTIONS } from '../data/sections';
 import { Icon, IconName } from '../shared/icon';
@@ -68,6 +70,7 @@ export function navGroups(code: LevelCode): NavGroup[] {
       items: [
         { label: 'Dashboard', path: '/dashboard', icon: 'home' },
         { label: 'All levels', path: '/levels', icon: 'globe' },
+        { label: 'Reisepass', path: '/passport', icon: 'star' },
       ],
     },
     { title: `Level ${code} · ${level?.de ?? ''}`, items: sections },
@@ -92,6 +95,7 @@ export class AppShell {
   protected readonly groups = computed(() => navGroups(this.level.code()));
   private readonly auth = inject(AuthService);
   protected readonly user = this.auth.user;
+  protected readonly passport = inject(Passport);
 
   private readonly url = toSignal(
     this.router.events.pipe(
@@ -114,6 +118,15 @@ export class AppShell {
       .sort((a, b) => b.path.length - a.path.length);
     return parents[0]?.path ?? null;
   });
+
+  constructor() {
+    // A new stamp is shown for a few seconds, then put away.
+    effect((onCleanup) => {
+      if (!this.passport.latest()) return;
+      const timer = setTimeout(() => this.passport.dismiss(), 7000);
+      onCleanup(() => clearTimeout(timer));
+    });
+  }
 
   protected logout(): void {
     this.auth.logout().subscribe();

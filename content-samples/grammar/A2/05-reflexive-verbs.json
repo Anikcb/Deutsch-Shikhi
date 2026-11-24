@@ -1,0 +1,91 @@
+{
+  "slug": "reflexive-verbs",
+  "level": "A2",
+  "title": {
+    "en": "Reflexive verbs: sich freuen, sich treffen",
+    "bn": "আত্মবাচক ক্রিয়া: sich freuen, sich treffen"
+  },
+  "summary": {
+    "en": "Verbs that come with sich, and how sich changes with the person.",
+    "bn": "যে ক্রিয়াগুলো sich সহ আসে, আর ব্যক্তি অনুযায়ী sich কীভাবে বদলায়।"
+  },
+  "blocks": [
+    {
+      "type": "table",
+      "caption": { "en": "Reflexive pronouns", "bn": "আত্মবাচক সর্বনাম" },
+      "head": ["Person", "Pronoun", "Example"],
+      "rows": [
+        ["ich", "mich", "Ich freue mich."],
+        ["du", "dich", "Du freust dich."],
+        ["er / sie / es", "sich", "Er freut sich."],
+        ["wir", "uns", "Wir freuen uns."],
+        ["ihr", "euch", "Ihr freut euch."],
+        ["sie / Sie", "sich", "Sie freuen sich."]
+      ]
+    },
+    {
+      "type": "text",
+      "en": "Common reflexive verbs: **sich freuen** (auf / über), **sich treffen**, **sich anmelden**, **sich beeilen**, **sich fühlen**, **sich interessieren** (für), **sich vorstellen**.",
+      "bn": "সাধারণ আত্মবাচক ক্রিয়া: **sich freuen** (auf / über), **sich treffen**, **sich anmelden**, **sich beeilen**, **sich fühlen**, **sich interessieren** (für), **sich vorstellen**।"
+    },
+    {
+      "type": "tip",
+      "en": "sich freuen **auf** = look forward to (something coming). sich freuen **über** = be happy about (something that is here or happened).",
+      "bn": "sich freuen **auf** = আসন্ন কিছুর অপেক্ষায় আনন্দিত থাকা। sich freuen **über** = যা পেয়েছেন বা ঘটেছে তাতে খুশি হওয়া।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **freue mich auf** das Wochenende.", "en": "I am looking forward to the weekend.", "bn": "আমি সপ্তাহান্তের অপেক্ষায় আছি।" },
+        { "de": "Wir **treffen uns** um sieben.", "en": "We are meeting at seven.", "bn": "আমরা সাতটায় দেখা করব।" },
+        { "de": "**Beeil dich!**", "en": "Hurry up!", "bn": "তাড়াতাড়ি করো!" },
+        { "de": "Er **interessiert sich für** Technik.", "en": "He is interested in technology.", "bn": "তার প্রযুক্তিতে আগ্রহ আছে।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich freue ___ auf den Urlaub.",
+      "options": ["mich", "mir", "sich"],
+      "answer": 0,
+      "explain": { "en": "ich → **mich**.", "bn": "ich → **mich**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir treffen ___ vor dem Kino.",
+      "options": ["sich", "uns", "euch"],
+      "answer": 1,
+      "explain": { "en": "wir → **uns**.", "bn": "wir → **uns**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Interessierst du ___ für Fußball?",
+      "options": ["dich", "sich", "mich"],
+      "answer": 0,
+      "explain": { "en": "du → **dich**.", "bn": "du → **dich**।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "Meine Schwester meldet ___ für den Kurs an.",
+      "answers": ["sich"],
+      "explain": { "en": "sie (she) → **sich**.", "bn": "sie (সে) → **sich**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ihr müsst ___ beeilen!",
+      "options": ["euch", "uns", "sich"],
+      "answer": 0,
+      "explain": { "en": "ihr → **euch**.", "bn": "ihr → **euch**।" }
+    },
+    {
+      "type": "choice",
+      "instruction": { "en": "You have the present in your hands.", "bn": "উপহারটি আপনার হাতে আছে।" },
+      "prompt": "Ich freue mich ___ dein Geschenk.",
+      "options": ["auf", "über", "für"],
+      "answer": 1,
+      "explain": { "en": "Happy about something you already have → **über**.", "bn": "যা আগেই পেয়েছেন তাতে খুশি → **über**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

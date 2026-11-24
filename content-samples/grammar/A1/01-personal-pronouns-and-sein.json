@@ -1,0 +1,97 @@
+{
+  "slug": "personal-pronouns-and-sein",
+  "level": "A1",
+  "title": {
+    "en": "Personal pronouns and sein (to be)",
+    "bn": "ব্যক্তিবাচক সর্বনাম ও sein (হওয়া)"
+  },
+  "summary": {
+    "en": "Who is who: ich, du, er, sie, es … and the most important verb, sein.",
+    "bn": "কে কে: ich, du, er, sie, es … আর সবচেয়ে দরকারি ক্রিয়া sein।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "German has a pronoun for every person, and the verb changes with the person. Learn the pronoun and the verb form together.",
+      "bn": "জার্মানে প্রত্যেক ব্যক্তির জন্য আলাদা সর্বনাম আছে, আর ব্যক্তি বদলালে ক্রিয়াও বদলায়। সর্বনাম আর ক্রিয়ার রূপ একসাথে শিখুন।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "sein in the present tense", "bn": "বর্তমান কালে sein" },
+      "head": ["Pronoun", "sein", "English", "বাংলা"],
+      "rows": [
+        ["ich", "bin", "I am", "আমি"],
+        ["du", "bist", "you are (informal)", "তুমি"],
+        ["er / sie / es", "ist", "he / she / it is", "সে / এটা"],
+        ["wir", "sind", "we are", "আমরা"],
+        ["ihr", "seid", "you are (plural, informal)", "তোমরা"],
+        ["sie", "sind", "they are", "তারা"],
+        ["Sie", "sind", "you are (formal)", "আপনি"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "**Sie** with a capital S is the polite 'you': use it with teachers, officials and people you do not know. **sie** with a small s means 'she' or 'they'; the verb shows which one.",
+      "bn": "বড় হাতের S দিয়ে **Sie** মানে সম্মানসূচক 'আপনি': শিক্ষক, অফিসের লোক বা অপরিচিতদের সাথে এটাই বলুন। ছোট হাতের **sie** মানে 'সে (মহিলা)' বা 'তারা'; ক্রিয়া দেখে বোঝা যায় কোনটা।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **bin** Rahim.", "en": "I am Rahim.", "bn": "আমি রহিম।" },
+        { "de": "**Bist** du müde?", "en": "Are you tired?", "bn": "তুমি কি ক্লান্ত?" },
+        { "de": "Sie **ist** Ärztin.", "en": "She is a doctor.", "bn": "সে একজন ডাক্তার।" },
+        { "de": "Wir **sind** aus Bangladesch.", "en": "We are from Bangladesh.", "bn": "আমরা বাংলাদেশের মানুষ।" },
+        { "de": "**Sind** Sie Frau Weber?", "en": "Are you Ms Weber?", "bn": "আপনি কি মিসেস ভেবার?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich ___ Studentin.",
+      "options": ["bin", "bist", "ist"],
+      "answer": 0,
+      "explain": { "en": "ich always goes with **bin**.", "bn": "ich-এর সাথে সবসময় **bin**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ du aus Dhaka?",
+      "options": ["Bist", "Ist", "Sind"],
+      "answer": 0,
+      "explain": {
+        "en": "du → **bist**. In a yes/no question the verb comes first.",
+        "bn": "du → **bist**। হ্যাঁ/না প্রশ্নে ক্রিয়া প্রথমে বসে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Das ___ mein Bruder.",
+      "options": ["sind", "ist", "bin"],
+      "answer": 1,
+      "explain": {
+        "en": "das (this) works like er / sie / es → **ist**.",
+        "bn": "das (এটা) er / sie / es-এর মতো → **ist**।"
+      }
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir ___ in Berlin.",
+      "answers": ["sind"],
+      "explain": { "en": "wir → **sind**.", "bn": "wir → **sind**।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "Ihr ___ sehr nett.",
+      "answers": ["seid"],
+      "explain": { "en": "ihr → **seid** (not sind!).", "bn": "ihr → **seid** (sind নয়!)।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Frau Becker, ___ Sie aus Köln?",
+      "options": ["sind", "seid", "ist"],
+      "answer": 0,
+      "explain": { "en": "Polite Sie → **sind**.", "bn": "সম্মানসূচক Sie → **sind**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

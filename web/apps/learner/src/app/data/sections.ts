@@ -43,8 +43,6 @@ export const SECTIONS: readonly Section[] = [
       'Common mistakes',
       'Exercises after every topic',
     ],
-    comingSoon:
-      'Grammar lessons for this level with tables, examples and exercises.',
   },
   {
     id: 'listening',
@@ -58,8 +56,6 @@ export const SECTIONS: readonly Section[] = [
       'Transcript in German, help in Bengali',
       'Questions after each recording',
     ],
-    comingSoon:
-      'Everyday dialogues for this level with transcripts and questions.',
   },
   {
     id: 'tutorials',

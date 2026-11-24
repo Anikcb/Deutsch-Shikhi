@@ -1,0 +1,91 @@
+{
+  "slug": "plural",
+  "level": "A1",
+  "title": {
+    "en": "Plural of nouns",
+    "bn": "বিশেষ্যের বহুবচন"
+  },
+  "summary": {
+    "en": "Five common plural endings and a few rules of thumb. The plural article is always die.",
+    "bn": "বহুবচনের পাঁচটি সাধারণ শেষাংশ আর কিছু সহজ নিয়ম। বহুবচনে আর্টিকেল সবসময় die।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "German plurals are not regular, so learn each noun with its plural: the word list shows it as 'Pl.'. The good news: the plural article is always **die**.",
+      "bn": "জার্মান বহুবচন নিয়মিত নয়, তাই প্রতিটি শব্দ বহুবচনসহ শিখুন: শব্দতালিকায় 'Pl.' লেখা থাকে। সুখবর হলো, বহুবচনে আর্টিকেল সবসময় **die**।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Common plural patterns", "bn": "বহুবচনের সাধারণ ধরন" },
+      "head": ["Ending", "Singular", "Plural", "Often for · প্রায়ই"],
+      "rows": [
+        ["-e", "der Tag", "die Tage", "many masculine nouns · অনেক পুংলিঙ্গ শব্দ"],
+        ["-(e)n", "die Frau", "die Frauen", "almost all feminine nouns · প্রায় সব স্ত্রীলিঙ্গ শব্দ"],
+        ["-er (+ umlaut)", "das Kind, das Buch", "die Kinder, die Bücher", "many neuter nouns · অনেক ক্লীবলিঙ্গ শব্দ"],
+        ["– (sometimes umlaut)", "der Lehrer, die Mutter", "die Lehrer, die Mütter", "nouns ending in -er, -el, -en · -er, -el, -en দিয়ে শেষ"],
+        ["-s", "das Auto", "die Autos", "words from other languages · বিদেশি শব্দ"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Feminine nouns ending in -in double the n: die Lehrerin → die **Lehrerinnen**.",
+      "bn": "-in দিয়ে শেষ হওয়া স্ত্রীলিঙ্গ শব্দে n দুবার হয়: die Lehrerin → die **Lehrerinnen**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich habe zwei **Kinder**.", "en": "I have two children.", "bn": "আমার দুটি সন্তান আছে।" },
+        { "de": "Die **Äpfel** kosten zwei Euro.", "en": "The apples cost two euros.", "bn": "আপেলগুলোর দাম দুই ইউরো।" },
+        { "de": "**Die** Studentinnen lernen zusammen.", "en": "The (female) students study together.", "bn": "ছাত্রীরা একসাথে পড়ে।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "die Frau → zwei ___",
+      "options": ["Frauen", "Fraue", "Fraus"],
+      "answer": 0,
+      "explain": { "en": "Feminine nouns usually add -(e)n: **Frauen**.", "bn": "স্ত্রীলিঙ্গ শব্দে সাধারণত -(e)n: **Frauen**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "das Kind → drei ___",
+      "options": ["Kinde", "Kinder", "Kinds"],
+      "answer": 1,
+      "explain": { "en": "das Kind → die **Kinder**.", "bn": "das Kind → die **Kinder**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "das Auto → zwei ___",
+      "options": ["Autos", "Auten", "Autoe"],
+      "answer": 0,
+      "explain": { "en": "Words from other languages often add -s: **Autos**.", "bn": "বিদেশি শব্দে প্রায়ই -s: **Autos**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "___ Tische sind neu.",
+      "options": ["Der", "Die", "Das"],
+      "answer": 1,
+      "explain": { "en": "Plural → always **die**.", "bn": "বহুবচন → সবসময় **die**।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "eine Lehrerin, zwei ___",
+      "answers": ["Lehrerinnen"],
+      "explain": { "en": "-in → **-innen**.", "bn": "-in → **-innen**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "der Apfel → zwei ___",
+      "options": ["Apfels", "Äpfel", "Apfeln"],
+      "answer": 1,
+      "explain": {
+        "en": "Nouns ending in -el often only add an umlaut: **Äpfel**.",
+        "bn": "-el দিয়ে শেষ হওয়া শব্দে প্রায়ই শুধু উমলাউট যোগ হয়: **Äpfel**।"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

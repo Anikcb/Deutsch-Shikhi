@@ -1,0 +1,60 @@
+{
+  "slug": "sich-vorstellen",
+  "level": "A1",
+  "title": { "en": "Meeting someone new", "bn": "নতুন কারও সাথে পরিচয়" },
+  "summary": {
+    "en": "Names, home towns and jobs on the first day of a language course.",
+    "bn": "ভাষা কোর্সের প্রথম দিনে নাম, শহর আর পেশা।"
+  },
+  "situation": {
+    "en": "Sumaiya is new in a German course in Hamburg. In the break, Jonas talks to her.",
+    "bn": "সুমাইয়া হামবুর্গের একটি জার্মান কোর্সে নতুন। বিরতিতে জোনাস তার সাথে কথা বলে।"
+  },
+  "speakers": [
+    { "id": "jonas", "name": "Jonas", "voice": "male" },
+    { "id": "sumaiya", "name": "Sumaiya", "voice": "female" }
+  ],
+  "lines": [
+    { "speaker": "jonas", "de": "Hallo! Bist du auch neu im Kurs?", "en": "Hi! Are you new in the course too?", "bn": "হ্যালো! তুমিও কি কোর্সে নতুন?" },
+    { "speaker": "sumaiya", "de": "Ja, heute ist mein erster Tag. Ich heiße Sumaiya.", "en": "Yes, today is my first day. My name is Sumaiya.", "bn": "হ্যাঁ, আজ আমার প্রথম দিন। আমার নাম সুমাইয়া।" },
+    { "speaker": "jonas", "de": "Freut mich! Ich bin Jonas. Woher kommst du?", "en": "Nice to meet you! I'm Jonas. Where are you from?", "bn": "পরিচিত হয়ে ভালো লাগল! আমি জোনাস। তুমি কোথা থেকে এসেছ?" },
+    { "speaker": "sumaiya", "de": "Ich komme aus Bangladesch, aus Dhaka. Und du?", "en": "I'm from Bangladesh, from Dhaka. And you?", "bn": "আমি বাংলাদেশ থেকে, ঢাকা থেকে। আর তুমি?" },
+    { "speaker": "jonas", "de": "Ich komme aus Leipzig, aber ich wohne jetzt hier in Hamburg.", "en": "I'm from Leipzig, but I live here in Hamburg now.", "bn": "আমি লাইপজিগের, তবে এখন এখানে হামবুর্গে থাকি।" },
+    { "speaker": "sumaiya", "de": "Was machst du beruflich?", "en": "What do you do for work?", "bn": "তুমি কী কাজ করো?" },
+    { "speaker": "jonas", "de": "Ich bin Krankenpfleger. Und du?", "en": "I'm a nurse. And you?", "bn": "আমি একজন নার্স। আর তুমি?" },
+    { "speaker": "sumaiya", "de": "Ich möchte eine Ausbildung als Pflegefachfrau machen. Deshalb lerne ich Deutsch.", "en": "I want to train as a nurse. That's why I'm learning German.", "bn": "আমি নার্সিংয়ে আউসবিল্ডুং করতে চাই। সেজন্যই জার্মান শিখছি।" },
+    { "speaker": "jonas", "de": "Super! Dann sehen wir uns morgen wieder.", "en": "Great! Then we'll see each other again tomorrow.", "bn": "দারুণ! তাহলে কাল আবার দেখা হবে।" },
+    { "speaker": "sumaiya", "de": "Ja, bis morgen!", "en": "Yes, see you tomorrow!", "bn": "হ্যাঁ, কাল দেখা হবে!" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Woher kommt Sumaiya?",
+      "options": ["Aus Leipzig", "Aus Dhaka", "Aus Hamburg"],
+      "answer": 1,
+      "explain": { "en": "\"Ich komme aus Bangladesch, aus Dhaka.\"", "bn": "\"Ich komme aus Bangladesch, aus Dhaka.\"" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo wohnt Jonas jetzt?",
+      "options": ["In Hamburg", "In Leipzig", "In Dhaka"],
+      "answer": 0,
+      "explain": { "en": "He is from Leipzig, but \"ich wohne jetzt hier in Hamburg\".", "bn": "সে লাইপজিগের, কিন্তু \"ich wohne jetzt hier in Hamburg\"।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist Jonas von Beruf?",
+      "options": ["Lehrer", "Krankenpfleger", "Student"],
+      "answer": 1,
+      "explain": { "en": "\"Ich bin Krankenpfleger.\"", "bn": "\"Ich bin Krankenpfleger.\" (নার্স)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum lernt Sumaiya Deutsch?",
+      "options": ["Für eine Ausbildung", "Für den Urlaub", "Für ihr Studium"],
+      "answer": 0,
+      "explain": { "en": "She wants to do an Ausbildung (vocational training) as a nurse.", "bn": "সে নার্সিংয়ে আউসবিল্ডুং (পেশাগত প্রশিক্ষণ) করতে চায়।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

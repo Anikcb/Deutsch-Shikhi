@@ -53,5 +53,23 @@
     <main class="content">
       <router-outlet />
     </main>
+    @if (passport.latest(); as stamp) {
+    <div class="stamp-toast" role="status">
+      <span class="toast-stamp" aria-hidden="true">{{ stamp.code }}</span>
+      <div>
+        <strong>Neuer Stempel: {{ stamp.city }}!</strong>
+        <span>{{ stamp.title.en }} · <span lang="bn">{{ stamp.title.bn }}</span></span>
+        <a routerLink="/passport" (click)="passport.dismiss()">Open your Reisepass</a>
+      </div>
+      <button
+        type="button"
+        class="toast-close"
+        aria-label="Close"
+        (click)="passport.dismiss()"
+      >
+        ×
+      </button>
+    </div>
+    }
   </div>
 </div>

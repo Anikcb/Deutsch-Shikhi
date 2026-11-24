@@ -25,3 +25,26 @@ name order, and new review sessions follow it (`01-begruessung-und-kontakt.json`
 
 The Content service import (milestone M3) validates every entry against this
 schema and reports errors by file and index.
+
+## Grammar and listening lessons
+
+`grammar/<LEVEL>/<NN>-<slug>.json` and `listening/<LEVEL>/<NN>-<slug>.json` hold one lesson
+per file and must validate against [`grammar/grammar.schema.json`](grammar/grammar.schema.json)
+and [`listening/listening.schema.json`](listening/listening.schema.json). As with vocabulary,
+the number sets the order within a level, and the Content service imports them on startup in
+Development (`Content:LessonsDirectory` points at this folder).
+
+- **Grammar:** `title`, `summary`, then `blocks` (`text`, `tip`, `table`, `examples`) and at
+  least three `exercises` (`choice` with an `answer` index, or `fill` with a `___` gap and
+  accepted `answers`). Every explanation has `en` and `bn`; German may be marked `**bold**`.
+- **Listening:** a `situation`, `speakers` (each with a `female` or `male` voice), the
+  `lines` of the dialogue (`de`, `en`, `bn`) and multiple-choice `questions`. The learner app
+  reads the lines aloud with the browser's German voices, so no audio files are needed.
+
+The import also checks what the schema cannot: an `answer` must point at an option, a line's
+`speaker` must be listed, slugs are unique per kind and a lesson sits in its level's folder.
+
+All lessons here are written for Deutsch-Shikhi. Do not copy Goethe, telc, ÖSD or DW (Nicos
+Weg) material into them. Bengali text marked `"needsReview": ["bn"]` still needs a native
+speaker to check it.
+

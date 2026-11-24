@@ -1,0 +1,100 @@
+{
+  "slug": "dative",
+  "level": "A2",
+  "title": {
+    "en": "The dative: dem, der, einem",
+    "bn": "সম্প্রদান কারক (Dativ): dem, der, einem"
+  },
+  "summary": {
+    "en": "The indirect object (to whom?), plus the prepositions and verbs that always take the dative.",
+    "bn": "পরোক্ষ কর্ম (কাকে?), আর যেসব অব্যয় ও ক্রিয়া সবসময় Dativ নেয়।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "The dative answers **Wem?** (to whom? for whom?). Ich gebe **dem** Kind ein Buch: the child receives the book.",
+      "bn": "Dativ **Wem?** (কাকে? কার জন্য?) প্রশ্নের উত্তর দেয়। Ich gebe **dem** Kind ein Buch: শিশুটি বইটি পায়।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Dative articles", "bn": "Dativ আর্টিকেল" },
+      "head": ["", "masculine", "feminine", "neuter", "plural"],
+      "rows": [
+        ["definite", "dem Mann", "der Frau", "dem Kind", "den Kindern"],
+        ["indefinite", "einem Mann", "einer Frau", "einem Kind", "– Kindern"],
+        ["possessive", "meinem Mann", "meiner Frau", "meinem Kind", "meinen Kindern"]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Dative pronouns", "bn": "Dativ সর্বনাম" },
+      "head": ["Nominativ", "ich", "du", "er", "sie", "es", "wir", "ihr", "sie / Sie"],
+      "rows": [["Dativ", "mir", "dir", "ihm", "ihr", "ihm", "uns", "euch", "ihnen / Ihnen"]]
+    },
+    {
+      "type": "text",
+      "en": "Always dative after **aus, bei, mit, nach, seit, von, zu**, and after verbs like **helfen, danken, gefallen, gehören, antworten**.",
+      "bn": "**aus, bei, mit, nach, seit, von, zu**-এর পরে আর **helfen, danken, gefallen, gehören, antworten**-এর মতো ক্রিয়ার পরে সবসময় Dativ।"
+    },
+    {
+      "type": "tip",
+      "en": "Plural dative adds -n to the noun: mit den Freunde**n** (unless it already ends in -n or -s). Short forms: zu dem → **zum**, zu der → **zur**, bei dem → **beim**, von dem → **vom**.",
+      "bn": "বহুবচনের Dativ-এ শব্দের শেষে -n যোগ হয়: mit den Freunde**n** (শব্দ আগেই -n বা -s দিয়ে শেষ হলে নয়)। সংক্ষিপ্ত রূপ: zu dem → **zum**, zu der → **zur**, bei dem → **beim**, von dem → **vom**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich helfe **meiner** Mutter.", "en": "I help my mother.", "bn": "আমি আমার মাকে সাহায্য করি।" },
+        { "de": "Wir fahren **mit dem** Bus.", "en": "We go by bus.", "bn": "আমরা বাসে যাই।" },
+        { "de": "Das Buch gehört **dem** Lehrer.", "en": "The book belongs to the teacher.", "bn": "বইটা শিক্ষকের।" },
+        { "de": "Die Jacke gefällt **mir**.", "en": "I like the jacket.", "bn": "জ্যাকেটটা আমার পছন্দ হয়েছে।" },
+        { "de": "Ich gehe **zum** Arzt.", "en": "I am going to the doctor.", "bn": "আমি ডাক্তারের কাছে যাচ্ছি।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich fahre mit ___ Zug.",
+      "options": ["der", "dem", "den"],
+      "answer": 1,
+      "explain": { "en": "mit + dative; der Zug → **dem** Zug.", "bn": "mit + Dativ; der Zug → **dem** Zug।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Kannst du ___ Frau helfen?",
+      "options": ["die", "der", "dem"],
+      "answer": 1,
+      "explain": { "en": "helfen + dative; die Frau → **der** Frau.", "bn": "helfen + Dativ; die Frau → **der** Frau।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich wohne seit zwei Jahren bei ___ Tante.",
+      "options": ["meine", "meiner", "meinem"],
+      "answer": 1,
+      "explain": { "en": "bei + dative; die Tante → **meiner** Tante.", "bn": "bei + Dativ; die Tante → **meiner** Tante।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "zu + der, as one word", "bn": "zu + der, এক শব্দে" },
+      "prompt": "Ich gehe heute ___ Ärztin.",
+      "answers": ["zur"],
+      "explain": { "en": "zu der → **zur**.", "bn": "zu der → **zur**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Jacke gefällt ___ nicht.",
+      "options": ["ich", "mich", "mir"],
+      "answer": 2,
+      "explain": { "en": "gefallen + dative; ich → **mir**.", "bn": "gefallen + Dativ; ich → **mir**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir spielen mit den ___.",
+      "options": ["Kinder", "Kindern", "Kinds"],
+      "answer": 1,
+      "explain": { "en": "Plural dative adds -n: **Kindern**.", "bn": "বহুবচনের Dativ-এ -n যোগ হয়: **Kindern**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

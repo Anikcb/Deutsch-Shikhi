@@ -67,6 +67,12 @@ export const appRoutes: Route[] = [
           import('./pages/dashboard/dashboard').then((m) => m.DashboardPage),
       },
       {
+        path: 'passport',
+        title: site('Reisepass'),
+        loadComponent: () =>
+          import('./pages/passport/passport').then((m) => m.PassportPage),
+      },
+      {
         path: 'levels',
         pathMatch: 'full',
         title: site('Levels'),
@@ -96,6 +102,32 @@ export const appRoutes: Route[] = [
         title: (route) => site(`${code(route)} der · die · das`),
         loadComponent: () =>
           import('./pages/articles/articles').then((m) => m.Articles),
+      },
+      ...(['grammar', 'listening'] as const).map((kind): Route => ({
+        path: `levels/:code/${kind}`,
+        title: (route) =>
+          site(
+            `${code(route)} ${kind === 'grammar' ? 'Grammar' : 'Listening'}`,
+          ),
+        data: { kind },
+        loadComponent: () =>
+          import('./pages/lessons/lesson-list').then((m) => m.LessonListPage),
+      })),
+      {
+        path: 'levels/:code/grammar/:slug',
+        title: (route) => site(`${code(route)} Grammar`),
+        loadComponent: () =>
+          import('./pages/grammar/grammar-lesson').then(
+            (m) => m.GrammarLessonPage,
+          ),
+      },
+      {
+        path: 'levels/:code/listening/:slug',
+        title: (route) => site(`${code(route)} Listening`),
+        loadComponent: () =>
+          import('./pages/listening/listening-lesson').then(
+            (m) => m.ListeningLessonPage,
+          ),
       },
       ...SECTIONS.filter((s) => s.comingSoon).map(comingSoon),
       {

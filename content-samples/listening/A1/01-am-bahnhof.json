@@ -1,0 +1,60 @@
+{
+  "slug": "am-bahnhof",
+  "level": "A1",
+  "title": { "en": "At the station", "bn": "রেলস্টেশনে" },
+  "summary": {
+    "en": "Times, platforms and ticket prices at the information desk.",
+    "bn": "তথ্যকেন্দ্রে সময়, প্ল্যাটফর্ম আর টিকিটের দাম।"
+  },
+  "situation": {
+    "en": "Mina wants to travel from Frankfurt to Köln. She asks at the information desk.",
+    "bn": "মিনা ফ্রাঙ্কফুর্ট থেকে কোলন যেতে চায়। সে তথ্যকেন্দ্রে জিজ্ঞেস করে।"
+  },
+  "speakers": [
+    { "id": "mina", "name": "Mina", "voice": "female" },
+    { "id": "info", "name": "Information", "voice": "male" }
+  ],
+  "lines": [
+    { "speaker": "mina", "de": "Entschuldigung, wann fährt der nächste Zug nach Köln?", "en": "Excuse me, when does the next train to Cologne leave?", "bn": "মাফ করবেন, কোলনের পরের ট্রেন কখন ছাড়বে?" },
+    { "speaker": "info", "de": "Der nächste Zug fährt um 10:42 Uhr.", "en": "The next train leaves at 10:42.", "bn": "পরের ট্রেন ১০টা ৪২ মিনিটে ছাড়বে।" },
+    { "speaker": "mina", "de": "Von welchem Gleis?", "en": "From which platform?", "bn": "কোন প্ল্যাটফর্ম থেকে?" },
+    { "speaker": "info", "de": "Von Gleis 7.", "en": "From platform 7.", "bn": "৭ নম্বর প্ল্যাটফর্ম থেকে।" },
+    { "speaker": "mina", "de": "Muss ich umsteigen?", "en": "Do I have to change trains?", "bn": "আমাকে কি ট্রেন বদলাতে হবে?" },
+    { "speaker": "info", "de": "Nein, der Zug fährt direkt. Sie sind um 11:46 Uhr in Köln.", "en": "No, the train is direct. You will be in Cologne at 11:46.", "bn": "না, ট্রেনটা সরাসরি যায়। আপনি ১১টা ৪৬ মিনিটে কোলনে পৌঁছাবেন।" },
+    { "speaker": "mina", "de": "Und was kostet die Fahrkarte?", "en": "And how much is the ticket?", "bn": "আর টিকিটের দাম কত?" },
+    { "speaker": "info", "de": "Neununddreißig Euro. Sie können die Fahrkarte am Automaten kaufen.", "en": "Thirty-nine euros. You can buy the ticket at the machine.", "bn": "উনচল্লিশ ইউরো। আপনি মেশিন থেকে টিকিট কিনতে পারেন।" },
+    { "speaker": "mina", "de": "Vielen Dank!", "en": "Thank you very much!", "bn": "অনেক ধন্যবাদ!" },
+    { "speaker": "info", "de": "Gern geschehen. Gute Reise!", "en": "You're welcome. Have a good trip!", "bn": "আপনাকে স্বাগতম। যাত্রা শুভ হোক!" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann fährt der Zug nach Köln?",
+      "options": ["Um 10:42 Uhr", "Um 11:46 Uhr", "Um 10:24 Uhr"],
+      "answer": 0,
+      "explain": { "en": "\"Der nächste Zug fährt um 10:42 Uhr.\" 11:46 is when it arrives.", "bn": "\"Der nächste Zug fährt um 10:42 Uhr.\" ১১:৪৬ হলো পৌঁছানোর সময়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Von welchem Gleis fährt der Zug?",
+      "options": ["Gleis 11", "Gleis 7", "Gleis 17"],
+      "answer": 1,
+      "explain": { "en": "\"Von Gleis 7.\"", "bn": "\"Von Gleis 7.\" (৭ নম্বর প্ল্যাটফর্ম)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Muss Mina umsteigen?",
+      "options": ["Ja, in Bonn.", "Nein, der Zug fährt direkt."],
+      "answer": 1,
+      "explain": { "en": "\"Nein, der Zug fährt direkt.\"", "bn": "\"Nein, der Zug fährt direkt.\" (না, ট্রেন সরাসরি যায়)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet die Fahrkarte?",
+      "options": ["29 Euro", "39 Euro", "93 Euro"],
+      "answer": 1,
+      "explain": { "en": "neununddreißig = nine-and-thirty = 39. German says the units first!", "bn": "neununddreißig = নয়-আর-ত্রিশ = ৩৯। জার্মানে আগে একক বলা হয়!" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

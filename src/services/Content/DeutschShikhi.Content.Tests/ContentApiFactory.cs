@@ -8,7 +8,7 @@ namespace DeutschShikhi.Content.Tests;
 
 /// <summary>
 /// The real Content API with throwaway PostgreSQL and Redis containers (needs Docker).
-/// On startup it migrates and imports the repository's content-samples/vocabulary.
+/// On startup it migrates and imports the repository's content-samples (vocabulary and lessons).
 /// </summary>
 public class ContentApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
 {
@@ -17,6 +17,9 @@ public class ContentApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
 
     /// <summary>The folder imported on startup; null means no import.</summary>
     protected virtual string? SeedDirectory => Repository.VocabularyDirectory;
+
+    /// <summary>The folder with grammar/ and listening/ imported on startup; null means no import.</summary>
+    protected virtual string? LessonsDirectory => Repository.ContentDirectory;
 
     public Task InitializeAsync() => Task.WhenAll(database.StartAsync(), redis.StartAsync());
 
@@ -33,6 +36,7 @@ public class ContentApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
         builder.UseSetting("ConnectionStrings:" + ServiceNames.Database(ServiceNames.Content), database.GetConnectionString());
         builder.UseSetting("ConnectionStrings:redis", redis.GetConnectionString());
         builder.UseSetting("Content:SeedDirectory", SeedDirectory ?? string.Empty);
+        builder.UseSetting("Content:LessonsDirectory", LessonsDirectory ?? string.Empty);
     }
 }
 
@@ -40,13 +44,17 @@ public class ContentApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
 public sealed class EmptyContentApiFactory : ContentApiFactory
 {
     protected override string? SeedDirectory => null;
+
+    protected override string? LessonsDirectory => null;
 }
 
 internal static class Repository
 {
     public static string Root { get; } = FindRoot();
 
-    public static string VocabularyDirectory => Path.Combine(Root, "content-samples", "vocabulary");
+    public static string ContentDirectory => Path.Combine(Root, "content-samples");
+
+    public static string VocabularyDirectory => Path.Combine(ContentDirectory, "vocabulary");
 
     private static string FindRoot()
     {

@@ -1,0 +1,45 @@
+{
+  "slug": "durchsage-am-bahnhof",
+  "level": "A2",
+  "title": { "en": "A station announcement", "bn": "স্টেশনের ঘোষণা" },
+  "summary": {
+    "en": "Delays and alternative trains: pick out the numbers that matter.",
+    "bn": "দেরি আর বিকল্প ট্রেন: দরকারি সংখ্যাগুলো ধরে ফেলুন।"
+  },
+  "situation": {
+    "en": "You are waiting at platform 3 in Hamburg for the ICE to Berlin. An announcement starts.",
+    "bn": "আপনি হামবুর্গের ৩ নম্বর প্ল্যাটফর্মে বার্লিনের ICE-এর জন্য অপেক্ষা করছেন। একটা ঘোষণা শুরু হয়।"
+  },
+  "speakers": [{ "id": "durchsage", "name": "Durchsage", "voice": "male" }],
+  "lines": [
+    { "speaker": "durchsage", "de": "Achtung an Gleis drei.", "en": "Attention at platform three.", "bn": "৩ নম্বর প্ল্যাটফর্মে মনোযোগ দিন।" },
+    { "speaker": "durchsage", "de": "Der ICE nach Berlin Hauptbahnhof, planmäßige Abfahrt 14:10 Uhr, hat heute etwa zwanzig Minuten Verspätung.", "en": "The ICE to Berlin main station, scheduled departure 14:10, is about twenty minutes late today.", "bn": "বার্লিন প্রধান স্টেশনগামী ICE, নির্ধারিত ছাড়ার সময় ১৪:১০, আজ প্রায় বিশ মিনিট দেরিতে চলছে।" },
+    { "speaker": "durchsage", "de": "Grund dafür ist eine Störung an einem anderen Zug.", "en": "The reason is a fault on another train.", "bn": "এর কারণ অন্য একটি ট্রেনের যান্ত্রিক সমস্যা।" },
+    { "speaker": "durchsage", "de": "Reisende nach Hannover nehmen bitte den Regionalexpress um 14:25 Uhr von Gleis fünf.", "en": "Passengers to Hanover, please take the regional express at 14:25 from platform five.", "bn": "হ্যানোভারের যাত্রীরা অনুগ্রহ করে ৫ নম্বর প্ল্যাটফর্ম থেকে ১৪:২৫-এর রিজিওনাল এক্সপ্রেস নিন।" },
+    { "speaker": "durchsage", "de": "Wir bitten um Entschuldigung.", "en": "We apologise.", "bn": "আমরা দুঃখিত।" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viel Verspätung hat der ICE?",
+      "options": ["Etwa zehn Minuten", "Etwa zwanzig Minuten", "Etwa fünfundzwanzig Minuten"],
+      "answer": 1,
+      "explain": { "en": "\"etwa zwanzig Minuten Verspätung\" = about 20 minutes late.", "bn": "\"etwa zwanzig Minuten Verspätung\" = প্রায় ২০ মিনিট দেরি।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum hat der Zug Verspätung?",
+      "options": ["Wegen des Wetters", "Wegen einer Störung an einem anderen Zug", "Wegen eines Streiks"],
+      "answer": 1,
+      "explain": { "en": "\"Grund dafür ist eine Störung an einem anderen Zug.\"", "bn": "\"Grund dafür ist eine Störung an einem anderen Zug.\" (অন্য ট্রেনের সমস্যা)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sollen Reisende nach Hannover machen?",
+      "options": ["An Gleis drei warten", "Den Regionalexpress von Gleis fünf nehmen", "Ein Taxi nehmen"],
+      "answer": 1,
+      "explain": { "en": "They should take the regional express at 14:25 from platform 5.", "bn": "তাদের ৫ নম্বর প্ল্যাটফর্ম থেকে ১৪:২৫-এর রিজিওনাল এক্সপ্রেস নিতে হবে।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

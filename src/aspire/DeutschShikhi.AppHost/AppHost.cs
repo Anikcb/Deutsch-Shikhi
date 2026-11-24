@@ -24,11 +24,12 @@ var blobs = builder.AddAzureStorage("storage")
 
 // ---------- Services (one database each) ----------
 var identity = AddService<Projects.DeutschShikhi_Identity_Api>(ServiceNames.Identity);
-// In Development the Content service imports content-samples/vocabulary on startup.
+// In Development the Content service imports content-samples (vocabulary, grammar, listening) on startup.
+var contentSamples = Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "../../../content-samples"));
 var content = AddService<Projects.DeutschShikhi_Content_Api>(ServiceNames.Content)
     .WithReference(redis).WaitFor(redis)
-    .WithEnvironment("Content__SeedDirectory",
-        Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "../../../content-samples/vocabulary")));
+    .WithEnvironment("Content__SeedDirectory", Path.Combine(contentSamples, "vocabulary"))
+    .WithEnvironment("Content__LessonsDirectory", contentSamples);
 var assessment = AddService<Projects.DeutschShikhi_Assessment_Api>(ServiceNames.Assessment);
 // Learning validates access tokens with Identity's public keys, found through service discovery.
 var learning = AddService<Projects.DeutschShikhi_Learning_Api>(ServiceNames.Learning)

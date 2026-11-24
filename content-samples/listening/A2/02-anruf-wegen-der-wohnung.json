@@ -1,0 +1,61 @@
+{
+  "slug": "anruf-wegen-der-wohnung",
+  "level": "A2",
+  "title": { "en": "Calling about a flat", "bn": "ফ্ল্যাটের ব্যাপারে ফোন" },
+  "summary": {
+    "en": "Rooms, rent, extra costs and a viewing appointment.",
+    "bn": "ঘর, ভাড়া, অতিরিক্ত খরচ আর দেখতে যাওয়ার সময়।"
+  },
+  "situation": {
+    "en": "Tanvir has found an advert for a flat in Bergstraße. He calls the landlady, Ms Lange.",
+    "bn": "তানভীর বার্গস্ট্রাসের একটা ফ্ল্যাটের বিজ্ঞাপন দেখেছে। সে বাড়িওয়ালি মিসেস লাঙ্গেকে ফোন করে।"
+  },
+  "speakers": [
+    { "id": "tanvir", "name": "Tanvir", "voice": "male" },
+    { "id": "lange", "name": "Frau Lange", "voice": "female" }
+  ],
+  "lines": [
+    { "speaker": "tanvir", "de": "Guten Tag, mein Name ist Tanvir Ahmed. Ich rufe wegen der Wohnung in der Bergstraße an. Ist sie noch frei?", "en": "Hello, my name is Tanvir Ahmed. I'm calling about the flat in Bergstraße. Is it still available?", "bn": "শুভ দিন, আমার নাম তানভীর আহমেদ। বার্গস্ট্রাসের ফ্ল্যাটের ব্যাপারে ফোন করছি। এটা কি এখনও খালি আছে?" },
+    { "speaker": "lange", "de": "Ja, die Wohnung ist noch frei. Sie hat zwei Zimmer, eine Küche und ein kleines Bad.", "en": "Yes, the flat is still available. It has two rooms, a kitchen and a small bathroom.", "bn": "হ্যাঁ, ফ্ল্যাটটা এখনও খালি। এতে দুটো ঘর, একটা রান্নাঘর আর একটা ছোট বাথরুম আছে।" },
+    { "speaker": "tanvir", "de": "Wie hoch ist die Miete?", "en": "How much is the rent?", "bn": "ভাড়া কত?" },
+    { "speaker": "lange", "de": "Die Kaltmiete ist sechshundertzwanzig Euro. Dazu kommen hundertfünfzig Euro Nebenkosten.", "en": "The basic rent is six hundred and twenty euros. On top of that come one hundred and fifty euros of extra costs.", "bn": "মূল ভাড়া ছয়শো বিশ ইউরো। এর সাথে আরও একশো পঞ্চাশ ইউরো অতিরিক্ত খরচ।" },
+    { "speaker": "tanvir", "de": "Gibt es einen Balkon?", "en": "Is there a balcony?", "bn": "বারান্দা আছে?" },
+    { "speaker": "lange", "de": "Leider nicht. Aber hinter dem Haus gibt es einen Garten für alle Mieter.", "en": "Unfortunately not. But behind the house there is a garden for all tenants.", "bn": "দুঃখিত, নেই। তবে বাড়ির পেছনে সব ভাড়াটিয়ার জন্য একটা বাগান আছে।" },
+    { "speaker": "tanvir", "de": "Wann kann ich die Wohnung besichtigen?", "en": "When can I view the flat?", "bn": "আমি কখন ফ্ল্যাটটা দেখতে আসতে পারি?" },
+    { "speaker": "lange", "de": "Passt es Ihnen am Donnerstag um achtzehn Uhr?", "en": "Does Thursday at six pm suit you?", "bn": "বৃহস্পতিবার সন্ধ্যা ছয়টায় আপনার সুবিধা হবে?" },
+    { "speaker": "tanvir", "de": "Ja, das passt. Ab wann ist die Wohnung frei?", "en": "Yes, that works. From when is the flat available?", "bn": "হ্যাঁ, হবে। ফ্ল্যাটটা কবে থেকে খালি?" },
+    { "speaker": "lange", "de": "Ab dem ersten März.", "en": "From the first of March.", "bn": "পয়লা মার্চ থেকে।" },
+    { "speaker": "tanvir", "de": "Sehr gut. Dann bis Donnerstag!", "en": "Very good. See you on Thursday then!", "bn": "খুব ভালো। তাহলে বৃহস্পতিবার দেখা হবে!" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viele Zimmer hat die Wohnung?",
+      "options": ["Ein Zimmer", "Zwei Zimmer", "Drei Zimmer"],
+      "answer": 1,
+      "explain": { "en": "\"Sie hat zwei Zimmer, eine Küche und ein kleines Bad.\"", "bn": "\"Sie hat zwei Zimmer …\" (দুটো ঘর)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viel kosten Kaltmiete und Nebenkosten zusammen?",
+      "options": ["620 Euro", "770 Euro", "750 Euro"],
+      "answer": 1,
+      "explain": { "en": "620 € basic rent + 150 € extra costs = 770 €.", "bn": "৬২০ € মূল ভাড়া + ১৫০ € অতিরিক্ত খরচ = ৭৭০ €।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Gibt es einen Balkon?",
+      "options": ["Ja, einen großen.", "Nein, aber einen Garten hinter dem Haus."],
+      "answer": 1,
+      "explain": { "en": "\"Leider nicht. Aber hinter dem Haus gibt es einen Garten.\"", "bn": "\"Leider nicht …\" বারান্দা নেই, তবে পেছনে বাগান আছে।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann ist die Besichtigung?",
+      "options": ["Am Donnerstag um 18 Uhr", "Am Dienstag um 8 Uhr", "Am ersten März"],
+      "answer": 0,
+      "explain": { "en": "Thursday at 18:00. The 1st of March is when the flat becomes free.", "bn": "বৃহস্পতিবার ১৮টায়। পয়লা মার্চ হলো ফ্ল্যাট খালি হওয়ার তারিখ।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

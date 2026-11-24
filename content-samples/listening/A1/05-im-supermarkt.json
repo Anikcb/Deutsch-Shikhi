@@ -1,0 +1,59 @@
+{
+  "slug": "im-supermarkt",
+  "level": "A1",
+  "title": { "en": "At the supermarket", "bn": "সুপারমার্কেটে" },
+  "summary": {
+    "en": "Asking where things are and what they cost.",
+    "bn": "জিনিস কোথায় আছে আর দাম কত, তা জিজ্ঞেস করা।"
+  },
+  "situation": {
+    "en": "Ms Akter is shopping for dinner. She asks a shop assistant for help.",
+    "bn": "মিসেস আক্তার রাতের খাবারের জন্য বাজার করছেন। তিনি একজন বিক্রয়কর্মীর সাহায্য চান।"
+  },
+  "speakers": [
+    { "id": "akter", "name": "Frau Akter", "voice": "female" },
+    { "id": "verkaeufer", "name": "Verkäufer", "voice": "male" }
+  ],
+  "lines": [
+    { "speaker": "akter", "de": "Entschuldigung, wo finde ich den Reis?", "en": "Excuse me, where can I find the rice?", "bn": "মাফ করবেন, চাল কোথায় পাব?" },
+    { "speaker": "verkaeufer", "de": "Der Reis ist in Gang vier, neben den Nudeln.", "en": "The rice is in aisle four, next to the pasta.", "bn": "চাল চার নম্বর সারিতে, নুডলসের পাশে।" },
+    { "speaker": "akter", "de": "Danke. Haben Sie auch frischen Koriander?", "en": "Thanks. Do you also have fresh coriander?", "bn": "ধন্যবাদ। তাজা ধনেপাতাও আছে?" },
+    { "speaker": "verkaeufer", "de": "Ja, den finden Sie beim Gemüse, gleich am Eingang.", "en": "Yes, you'll find it with the vegetables, right at the entrance.", "bn": "হ্যাঁ, সবজির ওখানে পাবেন, ঢোকার মুখেই।" },
+    { "speaker": "akter", "de": "Und was kosten die Tomaten?", "en": "And how much are the tomatoes?", "bn": "আর টমেটোর দাম কত?" },
+    { "speaker": "verkaeufer", "de": "Ein Kilo kostet zwei Euro neunundneunzig.", "en": "One kilo costs two euros ninety-nine.", "bn": "এক কেজি দুই ইউরো নিরানব্বই সেন্ট।" },
+    { "speaker": "akter", "de": "Gut, dann nehme ich ein Kilo.", "en": "Good, then I'll take a kilo.", "bn": "ঠিক আছে, তাহলে এক কেজি নেব।" },
+    { "speaker": "verkaeufer", "de": "Brauchen Sie eine Tüte?", "en": "Do you need a bag?", "bn": "আপনার কি ব্যাগ লাগবে?" },
+    { "speaker": "akter", "de": "Nein danke, ich habe eine Tasche dabei.", "en": "No thanks, I have a bag with me.", "bn": "না ধন্যবাদ, আমার সাথে ব্যাগ আছে।" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo ist der Reis?",
+      "options": ["In Gang vier", "In Gang vierzehn", "Am Eingang"],
+      "answer": 0,
+      "explain": { "en": "\"in Gang vier, neben den Nudeln\".", "bn": "\"in Gang vier, neben den Nudeln\" (চার নম্বর সারি)।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo findet sie den Koriander?",
+      "options": ["Neben den Nudeln", "Beim Gemüse am Eingang", "An der Kasse"],
+      "answer": 1,
+      "explain": { "en": "\"beim Gemüse, gleich am Eingang\".", "bn": "\"beim Gemüse, gleich am Eingang\" (সবজির ওখানে, ঢোকার মুখে)।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet ein Kilo Tomaten?",
+      "options": ["1,99 Euro", "2,99 Euro", "2,49 Euro"],
+      "answer": 1,
+      "explain": { "en": "zwei Euro neunundneunzig = 2,99 €.", "bn": "zwei Euro neunundneunzig = ২,৯৯ €।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Braucht Frau Akter eine Tüte?",
+      "options": ["Ja, eine große.", "Nein, sie hat eine Tasche dabei."],
+      "answer": 1,
+      "explain": { "en": "\"ich habe eine Tasche dabei\".", "bn": "\"ich habe eine Tasche dabei\" (আমার সাথে ব্যাগ আছে)।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

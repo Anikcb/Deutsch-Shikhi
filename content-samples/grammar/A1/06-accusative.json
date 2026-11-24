@@ -1,0 +1,86 @@
+{
+  "slug": "accusative",
+  "level": "A1",
+  "title": {
+    "en": "The accusative: den, einen, keinen",
+    "bn": "কর্মকারক (Akkusativ): den, einen, keinen"
+  },
+  "summary": {
+    "en": "The object of the sentence. Good news: only masculine articles change.",
+    "bn": "বাক্যের কর্ম। সুখবর: শুধু পুংলিঙ্গের আর্টিকেল বদলায়।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "The subject (nominative) does the action; the direct object (accusative) receives it. Ich kaufe **den** Tee: ich = subject, den Tee = object.",
+      "bn": "কর্তা (Nominativ) কাজটি করে; কর্ম (Akkusativ) কাজটি গ্রহণ করে। Ich kaufe **den** Tee: ich = কর্তা, den Tee = কর্ম।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Nominative → accusative", "bn": "Nominativ → Akkusativ" },
+      "head": ["", "masculine", "feminine", "neuter", "plural"],
+      "rows": [
+        ["Nominativ", "der / ein / kein", "die / eine / keine", "das / ein / kein", "die / – / keine"],
+        ["Akkusativ", "den / einen / keinen", "die / eine / keine", "das / ein / kein", "die / – / keine"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Verbs like **haben, brauchen, kaufen, möchten, suchen, sehen** and **es gibt** are followed by the accusative.",
+      "bn": "**haben, brauchen, kaufen, möchten, suchen, sehen** এবং **es gibt**: এই ক্রিয়াগুলোর পরে Akkusativ বসে।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich habe **einen** Bruder.", "en": "I have a brother.", "bn": "আমার একজন ভাই আছে।" },
+        { "de": "Wir brauchen **den** Schlüssel.", "en": "We need the key.", "bn": "আমাদের চাবিটা দরকার।" },
+        { "de": "Es gibt hier **keinen** Supermarkt.", "en": "There is no supermarket here.", "bn": "এখানে কোনো সুপারমার্কেট নেই।" },
+        { "de": "Sie kauft **eine** Fahrkarte.", "en": "She buys a ticket.", "bn": "সে একটা টিকিট কেনে।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich habe ___ Hund. (a)",
+      "options": ["ein", "einen", "eine"],
+      "answer": 1,
+      "explain": { "en": "der Hund is masculine → accusative **einen**.", "bn": "der Hund পুংলিঙ্গ → Akkusativ-এ **einen**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Siehst du ___ Bahnhof?",
+      "options": ["der", "den", "dem"],
+      "answer": 1,
+      "explain": { "en": "der Bahnhof → accusative **den** Bahnhof.", "bn": "der Bahnhof → Akkusativ-এ **den** Bahnhof।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir kaufen ___ Brot.",
+      "options": ["ein", "einen", "eine"],
+      "answer": 0,
+      "explain": { "en": "das Brot is neuter → it stays **ein**.", "bn": "das Brot ক্লীবলিঙ্গ → **ein**-ই থাকে।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "Er sucht ___ Job. (a)",
+      "answers": ["einen"],
+      "explain": { "en": "der Job → **einen** Job.", "bn": "der Job → **einen** Job।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Es gibt hier ___ Arzt. (no)",
+      "options": ["kein", "keinen", "keine"],
+      "answer": 1,
+      "explain": { "en": "es gibt + accusative; der Arzt → **keinen** Arzt.", "bn": "es gibt + Akkusativ; der Arzt → **keinen** Arzt।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich möchte ___ Tasse Tee.",
+      "options": ["einen", "eine", "ein"],
+      "answer": 1,
+      "explain": { "en": "die Tasse is feminine → **eine**, no change.", "bn": "die Tasse স্ত্রীলিঙ্গ → **eine**, কোনো পরিবর্তন নেই।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "two-way-prepositions",
+  "level": "A2",
+  "title": {
+    "en": "Two-way prepositions: Wo? or Wohin?",
+    "bn": "দুই-মুখী অব্যয়: Wo? নাকি Wohin?"
+  },
+  "summary": {
+    "en": "in, an, auf, unter, über, vor, hinter, neben, zwischen: dative for a place, accusative for movement.",
+    "bn": "in, an, auf, unter, über, vor, hinter, neben, zwischen: অবস্থান বোঝালে Dativ, গতি বোঝালে Akkusativ।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "Nine prepositions can take the dative or the accusative. Ask: **Wo?** (where is it?) → dative. **Wohin?** (where is it going?) → accusative.",
+      "bn": "নয়টি অব্যয় Dativ বা Akkusativ দুটোই নিতে পারে। প্রশ্ন করুন: **Wo?** (কোথায় আছে?) → Dativ। **Wohin?** (কোথায় যাচ্ছে?) → Akkusativ।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Wo? or Wohin?", "bn": "Wo? নাকি Wohin?" },
+      "head": ["", "Wo? (Dativ)", "Wohin? (Akkusativ)"],
+      "rows": [
+        ["in", "Ich bin im Büro.", "Ich gehe ins Büro."],
+        ["auf", "Das Buch liegt auf dem Tisch.", "Ich lege das Buch auf den Tisch."],
+        ["an", "Das Bild hängt an der Wand.", "Ich hänge das Bild an die Wand."],
+        ["neben", "Die Katze sitzt neben dem Sofa.", "Die Katze springt neben das Sofa."]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "Position verbs (**liegen, stehen, sitzen, hängen**) → dative. Putting verbs (**legen, stellen, setzen, hängen**) → accusative.",
+      "bn": "অবস্থান বোঝানো ক্রিয়া (**liegen, stehen, sitzen, hängen**) → Dativ। কিছু রাখা বোঝানো ক্রিয়া (**legen, stellen, setzen, hängen**) → Akkusativ।"
+    },
+    {
+      "type": "tip",
+      "en": "Short forms: in dem → **im**, in das → **ins**, an dem → **am**, an das → **ans**.",
+      "bn": "সংক্ষিপ্ত রূপ: in dem → **im**, in das → **ins**, an dem → **am**, an das → **ans**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Wir wohnen **in der** Stadt.", "en": "We live in the city.", "bn": "আমরা শহরে থাকি।" },
+        { "de": "Ich fahre morgen **in die** Stadt.", "en": "I am going into town tomorrow.", "bn": "আমি কাল শহরে যাব।" },
+        { "de": "Stell die Flasche **auf den** Tisch!", "en": "Put the bottle on the table!", "bn": "বোতলটা টেবিলের উপর রাখো!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Der Schlüssel liegt auf ___ Tisch.",
+      "options": ["den", "dem", "der"],
+      "answer": 1,
+      "explain": { "en": "liegen = position (Wo?) → dative **dem**.", "bn": "liegen = অবস্থান (Wo?) → Dativ **dem**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich gehe heute Abend in ___ Kino.",
+      "options": ["das", "dem", "den"],
+      "answer": 0,
+      "explain": { "en": "gehen = movement (Wohin?) → accusative **das** (or short: ins).", "bn": "gehen = গতি (Wohin?) → Akkusativ **das** (সংক্ষেপে: ins)।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo ist Ali? – Er ist ___ Küche.",
+      "options": ["in die", "in der", "in den"],
+      "answer": 1,
+      "explain": { "en": "Wo? → dative; die Küche → **in der** Küche.", "bn": "Wo? → Dativ; die Küche → **in der** Küche।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Hängst du die Lampe über ___ Tisch?",
+      "options": ["den", "dem", "der"],
+      "answer": 0,
+      "explain": { "en": "hängen here = putting somewhere (Wohin?) → accusative **den**.", "bn": "এখানে hängen = কোথাও রাখা (Wohin?) → Akkusativ **den**।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Auto steht vor ___ Haus.",
+      "answers": ["dem"],
+      "explain": { "en": "stehen = position → dative; das Haus → **dem** Haus.", "bn": "stehen = অবস্থান → Dativ; das Haus → **dem** Haus।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir setzen uns neben ___ Fenster.",
+      "options": ["das", "dem", "den"],
+      "answer": 0,
+      "explain": { "en": "sich setzen = movement → accusative **das**.", "bn": "sich setzen = গতি → Akkusativ **das**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

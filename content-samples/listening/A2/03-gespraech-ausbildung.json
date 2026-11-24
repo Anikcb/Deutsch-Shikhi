@@ -1,0 +1,59 @@
+{
+  "slug": "gespraech-ausbildung",
+  "level": "A2",
+  "title": { "en": "An Ausbildung interview", "bn": "আউসবিল্ডুংয়ের ইন্টারভিউ" },
+  "summary": {
+    "en": "Motivation, experience and the working day of an apprentice.",
+    "bn": "আগ্রহ, অভিজ্ঞতা আর একজন শিক্ষানবিশের কাজের দিন।"
+  },
+  "situation": {
+    "en": "Nayeem Islam has an interview for an apprenticeship as an electronics technician. Ms Koch is the trainer.",
+    "bn": "নাঈম ইসলামের ইলেকট্রনিক্স টেকনিশিয়ান হিসেবে আউসবিল্ডুংয়ের ইন্টারভিউ। মিসেস কখ প্রশিক্ষক।"
+  },
+  "speakers": [
+    { "id": "koch", "name": "Frau Koch", "voice": "female" },
+    { "id": "nayeem", "name": "Nayeem", "voice": "male" }
+  ],
+  "lines": [
+    { "speaker": "koch", "de": "Herr Islam, warum möchten Sie eine Ausbildung als Elektroniker machen?", "en": "Mr Islam, why do you want to train as an electronics technician?", "bn": "জনাব ইসলাম, আপনি কেন ইলেকট্রনিক্স টেকনিশিয়ান হিসেবে আউসবিল্ডুং করতে চান?" },
+    { "speaker": "nayeem", "de": "Ich interessiere mich schon lange für Technik. In Bangladesch habe ich zwei Jahre in einer Werkstatt gearbeitet.", "en": "I have been interested in technology for a long time. In Bangladesh I worked in a workshop for two years.", "bn": "অনেক দিন ধরেই প্রযুক্তিতে আমার আগ্রহ। বাংলাদেশে আমি দুই বছর একটা ওয়ার্কশপে কাজ করেছি।" },
+    { "speaker": "koch", "de": "Das ist gut. Wie lange lernen Sie schon Deutsch?", "en": "That's good. How long have you been learning German?", "bn": "এটা ভালো। আপনি কত দিন ধরে জার্মান শিখছেন?" },
+    { "speaker": "nayeem", "de": "Seit anderthalb Jahren. Letzten Monat habe ich die B1-Prüfung bestanden.", "en": "For a year and a half. Last month I passed the B1 exam.", "bn": "দেড় বছর ধরে। গত মাসে আমি B1 পরীক্ষায় পাস করেছি।" },
+    { "speaker": "koch", "de": "Prima. Die Ausbildung dauert dreieinhalb Jahre. Sie arbeiten im Betrieb und gehen zweimal pro Woche in die Berufsschule.", "en": "Great. The apprenticeship lasts three and a half years. You work in the company and go to vocational school twice a week.", "bn": "চমৎকার। আউসবিল্ডুং সাড়ে তিন বছরের। আপনি কোম্পানিতে কাজ করবেন আর সপ্তাহে দুবার বৃত্তিমূলক স্কুলে যাবেন।" },
+    { "speaker": "nayeem", "de": "Wann beginnt die Arbeit am Morgen?", "en": "When does work start in the morning?", "bn": "সকালে কাজ কখন শুরু হয়?" },
+    { "speaker": "koch", "de": "Um sieben Uhr. Ist das ein Problem?", "en": "At seven o'clock. Is that a problem?", "bn": "সাতটায়। এটা কি কোনো সমস্যা?" },
+    { "speaker": "nayeem", "de": "Nein, ich stehe gern früh auf.", "en": "No, I like getting up early.", "bn": "না, আমি সকাল সকাল উঠতে পছন্দ করি।" },
+    { "speaker": "koch", "de": "Sehr schön. Sie hören nächste Woche von uns.", "en": "Very nice. You will hear from us next week.", "bn": "খুব ভালো। আগামী সপ্তাহে আমরা আপনাকে জানাব।" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Welche Ausbildung möchte Nayeem machen?",
+      "options": ["Koch", "Elektroniker", "Pfleger"],
+      "answer": 1,
+      "explain": { "en": "\"eine Ausbildung als Elektroniker\". Careful: Koch is the trainer's name here!", "bn": "\"eine Ausbildung als Elektroniker\"। সাবধান: এখানে Koch প্রশিক্ষকের নাম!" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange lernt er schon Deutsch?",
+      "options": ["Seit einem halben Jahr", "Seit anderthalb Jahren", "Seit dreieinhalb Jahren"],
+      "answer": 1,
+      "explain": { "en": "anderthalb = one and a half. Dreieinhalb Jahre is how long the apprenticeship lasts.", "bn": "anderthalb = দেড়। সাড়ে তিন বছর হলো আউসবিল্ডুংয়ের সময়কাল।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie oft geht man in die Berufsschule?",
+      "options": ["Einmal pro Woche", "Zweimal pro Woche", "Jeden Tag"],
+      "answer": 1,
+      "explain": { "en": "\"zweimal pro Woche\" = twice a week.", "bn": "\"zweimal pro Woche\" = সপ্তাহে দুবার।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann beginnt die Arbeit?",
+      "options": ["Um sechs Uhr", "Um sieben Uhr", "Um acht Uhr"],
+      "answer": 1,
+      "explain": { "en": "\"Um sieben Uhr.\"", "bn": "\"Um sieben Uhr.\" (সাতটায়)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

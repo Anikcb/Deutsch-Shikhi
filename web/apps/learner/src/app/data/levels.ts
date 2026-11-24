@@ -11,6 +11,8 @@ export interface Level {
   topics: string[];
   /** True when the level's vocabulary list is published. */
   hasVocabulary?: boolean;
+  /** True when the level has grammar and listening lessons. */
+  hasLessons?: boolean;
 }
 
 /** CEFR levels in learning order. */
@@ -24,6 +26,7 @@ export const LEVELS: readonly Level[] = [
     summary: 'Introduce yourself, count, and handle everyday phrases.',
     topics: ['Greetings', 'Family', 'Numbers', 'At home'],
     hasVocabulary: true,
+    hasLessons: true,
   },
   {
     code: 'A2',
@@ -34,6 +37,7 @@ export const LEVELS: readonly Level[] = [
     summary: 'Shop, travel, talk about work and hold simple conversations.',
     topics: ['Shopping', 'Travel', 'Work', 'Health'],
     hasVocabulary: true,
+    hasLessons: true,
   },
   {
     code: 'B1',

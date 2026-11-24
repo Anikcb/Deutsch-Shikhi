@@ -1,0 +1,95 @@
+{
+  "slug": "modal-verbs",
+  "level": "A1",
+  "title": {
+    "en": "Modal verbs: können, müssen, möchten, wollen",
+    "bn": "Modal ক্রিয়া: können, müssen, möchten, wollen"
+  },
+  "summary": {
+    "en": "Say what you can, must or would like to do, and send the second verb to the end.",
+    "bn": "আপনি কী পারেন, কী করতেই হবে বা কী করতে চান, আর দ্বিতীয় ক্রিয়াটি বাক্যের শেষে পাঠান।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "A modal verb sits in position 2 and changes with the person. The main verb goes to the very **end**, in the infinitive.",
+      "bn": "Modal ক্রিয়া দ্বিতীয় স্থানে বসে এবং ব্যক্তি অনুযায়ী বদলায়। মূল ক্রিয়াটি মূল রূপে (infinitive) একদম **শেষে** যায়।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Present tense", "bn": "বর্তমান কাল" },
+      "head": ["", "können (can)", "müssen (must)", "möchten (would like)", "wollen (want)"],
+      "rows": [
+        ["ich", "kann", "muss", "möchte", "will"],
+        ["du", "kannst", "musst", "möchtest", "willst"],
+        ["er / sie / es", "kann", "muss", "möchte", "will"],
+        ["wir", "können", "müssen", "möchten", "wollen"],
+        ["ihr", "könnt", "müsst", "möchtet", "wollt"],
+        ["sie / Sie", "können", "müssen", "möchten", "wollen"]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "ich and er / sie / es have the same form, with no ending: ich **kann**, er **kann**.",
+      "bn": "ich আর er / sie / es-এর রূপ একই, কোনো শেষাংশ নেই: ich **kann**, er **kann**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **kann** gut **kochen**.", "en": "I can cook well.", "bn": "আমি ভালো রান্না করতে পারি।" },
+        { "de": "Du **musst** morgen früh **aufstehen**.", "en": "You have to get up early tomorrow.", "bn": "তোমাকে কাল সকালে তাড়াতাড়ি উঠতে হবে।" },
+        { "de": "**Möchten** Sie einen Kaffee?", "en": "Would you like a coffee?", "bn": "আপনি কি একটা কফি খাবেন?" },
+        { "de": "Wir **wollen** in Deutschland **studieren**.", "en": "We want to study in Germany.", "bn": "আমরা জার্মানিতে পড়াশোনা করতে চাই।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ich ___ Deutsch sprechen.",
+      "options": ["kann", "kannst", "können"],
+      "answer": 0,
+      "explain": { "en": "ich → **kann** (no ending).", "bn": "ich → **kann** (কোনো শেষাংশ নেই)।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Du ___ heute arbeiten.",
+      "options": ["muss", "musst", "müssen"],
+      "answer": 1,
+      "explain": { "en": "du → **musst**.", "bn": "du → **musst**।" }
+    },
+    {
+      "type": "choice",
+      "instruction": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+      "prompt": "I would like to drink a tea.",
+      "options": ["Ich möchte trinken einen Tee.", "Ich möchte einen Tee trinken.", "Ich trinken möchte einen Tee."],
+      "answer": 1,
+      "explain": {
+        "en": "The modal is in position 2, the main verb **trinken** at the end.",
+        "bn": "Modal দ্বিতীয় স্থানে, মূল ক্রিয়া **trinken** শেষে।"
+      }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "Er ___ Arzt werden. (wollen)",
+      "answers": ["will"],
+      "explain": { "en": "er → **will**.", "bn": "er → **will**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the verb in brackets.", "bn": "বন্ধনীর ক্রিয়াটি ব্যবহার করুন।" },
+      "prompt": "___ ihr mir helfen? (können)",
+      "answers": ["Könnt"],
+      "explain": { "en": "ihr → **könnt**.", "bn": "ihr → **könnt**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir ___ um acht Uhr im Kurs sein.",
+      "options": ["müssen", "muss", "müsst"],
+      "answer": 0,
+      "explain": { "en": "wir → **müssen**.", "bn": "wir → **müssen**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

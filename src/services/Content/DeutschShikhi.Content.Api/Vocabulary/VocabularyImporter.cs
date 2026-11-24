@@ -1,18 +1,9 @@
-using System.Security.Cryptography;
-using System.Text;
 using System.Text.Json;
 using DeutschShikhi.Content.Api.Data;
-using Json.Schema;
+using DeutschShikhi.Content.Api.Importing;
 using Microsoft.EntityFrameworkCore;
 
 namespace DeutschShikhi.Content.Api.Vocabulary;
-
-public sealed record ImportProblem(string File, string Location, string Message);
-
-public sealed record ImportReport(int Added, int Updated, int Removed, int Unchanged, IReadOnlyList<ImportProblem> Problems)
-{
-    public bool Succeeded => Problems.Count == 0;
-}
 
 /// <summary>
 /// Loads vocabulary files (content-samples/vocabulary/&lt;LEVEL&gt;/*.json) into the database.
@@ -24,7 +15,6 @@ public sealed partial class VocabularyImporter(ContentDbContext db, TimeProvider
 {
     public const string SchemaFileName = "vocabulary.schema.json";
 
-    private static readonly string[] Levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
 
     public async Task<ImportReport> ImportAsync(string directory, CancellationToken cancellationToken)
@@ -89,109 +79,46 @@ public sealed partial class VocabularyImporter(ContentDbContext db, TimeProvider
     {
         var problems = new List<ImportProblem>();
         var entries = new List<(VocabularyDto, int, string)>();
-        var schemaPath = Path.Combine(directory, SchemaFileName);
-        if (!File.Exists(schemaPath))
+        var schema = await ImportFiles.LoadSchemaAsync(directory, SchemaFileName, problems, cancellationToken);
+        if (schema is null)
         {
-            problems.Add(new ImportProblem(SchemaFileName, "", $"Schema not found in {directory}."));
             return (entries, problems);
         }
 
-        // A fresh registry per import: the global one refuses a second schema with the same $id.
-        var schema = JsonSchema.FromText(
-            await File.ReadAllTextAsync(schemaPath, cancellationToken),
-            new BuildOptions { SchemaRegistry = new SchemaRegistry() });
         var seen = new Dictionary<(string, string), string>();
 
-        foreach (var level in Levels)
+        foreach (var (level, path) in ImportFiles.LevelFiles(directory))
         {
-            var levelDirectory = Path.Combine(directory, level);
-            if (!Directory.Exists(levelDirectory))
+            var name = Path.GetRelativePath(directory, path);
+            using var document = await ImportFiles.ParseAsync(path, name, problems, cancellationToken);
+            if (document is null || !ImportFiles.Validate(schema, document, name, "vocabulary", problems))
             {
                 continue;
             }
 
-            foreach (var path in Directory.GetFiles(levelDirectory, "*.json").Order(StringComparer.Ordinal))
+            var index = 0;
+            foreach (var element in document.RootElement.EnumerateArray())
             {
-                var name = Path.GetRelativePath(directory, path);
-                using var document = await ParseAsync(path, name, problems, cancellationToken);
-                if (document is null)
+                var dto = element.Deserialize<VocabularyDto>(Json)!;
+                var location = $"[{index++}]";
+                if (dto.Level != level)
                 {
-                    continue;
+                    problems.Add(new ImportProblem(name, location, $"Level {dto.Level} is in the {level} folder."));
                 }
-
-                var result = schema.Evaluate(document.RootElement, new EvaluationOptions { OutputFormat = OutputFormat.List });
-                if (!result.IsValid)
+                else if (seen.TryGetValue((dto.Word, dto.PartOfSpeech), out var first))
                 {
-                    problems.AddRange(SchemaErrors(name, result));
-                    continue;
+                    problems.Add(new ImportProblem(name, location, $"'{dto.Word}' ({dto.PartOfSpeech}) is already in {first}."));
                 }
-
-                var index = 0;
-                foreach (var element in document.RootElement.EnumerateArray())
+                else
                 {
-                    var dto = element.Deserialize<VocabularyDto>(Json)!;
-                    var location = $"[{index++}]";
-                    if (dto.Level != level)
-                    {
-                        problems.Add(new ImportProblem(name, location, $"Level {dto.Level} is in the {level} folder."));
-                    }
-                    else if (seen.TryGetValue((dto.Word, dto.PartOfSpeech), out var first))
-                    {
-                        problems.Add(new ImportProblem(name, location, $"'{dto.Word}' ({dto.PartOfSpeech}) is already in {first}."));
-                    }
-                    else
-                    {
-                        seen[(dto.Word, dto.PartOfSpeech)] = name;
-                        // Hash the parsed entry, not the file text, so re-formatting a file changes nothing.
-                        entries.Add((dto, entries.Count, Hash(JsonSerializer.Serialize(dto, Json))));
-                    }
+                    seen[(dto.Word, dto.PartOfSpeech)] = name;
+                    // Hash the parsed entry, not the file text, so re-formatting a file changes nothing.
+                    entries.Add((dto, entries.Count, ImportFiles.Hash(JsonSerializer.Serialize(dto, Json))));
                 }
             }
         }
 
         return (entries, problems);
-    }
-
-    private static async Task<JsonDocument?> ParseAsync(
-        string path, string name, List<ImportProblem> problems, CancellationToken cancellationToken)
-    {
-        try
-        {
-            await using var stream = File.OpenRead(path);
-            return await JsonDocument.ParseAsync(stream, cancellationToken: cancellationToken);
-        }
-        catch (JsonException error)
-        {
-            problems.Add(new ImportProblem(name, $"line {error.LineNumber + 1}", error.Message));
-            return null;
-        }
-    }
-
-    /// <summary>Keywords that only summarise failures further down; the real reason is reported there.</summary>
-    private static readonly HashSet<string> SummaryKeywords = ["items", "prefixItems", "properties", "allOf", "anyOf", "oneOf", "$ref", "then", "else"];
-
-    private static IEnumerable<ImportProblem> SchemaErrors(string file, EvaluationResults result)
-    {
-        // "if" branches that do not match are not failures, so they are left out too.
-        var details = (result.Details ?? [])
-            .Where(d => d.Errors is { Count: > 0 } && !d.EvaluationPath.ToString().Contains("/if", StringComparison.Ordinal))
-            .ToList();
-        if (details.Count == 0)
-        {
-            yield return new ImportProblem(file, "", "Does not match the vocabulary schema.");
-            yield break;
-        }
-
-        foreach (var detail in details.Take(20))
-        {
-            foreach (var (keyword, message) in detail.Errors!)
-            {
-                if (!SummaryKeywords.Contains(keyword))
-                {
-                    yield return new ImportProblem(file, detail.InstanceLocation.ToString(), message);
-                }
-            }
-        }
     }
 
     private static void Apply(VocabularyEntry entry, VocabularyDto dto, int sortOrder, string hash, DateTimeOffset now)
@@ -228,8 +155,6 @@ public sealed partial class VocabularyImporter(ContentDbContext db, TimeProvider
         entry.ContentHash = hash;
         entry.UpdatedAt = now;
     }
-
-    private static string Hash(string json) => Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(json)));
 
     [LoggerMessage(Level = LogLevel.Warning, Message = "Vocabulary import rejected: {Count} problems, nothing was written.")]
     private static partial void LogRejected(ILogger logger, int count);

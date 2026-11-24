@@ -5,13 +5,13 @@ namespace DeutschShikhi.Content.Api.Vocabulary;
 /// <summary>
 /// Caches successful GET responses in Redis for every learner. Unlike the default policy it
 /// also caches requests that carry an Authorization header: the learner app sends its token
-/// on every API call, but vocabulary is the same for everyone. The cache is cleared by tag
+/// on every API call, but vocabulary and lessons are the same for everyone. The cache is cleared by tag
 /// after each import.
 /// </summary>
 internal sealed class PublicContentCachePolicy : IOutputCachePolicy
 {
     public const string Name = "public-content";
-    public const string Tag = "vocabulary";
+    public const string Tag = "content";
 
     ValueTask IOutputCachePolicy.CacheRequestAsync(OutputCacheContext context, CancellationToken cancellationToken)
     {

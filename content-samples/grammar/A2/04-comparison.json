@@ -1,0 +1,91 @@
+{
+  "slug": "comparison",
+  "level": "A2",
+  "title": {
+    "en": "Comparing: größer, am größten",
+    "bn": "তুলনা: größer, am größten"
+  },
+  "summary": {
+    "en": "Comparative with -er and als, superlative with am -sten, and the irregular ones.",
+    "bn": "-er আর als দিয়ে তুলনা, am -sten দিয়ে সর্বোচ্চ, আর অনিয়মিত রূপগুলো।"
+  },
+  "blocks": [
+    {
+      "type": "table",
+      "caption": { "en": "Forms", "bn": "রূপ" },
+      "head": ["Adjective", "Comparative", "Superlative"],
+      "rows": [
+        ["schnell", "schneller", "am schnellsten"],
+        ["klein", "kleiner", "am kleinsten"],
+        ["alt", "älter", "am ältesten"],
+        ["groß", "größer", "am größten"],
+        ["gut", "besser", "am besten"],
+        ["viel", "mehr", "am meisten"],
+        ["gern", "lieber", "am liebsten"]
+      ]
+    },
+    {
+      "type": "text",
+      "en": "To compare two things, use the comparative + **als**. If they are equal, use **so … wie**.",
+      "bn": "দুটি জিনিসের তুলনা করতে comparative + **als**। সমান হলে **so … wie**।"
+    },
+    {
+      "type": "tip",
+      "en": "Short adjectives often add an umlaut: alt → **älter**, jung → **jünger**, warm → **wärmer**.",
+      "bn": "ছোট বিশেষণে অনেক সময় উমলাউট যোগ হয়: alt → **älter**, jung → **jünger**, warm → **wärmer**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Berlin ist **größer als** München.", "en": "Berlin is bigger than Munich.", "bn": "বার্লিন মিউনিখের চেয়ে বড়।" },
+        { "de": "Der Zug ist **so schnell wie** das Auto.", "en": "The train is as fast as the car.", "bn": "ট্রেনটা গাড়ির মতোই দ্রুত।" },
+        { "de": "Ich trinke **lieber** Tee **als** Kaffee.", "en": "I prefer tea to coffee.", "bn": "আমি কফির চেয়ে চা বেশি পছন্দ করি।" },
+        { "de": "Im Juli ist es hier **am wärmsten**.", "en": "It is warmest here in July.", "bn": "জুলাইয়ে এখানে সবচেয়ে গরম।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Dhaka ist ___ als Berlin.",
+      "options": ["wärmer", "warmer", "am wärmsten"],
+      "answer": 0,
+      "explain": { "en": "warm → **wärmer** (with umlaut) + als.", "bn": "warm → **wärmer** (উমলাউটসহ) + als।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Mein Bruder ist älter ___ ich.",
+      "options": ["wie", "als", "dann"],
+      "answer": 1,
+      "explain": { "en": "Comparative + **als**.", "bn": "Comparative + **als**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "gut → ___",
+      "options": ["guter", "besser", "am gutsten"],
+      "answer": 1,
+      "explain": { "en": "gut is irregular: **besser**, am besten.", "bn": "gut অনিয়মিত: **besser**, am besten।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "Anna ist so groß ___ ihre Mutter.",
+      "answers": ["wie"],
+      "explain": { "en": "Equal → so … **wie**.", "bn": "সমান → so … **wie**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welcher Monat ist ___?",
+      "options": ["am kältesten", "kälter", "kalt als"],
+      "answer": 0,
+      "explain": { "en": "The most of all → superlative **am kältesten**.", "bn": "সবার মধ্যে সবচেয়ে → superlative **am kältesten**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use the comparative of gern.", "bn": "gern-এর comparative লিখুন।" },
+      "prompt": "Ich esse ___ Reis als Nudeln.",
+      "answers": ["lieber"],
+      "explain": { "en": "gern → **lieber** → am liebsten.", "bn": "gern → **lieber** → am liebsten।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

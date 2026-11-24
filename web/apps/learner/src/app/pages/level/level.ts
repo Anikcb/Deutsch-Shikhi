@@ -35,6 +35,8 @@ export class LevelPage {
   protected isAvailable(section: Section): boolean {
     const level = this.level();
     if (section.id === 'vocabulary') return !!level?.hasVocabulary;
+    if (section.id === 'grammar' || section.id === 'listening')
+      return !!level?.hasLessons;
     return false;
   }
 

@@ -1,0 +1,97 @@
+{
+  "slug": "weil-and-dass",
+  "level": "A2",
+  "title": {
+    "en": "Subordinate clauses with weil and dass",
+    "bn": "weil ও dass দিয়ে অধীন বাক্য"
+  },
+  "summary": {
+    "en": "Give reasons and report opinions: the conjugated verb goes to the end.",
+    "bn": "কারণ বলুন আর মতামত জানান: পরিবর্তিত ক্রিয়া বাক্যের শেষে যায়।"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "en": "After **weil** (because) and **dass** (that), the conjugated verb moves to the end of the clause. A comma separates the two clauses.",
+      "bn": "**weil** (কারণ) এবং **dass** (যে)-এর পরে পরিবর্তিত ক্রিয়াটি বাক্যাংশের শেষে যায়। দুটি বাক্যাংশের মাঝে কমা বসে।"
+    },
+    {
+      "type": "table",
+      "caption": { "en": "Main clause + subordinate clause", "bn": "মূল বাক্য + অধীন বাক্য" },
+      "head": ["Main clause", "Subordinate clause"],
+      "rows": [
+        ["Ich lerne Deutsch,", "weil ich in Deutschland arbeiten möchte."],
+        ["Ich glaube,", "dass der Kurs morgen beginnt."],
+        ["Sie bleibt zu Hause,", "weil sie krank ist."]
+      ]
+    },
+    {
+      "type": "tip",
+      "en": "A separable verb joins its prefix again at the end: …, weil ich früh **aufstehe**.",
+      "bn": "বিভাজ্য ক্রিয়া শেষে আবার উপসর্গের সাথে জুড়ে যায়: …, weil ich früh **aufstehe**।"
+    },
+    {
+      "type": "tip",
+      "en": "In the Perfekt, haben or sein comes last: …, weil ich den Bus verpasst **habe**.",
+      "bn": "Perfekt-এ haben বা sein একদম শেষে বসে: …, weil ich den Bus verpasst **habe**।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich komme zu spät, **weil** der Zug Verspätung **hat**.", "en": "I am late because the train is delayed.", "bn": "আমি দেরিতে আসছি, কারণ ট্রেন দেরি করছে।" },
+        { "de": "Ich hoffe, **dass** du bald **kommst**.", "en": "I hope that you come soon.", "bn": "আমি আশা করি তুমি শীঘ্রই আসবে।" },
+        { "de": "Er sagt, **dass** die Wohnung zu teuer **ist**.", "en": "He says that the flat is too expensive.", "bn": "সে বলছে যে ফ্ল্যাটটা খুব দামি।" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "instruction": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+      "prompt": "I am tired because I slept little.",
+      "options": [
+        "Ich bin müde, weil ich habe wenig geschlafen.",
+        "Ich bin müde, weil ich wenig geschlafen habe.",
+        "Ich bin müde, weil habe ich wenig geschlafen."
+      ],
+      "answer": 1,
+      "explain": { "en": "After weil, **habe** goes to the very end.", "bn": "weil-এর পরে **habe** একদম শেষে যায়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ich weiß, ___ du recht hast.",
+      "options": ["dass", "weil", "denn"],
+      "answer": 0,
+      "explain": { "en": "Ich weiß, **dass** … = I know that …", "bn": "Ich weiß, **dass** … = আমি জানি যে …" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use wollen in the right form.", "bn": "wollen-এর সঠিক রূপ লিখুন।" },
+      "prompt": "Sie lernt viel, weil sie die Prüfung bestehen ___.",
+      "answers": ["will"],
+      "explain": { "en": "sie → **will**, at the end of the weil clause.", "bn": "sie → **will**, weil-বাক্যাংশের শেষে।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Er kommt nicht, weil er ___.",
+      "options": ["krank ist", "ist krank", "krank sein"],
+      "answer": 0,
+      "explain": { "en": "The conjugated verb **ist** goes last.", "bn": "পরিবর্তিত ক্রিয়া **ist** শেষে যায়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wir glauben, dass der Film um acht Uhr ___.",
+      "options": ["anfängt", "fängt an", "an fängt"],
+      "answer": 0,
+      "explain": { "en": "At the end, the separable verb is one word again: **anfängt**.", "bn": "শেষে বিভাজ্য ক্রিয়া আবার এক শব্দ: **anfängt**।" }
+    },
+    {
+      "type": "fill",
+      "instruction": { "en": "Use regnen (to rain).", "bn": "regnen (বৃষ্টি হওয়া) ব্যবহার করুন।" },
+      "prompt": "Ich hoffe, dass es morgen nicht ___.",
+      "answers": ["regnet"],
+      "explain": { "en": "es → **regnet**, at the end.", "bn": "es → **regnet**, শেষে।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

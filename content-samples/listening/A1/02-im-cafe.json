@@ -1,0 +1,65 @@
+{
+  "slug": "im-cafe",
+  "level": "A1",
+  "title": { "en": "In a café", "bn": "ক্যাফেতে" },
+  "summary": {
+    "en": "Ordering a drink and cake, and paying.",
+    "bn": "পানীয় আর কেক অর্ডার করা, তারপর বিল দেওয়া।"
+  },
+  "situation": {
+    "en": "Rafi sits down in a small café in Hamburg. The waitress comes to his table.",
+    "bn": "রাফি হামবুর্গের একটা ছোট ক্যাফেতে বসে। ওয়েট্রেস তার টেবিলে আসে।"
+  },
+  "speakers": [
+    { "id": "kellnerin", "name": "Kellnerin", "voice": "female" },
+    { "id": "rafi", "name": "Rafi", "voice": "male" }
+  ],
+  "lines": [
+    { "speaker": "kellnerin", "de": "Guten Tag! Was möchten Sie trinken?", "en": "Hello! What would you like to drink?", "bn": "শুভ দিন! আপনি কী পান করবেন?" },
+    { "speaker": "rafi", "de": "Ich hätte gern einen Tee mit Milch, bitte.", "en": "I would like a tea with milk, please.", "bn": "আমাকে এক কাপ দুধ চা দিন, প্লিজ।" },
+    { "speaker": "kellnerin", "de": "Gern. Möchten Sie auch etwas essen?", "en": "Sure. Would you like something to eat as well?", "bn": "অবশ্যই। কিছু খাবেনও কি?" },
+    { "speaker": "rafi", "de": "Ja. Haben Sie Kuchen?", "en": "Yes. Do you have cake?", "bn": "হ্যাঁ। আপনাদের কেক আছে?" },
+    { "speaker": "kellnerin", "de": "Wir haben Apfelkuchen und Schokoladenkuchen.", "en": "We have apple cake and chocolate cake.", "bn": "আমাদের আপেল কেক আর চকলেট কেক আছে।" },
+    { "speaker": "rafi", "de": "Dann nehme ich ein Stück Apfelkuchen.", "en": "Then I'll have a piece of apple cake.", "bn": "তাহলে আমি এক টুকরো আপেল কেক নেব।" },
+    { "speaker": "kellnerin", "de": "Möchten Sie Sahne dazu?", "en": "Would you like cream with it?", "bn": "সাথে ক্রিম নেবেন?" },
+    { "speaker": "rafi", "de": "Nein danke, ohne Sahne.", "en": "No thanks, without cream.", "bn": "না ধন্যবাদ, ক্রিম ছাড়া।" },
+    { "speaker": "rafi", "de": "Entschuldigung, ich möchte bitte zahlen.", "en": "Excuse me, I would like to pay, please.", "bn": "মাফ করবেন, আমি বিল দিতে চাই।" },
+    { "speaker": "kellnerin", "de": "Das macht sieben Euro achtzig.", "en": "That comes to seven euros eighty.", "bn": "সব মিলিয়ে সাত ইউরো আশি সেন্ট।" },
+    { "speaker": "rafi", "de": "Hier sind neun Euro. Stimmt so.", "en": "Here are nine euros. Keep the change.", "bn": "এই নিন নয় ইউরো। বাকিটা রেখে দিন।" },
+    { "speaker": "kellnerin", "de": "Vielen Dank! Schönen Tag noch.", "en": "Thank you very much! Have a nice day.", "bn": "অনেক ধন্যবাদ! আপনার দিনটা ভালো কাটুক।" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was trinkt Rafi?",
+      "options": ["Kaffee mit Milch", "Tee mit Milch", "Wasser"],
+      "answer": 1,
+      "explain": { "en": "\"Ich hätte gern einen Tee mit Milch.\"", "bn": "\"Ich hätte gern einen Tee mit Milch.\" (দুধ চা)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welchen Kuchen nimmt er?",
+      "options": ["Schokoladenkuchen", "Käsekuchen", "Apfelkuchen"],
+      "answer": 2,
+      "explain": { "en": "\"Dann nehme ich ein Stück Apfelkuchen.\"", "bn": "\"Dann nehme ich ein Stück Apfelkuchen.\" (আপেল কেক)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Möchte Rafi Sahne?",
+      "options": ["Ja, gern.", "Nein, ohne Sahne."],
+      "answer": 1,
+      "explain": { "en": "\"Nein danke, ohne Sahne.\"", "bn": "\"Nein danke, ohne Sahne.\" (ক্রিম ছাড়া)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viel kostet alles?",
+      "options": ["7,80 Euro", "9,00 Euro", "8,70 Euro"],
+      "answer": 0,
+      "explain": {
+        "en": "\"Das macht sieben Euro achtzig.\" Rafi pays nine euros and leaves the rest as a tip (Stimmt so).",
+        "bn": "\"Das macht sieben Euro achtzig.\" রাফি নয় ইউরো দেয় আর বাকিটা বখশিশ হিসেবে রেখে দেয় (Stimmt so)।"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

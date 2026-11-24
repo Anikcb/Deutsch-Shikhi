@@ -1,0 +1,97 @@
+{
+  "slug": "possessive-articles",
+  "level": "A1",
+  "title": {
+    "en": "Possessive articles: mein, dein, sein, ihr",
+    "bn": "অধিকারবাচক আর্টিকেল: mein, dein, sein, ihr"
+  },
+  "summary": {
+    "en": "my, your, his, her … and they take the same endings as ein.",
+    "bn": "আমার, তোমার, তার … আর এগুলো ein-এর মতোই শেষাংশ নেয়।"
+  },
+  "blocks": [
+    {
+      "type": "table",
+      "caption": { "en": "Who owns it?", "bn": "কার জিনিস?" },
+      "head": ["Person", "Possessive", "English", "বাংলা"],
+      "rows": [
+        ["ich", "mein", "my", "আমার"],
+        ["du", "dein", "your", "তোমার"],
+        ["er / es", "sein", "his / its", "তার (পুরুষ) / এটার"],
+        ["sie", "ihr", "her", "তার (মহিলা)"],
+        ["wir", "unser", "our", "আমাদের"],
+        ["ihr", "euer", "your (plural)", "তোমাদের"],
+        ["sie", "ihr", "their", "তাদের"],
+        ["Sie", "Ihr", "your (formal)", "আপনার"]
+      ]
+    },
+    {
+      "type": "text",
+      "en": "The ending depends on the noun that is owned, just like ein: mein Vater, **meine** Mutter, mein Kind, **meine** Eltern. Masculine accusative: **meinen** Vater.",
+      "bn": "শেষাংশ নির্ভর করে যে জিনিসটির মালিকানা বোঝানো হচ্ছে তার উপর, ঠিক ein-এর মতো: mein Vater, **meine** Mutter, mein Kind, **meine** Eltern। Akkusativ পুংলিঙ্গে: **meinen** Vater।"
+    },
+    {
+      "type": "tip",
+      "en": "**sein** = his, **ihr** = her. In Bengali both are 'তার', so check who the owner is.",
+      "bn": "**sein** = পুরুষের 'তার', **ihr** = মহিলার 'তার'। বাংলায় দুটোই 'তার', তাই মালিক কে সেটা খেয়াল করুন।"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Das ist **meine** Schwester.", "en": "This is my sister.", "bn": "এ আমার বোন।" },
+        { "de": "Wie heißt **dein** Vater?", "en": "What is your father's name?", "bn": "তোমার বাবার নাম কী?" },
+        { "de": "Anna besucht **ihren** Bruder.", "en": "Anna visits her brother.", "bn": "আনা তার ভাইকে দেখতে যায়।" },
+        { "de": "Ist das **Ihr** Koffer?", "en": "Is this your suitcase?", "bn": "এটা কি আপনার স্যুটকেস?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "(ich) Das ist ___ Mutter.",
+      "options": ["mein", "meine", "meinen"],
+      "answer": 1,
+      "explain": { "en": "die Mutter is feminine → **meine**.", "bn": "die Mutter স্ত্রীলিঙ্গ → **meine**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Karim und ___ Frau wohnen in Bonn.",
+      "options": ["sein", "seine", "ihre"],
+      "answer": 1,
+      "explain": {
+        "en": "Karim is the owner → sein; die Frau is feminine → **seine**.",
+        "bn": "মালিক Karim → sein; die Frau স্ত্রীলিঙ্গ → **seine**।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Lisa ruft ___ Vater an.",
+      "options": ["ihren", "seinen", "ihr"],
+      "answer": 0,
+      "explain": {
+        "en": "Lisa is the owner → ihr; der Vater is the object (accusative) → **ihren**.",
+        "bn": "মালিক Lisa → ihr; der Vater কর্ম (Akkusativ) → **ihren**।"
+      }
+    },
+    {
+      "type": "fill",
+      "prompt": "(du) Wo ist ___ Handy?",
+      "answers": ["dein"],
+      "explain": { "en": "das Handy is neuter → **dein**.", "bn": "das Handy ক্লীবলিঙ্গ → **dein**।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Herr Müller, ist das ___ Tasche?",
+      "options": ["Ihre", "ihre", "deine"],
+      "answer": 0,
+      "explain": { "en": "Polite 'your' is written with a capital I: **Ihre**.", "bn": "সম্মানসূচক 'আপনার' বড় হাতের I দিয়ে লেখা হয়: **Ihre**।" }
+    },
+    {
+      "type": "fill",
+      "prompt": "(wir) ___ Kinder gehen in die Schule.",
+      "answers": ["Unsere"],
+      "explain": { "en": "Plural → **unsere**.", "bn": "বহুবচন → **unsere**।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}
