@@ -42,11 +42,12 @@ describe('Review', () => {
     });
   });
 
-  async function open() {
+  async function open(code = 'A1') {
     const fixture = TestBed.createComponent(Review);
+    fixture.componentRef.setInput('code', code);
     TestBed.tick();
     TestBed.inject(HttpTestingController)
-      .expectOne('/api/content/levels/A1/vocabulary')
+      .expectOne(`/api/content/levels/${code}/vocabulary`)
       .flush(WORDS);
     await fixture.whenStable();
     return { fixture, el: fixture.nativeElement as HTMLElement };
@@ -83,5 +84,23 @@ describe('Review', () => {
 
     expect(el.textContent).toContain('Session complete');
     expect(el.querySelector('.t-easy')?.textContent).toBe('2');
+  });
+
+  it('reviews only the words of the level in the URL, with no level switch', async () => {
+    const { el } = await open('A2');
+
+    expect(el.querySelector('h1')?.textContent).toContain('A2 Flashcards');
+    expect(el.querySelector('.seg')).toBeNull();
+  });
+
+  it('shows coming soon, without loading words, for a level with no word list', async () => {
+    const fixture = TestBed.createComponent(Review);
+    fixture.componentRef.setInput('code', 'B1');
+    await fixture.whenStable();
+
+    TestBed.inject(HttpTestingController).expectNone(() => true);
+    expect((fixture.nativeElement as HTMLElement).textContent).toContain(
+      'B1 flashcards are being prepared',
+    );
   });
 });

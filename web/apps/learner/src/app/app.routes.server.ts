@@ -1,21 +1,33 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
 import { LEVELS } from './data/levels';
+import { SECTIONS } from './data/sections';
+
+const everyLevel = async () => LEVELS.map((level) => ({ code: level.code }));
 
 export const serverRoutes: ServerRoute[] = [
   {
     path: 'levels/:code',
     renderMode: RenderMode.Prerender,
-    getPrerenderParams: async () =>
-      LEVELS.map((level) => ({ code: level.code })),
+    getPrerenderParams: everyLevel,
   },
-  // Word lists load at runtime (later from the Content API) and progress lives on the
-  // device, so these screens render in the browser.
+  // Sections that are not built yet are the same for everyone, so they are prerendered.
+  ...SECTIONS.filter((s) => s.comingSoon).map((s): ServerRoute => ({
+    path: `levels/:code/${s.id}`,
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: everyLevel,
+  })),
+  // Word lists load at runtime from the Content API and progress lives on the device,
+  // so these screens render in the browser.
   { path: 'levels/:code/vocabulary', renderMode: RenderMode.Client },
-  { path: 'review', renderMode: RenderMode.Client },
+  { path: 'levels/:code/flashcards', renderMode: RenderMode.Client },
+  { path: 'levels/:code/articles', renderMode: RenderMode.Client },
   { path: 'dashboard', renderMode: RenderMode.Client },
-  { path: 'articles', renderMode: RenderMode.Client },
   { path: 'status', renderMode: RenderMode.Client },
   // Sign-up vs log-in depends on ?mode= and on the session, both only known in the browser.
   { path: 'join', renderMode: RenderMode.Client },
+  // Old section links redirect to the level the learner was last in (kept on the device).
+  ...['vocabulary', 'review', 'flashcards', 'articles']
+    .concat(SECTIONS.filter((s) => s.id !== 'vocabulary').map((s) => s.id))
+    .map((path): ServerRoute => ({ path, renderMode: RenderMode.Client })),
   { path: '**', renderMode: RenderMode.Prerender },
 ];

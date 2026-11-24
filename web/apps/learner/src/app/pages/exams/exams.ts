@@ -1,5 +1,6 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { CurrentLevel } from '../../data/current-level';
 import { Icon, IconName } from '../../shared/icon';
 
 interface Provider {
@@ -66,7 +67,9 @@ const PARTS: readonly Part[] = [
         <h1>Exam preparation</h1>
         <p class="bn-display">পরীক্ষার প্রস্তুতি · Goethe, telc ও ÖSD</p>
       </div>
-      <a routerLink="/tests" class="btn btn-accent">Mock exams</a>
+      <a [routerLink]="['/levels', level(), 'tests']" class="btn btn-accent"
+        >{{ level() }} mock exams</a
+      >
     </div>
     <p class="note">
       Deutsch-Shikhi prepares you for these exams but does not issue
@@ -182,6 +185,8 @@ const PARTS: readonly Part[] = [
   `,
 })
 export class Exams {
+  /** Mock exams live inside each level; this opens the level the learner was last in. */
+  protected readonly level = inject(CurrentLevel).code;
   protected readonly providers = PROVIDERS;
   protected readonly parts = PARTS;
 }

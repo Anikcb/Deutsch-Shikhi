@@ -1,6 +1,7 @@
 import { IconName } from '../shared/icon';
 
-export type SectionId = 'vocabulary' | 'grammar' | 'tutorials' | 'tests';
+export type SectionId =
+  'vocabulary' | 'grammar' | 'listening' | 'tutorials' | 'tests';
 
 export interface Section {
   id: SectionId;
@@ -9,16 +10,22 @@ export interface Section {
   icon: IconName;
   summary: string;
   features: string[];
+  /** Shown on the section's page until it is built. */
+  comingSoon?: string;
 }
 
-/** The four sections every level has. */
+/**
+ * The sections every level has. Each level is its own space: /levels/A1/grammar holds A1
+ * grammar only, and nothing inside a section switches to another level.
+ */
 export const SECTIONS: readonly Section[] = [
   {
     id: 'vocabulary',
     title: 'Vocabulary',
     titleBn: 'শব্দভান্ডার',
     icon: 'cards',
-    summary: 'Words by topic with article, plural, Bengali meaning and audio.',
+    summary:
+      'Words by topic with article, plural, Bengali meaning and audio, then flashcards.',
     features: [
       'Flashcards with spaced repetition',
       'der / die / das trainer',
@@ -36,6 +43,23 @@ export const SECTIONS: readonly Section[] = [
       'Common mistakes',
       'Exercises after every topic',
     ],
+    comingSoon:
+      'Grammar lessons for this level with tables, examples and exercises.',
+  },
+  {
+    id: 'listening',
+    title: 'Listening',
+    titleBn: 'শোনা',
+    icon: 'volume',
+    summary:
+      'Hören practice with everyday dialogues, announcements and questions.',
+    features: [
+      'Short dialogues at this level',
+      'Transcript in German, help in Bengali',
+      'Questions after each recording',
+    ],
+    comingSoon:
+      'Everyday dialogues for this level with transcripts and questions.',
   },
   {
     id: 'tutorials',
@@ -48,18 +72,22 @@ export const SECTIONS: readonly Section[] = [
       'Notes and transcript',
       'Quiz after each video',
     ],
+    comingSoon:
+      'Video lessons for this level with notes, transcripts and a short quiz.',
   },
   {
     id: 'tests',
-    title: 'Tests',
-    titleBn: 'পরীক্ষা',
-    icon: 'check',
+    title: 'Mock exams',
+    titleBn: 'মক পরীক্ষা',
+    icon: 'clock',
     summary: 'Topic tests and full mock exams in Goethe, telc and ÖSD format.',
     features: [
       'Lesen, Hören, Schreiben, Sprechen',
       'Timed mock exams',
       'Teacher feedback',
     ],
+    comingSoon:
+      'Timed mock exams for this level in Goethe, telc and ÖSD format.',
   },
 ];
 

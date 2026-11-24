@@ -48,6 +48,7 @@ describe('Articles', () => {
       ],
     });
     const fixture = TestBed.createComponent(Articles);
+    fixture.componentRef.setInput('code', 'A1');
     TestBed.tick();
     TestBed.inject(HttpTestingController)
       .expectOne('/api/content/levels/A1/vocabulary')

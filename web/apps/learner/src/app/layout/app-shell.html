@@ -1,11 +1,12 @@
 <div class="app">
   <aside class="side" aria-label="Learning">
     <ds-logo [showBengali]="false" />
-    @for (group of groups; track group.title) {
+    @for (group of groups(); track group.title) {
     <p class="side-label">{{ group.title }}</p>
     @for (item of group.items; track item.path) {
     <a
       class="nav"
+      [class.sub]="item.sub"
       [routerLink]="item.path"
       [class.active]="activePath() === item.path"
       [attr.aria-current]="activePath() === item.path ? 'page' : null"
@@ -19,8 +20,8 @@
     } }
     <p class="side-foot">
       @if (user()) { Your review progress is saved to your account. } @else {
-      Review progress is kept on this device. Log in to keep it on every
-      device. }
+      Review progress is kept on this device. Log in to keep it on every device.
+      }
     </p>
   </aside>
 

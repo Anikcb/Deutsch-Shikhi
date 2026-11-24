@@ -15,13 +15,22 @@ describe('LevelPage', () => {
     }),
   );
 
-  it('shows the level, its four sections and links to its neighbours', async () => {
+  it('shows the level, its five sections and links to its neighbours', async () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/levels/b1', LevelPage);
     const el = harness.routeNativeElement as HTMLElement;
 
     expect(el.querySelector('h1')?.textContent).toContain('B1 · Mittelstufe');
-    expect(el.querySelectorAll('.section-tile')).toHaveLength(4);
+    const tiles = Array.from(el.querySelectorAll('.section-tile')).map((a) =>
+      a.getAttribute('href'),
+    );
+    expect(tiles).toEqual([
+      '/levels/B1/vocabulary',
+      '/levels/B1/grammar',
+      '/levels/B1/listening',
+      '/levels/B1/tutorials',
+      '/levels/B1/tests',
+    ]);
     const pager = Array.from(el.querySelectorAll('.pager a')).map((a) =>
       a.getAttribute('href'),
     );

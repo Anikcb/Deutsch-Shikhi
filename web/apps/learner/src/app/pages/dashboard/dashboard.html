@@ -8,8 +8,8 @@
     }
     <p class="bn-display">আপনার অগ্রগতি</p>
   </div>
-  <a class="btn btn-accent" routerLink="/review">
-    <ds-icon name="repeat" [size]="18" /> Start review
+  <a class="btn btn-accent" [routerLink]="['/levels', level(), 'flashcards']">
+    <ds-icon name="repeat" [size]="18" /> Review {{ level() }} words
   </a>
 </div>
 
@@ -73,13 +73,15 @@
 <section class="card panel prompt">
   <h2>Start your first review</h2>
   <p class="muted">
-    Ten A1 words take about five minutes. Come back tomorrow and the ones you
+    Ten {{ level() }} words take about five minutes. Come back tomorrow and the ones you
     know move further apart.
   </p>
   <div class="actions">
-    <a class="btn btn-accent" routerLink="/review">Review 10 words</a>
-    <a class="btn btn-ghost" routerLink="/levels/A1/vocabulary"
-      >Browse A1 words</a
+    <a class="btn btn-accent" [routerLink]="['/levels', level(), 'flashcards']"
+      >Review 10 {{ level() }} words</a
+    >
+    <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'vocabulary']"
+      >Browse {{ level() }} words</a
     >
   </div>
 </section>

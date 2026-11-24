@@ -10,13 +10,11 @@ import {
   signal,
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { RouterLink } from '@angular/router';
 import { findLevel } from '../../data/levels';
 import {
-  LevelSummary,
   PartOfSpeech,
   VocabularyEntry,
-  levelsUrl,
   spokenForm,
   vocabularyUrl,
 } from '../../data/vocabulary';
@@ -56,7 +54,7 @@ const PERSON_LABEL: Record<(typeof PERSONS)[number], string> = {
 
 @Component({
   selector: 'ds-vocabulary',
-  imports: [RouterLink, RouterLinkActive, Icon],
+  imports: [RouterLink, Icon],
   templateUrl: './vocabulary.html',
   styleUrl: './vocabulary.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -70,19 +68,6 @@ export class VocabularyPage {
     const level = this.level();
     return level ? vocabularyUrl(level.code) : undefined;
   });
-
-  /** Levels with a published word list, for the level switch. */
-  protected readonly levelCodes = ['A1', 'A2'] as const;
-
-  /** Word counts per level from the Content service; the switch shows none while offline. */
-  private readonly levelSummaries = httpResource<LevelSummary[]>(
-    () => levelsUrl,
-  );
-
-  protected levelCount(code: string): number | undefined {
-    if (this.levelSummaries.error()) return undefined;
-    return this.levelSummaries.value()?.find((l) => l.code === code)?.entries;
-  }
 
   /** Optional search from the ?q= query parameter (the top bar search). */
   readonly q = input<string>();

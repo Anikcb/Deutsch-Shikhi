@@ -26,33 +26,9 @@ main {
   min-height: 68px;
 }
 
-.links {
-  display: flex;
-  gap: 4px;
-}
-
-.links a {
-  color: var(--board-text);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 15px;
-  padding: 8px 12px;
-  border-radius: 999px;
-}
-
-.links a:hover {
-  background: rgb(255 255 255 / 8%);
-}
-
 .actions {
   display: flex;
   gap: 8px;
-}
-
-@media (max-width: 860px) {
-  .links {
-    display: none;
-  }
 }
 
 @media (max-width: 420px) {

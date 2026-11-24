@@ -13,6 +13,9 @@ import {
   RouterOutlet,
 } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
+import { CurrentLevel } from '../data/current-level';
+import { LevelCode, findLevel } from '../data/levels';
+import { SECTIONS } from '../data/sections';
 import { Icon, IconName } from '../shared/icon';
 import { Logo } from '../shared/logo';
 
@@ -21,34 +24,59 @@ interface NavItem {
   path: string;
   icon: IconName;
   soon?: boolean;
+  /** Shown indented under the item before it (flashcards and articles under Vocabulary). */
+  sub?: boolean;
 }
 
-const GROUPS: readonly { title: string; items: NavItem[] }[] = [
-  {
-    title: 'Learn',
-    items: [
-      { label: 'Dashboard', path: '/dashboard', icon: 'home' },
-      { label: 'Levels', path: '/levels', icon: 'map' },
-      { label: 'Vocabulary', path: '/vocabulary', icon: 'cards' },
-      { label: 'Grammar', path: '/grammar', icon: 'book', soon: true },
-      { label: 'Tutorials', path: '/tutorials', icon: 'play', soon: true },
-    ],
-  },
-  {
-    title: 'Practise',
-    items: [
-      { label: 'Review', path: '/review', icon: 'repeat' },
-      { label: 'der · die · das', path: '/articles', icon: 'tag' },
-    ],
-  },
-  {
-    title: 'Exams',
-    items: [
-      { label: 'Mock exams', path: '/tests', icon: 'clock', soon: true },
-      { label: 'Exam preparation', path: '/exams', icon: 'award' },
-    ],
-  },
-];
+interface NavGroup {
+  title: string;
+  items: NavItem[];
+}
+
+/** The sidebar: the current level's sections between the pages that belong to no level. */
+export function navGroups(code: LevelCode): NavGroup[] {
+  const level = findLevel(code);
+  const base = `/levels/${code}`;
+  const sections: NavItem[] = [{ label: 'Overview', path: base, icon: 'map' }];
+  for (const s of SECTIONS) {
+    sections.push({
+      label: s.title,
+      path: `${base}/${s.id}`,
+      icon: s.icon,
+      soon: !!s.comingSoon,
+    });
+    if (s.id === 'vocabulary') {
+      sections.push(
+        {
+          label: 'Flashcards',
+          path: `${base}/flashcards`,
+          icon: 'repeat',
+          sub: true,
+        },
+        {
+          label: 'der · die · das',
+          path: `${base}/articles`,
+          icon: 'tag',
+          sub: true,
+        },
+      );
+    }
+  }
+  return [
+    {
+      title: 'Learn',
+      items: [
+        { label: 'Dashboard', path: '/dashboard', icon: 'home' },
+        { label: 'All levels', path: '/levels', icon: 'globe' },
+      ],
+    },
+    { title: `Level ${code} · ${level?.de ?? ''}`, items: sections },
+    {
+      title: 'Exams',
+      items: [{ label: 'Exam preparation', path: '/exams', icon: 'award' }],
+    },
+  ];
+}
 
 /** Sidebar and top bar around the learning screens. */
 @Component({
@@ -59,8 +87,9 @@ const GROUPS: readonly { title: string; items: NavItem[] }[] = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AppShell {
-  protected readonly groups = GROUPS;
   private readonly router = inject(Router);
+  private readonly level = inject(CurrentLevel);
+  protected readonly groups = computed(() => navGroups(this.level.code()));
   private readonly auth = inject(AuthService);
   protected readonly user = this.auth.user;
 
@@ -72,22 +101,28 @@ export class AppShell {
     { initialValue: this.router.url },
   );
 
-  /** The nav item for the current page; word lists live under /levels but belong to Vocabulary. */
+  /**
+   * The nav item for the current page: an exact match, or else the deepest item the page sits
+   * under (a grammar lesson highlights Grammar). A level that is not the current one has none.
+   */
   protected readonly activePath = computed(() => {
-    const path = this.url().split('?')[0];
-    if (path.endsWith('/vocabulary')) return '/vocabulary';
-    if (path.startsWith('/levels')) return '/levels';
-    return '/' + (path.split('/')[1] ?? '');
+    const path = this.url().split(/[?#]/)[0];
+    const items = this.groups().flatMap((g) => g.items);
+    if (items.some((i) => i.path === path)) return path;
+    const parents = items
+      .filter((i) => path.startsWith(i.path + '/'))
+      .sort((a, b) => b.path.length - a.path.length);
+    return parents[0]?.path ?? null;
   });
 
   protected logout(): void {
     this.auth.logout().subscribe();
   }
 
-  /** Enter in the top search opens the vocabulary list filtered by the query. */
+  /** Enter in the top search opens the current level's word list filtered by the query. */
   protected search(event: Event, value: string): void {
     event.preventDefault();
-    void this.router.navigate(['/vocabulary'], {
+    void this.router.navigate(['/levels', this.level.code(), 'vocabulary'], {
       queryParams: { q: value.trim() || null },
     });
   }

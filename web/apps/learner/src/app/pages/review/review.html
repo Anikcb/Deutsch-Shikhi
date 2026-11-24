@@ -1,31 +1,35 @@
+@if (level(); as lv) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> /
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> /
+  <a [routerLink]="['/levels', lv.code, 'vocabulary']">Vocabulary</a> /
+  Flashcards
+</nav>
+
 <div class="page-head">
   <div>
-    <h1>Daily review</h1>
+    <h1>{{ lv.code }} Flashcards</h1>
     <p class="bn-display">
       প্রতিদিনের রিভিউ · {{ stats().learned }} learned · {{ stats().due }} due
       now
     </p>
   </div>
-  <div class="seg" role="group" aria-label="Level">
-    <button
-      type="button"
-      [attr.aria-pressed]="level() === 'A1'"
-      (click)="setLevel('A1')"
-    >
-      A1
-    </button>
-    <button
-      type="button"
-      [attr.aria-pressed]="level() === 'A2'"
-      (click)="setLevel('A2')"
-    >
-      A2
-    </button>
-  </div>
 </div>
 
-@if (words.isLoading()) {
-<p class="muted">Loading {{ level() }} words…</p>
+@if (!lv.hasVocabulary) {
+<section class="card panel done">
+  <span class="chip c-gold">Coming soon</span>
+  <h2>{{ lv.code }} flashcards are being prepared</h2>
+  <p class="muted">
+    This level gets its own word list soon. Every level keeps its own words, so
+    nothing from another level shows up here.
+  </p>
+  <a class="btn btn-accent" [routerLink]="['/levels', lv.code]"
+    >Back to {{ lv.code }}</a
+  >
+</section>
+} @else if (words.isLoading()) {
+<p class="muted">Loading {{ lv.code }} words…</p>
 } @else if (words.error()) {
 <div class="card panel">
   <h2>Words could not be loaded</h2>
@@ -50,16 +54,16 @@
     </div>
   </div>
   <p class="muted">
-    {{ stats().tomorrow }} cards come back within a day.
-    @if (signedIn()) { Progress is saved to your account. } @else { Progress is
-    saved on this device. <a routerLink="/join" [queryParams]="{ mode: 'login' }">Log in</a>
+    {{ stats().tomorrow }} cards come back within a day. @if (signedIn()) {
+    Progress is saved to your account. } @else { Progress is saved on this
+    device. <a routerLink="/join" [queryParams]="{ mode: 'login' }">Log in</a>
     to keep it on every device. }
   </p>
   <div class="actions">
     <button type="button" class="btn btn-accent" (click)="startSession()">
       Review 10 more
     </button>
-    <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'vocabulary']"
+    <a class="btn btn-ghost" [routerLink]="['/levels', lv.code, 'vocabulary']"
       >Browse the word list</a
     >
   </div>
@@ -132,9 +136,15 @@
 } } @else {
 <section class="card panel done">
   <h2>Nothing to review right now</h2>
-  <p class="muted">Every {{ level() }} card is scheduled for later.</p>
-  <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'vocabulary']"
+  <p class="muted">Every {{ lv.code }} card is scheduled for later.</p>
+  <a class="btn btn-ghost" [routerLink]="['/levels', lv.code, 'vocabulary']"
     >Browse the word list</a
   >
+</section>
+} } @else {
+<section class="card panel done">
+  <h1>Level not found</h1>
+  <p class="muted">Choose one of the six levels from A1 to C2.</p>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
 </section>
 }

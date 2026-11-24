@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
+import { CurrentLevel } from '../../data/current-level';
 import { LEARNING_URL, ProgressSync } from '../../data/progress-sync';
 import { Icon } from '../../shared/icon';
 
@@ -42,6 +43,8 @@ const WEEKDAY = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
 export class DashboardPage {
   private readonly sync = inject(ProgressSync);
   protected readonly user = inject(AuthService).user;
+  /** Buttons open the level the learner was last in. */
+  protected readonly level = inject(CurrentLevel).code;
 
   /** Days are counted in the learner's own time zone. */
   protected readonly data = httpResource<DashboardData>(() =>
@@ -91,7 +94,9 @@ export class DashboardPage {
         total: level.entries,
         studied,
         learned: mine?.learned ?? 0,
-        percent: level.entries ? Math.round((studied / level.entries) * 100) : 0,
+        percent: level.entries
+          ? Math.round((studied / level.entries) * 100)
+          : 0,
       };
     });
   });

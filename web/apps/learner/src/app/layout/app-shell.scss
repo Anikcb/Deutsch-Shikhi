@@ -43,6 +43,11 @@
   text-decoration: none;
 }
 
+.nav.sub {
+  padding-left: 28px;
+  font-size: 14px;
+}
+
 .nav:hover {
   background: rgb(255 255 255 / 6%);
 }
@@ -157,6 +162,9 @@
   }
   .nav {
     white-space: nowrap;
+  }
+  .nav.sub {
+    padding-left: 12px;
   }
   .topbar {
     padding-left: max(16px, env(safe-area-inset-left, 0px));

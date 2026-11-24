@@ -1,31 +1,64 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  input,
+} from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { findLevel } from '../../data/levels';
 
-/** Placeholder for sections that arrive in a later milestone. */
+/** A level's section that arrives in a later milestone, e.g. /levels/A1/grammar. */
 @Component({
   selector: 'ds-coming-soon',
   imports: [RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <section class="card soon">
-      <span class="eyebrow">Gate opens soon</span>
-      <h1>{{ heading() }}</h1>
-      @if (headingBn()) {
-        <p class="bn-display bn">{{ headingBn() }}</p>
-      }
-      <p class="muted">{{ message() }}</p>
-      <p class="muted" lang="bn">এই অংশটি শিগগিরই আসছে।</p>
-      <div class="actions">
-        <a routerLink="/review" class="btn btn-accent"
-          >Review words meanwhile</a
-        >
-        <a routerLink="/levels/A1/vocabulary" class="btn btn-ghost"
-          >Browse vocabulary</a
-        >
-      </div>
-    </section>
+    @if (level(); as level) {
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a routerLink="/levels">Levels</a> /
+        <a [routerLink]="['/levels', level.code]">{{ level.code }}</a> /
+        {{ section() }}
+      </nav>
+      <section class="card soon">
+        <span class="eyebrow">Gate opens soon</span>
+        <h1>{{ level.code }} {{ section() }}</h1>
+        @if (sectionBn()) {
+          <p class="bn-display bn">{{ level.code }} {{ sectionBn() }}</p>
+        }
+        <p class="muted">{{ message() }}</p>
+        <p class="muted" lang="bn">এই অংশটি শিগগিরই আসছে।</p>
+        <div class="actions">
+          @if (level.hasVocabulary) {
+            <a
+              [routerLink]="['/levels', level.code, 'flashcards']"
+              class="btn btn-accent"
+              >Review {{ level.code }} words meanwhile</a
+            >
+            <a
+              [routerLink]="['/levels', level.code, 'vocabulary']"
+              class="btn btn-ghost"
+              >{{ level.code }} vocabulary</a
+            >
+          } @else {
+            <a [routerLink]="['/levels', level.code]" class="btn btn-accent"
+              >Back to {{ level.code }}</a
+            >
+          }
+        </div>
+      </section>
+    } @else {
+      <section class="card soon">
+        <h1>Level not found</h1>
+        <p class="muted">Choose one of the six levels from A1 to C2.</p>
+        <a routerLink="/levels" class="btn btn-accent">See all levels</a>
+      </section>
+    }
   `,
   styles: `
+    :host {
+      display: grid;
+      gap: 16px;
+    }
     .soon {
       display: grid;
       gap: 10px;
@@ -52,8 +85,12 @@ import { RouterLink } from '@angular/router';
   `,
 })
 export class ComingSoon {
+  /** Bound from the :code route parameter. */
+  readonly code = input<string>();
   /** Bound from route data. */
-  readonly heading = input('Coming soon');
-  readonly headingBn = input('');
+  readonly section = input('Coming soon');
+  readonly sectionBn = input('');
   readonly message = input('This section is being built.');
+
+  protected readonly level = computed(() => findLevel(this.code()));
 }

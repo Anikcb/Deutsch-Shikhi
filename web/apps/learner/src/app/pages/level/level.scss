@@ -30,6 +30,17 @@
   }
 }
 
+.head-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Vocabulary, the first section, runs across the whole row. */
+.section-tile:first-child {
+  grid-column: 1 / -1;
+}
+
 .tile {
   display: grid;
   gap: 12px;

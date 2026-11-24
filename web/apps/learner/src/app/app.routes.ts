@@ -1,20 +1,32 @@
+import { inject } from '@angular/core';
 import { Route } from '@angular/router';
+import { CurrentLevel } from './data/current-level';
+import { SECTIONS } from './data/sections';
 
 const site = (title: string) => `${title} · Deutsch-Shikhi`;
 const code = (route: { paramMap: { get(name: string): string | null } }) =>
   route.paramMap.get('code')?.toUpperCase() ?? '';
 
-const comingSoon = (
-  path: string,
-  heading: string,
-  headingBn: string,
-  message: string,
-): Route => ({
-  path,
-  title: site(heading),
-  data: { heading, headingBn, message },
+/** A level's section that is not built yet, e.g. /levels/A1/grammar. */
+const comingSoon = (section: (typeof SECTIONS)[number]): Route => ({
+  path: `levels/:code/${section.id}`,
+  title: (route) => site(`${code(route)} ${section.title}`),
+  data: {
+    section: section.title,
+    sectionBn: section.titleBn,
+    message: section.comingSoon,
+  },
   loadComponent: () =>
     import('./pages/coming-soon/coming-soon').then((m) => m.ComingSoon),
+});
+
+/**
+ * Links from before every level had its own sections (/review, /grammar, …) open that
+ * section in the level the learner was last in.
+ */
+const toCurrentLevel = (path: string, section: string): Route => ({
+  path,
+  redirectTo: () => `/levels/${inject(CurrentLevel).code()}/${section}`,
 });
 
 export const appRoutes: Route[] = [
@@ -54,7 +66,13 @@ export const appRoutes: Route[] = [
         loadComponent: () =>
           import('./pages/dashboard/dashboard').then((m) => m.DashboardPage),
       },
-      { path: 'levels', pathMatch: 'full', redirectTo: 'levels/A1' },
+      {
+        path: 'levels',
+        pathMatch: 'full',
+        title: site('Levels'),
+        loadComponent: () =>
+          import('./pages/levels/levels').then((m) => m.LevelsPage),
+      },
       {
         path: 'levels/:code',
         title: (route) => site(`Level ${code(route)}`),
@@ -67,41 +85,30 @@ export const appRoutes: Route[] = [
         loadComponent: () =>
           import('./pages/vocabulary/vocabulary').then((m) => m.VocabularyPage),
       },
-      { path: 'vocabulary', redirectTo: 'levels/A1/vocabulary' },
       {
-        path: 'review',
-        title: site('Review'),
+        path: 'levels/:code/flashcards',
+        title: (route) => site(`${code(route)} Flashcards`),
         loadComponent: () =>
           import('./pages/review/review').then((m) => m.Review),
       },
       {
-        path: 'articles',
-        title: site('der · die · das'),
+        path: 'levels/:code/articles',
+        title: (route) => site(`${code(route)} der · die · das`),
         loadComponent: () =>
           import('./pages/articles/articles').then((m) => m.Articles),
       },
+      ...SECTIONS.filter((s) => s.comingSoon).map(comingSoon),
       {
         path: 'exams',
         title: site('Exam preparation'),
         loadComponent: () => import('./pages/exams/exams').then((m) => m.Exams),
       },
-      comingSoon(
-        'grammar',
-        'Grammar',
-        'ব্যাকরণ',
-        'Grammar topics with Bengali explanations and practice arrive with the Content service.',
-      ),
-      comingSoon(
-        'tutorials',
-        'Tutorials',
-        'টিউটোরিয়াল',
-        'Video lessons with notes, transcripts and quizzes are on the way.',
-      ),
-      comingSoon(
-        'tests',
-        'Mock exams',
-        'মক পরীক্ষা',
-        'Timed mock exams in Goethe, telc and ÖSD format arrive with the Assessment service.',
+      toCurrentLevel('vocabulary', 'vocabulary'),
+      toCurrentLevel('review', 'flashcards'),
+      toCurrentLevel('flashcards', 'flashcards'),
+      toCurrentLevel('articles', 'articles'),
+      ...SECTIONS.filter((s) => s.id !== 'vocabulary').map((s) =>
+        toCurrentLevel(s.id, s.id),
       ),
     ],
   },

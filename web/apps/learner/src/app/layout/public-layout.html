@@ -1,15 +1,11 @@
 <header class="head">
   <div class="wrap head-inner">
     <ds-logo />
-    <nav class="links" aria-label="Main">
-      <a routerLink="/levels">Levels</a>
-      <a routerLink="/levels/A1/vocabulary">Vocabulary</a>
-      <a routerLink="/review">Review</a>
-      <a routerLink="/exams">Exam prep</a>
-    </nav>
     <div class="actions">
       @if (user(); as user) {
-      <a class="btn btn-board btn-sm" routerLink="/dashboard">Continue learning</a>
+      <a class="btn btn-board btn-sm" routerLink="/dashboard"
+        >Continue learning</a
+      >
       } @else {
       <a
         class="btn btn-board-ghost btn-sm login"
@@ -39,8 +35,8 @@
     <div>
       <h2>Learn</h2>
       <a routerLink="/levels/A1/vocabulary">Vocabulary</a>
-      <a routerLink="/review">Flashcard review</a>
-      <a routerLink="/articles">der · die · das trainer</a>
+      <a routerLink="/levels/A1/flashcards">Flashcards</a>
+      <a routerLink="/levels/A1/articles">der · die · das trainer</a>
       <a routerLink="/exams">Exam preparation</a>
     </div>
     <div>

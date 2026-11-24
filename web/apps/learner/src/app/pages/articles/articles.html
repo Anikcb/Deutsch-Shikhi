@@ -1,28 +1,32 @@
+@if (level(); as lv) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> /
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> /
+  <a [routerLink]="['/levels', lv.code, 'vocabulary']">Vocabulary</a> / der ·
+  die · das
+</nav>
+
 <div class="page-head">
   <div>
-    <h1>der · die · das</h1>
-    <p class="bn-display">আর্টিকেল অনুশীলন · real {{ level() }} nouns</p>
-  </div>
-  <div class="seg" role="group" aria-label="Level">
-    <button
-      type="button"
-      [attr.aria-pressed]="level() === 'A1'"
-      (click)="setLevel('A1')"
-    >
-      A1
-    </button>
-    <button
-      type="button"
-      [attr.aria-pressed]="level() === 'A2'"
-      (click)="setLevel('A2')"
-    >
-      A2
-    </button>
+    <h1>{{ lv.code }} der · die · das</h1>
+    <p class="bn-display">আর্টিকেল অনুশীলন · real {{ lv.code }} nouns</p>
   </div>
 </div>
 
-@if (words.isLoading()) {
-<p class="muted">Loading {{ level() }} nouns…</p>
+@if (!lv.hasVocabulary) {
+<section class="card trainer">
+  <span class="chip c-gold">Coming soon</span>
+  <h2>{{ lv.code }} nouns are being prepared</h2>
+  <p class="muted">
+    This level gets its own word list soon. Every level keeps its own words, so
+    nothing from another level shows up here.
+  </p>
+  <a class="btn btn-accent" [routerLink]="['/levels', lv.code]"
+    >Back to {{ lv.code }}</a
+  >
+</section>
+} @else if (words.isLoading()) {
+<p class="muted">Loading {{ lv.code }} nouns…</p>
 } @else if (words.error()) {
 <div class="card panel">
   <h2>Nouns could not be loaded</h2>
@@ -41,7 +45,9 @@
     <button type="button" class="btn btn-accent" (click)="restart()">
       Play another round
     </button>
-    <a class="btn btn-ghost" routerLink="/review">Review flashcards</a>
+    <a class="btn btn-ghost" [routerLink]="['/levels', lv.code, 'flashcards']"
+      >{{ lv.code }} flashcards</a
+    >
   </div>
 </section>
 } @else if (noun(); as n) {
@@ -80,5 +86,11 @@
     Next noun
   </button>
   }
+</section>
+} } @else {
+<section class="card trainer">
+  <h1>Level not found</h1>
+  <p class="muted">Choose one of the six levels from A1 to C2.</p>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
 </section>
 }

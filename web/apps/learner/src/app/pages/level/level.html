@@ -13,9 +13,21 @@
     <p class="bn-display">{{ level.nameBn }} · {{ level.name }}</p>
   </div>
   @if (level.hasVocabulary) {
-  <a class="btn btn-brand" [routerLink]="['/levels', level.code, 'vocabulary']"
-    >Open {{ level.code }} vocabulary</a
-  >
+  <div class="head-actions">
+    <a
+      class="btn btn-brand"
+      [routerLink]="['/levels', level.code, 'vocabulary']"
+      >{{ level.code }} vocabulary</a
+    >
+    <a
+      class="btn btn-accent"
+      [routerLink]="['/levels', level.code, 'flashcards']"
+      ><ds-icon name="repeat" [size]="18" />Flashcards</a
+    >
+    <a class="btn btn-ghost" [routerLink]="['/levels', level.code, 'articles']"
+      ><ds-icon name="tag" [size]="18" />der · die · das</a
+    >
+  </div>
   } @else {
   <span class="chip c-gold big-chip">Coming next</span>
   }
@@ -72,6 +84,6 @@
 <section class="card panel not-found">
   <h1>Level not found</h1>
   <p class="muted">Choose one of the six levels from A1 to C2.</p>
-  <a routerLink="/levels/A1" class="btn btn-accent">Go to A1</a>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
 </section>
 }

@@ -4,10 +4,13 @@ import {
   Component,
   computed,
   effect,
+  input,
+  linkedSignal,
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Article, articleRule } from '../../data/articles';
+import { findLevel } from '../../data/levels';
 import { VocabularyEntry, vocabularyUrl } from '../../data/vocabulary';
 
 const ROUND = 10;
@@ -29,7 +32,7 @@ export function pickNouns(
   return pool.slice(0, count);
 }
 
-/** der / die / das drill on real nouns, with the gender rule explained in Bengali. */
+/** der / die / das drill on one level's nouns, with the gender rule explained in Bengali. */
 @Component({
   selector: 'ds-articles',
   imports: [RouterLink],
@@ -38,12 +41,20 @@ export function pickNouns(
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Articles {
-  protected readonly level = signal<'A1' | 'A2'>('A1');
-  protected readonly words = httpResource<VocabularyEntry[]>(() =>
-    vocabularyUrl(this.level()),
-  );
+  /** Bound from the :code route parameter. */
+  readonly code = input<string>();
 
-  protected readonly deck = signal<VocabularyEntry[] | null>(null);
+  protected readonly level = computed(() => findLevel(this.code()));
+  protected readonly words = httpResource<VocabularyEntry[]>(() => {
+    const level = this.level();
+    return level?.hasVocabulary ? vocabularyUrl(level.code) : undefined;
+  });
+
+  /** This round's nouns; a new level (same page, other :code) starts over. */
+  protected readonly deck = linkedSignal<unknown, VocabularyEntry[] | null>({
+    source: this.level,
+    computation: () => null,
+  });
   protected readonly index = signal(0);
   protected readonly picked = signal<Article | null>(null);
   protected readonly score = signal(0);
@@ -63,12 +74,6 @@ export class Articles {
     effect(() => {
       if (this.deck() === null && this.words.hasValue()) this.restart();
     });
-  }
-
-  protected setLevel(level: 'A1' | 'A2'): void {
-    if (level === this.level()) return;
-    this.level.set(level);
-    this.deck.set(null);
   }
 
   protected restart(): void {

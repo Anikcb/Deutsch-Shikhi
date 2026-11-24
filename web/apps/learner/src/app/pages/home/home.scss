@@ -218,8 +218,14 @@ h1 em {
 // ---------- Tickets ----------
 .tickets {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 18px;
+}
+
+@media (max-width: 1240px) {
+  .tickets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 1000px) {

@@ -5,12 +5,15 @@ import {
   computed,
   effect,
   inject,
+  input,
+  linkedSignal,
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ReviewStore, cardKey } from '../../data/review-store';
 import { ProgressSync } from '../../data/progress-sync';
 import { AuthService } from '@deutsch-shikhi/shared/api';
+import { findLevel } from '../../data/levels';
 import { DAY, Grade, buildSession, nextLabel } from '../../data/srs';
 import {
   VocabularyEntry,
@@ -26,7 +29,10 @@ const GRADES: readonly { id: Grade; label: string; key: string }[] = [
   { id: 'easy', label: 'Easy', key: '4' },
 ];
 
-/** Flashcard review with spaced repetition. Progress syncs to the account when signed in. */
+/**
+ * Flashcards for one level's words (/levels/A1/flashcards), with spaced repetition.
+ * Progress syncs to the account when signed in.
+ */
 @Component({
   selector: 'ds-review',
   imports: [RouterLink, Icon],
@@ -40,12 +46,20 @@ export class Review {
   private readonly sync = inject(ProgressSync);
   protected readonly signedIn = inject(AuthService).user;
 
-  protected readonly level = signal<'A1' | 'A2'>('A1');
-  protected readonly words = httpResource<VocabularyEntry[]>(() =>
-    vocabularyUrl(this.level()),
-  );
+  /** Bound from the :code route parameter. */
+  readonly code = input<string>();
 
-  protected readonly session = signal<VocabularyEntry[] | null>(null);
+  protected readonly level = computed(() => findLevel(this.code()));
+  protected readonly words = httpResource<VocabularyEntry[]>(() => {
+    const level = this.level();
+    return level?.hasVocabulary ? vocabularyUrl(level.code) : undefined;
+  });
+
+  /** The cards of this session; a new level (same page, other :code) starts over. */
+  protected readonly session = linkedSignal<unknown, VocabularyEntry[] | null>({
+    source: this.level,
+    computation: () => null,
+  });
   protected readonly index = signal(0);
   protected readonly flipped = signal(false);
   protected readonly counts = signal<Record<Grade, number>>({
@@ -72,7 +86,7 @@ export class Review {
   protected readonly stats = computed(() => {
     const now = Date.now();
     const states = this.store.states();
-    const prefix = this.level() + ':';
+    const prefix = this.level()?.code + ':';
     let due = 0;
     let learned = 0;
     let tomorrow = 0;
@@ -90,12 +104,6 @@ export class Review {
     effect(() => {
       if (this.session() === null && this.words.hasValue()) this.startSession();
     });
-  }
-
-  protected setLevel(level: 'A1' | 'A2'): void {
-    if (level === this.level()) return;
-    this.level.set(level);
-    this.session.set(null);
   }
 
   protected startSession(): void {

@@ -14,26 +14,20 @@
     <p class="bn-display">শব্দভান্ডার</p>
     }
   </div>
-  <nav class="seg" aria-label="Level">
-    @for (code of levelCodes; track code) {
-    <a
-      [routerLink]="['/levels', code, 'vocabulary']"
-      routerLinkActive
-      ariaCurrentWhenActive="page"
-      >{{ code }}@if (levelCount(code); as count) { · {{ count }} }</a
-    >
-    }
-  </nav>
 </div>
 
+@if (level()?.hasVocabulary) {
 <div class="quick">
-  <a class="btn btn-accent" routerLink="/review"
-    ><ds-icon name="repeat" [size]="20" />Review words</a
+  <a
+    class="btn btn-accent"
+    [routerLink]="['/levels', level()!.code, 'flashcards']"
+    ><ds-icon name="repeat" [size]="20" />{{ level()!.code }} flashcards</a
   >
-  <a class="btn btn-ghost" routerLink="/articles"
+  <a class="btn btn-ghost" [routerLink]="['/levels', level()!.code, 'articles']"
     ><ds-icon name="tag" [size]="20" />der · die · das drill</a
   >
 </div>
+}
 
 <section class="vocab">
   <div>
@@ -48,9 +42,11 @@
     <div class="card empty">
       <span class="chip c-gold">Coming soon</span>
       <h2>{{ level()!.code }} vocabulary is being prepared</h2>
-      <p class="muted">Start with the A1 list while we add more words.</p>
-      <a [routerLink]="['/levels', 'A1', 'vocabulary']" class="btn btn-accent"
-        >A1 vocabulary</a
+      <p class="muted">
+        This level gets its own word list soon. Every level keeps its own words.
+      </p>
+      <a [routerLink]="['/levels', level()!.code]" class="btn btn-accent"
+        >Back to {{ level()!.code }}</a
       >
     </div>
     } @else {

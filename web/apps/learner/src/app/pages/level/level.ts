@@ -27,16 +27,15 @@ export class LevelPage {
   protected readonly previous = computed(() => this.neighbour(-1));
   protected readonly next = computed(() => this.neighbour(1));
 
-  /** Vocabulary opens the level's word list; other sections their overview page. */
+  /** Every section lives inside the level: /levels/A1/grammar holds A1 grammar only. */
   protected sectionLink(section: Section): unknown[] {
-    const level = this.level();
-    return section.id === 'vocabulary' && level
-      ? ['/levels', level.code, 'vocabulary']
-      : ['/', section.id];
+    return ['/levels', this.level()?.code, section.id];
   }
 
   protected isAvailable(section: Section): boolean {
-    return section.id === 'vocabulary' && !!this.level()?.hasVocabulary;
+    const level = this.level();
+    if (section.id === 'vocabulary') return !!level?.hasVocabulary;
+    return false;
   }
 
   private neighbour(step: number) {

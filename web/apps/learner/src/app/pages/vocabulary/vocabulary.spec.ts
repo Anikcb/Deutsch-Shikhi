@@ -80,10 +80,6 @@ describe('VocabularyPage', () => {
     await harness.navigateByUrl(url, VocabularyPage);
     http = TestBed.inject(HttpTestingController);
     const level = url.split('/')[2].split('?')[0].toUpperCase();
-    http.expectOne('/api/content/levels').flush([
-      { code: 'A1', entries: 3, topics: [] },
-      { code: 'A2', entries: 2, topics: [] },
-    ]);
     const request = http.expectOne(`/api/content/levels/${level}/vocabulary`);
     if (data) {
       request.flush(data);
@@ -118,13 +114,14 @@ describe('VocabularyPage', () => {
     expect(el().querySelector('h1')?.textContent).toContain('A1 Vocabulary');
   });
 
-  it('shows the word count of each level from the Content service', async () => {
-    await open('/levels/A1/vocabulary', WORDS);
+  it('stays inside its level: no level switch, practice links to the same level', async () => {
+    await open('/levels/A2/vocabulary', WORDS);
 
-    const levelLinks = Array.from(el().querySelectorAll('nav.seg a')).map((a) =>
-      a.textContent?.replace(/\s+/g, ' ').trim(),
+    expect(el().querySelector('nav.seg')).toBeNull();
+    const practice = Array.from(el().querySelectorAll('.quick a')).map((a) =>
+      a.getAttribute('href'),
     );
-    expect(levelLinks).toEqual(['A1 · 3', 'A2 · 2']);
+    expect(practice).toEqual(['/levels/A2/flashcards', '/levels/A2/articles']);
   });
 
   it('searches German, Bengali and English', async () => {

@@ -2,10 +2,24 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "aspire",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": [
+        "run",
+        "--project",
+        "src/aspire/DeutschShikhi.AppHost",
+        "--launch-profile",
+        "http"
+      ],
+      "port": 15039,
+      "autoPort": false
+    },
+    {
       "name": "learner",
       "runtimeExecutable": "sh",
       "runtimeArgs": ["-c", "cd web && npx nx serve learner"],
-      "port": 4200
+      "port": 4200,
+      "autoPort": false
     }
   ]
 }
