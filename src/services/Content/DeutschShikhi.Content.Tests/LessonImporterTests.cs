@@ -116,5 +116,22 @@ public sealed class LessonImporterTests(EmptyContentApiFactory factory) : IClass
         Assert.Equal("/lines/0/speaker", speaker.Location);
     }
 
+    [Fact]
+    public async Task E_a_reading_word_must_be_in_the_text_and_belong_to_one_entry()
+    {
+        var reading = CopyOf(LessonKinds.Reading);
+        Edit(reading, "zimmer-frei", lesson =>
+        {
+            lesson["words"]![0]!["forms"] = new JsonArray("Zimmmer"); // typo: not in the text
+            lesson["words"]![2]!["forms"] = new JsonArray("Studentinnen", "frei"); // "frei" is words/1's
+        });
+
+        var report = await ImportAsync(LessonKinds.Reading, reading);
+
+        Assert.Equal(
+            [("/words/0/forms", "'Zimmmer' is not a word of the text."), ("/words/2/forms", "'frei' is already a form of /words/1.")],
+            report.Problems.Select(p => (p.Location, p.Message)));
+    }
+
     public void Dispose() => Directory.Delete(workDirectory, recursive: true);
 }

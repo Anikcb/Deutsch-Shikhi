@@ -1,0 +1,101 @@
+{
+  "slug": "eine-postkarte-aus-berlin",
+  "level": "A1",
+  "title": { "en": "A postcard from Berlin", "bn": "বার্লিন থেকে একটি পোস্টকার্ড" },
+  "summary": {
+    "en": "Sabbir writes to his friend about a weekend in Berlin.",
+    "bn": "সাব্বির তার বন্ধুকে বার্লিনে কাটানো একটি সপ্তাহান্তের কথা লেখে।"
+  },
+  "textType": "postcard",
+  "paragraphs": [
+    {
+      "de": "Lieber Jonas,",
+      "en": "Dear Jonas,",
+      "bn": "প্রিয় ইয়োনাস,"
+    },
+    {
+      "de": "viele Grüße aus Berlin! Ich bin mit meinem Cousin hier. Wir bleiben drei Tage. Unser Hotel ist klein, aber sehr schön und nicht teuer.",
+      "en": "Greetings from Berlin! I am here with my cousin. We are staying three days. Our hotel is small, but very nice and not expensive.",
+      "bn": "বার্লিন থেকে শুভেচ্ছা! আমি আমার কাজিনের সাথে এখানে এসেছি। আমরা তিন দিন থাকব। আমাদের হোটেলটা ছোট, কিন্তু খুব সুন্দর আর দামি না।"
+    },
+    {
+      "de": "Gestern waren wir am Brandenburger Tor und im Museum. Heute regnet es leider, und es ist kalt. Wir trinken jetzt Tee in einem Café.",
+      "en": "Yesterday we were at the Brandenburg Gate and in the museum. Today it is raining, unfortunately, and it is cold. We are now drinking tea in a café.",
+      "bn": "গতকাল আমরা ব্রান্ডেনবুর্গ গেটে আর জাদুঘরে গিয়েছিলাম। আজ দুঃখের বিষয় বৃষ্টি হচ্ছে, আর ঠান্ডা। আমরা এখন একটা ক্যাফেতে চা খাচ্ছি।"
+    },
+    {
+      "de": "Morgen fahren wir mit dem Schiff auf der Spree. Am Montag bin ich wieder in München.",
+      "en": "Tomorrow we are going on a boat on the Spree. On Monday I'll be back in Munich.",
+      "bn": "আগামীকাল আমরা স্প্রে নদীতে জাহাজে ঘুরব। সোমবার আমি আবার মিউনিখে ফিরব।"
+    },
+    {
+      "de": "Bis bald!\nDein Sabbir",
+      "en": "See you soon!\nYours, Sabbir",
+      "bn": "শিগগিরই দেখা হবে!\nতোমার সাব্বির"
+    }
+  ],
+  "words": [
+    { "forms": ["Grüße"], "word": "Gruß", "article": "der", "level": "A1", "en": "greeting", "bn": "শুভেচ্ছা" },
+    { "forms": ["Cousin"], "word": "Cousin", "article": "der", "level": "A1", "en": "cousin (male)", "bn": "কাজিন (ছেলে)" },
+    { "forms": ["bleiben"], "word": "bleiben", "level": "A1", "en": "to stay", "bn": "থাকা" },
+    { "forms": ["Tage"], "word": "Tag", "article": "der", "level": "A1", "en": "day", "bn": "দিন" },
+    { "forms": ["Hotel"], "word": "Hotel", "article": "das", "level": "A1", "en": "hotel", "bn": "হোটেল" },
+    { "forms": ["klein"], "word": "klein", "level": "A1", "en": "small", "bn": "ছোট" },
+    { "forms": ["schön"], "word": "schön", "level": "A1", "en": "nice, beautiful", "bn": "সুন্দর" },
+    { "forms": ["teuer"], "word": "teuer", "level": "A1", "en": "expensive", "bn": "দামি" },
+    { "forms": ["gestern"], "word": "gestern", "level": "A1", "en": "yesterday", "bn": "গতকাল" },
+    { "forms": ["waren"], "word": "sein (waren = were)", "level": "A1", "en": "to be (were)", "bn": "হওয়া, থাকা (waren = ছিলাম)" },
+    { "forms": ["Tor"], "word": "Tor", "article": "das", "level": "A2", "en": "gate", "bn": "ফটক, গেট" },
+    { "forms": ["Museum"], "word": "Museum", "article": "das", "level": "A1", "en": "museum", "bn": "জাদুঘর" },
+    { "forms": ["heute"], "word": "heute", "level": "A1", "en": "today", "bn": "আজ" },
+    { "forms": ["regnet"], "word": "regnen", "level": "A1", "en": "to rain", "bn": "বৃষ্টি হওয়া" },
+    { "forms": ["leider"], "word": "leider", "level": "A1", "en": "unfortunately", "bn": "দুঃখের বিষয়" },
+    { "forms": ["kalt"], "word": "kalt", "level": "A1", "en": "cold", "bn": "ঠান্ডা" },
+    { "forms": ["trinken"], "word": "trinken", "level": "A1", "en": "to drink", "bn": "পান করা" },
+    { "forms": ["morgen"], "word": "morgen", "level": "A1", "en": "tomorrow", "bn": "আগামীকাল" },
+    { "forms": ["Schiff"], "word": "Schiff", "article": "das", "level": "A1", "en": "ship, boat", "bn": "জাহাজ" },
+    { "forms": ["wieder"], "word": "wieder", "level": "A1", "en": "again, back", "bn": "আবার" },
+    { "forms": ["bald"], "word": "bald", "level": "A1", "en": "soon", "bn": "শিগগিরই" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Mit wem ist Sabbir in Berlin?",
+      "options": ["Mit Jonas", "Mit seinem Cousin", "Allein"],
+      "answer": 1,
+      "explain": { "en": "\"Ich bin mit meinem Cousin hier.\"", "bn": "\"mit meinem Cousin\" (কাজিনের সাথে)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Das Hotel ist groß und teuer.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"Unser Hotel ist klein, aber sehr schön und nicht teuer.\"", "bn": "হোটেল ছোট আর দামি না: \"klein … nicht teuer\"।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie ist das Wetter heute?",
+      "options": ["Sonnig und warm", "Es regnet und ist kalt.", "Es schneit."],
+      "answer": 1,
+      "explain": { "en": "\"Heute regnet es leider, und es ist kalt.\"", "bn": "\"Heute regnet es leider, und es ist kalt.\" (বৃষ্টি আর ঠান্ডা)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was machen sie morgen?",
+      "options": ["Sie gehen ins Museum.", "Sie fahren mit dem Schiff.", "Sie fahren nach München."],
+      "answer": 1,
+      "explain": {
+        "en": "\"Morgen fahren wir mit dem Schiff auf der Spree.\" The museum was yesterday; Munich is on Monday.",
+        "bn": "\"Morgen fahren wir mit dem Schiff.\" জাদুঘর ছিল গতকাল; মিউনিখ সোমবার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sabbir wohnt in München.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "explain": { "en": "\"Am Montag bin ich wieder in München.\" – he goes back home.", "bn": "\"wieder in München\" – সে বাসায় ফিরে যায়।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

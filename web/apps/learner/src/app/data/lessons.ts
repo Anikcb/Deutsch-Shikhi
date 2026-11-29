@@ -1,6 +1,6 @@
 /** Lessons from the Content service; the shapes follow content-samples/<kind>/<kind>.schema.json. */
 
-export type LessonKind = 'grammar' | 'listening';
+export type LessonKind = 'grammar' | 'listening' | 'reading';
 
 /** The same text in English and Bengali. German inside may be marked **bold**. */
 export interface LessonText {
@@ -75,6 +75,90 @@ export interface ListeningLesson {
   lines: DialogueLine[];
   questions: ChoiceExercise[];
   needsReview?: string[];
+}
+
+export type TextType =
+  | 'email'
+  | 'message'
+  | 'notice'
+  | 'ad'
+  | 'story'
+  | 'postcard'
+  | 'schedule';
+
+/** A word the learner can tap; forms are the spellings in the text. */
+export interface ReadingWord {
+  forms: string[];
+  word: string;
+  article?: 'der' | 'die' | 'das';
+  level: string;
+  en: string;
+  bn: string;
+}
+
+export interface ReadingLesson {
+  slug: string;
+  level: string;
+  title: LessonText;
+  summary: LessonText;
+  textType: TextType;
+  /** One paragraph (or line of a notice) each; "\n" inside breaks the line. */
+  paragraphs: { de: string; en: string; bn: string }[];
+  words: ReadingWord[];
+  questions: ChoiceExercise[];
+  needsReview?: string[];
+}
+
+/** A piece of a paragraph: a word (with its entry when it can be tapped) or what lies between words. */
+export interface TextPiece {
+  text: string;
+  word?: ReadingWord;
+}
+
+/** Same rule as the Content importer: letters, with inner hyphens (S-Bahn). */
+const TEXT_WORD = /\p{L}+(?:-\p{L}+)*/gu;
+
+/** Looks words up by any of their forms, ignoring case. */
+export function wordIndex(words: ReadingWord[]): Map<string, ReadingWord> {
+  const index = new Map<string, ReadingWord>();
+  for (const word of words)
+    for (const form of word.forms) index.set(form.toLocaleLowerCase('de'), word);
+  return index;
+}
+
+/** Splits German text into words and the spaces and punctuation between them. */
+export function textPieces(
+  text: string,
+  index: Map<string, ReadingWord>,
+): TextPiece[] {
+  const pieces: TextPiece[] = [];
+  let last = 0;
+  for (const match of text.matchAll(TEXT_WORD)) {
+    const start = match.index ?? 0;
+    if (start > last) pieces.push({ text: text.slice(last, start) });
+    pieces.push({
+      text: match[0],
+      word: index.get(match[0].toLocaleLowerCase('de')),
+    });
+    last = start + match[0].length;
+  }
+  if (last < text.length) pieces.push({ text: text.slice(last) });
+  return pieces;
+}
+
+/** How many of a text's key words belong to each level, in level order. */
+export function wordLevels(
+  words: ReadingWord[],
+): { level: string; count: number; share: number }[] {
+  const counts = new Map<string, number>();
+  for (const w of words) counts.set(w.level, (counts.get(w.level) ?? 0) + 1);
+  return [...counts.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([level, count]) => ({
+      level,
+      count,
+      share: Math.round((count / words.length) * 100),
+    }));
 }
 
 export function lessonsUrl(kind: LessonKind, level: string): string {

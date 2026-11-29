@@ -13,7 +13,7 @@ import { findLevel } from '../../data/levels';
 import { findSection } from '../../data/sections';
 import { Icon } from '../../shared/icon';
 
-/** A level's grammar or listening lessons (/levels/A1/grammar), with what is already done. */
+/** A level's grammar, reading or listening lessons (/levels/A1/grammar), with what is already done. */
 @Component({
   selector: 'ds-lesson-list',
   imports: [RouterLink, Icon],
@@ -83,7 +83,7 @@ import { Icon } from '../../shared/icon';
                     <span class="chip c-blue"
                       >{{ lesson.exercises }}
                       {{
-                        kind() === 'listening' ? 'questions' : 'exercises'
+                        kind() === 'grammar' ? 'exercises' : 'questions'
                       }}</span
                     >
                   }
@@ -195,10 +195,16 @@ export class LessonListPage {
       : 0,
   );
 
-  protected readonly intro = computed(() =>
-    this.kind() === 'listening'
-      ? 'Listen to everyday German, then answer questions. Turn on the transcript only when you need it.'
-      : 'One topic at a time: a short explanation in Bengali and English, examples, then exercises.',
+  protected readonly intro = computed(
+    () =>
+      ({
+        grammar:
+          'One topic at a time: a short explanation in Bengali and English, examples, then exercises.',
+        reading:
+          'Everyday texts like the ones in the exam: emails, messages, notices and ads. Tap a word for its meaning, then answer the questions.',
+        listening:
+          'Listen to everyday German, then answer questions. Turn on the transcript only when you need it.',
+      })[this.kind()],
   );
 
   protected result(lesson: LessonSummary) {

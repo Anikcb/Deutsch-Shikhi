@@ -1,0 +1,2735 @@
+[
+  {
+    "word": "Gebiet",
+    "article": "das",
+    "plural": "Gebiete",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "এলাকা, অঞ্চল",
+      "en": "area, region"
+    },
+    "examples": [
+      {
+        "de": "Das Gebiet Hessens ist kleiner als das Bayerns."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gebiet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verschwendung",
+    "article": "die",
+    "plural": "Verschwendungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "অপচয়",
+      "en": "waste"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verschwendung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Überschwemmung",
+    "article": "die",
+    "plural": "Überschwemmungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বন্যা",
+      "en": "flood"
+    },
+    "examples": [
+      {
+        "de": "Die Überschwemmung richtete in der Umgebung viele Schäden an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cberschwemmung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Biene",
+    "article": "die",
+    "plural": "Bienen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মৌমাছি",
+      "en": "bee"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Biene",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Feld",
+    "article": "das",
+    "plural": "Felder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মাঠ, ক্ষেত্র",
+      "en": "field"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wiese",
+    "article": "die",
+    "plural": "Wiesen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তৃণভূমি",
+      "en": "meadow"
+    },
+    "examples": [
+      {
+        "de": "Auf der Wiese vor unserem Haus kann man gut Frisbee spielen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wiese",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hitze",
+    "article": "die",
+    "plural": "Hitzen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তীব্র গরম",
+      "en": "heat"
+    },
+    "examples": [
+      {
+        "de": "Bei dieser Hitze kann man nicht arbeiten!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hitze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hitzewelle",
+    "article": "die",
+    "plural": "Hitzewellen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তাপপ্রবাহ",
+      "en": "heatwave"
+    },
+    "examples": [
+      {
+        "de": "Bei der letzten Hitzewelle starben viele Menschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hitzewelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klima",
+    "article": "das",
+    "plural": "Klimas",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "জলবায়ু",
+      "en": "climate"
+    },
+    "examples": [
+      {
+        "de": "Das Klima ist nächst der Bodenart wichtigster Umweltfaktor für alle Organismen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klima",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Niederschlag",
+    "article": "der",
+    "plural": "Niederschläge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৃষ্টিপাত",
+      "en": "precipitation"
+    },
+    "examples": [
+      {
+        "de": "Täglich wird mehrmals die Menge des Niederschlags bestimmt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Niederschlag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sturm",
+    "article": "der",
+    "plural": "Stürme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ঝড়",
+      "en": "storm"
+    },
+    "examples": [
+      {
+        "de": "Ein Sturm ist ein Wind der Stärke 9 bis 11 auf der Beaufort-Skala."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sturm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unwetter",
+    "article": "das",
+    "plural": "Unwetter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "দুর্যোগপূর্ণ আবহাওয়া",
+      "en": "severe weather"
+    },
+    "examples": [
+      {
+        "de": "Das Unwetter setzte unseren Keller unter Wasser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unwetter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Temperaturschwankung",
+    "article": "die",
+    "plural": "Temperaturschwankungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তাপমাত্রার ওঠানামা",
+      "en": "temperature fluctuation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Temperaturschwankung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wetterlage",
+    "article": "die",
+    "plural": "Wetterlagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আবহাওয়ার অবস্থা",
+      "en": "weather situation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetterlage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wetterumschwung",
+    "article": "der",
+    "plural": "Wetterumschwünge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "হঠাৎ আবহাওয়ার পরিবর্তন",
+      "en": "sudden change in the weather"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetterumschwung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entwurzeln",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "শিকড়সহ উপড়ে ফেলা",
+      "en": "to uproot"
+    },
+    "examples": [
+      {
+        "de": "Der Sturm entwurzelte selbst starke Bäume."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entwurzele",
+        "du": "entwurzelst",
+        "er": "entwurzelt",
+        "wir": "entwurzeln",
+        "ihr": "entwurzelt",
+        "sie": "entwurzeln"
+      },
+      "praeteritum": "entwurzelte",
+      "partizip2": "entwurzelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entwurzeln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gefrieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "জমে বরফ হওয়া",
+      "en": "to freeze"
+    },
+    "examples": [
+      {
+        "de": "Meerwasser gefriert erst deutlich unter null Grad."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gefriere",
+        "du": "gefrierst",
+        "er": "gefriert",
+        "wir": "gefrieren",
+        "ihr": "gefriert",
+        "sie": "gefrieren"
+      },
+      "praeteritum": "gefror",
+      "partizip2": "gefroren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gefrieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Regenfall",
+    "article": "der",
+    "plural": "Regenfälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৃষ্টিপাত",
+      "en": "rainfall"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regenfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abgas",
+    "article": "das",
+    "plural": "Abgase",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গাড়ির ধোঁয়া",
+      "en": "exhaust fumes"
+    },
+    "examples": [
+      {
+        "de": "Durch Abgase stand eine Wolke von Smog über der Stadt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abgas",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Belastung",
+    "article": "die",
+    "plural": "Belastungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "চাপ, দূষণ",
+      "en": "burden, pollution"
+    },
+    "examples": [
+      {
+        "de": "Ein schwerer Sack ist eine Belastung für mich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Belastung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "CO2",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কার্বন ডাই অক্সাইড",
+      "en": "CO2"
+    },
+    "examples": [
+      {
+        "de": "Der Ausstoß großer Mengen an CO2 in die Atmosphäre führt zur Klimaerwärmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/CO2",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich erwärmen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গরম হয়ে ওঠা",
+      "en": "to warm up"
+    },
+    "examples": [
+      {
+        "de": "Das Fleisch soll ganz langsam erwärmt werden."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erwärme mich",
+        "du": "erwärmst dich",
+        "er": "erwärmt sich",
+        "wir": "erwärmen uns",
+        "ihr": "erwärmt euch",
+        "sie": "erwärmen sich"
+      },
+      "praeteritum": "erwärmte",
+      "partizip2": "erwärmt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erw%C3%A4rmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gletscher",
+    "article": "der",
+    "plural": "Gletscher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "হিমবাহ",
+      "en": "glacier"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gletscher",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "global",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৈশ্বিক",
+      "en": "global"
+    },
+    "examples": [
+      {
+        "de": "Der Klimawandel ist ein globales Ereignis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/global",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "globale Erwärmung",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৈশ্বিক উষ্ণায়ন",
+      "en": "global warming"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klimaprognose",
+    "article": "die",
+    "plural": "Klimaprognosen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "জলবায়ুর পূর্বাভাস",
+      "en": "climate forecast"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klimaprognose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klimawandel",
+    "article": "der",
+    "plural": "Klimawandel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "জলবায়ু পরিবর্তন",
+      "en": "climate change"
+    },
+    "examples": [
+      {
+        "de": "Allgemein bedeutet der Klimawandel die Veränderungen des Erdklimas."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klimawandel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meeresspiegel",
+    "article": "der",
+    "plural": "Meeresspiegel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "সমুদ্রপৃষ্ঠের উচ্চতা",
+      "en": "sea level"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Meeresspiegel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schmelzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গলে যাওয়া",
+      "en": "to melt"
+    },
+    "examples": [
+      {
+        "de": "Butter schmilzt in der Sonne."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "schmelze",
+        "du": "schmilzt",
+        "er": "schmilzt",
+        "wir": "schmelzen",
+        "ihr": "schmelzt",
+        "sie": "schmelzen"
+      },
+      "praeteritum": "schmolz",
+      "partizip2": "geschmolzen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmelzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umweltbelastung",
+    "article": "die",
+    "plural": "Umweltbelastungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশ দূষণ",
+      "en": "environmental pollution"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umweltbelastung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erde",
+    "article": "die",
+    "plural": "Erden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পৃথিবী, মাটি",
+      "en": "earth"
+    },
+    "examples": [
+      {
+        "de": "Er steht mit beiden Füßen auf der Erde."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Insekt",
+    "article": "das",
+    "plural": "Insekten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পোকামাকড়",
+      "en": "insect"
+    },
+    "examples": [
+      {
+        "de": "Ein Käfer ist ebenso wie eine Libelle ein Insekt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Insekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müll trennen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আবর্জনা আলাদা করা",
+      "en": "to separate rubbish"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Planet",
+    "article": "der",
+    "plural": "Planeten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গ্রহ",
+      "en": "planet"
+    },
+    "examples": [
+      {
+        "de": "Jupiter ist der größte Planet im Sonnensystem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Planet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "recyceln",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "রিসাইকেল করা",
+      "en": "to recycle"
+    },
+    "examples": [
+      {
+        "de": "Glasflaschen werden in Deutschland recycelt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "recycele",
+        "du": "recycelst",
+        "er": "recycelt",
+        "wir": "recyceln",
+        "ihr": "recycelt",
+        "sie": "recyceln"
+      },
+      "praeteritum": "recycelte",
+      "partizip2": "recycelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/recyceln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Recycling",
+    "article": "das",
+    "plural": "Recyclings",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পুনর্ব্যবহার",
+      "en": "recycling"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Recycling",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umweltbewusst",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশ-সচেতন",
+      "en": "environmentally aware"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umweltbewusst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umweltbewusstsein",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশ সচেতনতা",
+      "en": "environmental awareness"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umweltbewusstsein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "umweltschädlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশের জন্য ক্ষতিকর",
+      "en": "harmful to the environment"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/umweltsch%C3%A4dlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umweltschutz",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশ সংরক্ষণ",
+      "en": "environmental protection"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umweltschutz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausstoß",
+    "article": "der",
+    "plural": "Ausstöße",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "নির্গমন",
+      "en": "emission, output"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aussto%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erderwärmung",
+    "article": "die",
+    "plural": "Erderwärmungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৈশ্বিক উষ্ণায়ন",
+      "en": "global warming"
+    },
+    "examples": [
+      {
+        "de": "Die Erderwärmung nimmt drastisch zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erderw%C3%A4rmung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kohle",
+    "article": "die",
+    "plural": "Kohlen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কয়লা, টাকা (কথ্য)",
+      "en": "coal, money (slang)"
+    },
+    "examples": [
+      {
+        "de": "Leg noch etwas mehr Kohle in den Grill!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kohle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verbrennen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পোড়ানো",
+      "en": "to burn"
+    },
+    "examples": [
+      {
+        "de": "Er hat alle Reste des Mülls verbrannt, um keine Entsorgungskosten zu bezahlen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "verbrenne",
+        "du": "verbrennst",
+        "er": "verbrennt",
+        "wir": "verbrennen",
+        "ihr": "verbrennt",
+        "sie": "verbrennen"
+      },
+      "praeteritum": "verbrannte",
+      "partizip2": "verbrannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verbrennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alternative Energie",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বিকল্প শক্তি",
+      "en": "alternative energy"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausstoßen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "নির্গত করা",
+      "en": "to emit"
+    },
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stoße aus",
+        "du": "stößt aus",
+        "er": "stößt aus",
+        "wir": "stoßen aus",
+        "ihr": "stoßt aus",
+        "sie": "stoßen aus"
+      },
+      "praeteritum": "stieß aus",
+      "partizip2": "ausgestoßen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aussto%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Biogas",
+    "article": "das",
+    "plural": "Biogase",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বায়োগ্যাস",
+      "en": "biogas"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Biogas",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erneuerbare Energie",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "নবায়নযোগ্য শক্তি",
+      "en": "renewable energy"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aus etwas gewinnen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কোনো কিছু থেকে কিছু পাওয়া",
+      "en": "to obtain something from something"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Solarzelle",
+    "article": "die",
+    "plural": "Solarzellen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "সোলার সেল",
+      "en": "solar cell"
+    },
+    "examples": [
+      {
+        "de": "Autos mit Solarzellen gibt es schon im Testbetrieb."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Solarzelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonnenenergie",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "সৌরশক্তি",
+      "en": "solar energy"
+    },
+    "examples": [
+      {
+        "de": "Sonnenenergie wird von der Sonne hergestellt und abgestrahlt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonnenenergie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Windenergie",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বায়ুশক্তি",
+      "en": "wind energy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Windenergie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abfall",
+    "article": "der",
+    "plural": "Abfälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আবর্জনা",
+      "en": "waste, rubbish"
+    },
+    "examples": [
+      {
+        "de": "Kannst du bitte den Abfall nach unten bringen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müllkippe",
+    "article": "die",
+    "plural": "Müllkippen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ময়লার ভাগাড়",
+      "en": "rubbish dump"
+    },
+    "examples": [
+      {
+        "de": "Der Betreiber dieser illegalen Müllkippe wird ein saftiges Bußgeld erhalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCllkippe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Restmüll",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "অবশিষ্ট আবর্জনা",
+      "en": "residual waste"
+    },
+    "examples": [
+      {
+        "de": "Der Restmüll kommt in die schwarze Tonne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Restm%C3%BCll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Upcycling",
+    "article": "das",
+    "plural": "Upcyclings",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পুরোনো জিনিস দিয়ে নতুন কিছু বানানো",
+      "en": "upcycling"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Upcycling",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wertstoff",
+    "article": "der",
+    "plural": "Wertstoffe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পুনর্ব্যবহারযোগ্য উপাদান",
+      "en": "recyclable material"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wertstoff",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bär",
+    "article": "der",
+    "plural": "Bären",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ভালুক",
+      "en": "bear"
+    },
+    "examples": [
+      {
+        "de": "Der Bär gilt als blutrünstiges Raubtier, ist aber ein Allesfresser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4r",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Kontinent",
+    "article": "der",
+    "plural": "Kontinente",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মহাদেশ",
+      "en": "continent"
+    },
+    "examples": [
+      {
+        "de": "Europa ist ein Kontinent."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kontinent",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wachsen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বেড়ে ওঠা",
+      "en": "to grow"
+    },
+    "examples": [
+      {
+        "de": "Kleine Kinder wachsen schnell."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wachse",
+        "du": "wächst",
+        "er": "wächst",
+        "wir": "wachsen",
+        "ihr": "wachst",
+        "sie": "wachsen"
+      },
+      "praeteritum": "wuchs",
+      "partizip2": "gewachsen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wachsen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Landwirtschaft",
+    "article": "die",
+    "plural": "Landwirtschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কৃষি",
+      "en": "agriculture"
+    },
+    "examples": [
+      {
+        "de": "In der Landwirtschaft muss man harte körperliche Arbeit verrichten können."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Landwirtschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weinanbau",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আঙুর চাষ",
+      "en": "wine growing"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weinanbau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erdöl",
+    "article": "das",
+    "plural": "Erdöle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "অপরিশোধিত তেল",
+      "en": "crude oil"
+    },
+    "examples": [
+      {
+        "de": "Das Benzin wird aus Erdöl hergestellt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erd%C3%B6l",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ökologisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশগত",
+      "en": "ecological"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%B6kologisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorkommen",
+    "article": "das",
+    "plural": "Vorkommen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মজুদ, উপস্থিতি",
+      "en": "deposit, occurrence"
+    },
+    "examples": [
+      {
+        "de": "Das Vorkommen dieser Krankheit in Deutschland hat einige Mediziner verblüfft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorkommen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewächshaus",
+    "article": "das",
+    "plural": "Gewächshäuser",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গ্রিনহাউস",
+      "en": "greenhouse"
+    },
+    "examples": [
+      {
+        "de": "Im Gewächshaus gedeihen die Pflanzen besonders gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gew%C3%A4chshaus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beißen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কামড়ানো",
+      "en": "to bite"
+    },
+    "examples": [
+      {
+        "de": "Der Nachbarshund hat mich gebissen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beiße",
+        "du": "beißt",
+        "er": "beißt",
+        "wir": "beißen",
+        "ihr": "beißt",
+        "sie": "beißen"
+      },
+      "praeteritum": "biss",
+      "partizip2": "gebissen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bei%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blitz",
+    "article": "der",
+    "plural": "Blitze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বিদ্যুৎ চমক",
+      "en": "lightning, flash"
+    },
+    "examples": [
+      {
+        "de": "An Blitz und Donner erkennt man ein Gewitter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blitz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blitzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বিদ্যুৎ চমকানো, স্পিড ক্যামেরায় ধরা পড়া",
+      "en": "to flash, to be caught by a speed camera"
+    },
+    "examples": [
+      {
+        "de": "Bei Gewittern blitzt es."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "blitze",
+        "du": "blitzt",
+        "er": "blitzt",
+        "wir": "blitzen",
+        "ihr": "blitzt",
+        "sie": "blitzen"
+      },
+      "praeteritum": "blitzte",
+      "partizip2": "geblitzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blitzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blühen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ফুল ফোটা",
+      "en": "to bloom"
+    },
+    "examples": [
+      {
+        "de": "Die Kirschbäume blühen Anfang Mai."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "blühe",
+        "du": "blühst",
+        "er": "blüht",
+        "wir": "blühen",
+        "ihr": "blüht",
+        "sie": "blühen"
+      },
+      "praeteritum": "blühte",
+      "partizip2": "geblüht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bl%C3%BChen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Donner",
+    "article": "der",
+    "plural": "Donner",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বজ্রধ্বনি",
+      "en": "thunder"
+    },
+    "examples": [
+      {
+        "de": "Der Donner nach dem Blitz war gewaltig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Donner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "donnern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বাজ পড়া",
+      "en": "to thunder"
+    },
+    "examples": [
+      {
+        "de": "Es donnert! Ein Gewitter zieht auf!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "donnere",
+        "du": "donnerst",
+        "er": "donnert",
+        "wir": "donnern",
+        "ihr": "donnert",
+        "sie": "donnern"
+      },
+      "praeteritum": "donnerte",
+      "partizip2": "gedonnert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/donnern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entsorgen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ফেলে দেওয়া (নিয়ম মেনে)",
+      "en": "to dispose of"
+    },
+    "examples": [
+      {
+        "de": "Atommüll muss sicher und für ganz lange Zeit entsorgt werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entsorge",
+        "du": "entsorgst",
+        "er": "entsorgt",
+        "wir": "entsorgen",
+        "ihr": "entsorgt",
+        "sie": "entsorgen"
+      },
+      "praeteritum": "entsorgte",
+      "partizip2": "entsorgt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entsorgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ernte",
+    "article": "die",
+    "plural": "Ernten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ফসল",
+      "en": "harvest"
+    },
+    "examples": [
+      {
+        "de": "Die Ernte ist noch im Gange."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ernte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "feucht",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "স্যাঁতসেঁতে",
+      "en": "damp, moist"
+    },
+    "examples": [
+      {
+        "de": "Die Kleidungsstücke sind noch immer etwas feucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/feucht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fließen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "প্রবাহিত হওয়া",
+      "en": "to flow"
+    },
+    "examples": [
+      {
+        "de": "Der Bach fließt nach Süden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fließe",
+        "du": "fließt",
+        "er": "fließt",
+        "wir": "fließen",
+        "ihr": "fließt",
+        "sie": "fließen"
+      },
+      "praeteritum": "floss",
+      "partizip2": "geflossen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/flie%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fressen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "(প্রাণীর) খাওয়া",
+      "en": "to eat (of animals)"
+    },
+    "examples": [
+      {
+        "de": "Der Spatz fraß mir aus der Hand."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fresse",
+        "du": "frisst",
+        "er": "frisst",
+        "wir": "fressen",
+        "ihr": "fresst",
+        "sie": "fressen"
+      },
+      "praeteritum": "fraß",
+      "partizip2": "gefressen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fressen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gebirge",
+    "article": "das",
+    "plural": "Gebirge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পর্বতমালা",
+      "en": "mountains"
+    },
+    "examples": [
+      {
+        "de": "Im Gebirge kann das Wetter schnell umschlagen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gebirge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hageln",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "শিলাবৃষ্টি হওয়া",
+      "en": "to hail"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "hagle",
+        "du": "hagelst",
+        "er": "hagelt",
+        "wir": "hageln",
+        "ihr": "hagelt",
+        "sie": "hageln"
+      },
+      "praeteritum": "hagelte",
+      "partizip2": "gehagelt"
+    },
+    "needsReview": [
+      "verb",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hügel",
+    "article": "der",
+    "plural": "Hügel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "টিলা",
+      "en": "hill"
+    },
+    "examples": [
+      {
+        "de": "Durch die vielen Hügel ist das Radfahren ganz schön anstrengend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%BCgel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hütte",
+    "article": "die",
+    "plural": "Hütten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "কুঁড়েঘর",
+      "en": "hut"
+    },
+    "examples": [
+      {
+        "de": "Die Hütte bietet Schutz vor Regen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%BCtte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Katastrophe",
+    "article": "die",
+    "plural": "Katastrophen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বিপর্যয়",
+      "en": "catastrophe, disaster"
+    },
+    "examples": [
+      {
+        "de": "Die sich anbahnende Katastrophe war nicht mehr zu verhindern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Katastrophe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kraftwerk",
+    "article": "das",
+    "plural": "Kraftwerke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বিদ্যুৎকেন্দ্র",
+      "en": "power station"
+    },
+    "examples": [
+      {
+        "de": "Entweder kaufen wir den Strom oder wir bauen ein neues Kraftwerk."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kraftwerk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kunststoff",
+    "article": "der",
+    "plural": "Kunststoffe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "প্লাস্টিক",
+      "en": "plastic"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kunststoff",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Küste",
+    "article": "die",
+    "plural": "Küsten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "উপকূল",
+      "en": "coast"
+    },
+    "examples": [
+      {
+        "de": "Sie gingen an der Küste entlang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BCste",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Landschaft",
+    "article": "die",
+    "plural": "Landschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "প্রাকৃতিক দৃশ্য",
+      "en": "landscape"
+    },
+    "examples": [
+      {
+        "de": "An der Weinstraße in Baden gibt es schöne Landschaften zu bewundern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Landschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Metall",
+    "article": "das",
+    "plural": "Metalle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ধাতু",
+      "en": "metal"
+    },
+    "examples": [
+      {
+        "de": "Gartenzäune können aus Metall, Holz oder Kunststoff bestehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Metall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mild",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মৃদু, নরম",
+      "en": "mild"
+    },
+    "examples": [
+      {
+        "de": "Die Speise ist nur mild gewürzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mild",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mond",
+    "article": "der",
+    "plural": "Monde",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "চাঁদ",
+      "en": "moon"
+    },
+    "examples": [
+      {
+        "de": "Phobos und Deimos sind die beiden Monde des Mars."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mond",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nordsee",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "উত্তর সাগর / বাল্টিক সাগর",
+      "en": "North Sea / Baltic Sea"
+    },
+    "examples": [
+      {
+        "de": "Die Nordsee ist bei Sturm sehr rau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nordsee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ozean",
+    "article": "der",
+    "plural": "Ozeane",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "মহাসাগর",
+      "en": "ocean"
+    },
+    "examples": [
+      {
+        "de": "In Hamburg an der Elbe, gleich hinter dem Ozean."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ozean",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pflanzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গাছ লাগানো",
+      "en": "to plant"
+    },
+    "examples": [
+      {
+        "de": "Der Gärtner pflanzt schon früh im Jahr im Glashaus Gemüse."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "pflanze",
+        "du": "pflanzt",
+        "er": "pflanzt",
+        "wir": "pflanzen",
+        "ihr": "pflanzt",
+        "sie": "pflanzen"
+      },
+      "praeteritum": "pflanzte",
+      "partizip2": "gepflanzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pflanzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rasen",
+    "article": "der",
+    "plural": "Rasen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ঘাসের লন",
+      "en": "lawn"
+    },
+    "examples": [
+      {
+        "de": "Der Rasen ist sehr gut gepflegt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rasen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "regnen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বৃষ্টি হওয়া",
+      "en": "to rain"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "regne",
+        "du": "regnest",
+        "er": "regnet",
+        "wir": "regnen",
+        "ihr": "regnet",
+        "sie": "regnen"
+      },
+      "praeteritum": "regnete",
+      "partizip2": "geregnet"
+    },
+    "needsReview": [
+      "verb",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rose",
+    "article": "die",
+    "plural": "Rosen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "গোলাপ",
+      "en": "rose"
+    },
+    "examples": [
+      {
+        "de": "Früher wurden als Grabschmuck oftmals Rosen verwendet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sand",
+    "article": "der",
+    "plural": "Sande",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বালি",
+      "en": "sand"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schatten",
+    "article": "der",
+    "plural": "Schatten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "ছায়া",
+      "en": "shadow, shade"
+    },
+    "examples": [
+      {
+        "de": "Der Baum spendet Schatten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schatten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schneien",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তুষারপাত হওয়া",
+      "en": "to snow"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Heimweg hat es angefangen zu schneien."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schneie",
+        "du": "schneist",
+        "er": "schneit",
+        "wir": "schneien",
+        "ihr": "schneit",
+        "sie": "schneien"
+      },
+      "praeteritum": "schneite",
+      "partizip2": "geschneit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schneien",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stechen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "হুল ফোটানো, বিদ্ধ করা",
+      "en": "to sting, to stab"
+    },
+    "examples": [
+      {
+        "de": "Zur sicheren Aufbewahrung sticht man Nadeln am besten in ein Nadelkissen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "steche",
+        "du": "stichst",
+        "er": "sticht",
+        "wir": "stechen",
+        "ihr": "stecht",
+        "sie": "stechen"
+      },
+      "praeteritum": "stach",
+      "partizip2": "gestochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "steil",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "খাড়া",
+      "en": "steep"
+    },
+    "examples": [
+      {
+        "de": "Der Weg war ihnen dann doch zu steil."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/steil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stein",
+    "article": "der",
+    "plural": "Steine",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পাথর",
+      "en": "stone"
+    },
+    "examples": [
+      {
+        "de": "Die Geräte sind aus Holz, Knochen oder Stein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stern",
+    "article": "der",
+    "plural": "Sterne",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তারা",
+      "en": "star"
+    },
+    "examples": [
+      {
+        "de": "Proxima Centauri ist der nächste Stern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tal",
+    "article": "das",
+    "plural": "Täler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "উপত্যকা",
+      "en": "valley"
+    },
+    "examples": [
+      {
+        "de": "Wir marschieren durch dieses Tal."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ufer",
+    "article": "das",
+    "plural": "Ufer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "তীর, কূল",
+      "en": "bank, shore"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ufer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umweltverschmutzung",
+    "article": "die",
+    "plural": "Umweltverschmutzungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশ দূষণ",
+      "en": "environmental pollution"
+    },
+    "examples": [
+      {
+        "de": "Wir müssen die Umweltverschmutzung in den Griff bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umweltverschmutzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verschmutzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "দূষিত করা",
+      "en": "to pollute"
+    },
+    "examples": [
+      {
+        "de": "Mit seinen dreckigen Schuhen hat er die ganze Diele verschmutzt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verschmutze",
+        "du": "verschmutzt",
+        "er": "verschmutzt",
+        "wir": "verschmutzen",
+        "ihr": "verschmutzt",
+        "sie": "verschmutzen"
+      },
+      "praeteritum": "verschmutzte",
+      "partizip2": "verschmutzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verschmutzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wetterbericht",
+    "article": "der",
+    "plural": "Wetterberichte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আবহাওয়ার খবর",
+      "en": "weather report"
+    },
+    "examples": [
+      {
+        "de": "Der Wetterbericht sagt Sonnenschein fürs Wochenende voraus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetterbericht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wettervorhersage",
+    "article": "die",
+    "plural": "Wettervorhersagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "আবহাওয়ার পূর্বাভাস",
+      "en": "weather forecast"
+    },
+    "examples": [
+      {
+        "de": "Laut Wettervorhersage soll es am Wochenende regnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wettervorhersage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wild",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "বন্য",
+      "en": "wild"
+    },
+    "examples": [
+      {
+        "de": "Viele Menschen haben Angst vor wild lebenden Tieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wild",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Öko-",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Umwelt und Natur",
+    "meanings": {
+      "bn": "পরিবেশবান্ধব (উপসর্গ)",
+      "en": "eco- (prefix)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

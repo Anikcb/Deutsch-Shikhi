@@ -1,0 +1,1897 @@
+[
+  {
+    "word": "Investor",
+    "article": "der",
+    "plural": "Investoren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বিনিয়োগকারী",
+      "en": "investor (f. Investorin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Investor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ধনী",
+      "en": "rich"
+    },
+    "examples": [
+      {
+        "de": "Bill Gates ist ein reicher Mann."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Deal",
+    "article": "der",
+    "plural": "Deals",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "চুক্তি, ডিল",
+      "en": "deal"
+    },
+    "examples": [
+      {
+        "de": "Der Deal mit den Italienern war sehr erfolgreich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Deal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich gut/schlecht verkaufen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ভালো/খারাপ বিক্রি হওয়া",
+      "en": "to sell well/badly"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Währung",
+    "article": "die",
+    "plural": "Währungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মুদ্রা",
+      "en": "currency"
+    },
+    "examples": [
+      {
+        "de": "Dollar und Euro sind international die wichtigsten Währungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/W%C3%A4hrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bezahlung",
+    "article": "die",
+    "plural": "Bezahlungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বেতন, অর্থ প্রদান",
+      "en": "payment"
+    },
+    "examples": [
+      {
+        "de": "Gute Bezahlung ist einer meiner Ansprüche, die ich an den Job stelle."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bezahlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konzern",
+    "article": "der",
+    "plural": "Konzerne",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বড় কোম্পানি, কনসার্ন",
+      "en": "corporation, group"
+    },
+    "examples": [
+      {
+        "de": "Siemens ist ein großer Konzern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konzern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Marketing",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মার্কেটিং",
+      "en": "marketing"
+    },
+    "examples": [
+      {
+        "de": "Es gibt verschiedene Entwicklungsphasen des Marketing."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Marketing",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anteil",
+    "article": "der",
+    "plural": "Anteile",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অংশ, ভাগ",
+      "en": "share, proportion"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betragen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "পরিমাণ হওয়া",
+      "en": "to amount to"
+    },
+    "examples": [
+      {
+        "de": "Der Preis beträgt nicht einmal 100 Euro, sondern nur 99 Euro und 95 Cent."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "betrage",
+        "du": "beträgst",
+        "er": "beträgt",
+        "wir": "betragen",
+        "ihr": "betragt",
+        "sie": "betragen"
+      },
+      "praeteritum": "betrug",
+      "partizip2": "betragen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betragen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rente",
+    "article": "die",
+    "plural": "Renten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অবসরভাতা, পেনশন",
+      "en": "pension"
+    },
+    "examples": [
+      {
+        "de": "Durch die Überalterung in den Industrieländern stagniert die Rente."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rente",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wohlhabend",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "সচ্ছল, ধনী",
+      "en": "wealthy"
+    },
+    "examples": [
+      {
+        "de": "Die Kaisers waren schon immer wohlhabend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wohlhabend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bezahlt",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বেতনসহ, পরিশোধিত",
+      "en": "paid"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Produktion",
+    "article": "die",
+    "plural": "Produktionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উৎপাদন",
+      "en": "production"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Produktion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unbezahlt",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বিনা বেতনের",
+      "en": "unpaid"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unbezahlt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertrieb",
+    "article": "der",
+    "plural": "Vertriebe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বিক্রয় ও বিতরণ বিভাগ",
+      "en": "sales, distribution"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertrieb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abziehen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কেটে নেওয়া, বাদ দেওয়া",
+      "en": "to deduct, to pull off"
+    },
+    "examples": [
+      {
+        "de": "Die Polizei konnte endlich abziehen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ziehe ab",
+        "du": "ziehst ab",
+        "er": "zieht ab",
+        "wir": "ziehen ab",
+        "ihr": "zieht ab",
+        "sie": "ziehen ab"
+      },
+      "praeteritum": "zog ab",
+      "partizip2": "abgezogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abziehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abzug",
+    "article": "der",
+    "plural": "Abzüge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কর্তন",
+      "en": "deduction"
+    },
+    "examples": [
+      {
+        "de": "Der Kongress stimmt heute über einen Abzug der Soldaten im Irak ab."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abzug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einkommenssteuer",
+    "article": "die",
+    "plural": "Einkommenssteuern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "আয়কর",
+      "en": "income tax"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einkommenssteuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kirchensteuer",
+    "article": "die",
+    "plural": "Kirchensteuern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "গির্জা কর",
+      "en": "church tax"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kirchensteuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verdienst",
+    "article": "der",
+    "plural": "Verdienste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উপার্জন",
+      "en": "earnings"
+    },
+    "examples": [
+      {
+        "de": "Ihr Verdienst wird Ihnen natürlich jeden Monat auf Ihr Konto überwiesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verdienst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Branche",
+    "article": "die",
+    "plural": "Branchen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "শিল্পখাত",
+      "en": "industry, sector"
+    },
+    "examples": [
+      {
+        "de": "Nicht in allen Branchen gehen die Geschäfte derzeit gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Branche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sparsam",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মিতব্যয়ী",
+      "en": "economical, thrifty"
+    },
+    "examples": [
+      {
+        "de": "Meine Großeltern waren sehr sparsame Menschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sparsam",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verbrauch",
+    "article": "der",
+    "plural": "Verbräuche",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "খরচ, ব্যবহার",
+      "en": "consumption"
+    },
+    "examples": [
+      {
+        "de": "Der Verbrauch dieser Waren stieg im letzten Jahr beträchtlich an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verbrauch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "finanzieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অর্থায়ন করা",
+      "en": "to finance"
+    },
+    "examples": [
+      {
+        "de": "So mancher Bürger fragt sich, wer die neue Autobahn finanzieren soll."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "finanziere",
+        "du": "finanzierst",
+        "er": "finanziert",
+        "wir": "finanzieren",
+        "ihr": "finanziert",
+        "sie": "finanzieren"
+      },
+      "praeteritum": "finanzierte",
+      "partizip2": "finanziert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/finanzieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "den Besitzer wechseln",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মালিকানা বদল হওয়া",
+      "en": "to change hands"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hersteller",
+    "article": "der",
+    "plural": "Hersteller",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উৎপাদনকারী",
+      "en": "manufacturer (f. Herstellerin)"
+    },
+    "examples": [
+      {
+        "de": "Ersatzteile hierfür gibt es nur direkt beim Hersteller."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hersteller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Industrie",
+    "article": "die",
+    "plural": "Industrien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "শিল্প",
+      "en": "industry"
+    },
+    "examples": [
+      {
+        "de": "Die Industrie Deutschlands ist führend auf dem Gebiet des Fahrzeugbaus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Industrie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wirtschaft",
+    "article": "die",
+    "plural": "Wirtschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অর্থনীতি",
+      "en": "economy"
+    },
+    "examples": [
+      {
+        "de": "In die nächste Wirtschaft kehren wir ein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wirtschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "arm",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "গরিব",
+      "en": "poor"
+    },
+    "examples": [
+      {
+        "de": "Bei großen sozialen Einschnitten werden viele Leute arm."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/arm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "von der Steuer absetzen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কর থেকে বাদ দেওয়া",
+      "en": "to deduct something from tax"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrtkosten",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "যাতায়াত খরচ",
+      "en": "travel expenses"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mehrwertsteuer",
+    "article": "die",
+    "plural": "Mehrwertsteuern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মূল্য সংযোজন কর (ভ্যাট)",
+      "en": "VAT"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mehrwertsteuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steuerberater",
+    "article": "der",
+    "plural": "Steuerberater",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কর পরামর্শদাতা",
+      "en": "tax adviser (f. Steuerberaterin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Steuerberater",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steuererklärung",
+    "article": "die",
+    "plural": "Steuererklärungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "আয়কর রিটার্ন",
+      "en": "tax return"
+    },
+    "examples": [
+      {
+        "de": "Wir müssen endlich unsere Steuererklärung machen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Steuererkl%C3%A4rung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steuern erheben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কর আদায় করা",
+      "en": "to levy taxes"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufschwung",
+    "article": "der",
+    "plural": "Aufschwünge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উন্নতি, অর্থনৈতিক উত্থান",
+      "en": "upturn, boom"
+    },
+    "examples": [
+      {
+        "de": "Mit diesem persönlich Einsatz erreichte er einen gewaltigen Aufschwung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufschwung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bergbau",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "খনিশিল্প",
+      "en": "mining"
+    },
+    "examples": [
+      {
+        "de": "Der Bergbau geht um."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bergbau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wirtschaftlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অর্থনৈতিক",
+      "en": "economic"
+    },
+    "examples": [
+      {
+        "de": "Das Ministerium ist für wirtschaftliche Fragen zuständig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wirtschaftlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betreiben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "চালানো, পরিচালনা করা",
+      "en": "to operate, to run"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "betreibe",
+        "du": "betreibst",
+        "er": "betreibt",
+        "wir": "betreiben",
+        "ihr": "betreibt",
+        "sie": "betreiben"
+      },
+      "praeteritum": "betrieb",
+      "partizip2": "betrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gold",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "সোনা",
+      "en": "gold"
+    },
+    "examples": [
+      {
+        "de": "Ein Barren aus Gold."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gold",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "industriell",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "শিল্পসংক্রান্ত",
+      "en": "industrial"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/industriell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachfrage",
+    "article": "die",
+    "plural": "Nachfragen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "চাহিদা",
+      "en": "demand"
+    },
+    "examples": [
+      {
+        "de": "Angebot und Nachfrage bestimmen den Preis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachfrage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stahl",
+    "article": "der",
+    "plural": "Stähle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ইস্পাত",
+      "en": "steel"
+    },
+    "examples": [
+      {
+        "de": "Stahl kann entweder aus Eisenerz oder aus Schrott hergestellt werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stahlindustrie",
+    "article": "die",
+    "plural": "Stahlindustrien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ইস্পাত শিল্প",
+      "en": "steel industry"
+    },
+    "examples": [
+      {
+        "de": "Die Stahlindustrie leidet unter steigenden Rohstoffpreisen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stahlindustrie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Handel",
+    "article": "der",
+    "plural": "Händel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বাণিজ্য",
+      "en": "trade"
+    },
+    "examples": [
+      {
+        "de": "Der Handel mit Waffen hat enorm zugenommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Handel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bürgen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কারো জামিনদার হওয়া",
+      "en": "to vouch for someone"
+    },
+    "examples": [
+      {
+        "de": "Sein Onkel bürgt für ihn."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bürge",
+        "du": "bürgst",
+        "er": "bürgt",
+        "wir": "bürgen",
+        "ihr": "bürgt",
+        "sie": "bürgen"
+      },
+      "praeteritum": "bürgte",
+      "partizip2": "gebürgt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/b%C3%BCrgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Existenzgründung",
+    "article": "die",
+    "plural": "Existenzgründungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ব্যবসা প্রতিষ্ঠা",
+      "en": "founding a business"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kondition",
+    "article": "die",
+    "plural": "Konditionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "শর্ত",
+      "en": "condition, term"
+    },
+    "examples": [
+      {
+        "de": "Die Konditionen waren auf den ersten Blick sehr gut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kondition",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Liquidität",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "তারল্য",
+      "en": "liquidity"
+    },
+    "examples": [
+      {
+        "de": "Der Betrieb hat eine zu geringe Liquidität."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Liquidit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "exportieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "রপ্তানি করা",
+      "en": "to export"
+    },
+    "examples": [
+      {
+        "de": "Die Regierung erhebt Anspruch auf illegal exportiertes Kulturgut."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "exportiere",
+        "du": "exportierst",
+        "er": "exportiert",
+        "wir": "exportieren",
+        "ihr": "exportiert",
+        "sie": "exportieren"
+      },
+      "praeteritum": "exportierte",
+      "partizip2": "exportiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/exportieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Finanzierungskonzept",
+    "article": "das",
+    "plural": "Finanzierungskonzepte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "অর্থায়ন পরিকল্পনা",
+      "en": "financing plan"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreditverhandlung",
+    "article": "die",
+    "plural": "Kreditverhandlungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ঋণ নিয়ে আলোচনা",
+      "en": "loan negotiation"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anbieter",
+    "article": "der",
+    "plural": "Anbieter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "সেবাদাতা প্রতিষ্ঠান",
+      "en": "provider"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anbieter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bankleitzahl",
+    "article": "die",
+    "plural": "Bankleitzahlen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ব্যাংকের কোড",
+      "en": "bank sort code"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bankleitzahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bedarf",
+    "article": "der",
+    "plural": "Bedarfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "চাহিদা, প্রয়োজন",
+      "en": "need, demand"
+    },
+    "examples": [
+      {
+        "de": "Durch das Wirtschaftswachstum steigt der Bedarf an Fachkräften."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bedarf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beleg",
+    "article": "der",
+    "plural": "Belege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "রসিদ, প্রমাণ",
+      "en": "receipt, proof"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beleg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "berechnen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "হিসাব করা",
+      "en": "to calculate"
+    },
+    "examples": [
+      {
+        "de": "Ich muss mal berechnen, wie viel Geld uns noch zur Verfügung steht."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "berechne",
+        "du": "berechnest",
+        "er": "berechnet",
+        "wir": "berechnen",
+        "ihr": "berechnt",
+        "sie": "berechnen"
+      },
+      "praeteritum": "berechnete",
+      "partizip2": "berechnet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/berechnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besitzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মালিক হওয়া",
+      "en": "to own, to possess"
+    },
+    "examples": [
+      {
+        "de": "Ich besitze ein Haus, auch wenn es der Bank gehört."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "besitze",
+        "du": "besitzt",
+        "er": "besitzt",
+        "wir": "besitzen",
+        "ihr": "besitzt",
+        "sie": "besitzen"
+      },
+      "praeteritum": "besaß",
+      "partizip2": "besessen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besitzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einnahme",
+    "article": "die",
+    "plural": "Einnahmen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "আয়, (ওষুধ) সেবন",
+      "en": "income, taking (medicine)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einnahme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einzahlung",
+    "article": "die",
+    "plural": "Einzahlungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "জমা, অর্থ প্রদান",
+      "en": "deposit, payment"
+    },
+    "examples": [
+      {
+        "de": "Einzahlungen tätige ich lieber am Schalter als am Automaten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einzahlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erhöhung",
+    "article": "die",
+    "plural": "Erhöhungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বৃদ্ধি",
+      "en": "increase"
+    },
+    "examples": [
+      {
+        "de": "Die Erhöhung der Deiche soll dem Schutz vor Überschwemmungen dienen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erh%C3%B6hung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Export",
+    "article": "der",
+    "plural": "Exporte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "রপ্তানি",
+      "en": "export"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Export",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fällig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "প্রদেয়, নির্ধারিত সময়ের",
+      "en": "due"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/f%C3%A4llig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Händler",
+    "article": "der",
+    "plural": "Händler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ব্যবসায়ী",
+      "en": "dealer, trader"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4ndler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Händlerin",
+    "article": "die",
+    "plural": "Händlerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ব্যবসায়ী (মহিলা)",
+      "en": "dealer, trader (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4ndlerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Import",
+    "article": "der",
+    "plural": "Importe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "আমদানি",
+      "en": "import"
+    },
+    "examples": [
+      {
+        "de": "Der Import von Oliven ist im letzten Jahr leicht zurückgegangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Import",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konkurrenz",
+    "article": "die",
+    "plural": "Konkurrenzen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "প্রতিযোগিতা",
+      "en": "competition"
+    },
+    "examples": [
+      {
+        "de": "Die Konkurrenz ist in diesem Geschäft besonders hart."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konkurrenz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konsum",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "ভোগ",
+      "en": "consumption"
+    },
+    "examples": [
+      {
+        "de": "Der Konsum lässt allmählich nach."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konsum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lager",
+    "article": "das",
+    "plural": "Lager",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "গুদাম, শিবির",
+      "en": "warehouse, camp"
+    },
+    "examples": [
+      {
+        "de": "Dieser Raum dient als Lager für Computerzubehör."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lager",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "pauschal",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "এককালীন, সবকিছু সহ",
+      "en": "flat-rate, all-inclusive"
+    },
+    "examples": [
+      {
+        "de": "Ich habe für die Arbeit pauschal 1000 Euro bezahlt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pauschal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schein",
+    "article": "der",
+    "plural": "Scheine",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "নোট (টাকা), চেহারা, সনদ",
+      "en": "banknote, appearance, certificate"
+    },
+    "examples": [
+      {
+        "de": "Der Schein ihrer Taschenlampen konnte die Dunkelheit kaum durchdringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Summe",
+    "article": "die",
+    "plural": "Summen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "যোগফল, অঙ্ক",
+      "en": "sum, total"
+    },
+    "examples": [
+      {
+        "de": "Die Summe von 2 und 5 ist 7."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Summe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unternehmer",
+    "article": "der",
+    "plural": "Unternehmer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উদ্যোক্তা",
+      "en": "entrepreneur"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unternehmer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unternehmerin",
+    "article": "die",
+    "plural": "Unternehmerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "উদ্যোক্তা (মহিলা)",
+      "en": "entrepreneur (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unternehmerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "versichern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "বীমা করা, নিশ্চয়তা দেওয়া",
+      "en": "to insure, to assure"
+    },
+    "examples": [
+      {
+        "de": "Wir freuen uns, Ihr Auto zu versichern."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "versichere",
+        "du": "versicherst",
+        "er": "versichert",
+        "wir": "versichern",
+        "ihr": "versichert",
+        "sie": "versichern"
+      },
+      "praeteritum": "versicherte",
+      "partizip2": "versichert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/versichern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Werk",
+    "article": "das",
+    "plural": "Werke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "কাজ, কারখানা",
+      "en": "work, plant (factory)"
+    },
+    "examples": [
+      {
+        "de": "Frisch ans Werk!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Werk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wert",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মূল্যবান, এর দাম",
+      "en": "worth"
+    },
+    "examples": [
+      {
+        "de": "Anrede im Brief: Werter Herr Meyer! Auch möglich: Wertester Herr Meyer!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wert",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wertlos",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মূল্যহীন",
+      "en": "worthless"
+    },
+    "examples": [
+      {
+        "de": "Deine alten Kristallschalen kannst Du nicht mehr verkaufen, die sind wertlos."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wertlos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wertvoll",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "মূল্যবান",
+      "en": "valuable"
+    },
+    "examples": [
+      {
+        "de": "Dies ist eine sehr wertvolle Vase."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wertvoll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zinsen",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geld und Wirtschaft",
+    "meanings": {
+      "bn": "সুদ",
+      "en": "interest (on money)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  }
+]

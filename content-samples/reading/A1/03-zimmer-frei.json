@@ -1,0 +1,98 @@
+{
+  "slug": "zimmer-frei",
+  "level": "A1",
+  "title": { "en": "Room available", "bn": "ঘর খালি আছে" },
+  "summary": {
+    "en": "A room in a shared flat, advertised on a notice board.",
+    "bn": "নোটিস বোর্ডে একটি শেয়ার করা ফ্ল্যাটের ঘরের বিজ্ঞাপন।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Zimmer frei in Leipzig!",
+      "en": "Room available in Leipzig!",
+      "bn": "লাইপৎসিগে ঘর খালি!"
+    },
+    {
+      "de": "Wir sind zwei Studentinnen und suchen eine Mitbewohnerin. Die Wohnung hat drei Zimmer, eine Küche und ein Bad.",
+      "en": "We are two (female) students and are looking for a (female) flatmate. The flat has three rooms, a kitchen and a bathroom.",
+      "bn": "আমরা দুজন ছাত্রী, একজন রুমমেট (মেয়ে) খুঁজছি। ফ্ল্যাটে তিনটা ঘর, একটা রান্নাঘর আর একটা বাথরুম আছে।"
+    },
+    {
+      "de": "Das Zimmer ist 14 Quadratmeter groß und hell. Es hat einen Balkon. Ein Bett und ein Schrank sind schon da.",
+      "en": "The room is 14 square metres and bright. It has a balcony. A bed and a wardrobe are already there.",
+      "bn": "ঘরটা ১৪ বর্গমিটার বড় আর আলো-ঝলমলে। এর একটা বারান্দা আছে। একটা খাট আর একটা আলমারি আগে থেকেই আছে।"
+    },
+    {
+      "de": "Die Miete ist 380 Euro im Monat, mit Strom und Internet. Die Wohnung ist nur fünf Minuten von der Uni.",
+      "en": "The rent is 380 euros a month, including electricity and internet. The flat is only five minutes from the university.",
+      "bn": "ভাড়া মাসে ৩৮০ ইউরো, বিদ্যুৎ আর ইন্টারনেট সহ। ফ্ল্যাটটা ইউনিভার্সিটি থেকে মাত্র পাঁচ মিনিট দূরে।"
+    },
+    {
+      "de": "Ab 1. Oktober frei. Bitte ruf uns an: 0176 / 245 18 90 (Lena)",
+      "en": "Free from 1 October. Please call us: 0176 / 245 18 90 (Lena)",
+      "bn": "১ অক্টোবর থেকে খালি। আমাদের ফোন করো: 0176 / 245 18 90 (লেনা)"
+    }
+  ],
+  "words": [
+    { "forms": ["Zimmer"], "word": "Zimmer", "article": "das", "level": "A1", "en": "room", "bn": "ঘর, কামরা" },
+    { "forms": ["frei"], "word": "frei", "level": "A1", "en": "free, available", "bn": "খালি, ফাঁকা" },
+    { "forms": ["Studentinnen"], "word": "Studentin", "article": "die", "level": "A1", "en": "(female) student", "bn": "ছাত্রী" },
+    { "forms": ["Mitbewohnerin"], "word": "Mitbewohnerin", "article": "die", "level": "A2", "en": "(female) flatmate", "bn": "রুমমেট (মেয়ে)" },
+    { "forms": ["Wohnung"], "word": "Wohnung", "article": "die", "level": "A1", "en": "flat, apartment", "bn": "ফ্ল্যাট, বাসা" },
+    { "forms": ["Küche"], "word": "Küche", "article": "die", "level": "A1", "en": "kitchen", "bn": "রান্নাঘর" },
+    { "forms": ["Bad"], "word": "Bad", "article": "das", "level": "A1", "en": "bathroom", "bn": "বাথরুম" },
+    { "forms": ["Quadratmeter"], "word": "Quadratmeter", "article": "der", "level": "A1", "en": "square metre", "bn": "বর্গমিটার" },
+    { "forms": ["groß"], "word": "groß", "level": "A1", "en": "big, large", "bn": "বড়" },
+    { "forms": ["hell"], "word": "hell", "level": "A1", "en": "bright, light", "bn": "আলোকিত" },
+    { "forms": ["Balkon"], "word": "Balkon", "article": "der", "level": "A1", "en": "balcony", "bn": "বারান্দা" },
+    { "forms": ["Bett"], "word": "Bett", "article": "das", "level": "A1", "en": "bed", "bn": "বিছানা, খাট" },
+    { "forms": ["Schrank"], "word": "Schrank", "article": "der", "level": "A1", "en": "wardrobe, cupboard", "bn": "আলমারি" },
+    { "forms": ["Miete"], "word": "Miete", "article": "die", "level": "A1", "en": "rent", "bn": "ভাড়া" },
+    { "forms": ["Monat"], "word": "Monat", "article": "der", "level": "A1", "en": "month", "bn": "মাস" },
+    { "forms": ["Strom"], "word": "Strom", "article": "der", "level": "A2", "en": "electricity", "bn": "বিদ্যুৎ" },
+    { "forms": ["Uni"], "word": "Uni", "article": "die", "level": "A1", "en": "university (short)", "bn": "ইউনিভার্সিটি" },
+    { "forms": ["ruf"], "word": "anrufen", "level": "A1", "en": "to call (phone)", "bn": "ফোন করা" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wer sucht eine Mitbewohnerin?",
+      "options": ["Eine Familie", "Zwei Studentinnen", "Ein Student"],
+      "answer": 1,
+      "explain": { "en": "\"Wir sind zwei Studentinnen.\"", "bn": "\"Wir sind zwei Studentinnen.\" (দুজন ছাত্রী)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Im Zimmer gibt es schon ein Bett.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "explain": { "en": "\"Ein Bett und ein Schrank sind schon da.\"", "bn": "\"Ein Bett und ein Schrank sind schon da.\" (খাট আগে থেকেই আছে)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viel kostet das Zimmer im Monat?",
+      "options": ["140 Euro", "380 Euro", "380 Euro plus Strom"],
+      "answer": 1,
+      "explain": {
+        "en": "380 euros, and electricity and internet are included: \"mit Strom und Internet\".",
+        "bn": "৩৮০ ইউরো, বিদ্যুৎ আর ইন্টারনেট সহ: \"mit Strom und Internet\"।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Wohnung ist weit von der Uni.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"nur fünf Minuten von der Uni\" – very close.", "bn": "\"nur fünf Minuten von der Uni\" – খুব কাছে।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was soll man machen?",
+      "options": ["Eine E-Mail schreiben", "Lena anrufen", "Am Montag kommen"],
+      "answer": 1,
+      "explain": { "en": "\"Bitte ruf uns an: … (Lena)\"", "bn": "\"Bitte ruf uns an\" – লেনাকে ফোন করতে হবে।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

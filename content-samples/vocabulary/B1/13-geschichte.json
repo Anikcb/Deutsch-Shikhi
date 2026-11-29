@@ -1,0 +1,765 @@
+[
+  {
+    "word": "Auffanglager",
+    "article": "das",
+    "plural": "Auffanglager",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "অভ্যর্থনা শিবির",
+      "en": "reception camp"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "befreien",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "মুক্ত করা",
+      "en": "to free, to liberate"
+    },
+    "examples": [
+      {
+        "de": "Sie konnte sich aus seiner Umklammerung nicht befreien."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "befreie",
+        "du": "befreist",
+        "er": "befreit",
+        "wir": "befreien",
+        "ihr": "befreit",
+        "sie": "befreien"
+      },
+      "praeteritum": "befreite",
+      "partizip2": "befreit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/befreien",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besiegen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পরাজিত করা",
+      "en": "to defeat"
+    },
+    "examples": [
+      {
+        "de": "Ich habe ihn im Tennis besiegt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "besiege",
+        "du": "besiegst",
+        "er": "besiegt",
+        "wir": "besiegen",
+        "ihr": "besiegt",
+        "sie": "besiegen"
+      },
+      "praeteritum": "besiegte",
+      "partizip2": "besiegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besiegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ins Exil gehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "নির্বাসনে যাওয়া",
+      "en": "to go into exile"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flucht",
+    "article": "die",
+    "plural": "Fluchten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পলায়ন",
+      "en": "escape, flight"
+    },
+    "examples": [
+      {
+        "de": "Drogen waren für ihn eine Flucht vor der Realität."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Flucht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "an die Macht kommen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "ক্ষমতায় আসা",
+      "en": "to come to power"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zum Opfer fallen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "কোনো কিছুর শিকার হওয়া",
+      "en": "to fall victim to something"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verfolgung",
+    "article": "die",
+    "plural": "Verfolgungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "নিপীড়ন",
+      "en": "persecution"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verfolgung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vergangenheit",
+    "article": "die",
+    "plural": "Vergangenheiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "অতীত",
+      "en": "past"
+    },
+    "examples": [
+      {
+        "de": "In der Vergangenheit haben wir immer so gehandelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vergangenheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertreibung",
+    "article": "die",
+    "plural": "Vertreibungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বিতাড়ন",
+      "en": "expulsion"
+    },
+    "examples": [
+      {
+        "de": "Der Bau des Staudamm führte zur Vertreibung zehntausender Bewohner."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertreibung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertriebene",
+    "article": "der",
+    "plural": "Vertriebenen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বাস্তুচ্যুত ব্যক্তি",
+      "en": "displaced person, expellee"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zivilbevölkerung",
+    "article": "die",
+    "plural": "Zivilbevölkerungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বেসামরিক জনগণ",
+      "en": "civilian population"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zivilbev%C3%B6lkerung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zweiter Weltkrieg",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "দ্বিতীয় বিশ্বযুদ্ধ",
+      "en": "Second World War"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachkriegskind",
+    "article": "das",
+    "plural": "Nachkriegskinder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "যুদ্ধ-পরবর্তী সময়ের শিশু",
+      "en": "post-war child"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "DDR",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পূর্ব জার্মানি (GDR)",
+      "en": "GDR (East Germany)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Großmacht",
+    "article": "die",
+    "plural": "Großmächte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পরাশক্তি",
+      "en": "superpower"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fmacht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kalter Krieg",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "স্নায়ুযুদ্ধ",
+      "en": "Cold War"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mauer fällt",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "দেয়ালের পতন হয়",
+      "en": "the Wall falls"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Revolution",
+    "article": "die",
+    "plural": "Revolutionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বিপ্লব",
+      "en": "revolution"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Revolution",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teilung",
+    "article": "die",
+    "plural": "Teilungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বিভাজন",
+      "en": "division"
+    },
+    "examples": [
+      {
+        "de": "Die Deutsche Teilung ist inzwischen Geschichte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teilung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wiedervereinigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পুনরায় একত্র করা",
+      "en": "to reunify"
+    },
+    "examples": [
+      {
+        "de": "Heute leben wir im wiedervereinigten Deutschland."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "wieder",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vereinige wieder",
+        "du": "vereinigst wieder",
+        "er": "vereinigt wieder",
+        "wir": "vereinigen wieder",
+        "ihr": "vereinigt wieder",
+        "sie": "vereinigen wieder"
+      },
+      "praeteritum": "vereinigte wieder",
+      "partizip2": "wiedervereinigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wiedervereinigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wiedervereinigung",
+    "article": "die",
+    "plural": "Wiedervereinigungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পুনরেকত্রীকরণ",
+      "en": "reunification"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wiedervereinigung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ostalgie",
+    "article": "die",
+    "plural": "Ostalgien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "পূর্ব জার্মানির জন্য স্মৃতিকাতরতা",
+      "en": "nostalgia for East Germany"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ostalgie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Siegermacht",
+    "article": "die",
+    "plural": "Siegermächte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "বিজয়ী শক্তি",
+      "en": "victorious power"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Siegermacht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wende",
+    "article": "die",
+    "plural": "Wenden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "মোড় ঘোরা, ১৯৮৯-এর পরিবর্তন",
+      "en": "turning point, fall of the Wall (1989)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wende",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ritter",
+    "article": "der",
+    "plural": "Ritter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "নাইট, যোদ্ধা",
+      "en": "knight"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ritter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ritterschild",
+    "article": "der",
+    "plural": "Ritterschilde",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "নাইটের ঢাল",
+      "en": "knight's shield"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Industrialisierung",
+    "article": "die",
+    "plural": "Industrialisierungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "শিল্পায়ন",
+      "en": "industrialisation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Industrialisierung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeitalter",
+    "article": "das",
+    "plural": "Zeitalter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "যুগ",
+      "en": "age, era"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeitalter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "60er-Jahre",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "ষাটের দশক",
+      "en": "the sixties"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aussiedler",
+    "article": "der",
+    "plural": "Aussiedler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "জার্মান বংশোদ্ভূত পুনর্বাসিত ব্যক্তি",
+      "en": "ethnic German resettler (f. Aussiedlerin)"
+    },
+    "examples": [
+      {
+        "de": "Paul Schmidt ist ein Aussiedler."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aussiedler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gastarbeiter",
+    "article": "der",
+    "plural": "Gastarbeiter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "অতিথি শ্রমিক",
+      "en": "guest worker (f. Gastarbeiterin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gastarbeiter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nationalsozialist",
+    "article": "der",
+    "plural": "Nationalsozialisten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "জাতীয় সমাজতন্ত্রী (নাৎসি দলের সদস্য)",
+      "en": "National Socialist (f. Nationalsozialistin)"
+    },
+    "examples": [
+      {
+        "de": "Goebbels und viele andere waren Nationalsozialisten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nationalsozialist",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nazi",
+    "article": "der",
+    "plural": "Nazis",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "নাৎসি",
+      "en": "Nazi"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nazi",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Burg",
+    "article": "die",
+    "plural": "Burgen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "দুর্গ",
+      "en": "castle"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Burg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Denkmal",
+    "article": "das",
+    "plural": "Denkmale",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "স্মৃতিস্তম্ভ",
+      "en": "monument"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Denkmal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "historisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Geschichte",
+    "meanings": {
+      "bn": "ঐতিহাসিক",
+      "en": "historical"
+    },
+    "examples": [
+      {
+        "de": "Dies ist ein historischer Moment."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/historisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

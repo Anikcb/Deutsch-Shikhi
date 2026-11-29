@@ -1,0 +1,1821 @@
+[
+  {
+    "word": "aufwachsen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বড় হওয়া",
+      "en": "to grow up"
+    },
+    "examples": [
+      {
+        "de": "Er wuchs bei seinen Eltern in geordneten Verhältnissen auf."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wachse auf",
+        "du": "wächst auf",
+        "er": "wächst auf",
+        "wir": "wachsen auf",
+        "ihr": "wachst auf",
+        "sie": "wachsen auf"
+      },
+      "praeteritum": "wuchs auf",
+      "partizip2": "aufgewachsen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufwachsen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anlügen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো সাথে মিথ্যা বলা",
+      "en": "to lie to someone"
+    },
+    "examples": [
+      {
+        "de": "Ich werde dich niemals anlügen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lüge an",
+        "du": "lügst an",
+        "er": "lügt an",
+        "wir": "lügen an",
+        "ihr": "lügt an",
+        "sie": "lügen an"
+      },
+      "praeteritum": "log an",
+      "partizip2": "angelogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anl%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich küssen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "চুমু খাওয়া",
+      "en": "to kiss (each other)"
+    },
+    "examples": [
+      {
+        "de": "Sie küssten sich innig."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "küsse mich",
+        "du": "küsst dich",
+        "er": "küsst sich",
+        "wir": "küssen uns",
+        "ihr": "küsst euch",
+        "sie": "küssen sich"
+      },
+      "praeteritum": "küsste",
+      "partizip2": "geküsst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%BCssen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorbild",
+    "article": "das",
+    "plural": "Vorbilder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আদর্শ ব্যক্তি, রোল মডেল",
+      "en": "role model"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorbild",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hochzeitsfoto",
+    "article": "das",
+    "plural": "Hochzeitsfotos",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিয়ের ছবি",
+      "en": "wedding photo"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hochzeitsfoto",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auseinandersetzung",
+    "article": "die",
+    "plural": "Auseinandersetzungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ঝগড়া, দ্বন্দ্ব",
+      "en": "argument, conflict"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auseinandersetzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gemeinsamkeit",
+    "article": "die",
+    "plural": "Gemeinsamkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "মিল, সাদৃশ্য",
+      "en": "common ground, similarity"
+    },
+    "examples": [
+      {
+        "de": "Wir hatten einfach keinerlei Gemeinsamkeiten. Deshalb haben wir uns getrennt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gemeinsamkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Richtige",
+    "article": "der",
+    "plural": "Richtige",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সঠিক মানুষ",
+      "en": "the right one (person)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erziehung",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "লালনপালন, শিক্ষা",
+      "en": "upbringing, education"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erziehung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich ähnlich sehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "দেখতে একে অপরের মতো হওয়া",
+      "en": "to look alike"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kinderlos",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "নিঃসন্তান",
+      "en": "childless"
+    },
+    "examples": [
+      {
+        "de": "Einige kinderlose Paare adoptieren Kinder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kinderlos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Trennung",
+    "article": "die",
+    "plural": "Trennungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিচ্ছেদ",
+      "en": "separation"
+    },
+    "examples": [
+      {
+        "de": "Die Trennung der Substanzen in dem Gemisch war ein großen Problem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trennung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "biologischer Unterschied",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "জৈবিক পার্থক্য",
+      "en": "biological difference"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Elternteil",
+    "article": "der",
+    "plural": "Elternteile",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বাবা বা মা",
+      "en": "parent"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Elternteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kita",
+    "article": "die",
+    "plural": "Kitas",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ডে-কেয়ার সেন্টার",
+      "en": "daycare centre"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kita",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Date",
+    "article": "das",
+    "plural": "Dates",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ডেট",
+      "en": "date"
+    },
+    "examples": [
+      {
+        "de": "Ich habe morgen ein Date mit ihr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Date",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fremde",
+    "article": "der",
+    "plural": "Fremden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অপরিচিত ব্যক্তি",
+      "en": "stranger"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Partnersuche",
+    "article": "die",
+    "plural": "Partnersuchen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সঙ্গী খোঁজা",
+      "en": "search for a partner"
+    },
+    "examples": [
+      {
+        "de": "Es gibt Internetseiten, die sich auf die Partnersuche spezialisiert haben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Partnersuche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Affäre",
+    "article": "die",
+    "plural": "Affären",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "পরকীয়া সম্পর্ক",
+      "en": "affair"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aff%C3%A4re",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufgabenverteilung",
+    "article": "die",
+    "plural": "Aufgabenverteilungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কাজের ভাগাভাগি",
+      "en": "division of tasks"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufgabenverteilung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "feste Beziehung",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "স্থায়ী সম্পর্ক",
+      "en": "steady relationship"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Partnerschaft",
+    "article": "die",
+    "plural": "Partnerschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অংশীদারিত্ব, সম্পর্ক",
+      "en": "partnership"
+    },
+    "examples": [
+      {
+        "de": "Mehrere Umweltgruppen vereinbarten eine Partnerschaft zum Thema Artenschutz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Partnerschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein Versprechen halten",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রতিশ্রুতি রাখা",
+      "en": "to keep a promise"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zu zweit",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "দুজনে মিলে",
+      "en": "as a couple, in pairs"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beziehungskrise",
+    "article": "die",
+    "plural": "Beziehungskrisen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সম্পর্কের সংকট",
+      "en": "relationship crisis"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beziehungskrise",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Interesse aneinander verlieren",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "একে অপরের প্রতি আগ্রহ হারানো",
+      "en": "to lose interest in each other"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Scheidung",
+    "article": "die",
+    "plural": "Scheidungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিবাহবিচ্ছেদ",
+      "en": "divorce"
+    },
+    "examples": [
+      {
+        "de": "Seit ihrer Scheidung redeten Olaf und Martha nicht mehr viel miteinander."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Scheidung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich scheiden lassen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিবাহবিচ্ছেদ করা",
+      "en": "to get divorced"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Stich lassen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিপদে কাউকে ফেলে যাওয়া",
+      "en": "to let someone down"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "für jemanden da sein",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো পাশে থাকা",
+      "en": "to be there for someone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einen Gefallen tun",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো উপকার করা",
+      "en": "to do someone a favour"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kontaktanzeige",
+    "article": "die",
+    "plural": "Kontaktanzeigen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "পাত্র-পাত্রীর বিজ্ঞাপন",
+      "en": "personal ad, dating ad"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kontaktanzeige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mit jemandem befreundet sein",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো সাথে বন্ধুত্ব থাকা",
+      "en": "to be friends with someone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Benimmregel",
+    "article": "die",
+    "plural": "Benimmregeln",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আদবকায়দার নিয়ম",
+      "en": "rule of etiquette"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "die Hand geben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো সাথে হাত মেলানো",
+      "en": "to shake hands with someone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kindheit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "শৈশব",
+      "en": "childhood"
+    },
+    "examples": [
+      {
+        "de": "Erlebnisse der Kindheit sind prägend für das restliche Leben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kindheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Urgroßvater",
+    "article": "der",
+    "plural": "Urgroßväter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রপিতামহ / প্রপিতামহী",
+      "en": "great-grandfather / great-grandmother (f. Urgroßmutter)"
+    },
+    "examples": [
+      {
+        "de": "Mein Urgroßvater hatte einen Bart."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Urgro%C3%9Fvater",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lebensweg",
+    "article": "der",
+    "plural": "Lebenswege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "জীবনের পথ",
+      "en": "path through life"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lebensweg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "belügen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কাউকে মিথ্যা বলা",
+      "en": "to lie to someone"
+    },
+    "examples": [
+      {
+        "de": "Er hat mich nur belogen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "belüge",
+        "du": "belügst",
+        "er": "belügt",
+        "wir": "belügen",
+        "ihr": "belügt",
+        "sie": "belügen"
+      },
+      "praeteritum": "belog",
+      "partizip2": "belogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bel%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wiedergutmachen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ভুল শুধরে নেওয়া",
+      "en": "to make up for something"
+    },
+    "verb": {
+      "separablePrefix": "gut",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache wieder gut",
+        "du": "machst wieder gut",
+        "er": "macht wieder gut",
+        "wir": "wiedergutmachen gut",
+        "ihr": "wiedergutmacht gut",
+        "sie": "wiedergutmachen gut"
+      },
+      "praeteritum": "machte wieder gut",
+      "partizip2": "wiedergutgemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wiedergutmachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Händedruck",
+    "article": "der",
+    "plural": "Händedrücke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "করমর্দন",
+      "en": "handshake"
+    },
+    "examples": [
+      {
+        "de": "Er hatte einen äußerst festen Händedruck."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4ndedruck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Begegnung",
+    "article": "die",
+    "plural": "Begegnungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সাক্ষাৎ",
+      "en": "encounter"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Begegnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heiratsantrag",
+    "article": "der",
+    "plural": "Heiratsanträge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিয়ের প্রস্তাব",
+      "en": "marriage proposal"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heiratsantrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lüge",
+    "article": "die",
+    "plural": "Lügen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "মিথ্যা",
+      "en": "lie"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/L%C3%BCge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abschied",
+    "article": "der",
+    "plural": "Abschiede",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিদায়",
+      "en": "farewell"
+    },
+    "examples": [
+      {
+        "de": "Es ist ein Abschied für immer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abschied",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alter",
+    "article": "das",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বয়স",
+      "en": "age"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Altersheim",
+    "article": "das",
+    "plural": "Altersheime",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বৃদ্ধাশ্রম",
+      "en": "old people's home"
+    },
+    "examples": [
+      {
+        "de": "Sonntags besuchen wir meist Uroma im Altersheim."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Altersheim",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Angehörige",
+    "article": "der",
+    "plural": "Angehörigen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আত্মীয়, পরিবারের সদস্য",
+      "en": "relative, family member"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "begrüßen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অভ্যর্থনা জানানো",
+      "en": "to greet, to welcome"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "begrüße",
+        "du": "begrüßt",
+        "er": "begrüßt",
+        "wir": "begrüßen",
+        "ihr": "begrüßt",
+        "sie": "begrüßen"
+      },
+      "praeteritum": "begrüßte",
+      "partizip2": "begrüßt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/begr%C3%BC%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betreuer",
+    "article": "der",
+    "plural": "Betreuer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "তত্ত্বাবধায়ক",
+      "en": "carer, supervisor"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betreuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betreuerin",
+    "article": "die",
+    "plural": "Betreuerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "তত্ত্বাবধায়ক (মহিলা)",
+      "en": "carer, supervisor (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine Betreuerin von mir."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betreuerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dame",
+    "article": "die",
+    "plural": "Damen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ভদ্রমহিলা",
+      "en": "lady"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dame",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dank",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ধন্যবাদ, কৃতজ্ঞতা",
+      "en": "thanks"
+    },
+    "examples": [
+      {
+        "de": "Ich war des Dankes voll."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dank",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "duzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "\"du\" বলে সম্বোধন করা",
+      "en": "to address someone as \"du\""
+    },
+    "examples": [
+      {
+        "de": "Seit wann duzen Schüler ihre Lehrer?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "duze",
+        "du": "duzt",
+        "er": "duzt",
+        "wir": "duzen",
+        "ihr": "duzt",
+        "sie": "duzen"
+      },
+      "praeteritum": "duzte",
+      "partizip2": "geduzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/duzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ehepaar",
+    "article": "das",
+    "plural": "Ehepaare",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিবাহিত দম্পতি",
+      "en": "married couple"
+    },
+    "examples": [
+      {
+        "de": "Sie sind seit 24 Jahren ein Ehepaar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ehepaar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Eltern",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বাবা-মা",
+      "en": "parents"
+    },
+    "examples": [
+      {
+        "de": "Eltern haften für ihre Kinder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Eltern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Enkel",
+    "article": "der",
+    "plural": "Enkel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "নাতি",
+      "en": "grandson"
+    },
+    "examples": [
+      {
+        "de": "Mein Enkel geht noch zur Schule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Enkel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Enkelin",
+    "article": "die",
+    "plural": "Enkelinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "নাতনি",
+      "en": "granddaughter"
+    },
+    "examples": [
+      {
+        "de": "Meine Enkelin ist sieben Jahre alt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Enkelin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entschuldigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ক্ষমা করা, ক্ষমা চাওয়া",
+      "en": "to excuse, to apologise"
+    },
+    "examples": [
+      {
+        "de": "Dieser Fehler ist nicht zu entschuldigen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "entschuldige",
+        "du": "entschuldigst",
+        "er": "entschuldigt",
+        "wir": "entschuldigen",
+        "ihr": "entschuldigt",
+        "sie": "entschuldigen"
+      },
+      "praeteritum": "entschuldigte",
+      "partizip2": "entschuldigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entschuldigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gast",
+    "article": "der",
+    "plural": "Gäste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অতিথি",
+      "en": "guest"
+    },
+    "examples": [
+      {
+        "de": "Zu seiner Geburtstagsfeier kamen um die zwanzig Gäste."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gast",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geboren werden",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "জন্মগ্রহণ করা",
+      "en": "to be born"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "getrennt leben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "আলাদা থাকা",
+      "en": "to live apart"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gratulation",
+    "article": "die",
+    "plural": "Gratulationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অভিনন্দন",
+      "en": "congratulations"
+    },
+    "examples": [
+      {
+        "de": "Viele Gratulationen gingen ein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gratulation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heiraten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "বিয়ে করা",
+      "en": "to marry"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "heirate",
+        "du": "heiratest",
+        "er": "heiratet",
+        "wir": "heiraten",
+        "ihr": "heiratet",
+        "sie": "heiraten"
+      },
+      "praeteritum": "heiratete",
+      "partizip2": "geheiratet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heiraten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jugend",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "যৌবন, তরুণ প্রজন্ম",
+      "en": "youth"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jugend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "jung",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "তরুণ, অল্পবয়সী",
+      "en": "young"
+    },
+    "examples": [
+      {
+        "de": "Das ist aber ein junger Mensch!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/jung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kennenlernen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "পরিচিত হওয়া",
+      "en": "to get to know"
+    },
+    "examples": [
+      {
+        "de": "Er hat seine Frau an einem Freitag kennengelernt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "kennen",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lerne kennen",
+        "du": "lernst kennen",
+        "er": "lernt kennen",
+        "wir": "lernen kennen",
+        "ihr": "lernt kennen",
+        "sie": "lernen kennen"
+      },
+      "praeteritum": "lernte kennen",
+      "partizip2": "kennengelernt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kennenlernen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leute",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "লোকজন",
+      "en": "people"
+    },
+    "examples": [
+      {
+        "de": "Viele Leute warten auf den Bus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leute",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachwuchs",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "নতুন প্রজন্ম, সন্তান",
+      "en": "offspring, new generation"
+    },
+    "examples": [
+      {
+        "de": "Wie geht es deinem Nachwuchs?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachwuchs",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nichte",
+    "article": "die",
+    "plural": "Nichten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ভাইঝি, ভাগ্নি",
+      "en": "niece"
+    },
+    "examples": [
+      {
+        "de": "Meine Nichte macht immer Blödsinn."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nichte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schwieger-",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "শ্বশুরবাড়ির (উপসর্গ)",
+      "en": "in-law (prefix)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schwieger-",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Senioren",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "প্রবীণ নাগরিক",
+      "en": "senior citizens"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "siezen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "\"Sie\" বলে সম্বোধন করা",
+      "en": "to address someone as \"Sie\""
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sieze",
+        "du": "siezt",
+        "er": "siezt",
+        "wir": "siezen",
+        "ihr": "siezt",
+        "sie": "siezen"
+      },
+      "praeteritum": "siezte",
+      "partizip2": "gesiezt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/siezen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verabredet",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "কারো সাথে দেখা ঠিক করা আছে",
+      "en": "to have an appointment / a date"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verhältnis",
+    "article": "das",
+    "plural": "Verhältnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "সম্পর্ক, অনুপাত",
+      "en": "relationship, ratio"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verh%C3%A4ltnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verzeihen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "ক্ষমা করা",
+      "en": "to forgive"
+    },
+    "examples": [
+      {
+        "de": "Ich kann dir nicht verzeihen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verzeihe",
+        "du": "verzeihst",
+        "er": "verzeiht",
+        "wir": "verzeihen",
+        "ihr": "verzeiht",
+        "sie": "verzeihen"
+      },
+      "praeteritum": "verzieh",
+      "partizip2": "verziehen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verzeihen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorwurf",
+    "article": "der",
+    "plural": "Vorwürfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "অভিযোগ, তিরস্কার",
+      "en": "accusation, reproach"
+    },
+    "examples": [
+      {
+        "de": "Der Politiker wehrte sich gegen den Vorwurf, er sei bestechlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorwurf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "winken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "হাত নাড়া",
+      "en": "to wave"
+    },
+    "examples": [
+      {
+        "de": "Er winkt der Menschenmasse."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "winke",
+        "du": "winkst",
+        "er": "winkt",
+        "wir": "winken",
+        "ihr": "winkt",
+        "sie": "winken"
+      },
+      "praeteritum": "winkte",
+      "partizip2": "gewinkt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/winken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zusagen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "রাজি হওয়া, প্রতিশ্রুতি দেওয়া",
+      "en": "to accept (an invitation), to promise"
+    },
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sage zu",
+        "du": "sagst zu",
+        "er": "sagt zu",
+        "wir": "sagen zu",
+        "ihr": "sagt zu",
+        "sie": "sagen zu"
+      },
+      "praeteritum": "sagte zu",
+      "partizip2": "zugesagt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zusagen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überreden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Familie und Beziehungen",
+    "meanings": {
+      "bn": "রাজি করানো",
+      "en": "to persuade"
+    },
+    "examples": [
+      {
+        "de": "Er überredete sie zu bleiben."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überrede",
+        "du": "überredest",
+        "er": "überredet",
+        "wir": "überreden",
+        "ihr": "überredet",
+        "sie": "überreden"
+      },
+      "praeteritum": "überredete",
+      "partizip2": "überredet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberreden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

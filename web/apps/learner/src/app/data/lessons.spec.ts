@@ -1,4 +1,13 @@
-import { Exercise, emphasisParts, isCorrect, rightAnswer } from './lessons';
+import {
+  Exercise,
+  ReadingWord,
+  emphasisParts,
+  isCorrect,
+  rightAnswer,
+  textPieces,
+  wordIndex,
+  wordLevels,
+} from './lessons';
 
 const fill: Exercise = {
   type: 'fill',
@@ -41,6 +50,35 @@ describe('emphasisParts', () => {
     expect(emphasisParts('**Sind** Sie')).toEqual([
       { text: 'Sind', bold: true },
       { text: ' Sie', bold: false },
+    ]);
+  });
+});
+
+const WORDS: ReadingWord[] = [
+  { forms: ['stehe', 'auf'], word: 'aufstehen', level: 'A1', en: 'to get up', bn: 'ঘুম থেকে ওঠা' },
+  { forms: ['S-Bahn'], word: 'S-Bahn', article: 'die', level: 'A1', en: 'city train', bn: 'শহরের ট্রেন' },
+  { forms: ['anstrengend'], word: 'anstrengend', level: 'A2', en: 'tiring', bn: 'ক্লান্তিকর' },
+];
+
+describe('textPieces', () => {
+  it('finds tappable words by any form, ignoring case, and keeps everything in between', () => {
+    const pieces = textPieces('Stehe früh auf, dann S-Bahn!', wordIndex(WORDS));
+
+    expect(pieces.map((p) => p.text).join('')).toBe('Stehe früh auf, dann S-Bahn!');
+    expect(pieces.filter((p) => p.word).map((p) => [p.text, p.word?.word])).toEqual([
+      ['Stehe', 'aufstehen'],
+      ['auf', 'aufstehen'],
+      ['S-Bahn', 'S-Bahn'],
+    ]);
+    expect(pieces.find((p) => p.text === 'früh')?.word).toBeUndefined();
+  });
+});
+
+describe('wordLevels', () => {
+  it('counts key words per level, in level order', () => {
+    expect(wordLevels([WORDS[2], ...WORDS])).toEqual([
+      { level: 'A1', count: 2, share: 50 },
+      { level: 'A2', count: 2, share: 50 },
     ]);
   });
 });

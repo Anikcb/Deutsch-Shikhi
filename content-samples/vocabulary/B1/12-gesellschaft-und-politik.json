@@ -1,0 +1,3246 @@
+[
+  {
+    "word": "Strafe",
+    "article": "die",
+    "plural": "Strafen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শাস্তি, জরিমানা",
+      "en": "punishment, fine"
+    },
+    "examples": [
+      {
+        "de": "Er muss als Strafe ins Gefängnis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strafe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kampf",
+    "article": "der",
+    "plural": "Kämpfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "লড়াই, সংগ্রাম",
+      "en": "fight, struggle"
+    },
+    "examples": [
+      {
+        "de": "Bei den Kämpfen gab es hunderte von Verletzten und Toten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kampf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "interkulturell",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "আন্তঃসাংস্কৃতিক",
+      "en": "intercultural"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/interkulturell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flüchtling",
+    "article": "der",
+    "plural": "Flüchtlinge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শরণার্থী",
+      "en": "refugee"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fl%C3%BCchtling",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nobelpreis",
+    "article": "der",
+    "plural": "Nobelpreise",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নোবেল পুরস্কার",
+      "en": "Nobel Prize"
+    },
+    "examples": [
+      {
+        "de": "Deutsche Wissenschaftler haben schon viele Nobelpreise erhalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nobelpreis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notunterkunft",
+    "article": "die",
+    "plural": "Notunterkünfte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জরুরি আশ্রয়",
+      "en": "emergency shelter"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notunterkunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "politisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাজনৈতিক",
+      "en": "political"
+    },
+    "examples": [
+      {
+        "de": "Ihre politischen Vorstellungen gingen in diesem Punkt auseinander."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/politisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sozialer Abstieg",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সামাজিক অবনতি",
+      "en": "social decline"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Überfall",
+    "article": "der",
+    "plural": "Überfälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "হামলা, ডাকাতি",
+      "en": "attack, robbery"
+    },
+    "examples": [
+      {
+        "de": "Der Überfall auf die alte Dame wird nun von der Polizei untersucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cberfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Frieden",
+    "article": "der",
+    "plural": "Frieden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শান্তি",
+      "en": "peace"
+    },
+    "examples": [
+      {
+        "de": "Alle Menschen wären glücklich, wenn Frieden wäre."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Frieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bürger",
+    "article": "der",
+    "plural": "Bürger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নাগরিক",
+      "en": "citizen (f. Bürgerin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCrger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "demonstrieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "কোনো কিছুর পক্ষে/বিপক্ষে বিক্ষোভ করা",
+      "en": "to demonstrate for/against something"
+    },
+    "examples": [
+      {
+        "de": "Ich werde den Vorgang einmal demonstrieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "demonstriere",
+        "du": "demonstrierst",
+        "er": "demonstriert",
+        "wir": "demonstrieren",
+        "ihr": "demonstriert",
+        "sie": "demonstrieren"
+      },
+      "praeteritum": "demonstrierte",
+      "partizip2": "demonstriert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/demonstrieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "friedlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শান্তিপূর্ণ",
+      "en": "peaceful"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/friedlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Protest",
+    "article": "der",
+    "plural": "Proteste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রতিবাদ",
+      "en": "protest"
+    },
+    "examples": [
+      {
+        "de": "Ihr Protest fand kein Gehör."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Protest",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Regierung",
+    "article": "die",
+    "plural": "Regierungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সরকার",
+      "en": "government"
+    },
+    "examples": [
+      {
+        "de": "Der Gewinner der Wahlen möchte die Regierung so bald als möglich antreten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Regierung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Staat",
+    "article": "der",
+    "plural": "Staaten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাষ্ট্র",
+      "en": "state"
+    },
+    "examples": [
+      {
+        "de": "In der Not rufen Banken wieder nach dem Staat."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Staat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einheit",
+    "article": "die",
+    "plural": "Einheiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ঐক্য",
+      "en": "unity"
+    },
+    "examples": [
+      {
+        "de": "Der Tag der Deutschen Einheit erinnert an die Wiedervereinigung Deutschlands."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heimatlos",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "গৃহহীন, দেশহীন",
+      "en": "homeless, without a homeland"
+    },
+    "examples": [
+      {
+        "de": "In unserer Stadt gibt es ein Wohnheim für heimatlose Flüchtlinge."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heimatlos",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stehlen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "চুরি করা",
+      "en": "to steal"
+    },
+    "examples": [
+      {
+        "de": "Ein Dieb stahl letzte Woche ein wertvolles Collier."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stehle",
+        "du": "stiehlst",
+        "er": "stiehlt",
+        "wir": "stehlen",
+        "ihr": "stehlt",
+        "sie": "stehlen"
+      },
+      "praeteritum": "stahl",
+      "partizip2": "gestohlen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stehlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verwaltung",
+    "article": "die",
+    "plural": "Verwaltungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রশাসন",
+      "en": "administration"
+    },
+    "examples": [
+      {
+        "de": "Die Verwaltung der Firmen organisiert die Betriebsabläufe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verwaltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rollenbild",
+    "article": "das",
+    "plural": "Rollenbilder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ভূমিকার ধারণা, লিঙ্গভিত্তিক ভূমিকা",
+      "en": "gender role, role model"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Altersarmut",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বার্ধক্যে দারিদ্র্য",
+      "en": "poverty in old age"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Altersarmut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Parlament",
+    "article": "das",
+    "plural": "Parlamente",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংসদ",
+      "en": "parliament"
+    },
+    "examples": [
+      {
+        "de": "Im Parlament werden die Gesetzesvorhaben der Regierung beraten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Parlament",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bundesland",
+    "article": "das",
+    "plural": "Bundesländer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জার্মানির রাজ্য",
+      "en": "federal state"
+    },
+    "examples": [
+      {
+        "de": "Die Hauptstadt des Bundeslandes Niedersachsen ist Hannover."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bundesland",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausbeuten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শোষণ করা",
+      "en": "to exploit"
+    },
+    "examples": [
+      {
+        "de": "Firmen beuten weltweit die Armen aus, um mehr Profit zu erwirtschaften."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beute aus",
+        "du": "beutest aus",
+        "er": "beutet aus",
+        "wir": "beuten aus",
+        "ihr": "beutet aus",
+        "sie": "beuten aus"
+      },
+      "praeteritum": "beutete aus",
+      "partizip2": "ausgebeutet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausbeuten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausbeutung",
+    "article": "die",
+    "plural": "Ausbeutungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শোষণ",
+      "en": "exploitation"
+    },
+    "examples": [
+      {
+        "de": "In der Wirtschaftskrise wird die Ausbeutung der Rohstoffe zurückgehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausbeutung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "in der Öffentlichkeit",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রকাশ্যে",
+      "en": "in public"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Jugendschutz",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "কিশোরদের সুরক্ষা",
+      "en": "protection of minors"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Jugendschutz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mindestalter",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ন্যূনতম বয়স",
+      "en": "minimum age"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mindestalter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unter Schutz stehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সুরক্ষিত থাকা",
+      "en": "to be protected"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verbot",
+    "article": "das",
+    "plural": "Verbote",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নিষেধাজ্ঞা",
+      "en": "ban, prohibition"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verbot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wahl",
+    "article": "die",
+    "plural": "Wahlen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নির্বাচন, পছন্দ",
+      "en": "election, choice"
+    },
+    "examples": [
+      {
+        "de": "Heute habe ich die Wahl: Spaghetti oder Pommes?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wahlrecht",
+    "article": "das",
+    "plural": "Wahlrechte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ভোটাধিকার",
+      "en": "right to vote"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wahlrecht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bund",
+    "article": "der",
+    "plural": "Bünde",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ফেডারেশন, কেন্দ্রীয় সরকার",
+      "en": "federation, federal government"
+    },
+    "examples": [
+      {
+        "de": "In der Vergangenheit bestand ein Bund zwischen beiden Staaten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bundestag",
+    "article": "der",
+    "plural": "Bundestage",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জার্মান সংসদ (বুন্ডেসটাগ)",
+      "en": "German Federal Parliament"
+    },
+    "examples": [
+      {
+        "de": "Der Bundestag tagt im Reichstagsgebäude in Berlin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bundestag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Politiker",
+    "article": "der",
+    "plural": "Politiker",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাজনীতিবিদ",
+      "en": "politician (f. Politikerin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Politiker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vertreter",
+    "article": "der",
+    "plural": "Vertreter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রতিনিধি",
+      "en": "representative (f. Vertreterin)"
+    },
+    "examples": [
+      {
+        "de": "Der Bundesanwalt ist der Vertreter des Bundes vor Gericht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vertreter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausstieg",
+    "article": "der",
+    "plural": "Ausstiege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বেরিয়ে যাওয়া, প্রত্যাহার",
+      "en": "exit, withdrawal"
+    },
+    "examples": [
+      {
+        "de": "Der Ausstieg war ziemlich gefährlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausstieg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beschließen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সিদ্ধান্ত নেওয়া",
+      "en": "to decide, to resolve"
+    },
+    "examples": [
+      {
+        "de": "Die Regierung hat beschlossen, das Steuersystem grundlegend zu reformieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beschließe",
+        "du": "beschließt",
+        "er": "beschließt",
+        "wir": "beschließen",
+        "ihr": "beschließt",
+        "sie": "beschließen"
+      },
+      "praeteritum": "beschloss",
+      "partizip2": "beschlossen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beschlie%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Engagement",
+    "article": "das",
+    "plural": "Engagements",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অঙ্গীকার, সম্পৃক্ততা",
+      "en": "commitment, engagement"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Engagement",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Europa",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ইউরোপ",
+      "en": "Europe"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Europäer",
+    "article": "der",
+    "plural": "Europäer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ইউরোপীয় ব্যক্তি",
+      "en": "European (person) (f. Europäerin)"
+    },
+    "examples": [
+      {
+        "de": "Der Europäer - das unbekannte Wesen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Europ%C3%A4er",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "europäisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ইউরোপীয়",
+      "en": "European"
+    },
+    "examples": [
+      {
+        "de": "Der Europäische Gerichtshof spricht Recht für ganz Europa."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/europ%C3%A4isch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Europäische Union",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ইউরোপীয় ইউনিয়ন",
+      "en": "European Union"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gemeinschaft",
+    "article": "die",
+    "plural": "Gemeinschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সম্প্রদায়",
+      "en": "community"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vielfalt",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বৈচিত্র্য",
+      "en": "diversity, variety"
+    },
+    "examples": [
+      {
+        "de": "Wie lässt sich die biologische Vielfalt erhalten?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vielfalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommune",
+    "article": "die",
+    "plural": "Kommunen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "পৌরসভা",
+      "en": "municipality"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kommune",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "öffentlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রকাশ্য, সরকারি",
+      "en": "public"
+    },
+    "examples": [
+      {
+        "de": "Ich besitze keinen Wagen, deshalb benütze ich die öffentlichen Verkehrsmittel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%B6ffentlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verfassung",
+    "article": "die",
+    "plural": "Verfassungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংবিধান, শারীরিক অবস্থা",
+      "en": "constitution, state of health"
+    },
+    "examples": [
+      {
+        "de": "Seit sie Sport treibt, ist sie in guter Verfassung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verfassung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abgeordnete",
+    "article": "der",
+    "plural": "Abgeordneten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংসদ সদস্য",
+      "en": "member of parliament"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abstimmen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ভোট দেওয়া",
+      "en": "to vote"
+    },
+    "examples": [
+      {
+        "de": "Da wir uns so nicht einigen können, werden wir abstimmen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stimme ab",
+        "du": "stimmst ab",
+        "er": "stimmt ab",
+        "wir": "stimmen ab",
+        "ihr": "stimmt ab",
+        "sie": "stimmen ab"
+      },
+      "praeteritum": "stimmte ab",
+      "partizip2": "abgestimmt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abstimmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bevölkerung",
+    "article": "die",
+    "plural": "Bevölkerungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জনসংখ্যা",
+      "en": "population"
+    },
+    "examples": [
+      {
+        "de": "Die Bevölkerung des Krisengebietes wurde an einen anderen Ort verbracht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bev%C3%B6lkerung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bundeskanzler",
+    "article": "der",
+    "plural": "Bundeskanzler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "চ্যান্সেলর",
+      "en": "chancellor (f. Bundeskanzlerin)"
+    },
+    "examples": [
+      {
+        "de": "Der Bundeskanzler wird vom Bundestag gewählt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bundeskanzler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bürgermeister",
+    "article": "der",
+    "plural": "Bürgermeister",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "মেয়র",
+      "en": "mayor (f. Bürgermeisterin)"
+    },
+    "examples": [
+      {
+        "de": "Bürgermeister und Gemeinderat verabschieden den neuen Gemeindehaushalt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCrgermeister",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Demokratie",
+    "article": "die",
+    "plural": "Demokratien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "গণতন্ত্র",
+      "en": "democracy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Demokratie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kandidat",
+    "article": "der",
+    "plural": "Kandidaten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রার্থী",
+      "en": "candidate (f. Kandidatin)"
+    },
+    "examples": [
+      {
+        "de": "Herr Müller war zuvor noch nie Kandidat in einer Spielshow."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kandidat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mehrheit",
+    "article": "die",
+    "plural": "Mehrheiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংখ্যাগরিষ্ঠতা",
+      "en": "majority"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mehrheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Partei",
+    "article": "die",
+    "plural": "Parteien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাজনৈতিক দল",
+      "en": "political party"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Partei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zur Wahl gehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ভোট দিতে যাওয়া",
+      "en": "to go to the polls, to vote"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ruhrgebiet",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রুর অঞ্চল",
+      "en": "Ruhr area"
+    },
+    "examples": [
+      {
+        "de": "Im Ruhrgebiet gibt es viele Museen und Universitäten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ruhrgebiet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ruhrpott",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রুর অঞ্চল (কথ্য)",
+      "en": "Ruhr area (colloquial)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ruhrpott",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Asyl",
+    "article": "das",
+    "plural": "Asyle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাজনৈতিক আশ্রয়",
+      "en": "asylum"
+    },
+    "examples": [
+      {
+        "de": "Wer keine Wohnung hat, kann eventuell vorübergehend in einem Asyl unterkommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Asyl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Asylbewerber",
+    "article": "der",
+    "plural": "Asylbewerber",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "আশ্রয়প্রার্থী",
+      "en": "asylum seeker (f. Asylbewerberin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Asylbewerber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einwanderer",
+    "article": "der",
+    "plural": "Einwanderer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অভিবাসী",
+      "en": "immigrant (f. Einwanderin)"
+    },
+    "examples": [
+      {
+        "de": "Viele Länder suchen sich ihre Einwanderer aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einwanderer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einwandern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অভিবাসন করা (দেশে আসা)",
+      "en": "to immigrate"
+    },
+    "examples": [
+      {
+        "de": "Unsere frühen Vorfahren wanderten vor ca. 40.000 Jahren aus Afrika ein."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "wandere ein",
+        "du": "wanderst ein",
+        "er": "wandert ein",
+        "wir": "wandern ein",
+        "ihr": "wandert ein",
+        "sie": "wandern ein"
+      },
+      "praeteritum": "wanderte ein",
+      "partizip2": "eingewandert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einwandern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einwanderungsland",
+    "article": "das",
+    "plural": "Einwanderungsländer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অভিবাসনের দেশ",
+      "en": "country of immigration"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einwanderungsland",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Migration",
+    "article": "die",
+    "plural": "Migrationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অভিবাসন",
+      "en": "migration"
+    },
+    "examples": [
+      {
+        "de": "Die Migration ist in vielen Ländern ein politisches Problem."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Migration",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Minderheit",
+    "article": "die",
+    "plural": "Minderheiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংখ্যালঘু",
+      "en": "minority"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Minderheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verfolgen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নিপীড়ন করা, অনুসরণ করা",
+      "en": "to persecute, to follow"
+    },
+    "examples": [
+      {
+        "de": "Die Autobahnpolizei verfolgte die Raser."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verfolge",
+        "du": "verfolgst",
+        "er": "verfolgt",
+        "wir": "verfolgen",
+        "ihr": "verfolgt",
+        "sie": "verfolgen"
+      },
+      "praeteritum": "verfolgte",
+      "partizip2": "verfolgt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verfolgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Migrationshintergrund",
+    "article": "der",
+    "plural": "Migrationshintergründe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অভিবাসী পটভূমি",
+      "en": "migration background"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Migrationshintergrund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Armut",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "দারিদ্র্য",
+      "en": "poverty"
+    },
+    "examples": [
+      {
+        "de": "Die in der Welt herrschende Armut sollte die Menschen zum Nachdenken bringen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Armut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufenthaltserlaubnis",
+    "article": "die",
+    "plural": "Aufenthaltserlaubnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বসবাসের অনুমতি",
+      "en": "residence permit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufenthaltserlaubnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bürokratie",
+    "article": "die",
+    "plural": "Bürokratien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "আমলাতন্ত্র",
+      "en": "bureaucracy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCrokratie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betrüger",
+    "article": "der",
+    "plural": "Betrüger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রতারক",
+      "en": "fraudster (f. Betrügerin)"
+    },
+    "examples": [
+      {
+        "de": "Er wurde als Betrüger entlarvt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betr%C3%BCger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anspruch",
+    "article": "der",
+    "plural": "Ansprüche",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "দাবি, অধিকার",
+      "en": "claim, entitlement"
+    },
+    "examples": [
+      {
+        "de": "Er konnte dem an ihn gestellten Anspruch zu keiner Zeit gerecht werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anspruch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anzeigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "পুলিশে রিপোর্ট করা, দেখানো",
+      "en": "to report (to the police), to display"
+    },
+    "examples": [
+      {
+        "de": "Das Opfer zeigte den Täter bei der Polizei an."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zeige an",
+        "du": "zeigst an",
+        "er": "zeigt an",
+        "wir": "zeigen an",
+        "ihr": "zeigt an",
+        "sie": "zeigen an"
+      },
+      "praeteritum": "zeigte an",
+      "partizip2": "angezeigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anzeigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Behörde",
+    "article": "die",
+    "plural": "Behörden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সরকারি দপ্তর",
+      "en": "authority, public office"
+    },
+    "examples": [
+      {
+        "de": "Ausschließlich die zuständige Behörde kann solche Maßnahmen ergreifen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beh%C3%B6rde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bestrafen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শাস্তি দেওয়া",
+      "en": "to punish"
+    },
+    "examples": [
+      {
+        "de": "Der König bestrafte die Verräter mit dem Tode."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bestrafe",
+        "du": "bestrafst",
+        "er": "bestraft",
+        "wir": "bestrafen",
+        "ihr": "bestraft",
+        "sie": "bestrafen"
+      },
+      "praeteritum": "bestrafte",
+      "partizip2": "bestraft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bestrafen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betrügen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রতারণা করা",
+      "en": "to cheat, to deceive"
+    },
+    "examples": [
+      {
+        "de": "Er betrügt uns, sobald er den Mund aufmacht."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "betrüge",
+        "du": "betrügst",
+        "er": "betrügt",
+        "wir": "betrügen",
+        "ihr": "betrügt",
+        "sie": "betrügen"
+      },
+      "praeteritum": "betrog",
+      "partizip2": "betrogen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betr%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beweis",
+    "article": "der",
+    "plural": "Beweise",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রমাণ",
+      "en": "proof, evidence"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beweis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Botschaft",
+    "article": "die",
+    "plural": "Botschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বার্তা, দূতাবাস",
+      "en": "message, embassy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Botschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dieb",
+    "article": "der",
+    "plural": "Diebe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "চোর",
+      "en": "thief"
+    },
+    "examples": [
+      {
+        "de": "Hier waren Diebe am Werk und haben alles mitgenommen und weggeschleppt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dieb",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einbrechen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সিঁধ কাটা, চুরি করতে ঢোকা",
+      "en": "to break in"
+    },
+    "examples": [
+      {
+        "de": "Er ist in das Haus eingebrochen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "breche ein",
+        "du": "brichst ein",
+        "er": "bricht ein",
+        "wir": "brechen ein",
+        "ihr": "brecht ein",
+        "sie": "brechen ein"
+      },
+      "praeteritum": "brach ein",
+      "partizip2": "eingebrochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einbrechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einbrecher",
+    "article": "der",
+    "plural": "Einbrecher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সিঁধেল চোর",
+      "en": "burglar"
+    },
+    "examples": [
+      {
+        "de": "Der Einbrecher ist erwischt worden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einbrecher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einbrecherin",
+    "article": "die",
+    "plural": "Einbrecherinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সিঁধেল চোর (মহিলা)",
+      "en": "burglar (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Einbrecherin ist von der Polizei erwischt worden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einbrecherin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einbruch",
+    "article": "der",
+    "plural": "Einbrüche",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সিঁধ চুরি",
+      "en": "burglary"
+    },
+    "examples": [
+      {
+        "de": "Der Einbruch konnte trotz Warnanlage nicht verhindert werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einbruch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erlaubnis",
+    "article": "die",
+    "plural": "Erlaubnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অনুমতি",
+      "en": "permission"
+    },
+    "examples": [
+      {
+        "de": "Lizzy kann mitkommen nach Rom. Sie hat die Erlaubnis ihrer Mutter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erlaubnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "festnehmen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "গ্রেপ্তার করা",
+      "en": "to arrest"
+    },
+    "examples": [
+      {
+        "de": "Bei der Razzia wurden die Verdächtigen sofort festgenommen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "fest",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nehme fest",
+        "du": "nimmst fest",
+        "er": "nimmt fest",
+        "wir": "nehmen fest",
+        "ihr": "nehmt fest",
+        "sie": "nehmen fest"
+      },
+      "praeteritum": "nahm fest",
+      "partizip2": "festgenommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/festnehmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Friede",
+    "article": "der",
+    "plural": "Frieden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শান্তি",
+      "en": "peace"
+    },
+    "examples": [
+      {
+        "de": "Friede sei mit euch!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Friede",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gefängnis",
+    "article": "das",
+    "plural": "Gefängnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "কারাগার",
+      "en": "prison"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gef%C3%A4ngnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "genehmigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অনুমোদন দেওয়া",
+      "en": "to approve, to permit"
+    },
+    "examples": [
+      {
+        "de": "Das Ordnungsamt hat die Sanitärräume in diesem Restaurant nicht genehmigt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "genehmige",
+        "du": "genehmigst",
+        "er": "genehmigt",
+        "wir": "genehmigen",
+        "ihr": "genehmigt",
+        "sie": "genehmigen"
+      },
+      "praeteritum": "genehmigte",
+      "partizip2": "genehmigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/genehmigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gerecht",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ন্যায্য",
+      "en": "fair, just"
+    },
+    "examples": [
+      {
+        "de": "Durch das Urteil erhielt der Verbrecher doch noch seine gerechte Strafe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gerecht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewalt",
+    "article": "die",
+    "plural": "Gewalten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সহিংসতা, শক্তি",
+      "en": "violence, force"
+    },
+    "examples": [
+      {
+        "de": "Er wurde mit Gewalt aus seinem Auto gezerrt und verprügelt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewalt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gleichberechtigt",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সমান অধিকারপ্রাপ্ত",
+      "en": "having equal rights"
+    },
+    "examples": [
+      {
+        "de": "Heutzutage sind Mann und Frau in Europa weitgehend gleichberechtigt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gleichberechtigt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gott",
+    "article": "der",
+    "plural": "Götter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "ঈশ্বর",
+      "en": "God"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gott",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hauptstadt",
+    "article": "die",
+    "plural": "Hauptstädte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রাজধানী",
+      "en": "capital city"
+    },
+    "examples": [
+      {
+        "de": "Die Hauptstadt Deutschlands ist Berlin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hauptstadt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herkunft",
+    "article": "die",
+    "plural": "Herkünfte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "উৎস, জন্মস্থান",
+      "en": "origin"
+    },
+    "examples": [
+      {
+        "de": "Die Herkunft dieser Äpfel ist nirgends verzeichnet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herkunft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "illegal",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অবৈধ",
+      "en": "illegal"
+    },
+    "examples": [
+      {
+        "de": "Drogen wie Kokain und Heroin sind in Deutschland illegal."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/illegal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "integrieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "একীভূত করা",
+      "en": "to integrate"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "integriere",
+        "du": "integrierst",
+        "er": "integriert",
+        "wir": "integrieren",
+        "ihr": "integriert",
+        "sie": "integrieren"
+      },
+      "praeteritum": "integrierte",
+      "partizip2": "integriert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/integrieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "international",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "আন্তর্জাতিক",
+      "en": "international"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/international",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konsulat",
+    "article": "das",
+    "plural": "Konsulate",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "কনস্যুলেট",
+      "en": "consulate"
+    },
+    "examples": [
+      {
+        "de": "Im Konsulat von Honduras ist heute Abend ein Empfang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konsulat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kriminal-",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অপরাধ (উপসর্গ)",
+      "en": "criminal (prefix)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kriminalpolizei",
+    "article": "die",
+    "plural": "Kriminalpolizeien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "গোয়েন্দা পুলিশ",
+      "en": "criminal investigation department"
+    },
+    "examples": [
+      {
+        "de": "Die Kriminalpolizei Berlin hat in dem Mordfall zwei Verdächtige festgenommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kriminalpolizei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kämpfen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "লড়াই করা",
+      "en": "to fight"
+    },
+    "examples": [
+      {
+        "de": "Der Herausforderer und der Weltmeister kämpfen erneut um den Titel."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kämpfe",
+        "du": "kämpfst",
+        "er": "kämpft",
+        "wir": "kämpfen",
+        "ihr": "kämpft",
+        "sie": "kämpfen"
+      },
+      "praeteritum": "kämpfte",
+      "partizip2": "gekämpft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%A4mpfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "national",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জাতীয়",
+      "en": "national"
+    },
+    "examples": [
+      {
+        "de": "Es findet jährlich eine nationale Fußballmeisterschaft statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/national",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "offiziell",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সরকারি, আনুষ্ঠানিক",
+      "en": "official"
+    },
+    "examples": [
+      {
+        "de": "Ich habe eine offizielle Genehmigung, dieses Haus abreißen zu dürfen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/offiziell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Opfer",
+    "article": "das",
+    "plural": "Opfer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "শিকার, আত্মত্যাগ",
+      "en": "victim, sacrifice"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Opfer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Organisation",
+    "article": "die",
+    "plural": "Organisationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংগঠন",
+      "en": "organisation"
+    },
+    "examples": [
+      {
+        "de": "Ein Schachbrettmuster weist ein hohes Maß an Organisation auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Organisation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "protestieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রতিবাদ করা",
+      "en": "to protest"
+    },
+    "examples": [
+      {
+        "de": "Wir protestieren gegen die Kinderarbeit auf dieser Welt!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "protestiere",
+        "du": "protestierst",
+        "er": "protestiert",
+        "wir": "protestieren",
+        "ihr": "protestiert",
+        "sie": "protestieren"
+      },
+      "praeteritum": "protestierte",
+      "partizip2": "protestiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/protestieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Prozess",
+    "article": "der",
+    "plural": "Prozesse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "প্রক্রিয়া, মামলা",
+      "en": "process, trial"
+    },
+    "examples": [
+      {
+        "de": "Die Entwicklung des Rechtsstaates war historisch ein langer Prozess."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Prozess",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "rechtlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "আইনগত",
+      "en": "legal"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/rechtlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reform",
+    "article": "die",
+    "plural": "Reformen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সংস্কার",
+      "en": "reform"
+    },
+    "examples": [
+      {
+        "de": "Dem Minister wird vorgeworfen, eine längst überfällige Reform hinauszuzögern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reform",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Richter",
+    "article": "der",
+    "plural": "Richter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বিচারক",
+      "en": "judge"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Richter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Richterin",
+    "article": "die",
+    "plural": "Richterinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "বিচারক (মহিলা)",
+      "en": "judge (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Richterin verkündete das Urteil."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Richterin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schuld",
+    "article": "die",
+    "plural": "Schulden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "দোষ, ঋণ",
+      "en": "guilt, fault, debt"
+    },
+    "examples": [
+      {
+        "de": "Mit der Rückgabe des Wagens war die Schuld erloschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schuld",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schuldig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "দোষী",
+      "en": "guilty"
+    },
+    "examples": [
+      {
+        "de": "Der Angeklagte ist schuldig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schuldig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "strafbar",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "দণ্ডনীয়",
+      "en": "punishable"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/strafbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tat",
+    "article": "die",
+    "plural": "Taten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "কাজ, অপরাধ",
+      "en": "deed, act"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tote",
+    "article": "der",
+    "plural": "Toten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "মৃত ব্যক্তি",
+      "en": "dead person"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Täter",
+    "article": "der",
+    "plural": "Täter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অপরাধী",
+      "en": "perpetrator"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%A4ter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Täterin",
+    "article": "die",
+    "plural": "Täterinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অপরাধী (মহিলা)",
+      "en": "perpetrator (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/T%C3%A4terin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "untersagt",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নিষিদ্ধ",
+      "en": "prohibited"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Urteil",
+    "article": "das",
+    "plural": "Urteile",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "রায়",
+      "en": "judgement, verdict"
+    },
+    "examples": [
+      {
+        "de": "Die Richter verkünden das Urteil um 10 Uhr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Urteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verbieten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নিষেধ করা",
+      "en": "to forbid"
+    },
+    "examples": [
+      {
+        "de": "Sie verbietet mir zu sprechen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verbiete",
+        "du": "verbietest",
+        "er": "verbietet",
+        "wir": "verbieten",
+        "ihr": "verbietet",
+        "sie": "verbieten"
+      },
+      "praeteritum": "verbot",
+      "partizip2": "verboten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verbieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verbrecher",
+    "article": "der",
+    "plural": "Verbrecher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অপরাধী",
+      "en": "criminal"
+    },
+    "examples": [
+      {
+        "de": "Dieser Verbrecher ist nun schon mehrmals aus dem Gefängnis ausgebrochen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verbrecher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verbrecherin",
+    "article": "die",
+    "plural": "Verbrecherinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "অপরাধী (মহিলা)",
+      "en": "criminal (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verbrecherin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verdacht",
+    "article": "der",
+    "plural": "Verdachte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সন্দেহ",
+      "en": "suspicion"
+    },
+    "examples": [
+      {
+        "de": "Ich habe den Verdacht, dass du dich gestern erkältet hast."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verdacht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verdächtig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সন্দেহজনক",
+      "en": "suspicious"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verd%C3%A4chtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verhaften",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "গ্রেপ্তার করা",
+      "en": "to arrest"
+    },
+    "examples": [
+      {
+        "de": "Die Polizei verhaftet den Erpresser."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verhafte",
+        "du": "verhaftest",
+        "er": "verhaftet",
+        "wir": "verhaften",
+        "ihr": "verhaftet",
+        "sie": "verhaften"
+      },
+      "praeteritum": "verhaftete",
+      "partizip2": "verhaftet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verhaften",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Versammlung",
+    "article": "die",
+    "plural": "Versammlungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সভা",
+      "en": "meeting, assembly"
+    },
+    "examples": [
+      {
+        "de": "Bei der gestrigen Versammlung waren viele anwesend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Versammlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verurteilen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সাজা দেওয়া, নিন্দা করা",
+      "en": "to sentence, to condemn"
+    },
+    "examples": [
+      {
+        "de": "Er wurde zu zwei Jahren Gefängnis verurteilt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verurteile",
+        "du": "verurteilst",
+        "er": "verurteilt",
+        "wir": "verurteilen",
+        "ihr": "verurteilt",
+        "sie": "verurteilen"
+      },
+      "praeteritum": "verurteilte",
+      "partizip2": "verurteilt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verurteilen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorschrift",
+    "article": "die",
+    "plural": "Vorschriften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "নিয়মবিধি",
+      "en": "regulation"
+    },
+    "examples": [
+      {
+        "de": "Gibt es eine Vorschrift, die das Pfeifen in öffentlichen Gebäuden verbietet?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorschrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeuge",
+    "article": "der",
+    "plural": "Zeugen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সাক্ষী",
+      "en": "witness"
+    },
+    "examples": [
+      {
+        "de": "Vor gut hundert Zeugen zauberte er ein Kaninchen aus dem Hut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeuge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeugin",
+    "article": "die",
+    "plural": "Zeuginnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "সাক্ষী (মহিলা)",
+      "en": "witness (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Zeuginnen beobachteten die Schlägerei auf der Damentoilette."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeugin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Öffentlichkeit",
+    "article": "die",
+    "plural": "Öffentlichkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesellschaft und Politik",
+    "meanings": {
+      "bn": "জনসাধারণ",
+      "en": "the public"
+    },
+    "examples": [
+      {
+        "de": "Die Öffentlichkeit reagiert auf solche Äußerungen meist empfindlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%96ffentlichkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

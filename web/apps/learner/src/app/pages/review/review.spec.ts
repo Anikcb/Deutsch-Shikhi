@@ -95,12 +95,12 @@ describe('Review', () => {
 
   it('shows coming soon, without loading words, for a level with no word list', async () => {
     const fixture = TestBed.createComponent(Review);
-    fixture.componentRef.setInput('code', 'B1');
+    fixture.componentRef.setInput('code', 'B2');
     await fixture.whenStable();
 
     TestBed.inject(HttpTestingController).expectNone(() => true);
     expect((fixture.nativeElement as HTMLElement).textContent).toContain(
-      'B1 flashcards are being prepared',
+      'B2 flashcards are being prepared',
     );
   });
 });

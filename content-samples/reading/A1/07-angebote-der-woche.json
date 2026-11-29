@@ -1,0 +1,100 @@
+{
+  "slug": "angebote-der-woche",
+  "level": "A1",
+  "title": { "en": "Offers of the week", "bn": "এই সপ্তাহের অফার" },
+  "summary": {
+    "en": "A supermarket flyer with prices and opening hours.",
+    "bn": "দাম আর খোলার সময় সহ একটি সুপারমার্কেটের লিফলেট।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Frischmarkt – Angebote der Woche (Montag bis Samstag)",
+      "en": "Frischmarkt – offers of the week (Monday to Saturday)",
+      "bn": "ফ্রিশমার্কট – এই সপ্তাহের অফার (সোমবার থেকে শনিবার)"
+    },
+    {
+      "de": "Äpfel aus Deutschland, 1 Kilo: nur 1,99 €\nBananen, 1 Kilo: 1,29 €\nTomaten, 500 Gramm: 0,99 €",
+      "en": "Apples from Germany, 1 kilo: only €1.99\nBananas, 1 kilo: €1.29\nTomatoes, 500 grams: €0.99",
+      "bn": "জার্মানির আপেল, ১ কেজি: মাত্র ১,৯৯ €\nকলা, ১ কেজি: ১,২৯ €\nটমেটো, ৫০০ গ্রাম: ০,৯৯ €"
+    },
+    {
+      "de": "Basmatireis, 1 Kilo: 2,49 € statt 3,29 €\nHähnchen, frisch, 1 Kilo: 5,99 €\nMilch, 1 Liter: 1,09 €",
+      "en": "Basmati rice, 1 kilo: €2.49 instead of €3.29\nChicken, fresh, 1 kilo: €5.99\nMilk, 1 litre: €1.09",
+      "bn": "বাসমতি চাল, ১ কেজি: ৩,২৯ € এর বদলে ২,৪৯ €\nমুরগি, তাজা, ১ কেজি: ৫,৯৯ €\nদুধ, ১ লিটার: ১,০৯ €"
+    },
+    {
+      "de": "Neu: Unsere Bäckerei hat jetzt auch am Sonntag geöffnet, von 8 bis 11 Uhr!",
+      "en": "New: our bakery is now also open on Sunday, from 8 to 11 o'clock!",
+      "bn": "নতুন: আমাদের বেকারি এখন রবিবারেও খোলা, সকাল ৮টা থেকে ১১টা পর্যন্ত!"
+    },
+    {
+      "de": "Öffnungszeiten: Montag bis Samstag 7 bis 21 Uhr. Sie können mit Karte oder bar bezahlen.",
+      "en": "Opening hours: Monday to Saturday 7 am to 9 pm. You can pay by card or in cash.",
+      "bn": "খোলার সময়: সোমবার থেকে শনিবার সকাল ৭টা থেকে রাত ৯টা। আপনি কার্ডে বা নগদে দাম দিতে পারেন।"
+    }
+  ],
+  "words": [
+    { "forms": ["Angebote"], "word": "Angebot", "article": "das", "level": "A1", "en": "offer", "bn": "অফার, বিশেষ দাম" },
+    { "forms": ["Woche"], "word": "Woche", "article": "die", "level": "A1", "en": "week", "bn": "সপ্তাহ" },
+    { "forms": ["Äpfel"], "word": "Apfel", "article": "der", "level": "A1", "en": "apple", "bn": "আপেল" },
+    { "forms": ["Kilo"], "word": "Kilo", "article": "das", "level": "A1", "en": "kilo", "bn": "কেজি" },
+    { "forms": ["nur"], "word": "nur", "level": "A1", "en": "only", "bn": "মাত্র, শুধু" },
+    { "forms": ["Bananen"], "word": "Banane", "article": "die", "level": "A1", "en": "banana", "bn": "কলা" },
+    { "forms": ["Tomaten"], "word": "Tomate", "article": "die", "level": "A1", "en": "tomato", "bn": "টমেটো" },
+    { "forms": ["Gramm"], "word": "Gramm", "article": "das", "level": "A1", "en": "gram", "bn": "গ্রাম" },
+    { "forms": ["Basmatireis"], "word": "Basmatireis", "article": "der", "level": "A1", "en": "basmati rice", "bn": "বাসমতি চাল" },
+    { "forms": ["statt"], "word": "statt", "level": "A2", "en": "instead of", "bn": "বদলে" },
+    { "forms": ["Hähnchen"], "word": "Hähnchen", "article": "das", "level": "A1", "en": "chicken", "bn": "মুরগি" },
+    { "forms": ["frisch"], "word": "frisch", "level": "A1", "en": "fresh", "bn": "তাজা" },
+    { "forms": ["Liter"], "word": "Liter", "article": "der", "level": "A1", "en": "litre", "bn": "লিটার" },
+    { "forms": ["Bäckerei"], "word": "Bäckerei", "article": "die", "level": "A1", "en": "bakery", "bn": "বেকারি" },
+    { "forms": ["Sonntag"], "word": "Sonntag", "article": "der", "level": "A1", "en": "Sunday", "bn": "রবিবার" },
+    { "forms": ["geöffnet"], "word": "geöffnet", "level": "A1", "en": "open", "bn": "খোলা" },
+    { "forms": ["Öffnungszeiten"], "word": "Öffnungszeit", "article": "die", "level": "A1", "en": "opening time", "bn": "খোলার সময়" },
+    { "forms": ["Karte"], "word": "Karte", "article": "die", "level": "A1", "en": "card", "bn": "কার্ড" },
+    { "forms": ["bar"], "word": "bar", "level": "A1", "en": "in cash", "bn": "নগদে" },
+    { "forms": ["bezahlen"], "word": "bezahlen", "level": "A1", "en": "to pay", "bn": "দাম দেওয়া" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was kostet ein Kilo Äpfel?",
+      "options": ["1,29 €", "1,99 €", "0,99 €"],
+      "answer": 1,
+      "explain": { "en": "\"Äpfel aus Deutschland, 1 Kilo: nur 1,99 €\"", "bn": "\"Äpfel … 1 Kilo: nur 1,99 €\"" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Der Reis ist diese Woche billiger.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "explain": { "en": "\"2,49 € statt 3,29 €\" – 80 cents cheaper.", "bn": "\"2,49 € statt 3,29 €\" – ৮০ সেন্ট কম।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sie brauchen 500 Gramm Tomaten. Wie viel bezahlen Sie?",
+      "options": ["0,99 €", "1,99 €", "5,99 €"],
+      "answer": 0,
+      "explain": { "en": "\"Tomaten, 500 Gramm: 0,99 €\"", "bn": "\"Tomaten, 500 Gramm: 0,99 €\"" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Am Sonntag ist der ganze Supermarkt offen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": {
+        "en": "Only the bakery opens on Sunday (8–11). The supermarket is open Monday to Saturday.",
+        "bn": "রবিবারে শুধু বেকারি খোলা (৮–১১টা)। সুপারমার্কেট সোমবার থেকে শনিবার খোলা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie kann man bezahlen?",
+      "options": ["Nur bar", "Nur mit Karte", "Mit Karte oder bar"],
+      "answer": 2,
+      "explain": { "en": "\"Sie können mit Karte oder bar bezahlen.\"", "bn": "\"mit Karte oder bar\" (কার্ডে বা নগদে)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-shikhi.local/schemas/reading.schema.json",
+  "title": "Deutsch-Shikhi reading lesson",
+  "description": "One Lesen lesson: a short German text (email, message, notice, ad, story …) with a word list and questions. Imported by the Content service.",
+  "type": "object",
+  "required": ["slug", "level", "title", "summary", "textType", "paragraphs", "words", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": { "$ref": "#/$defs/slug" },
+    "level": { "$ref": "#/$defs/level" },
+    "title": { "$ref": "#/$defs/text" },
+    "summary": { "$ref": "#/$defs/text" },
+    "textType": {
+      "description": "What kind of text this is; the app shows a matching label and frame.",
+      "enum": ["email", "message", "notice", "ad", "story", "postcard", "schedule"]
+    },
+    "paragraphs": {
+      "description": "The text, one paragraph (or one line of a notice) per item, with its translation.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["de", "en", "bn"],
+        "additionalProperties": false,
+        "properties": {
+          "de": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 },
+          "bn": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "words": {
+      "description": "Words a learner can tap in the text. forms are the spellings that appear in the text (any case); word is the dictionary form.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["forms", "word", "level", "en", "bn"],
+        "additionalProperties": false,
+        "properties": {
+          "forms": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[A-Za-zÄÖÜäöüß-]+$" }
+          },
+          "word": { "type": "string", "minLength": 1 },
+          "article": { "enum": ["der", "die", "das"] },
+          "level": { "$ref": "#/$defs/level" },
+          "en": { "type": "string", "minLength": 1 },
+          "bn": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "$ref": "#/$defs/question" }
+    },
+    "needsReview": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "level": { "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+    "text": {
+      "type": "object",
+      "required": ["en", "bn"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "bn": { "type": "string", "minLength": 1 }
+      }
+    },
+    "question": {
+      "description": "A question in German about the text. answer is the index of the right option; Richtig/Falsch questions have those two options.",
+      "type": "object",
+      "required": ["type", "prompt", "options", "answer", "explain"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "choice" },
+        "prompt": { "type": "string", "minLength": 1 },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "answer": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "explain": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}

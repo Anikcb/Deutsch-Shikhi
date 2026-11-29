@@ -14,7 +14,7 @@ public sealed record LessonText(string En, string Bn);
 public sealed record LessonSummary(string Slug, string Level, LessonText Title, LessonText Summary, int Exercises);
 
 /// <summary>
-/// Read-only grammar and listening lessons per level. Everything here is public and cached in
+/// Read-only grammar, listening and reading lessons per level. Everything here is public and cached in
 /// Redis; a lesson is served exactly as imported (see content-samples/&lt;kind&gt;/&lt;kind&gt;.schema.json).
 /// </summary>
 public static class LessonEndpoints
@@ -25,7 +25,7 @@ public static class LessonEndpoints
 
         foreach (var kind in LessonKinds.All)
         {
-            var name = kind == LessonKinds.Grammar ? "Grammar" : "Listening";
+            var name = char.ToUpperInvariant(kind[0]) + kind[1..];
             level.MapGet($"/{kind}", (string code, ContentDbContext db, CancellationToken ct) => ListAsync(kind, code, db, ct))
                 .WithName($"Get{name}Lessons");
             level.MapGet($"/{kind}/{{slug}}", (string code, string slug, ContentDbContext db, CancellationToken ct) =>

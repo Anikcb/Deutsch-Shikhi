@@ -1,0 +1,2533 @@
+[
+  {
+    "word": "Fotoalbum",
+    "article": "das",
+    "plural": "Fotoalben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ফটো অ্যালবাম",
+      "en": "photo album"
+    },
+    "examples": [
+      {
+        "de": "Das Fotoalbum enthält alle Bilder vom letzten Urlaub."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fotoalbum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zeichnen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "আঁকা",
+      "en": "to draw"
+    },
+    "examples": [
+      {
+        "de": "Er zeichnete mit Kohle ein Porträt von mir."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "zeichne",
+        "du": "zeichnest",
+        "er": "zeichnet",
+        "wir": "zeichnen",
+        "ihr": "zeichnt",
+        "sie": "zeichnen"
+      },
+      "praeteritum": "zeichnete",
+      "partizip2": "gezeichnet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zeichnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Puppe",
+    "article": "die",
+    "plural": "Puppen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পুতুল",
+      "en": "doll"
+    },
+    "examples": [
+      {
+        "de": "Als ich klein war, habe ich oft mit Puppen gespielt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Puppe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klassisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ধ্রুপদী, প্রচলিত",
+      "en": "classic, classical"
+    },
+    "examples": [
+      {
+        "de": "Die klassische Philosophie ist die Grundlage der weiteren Entwicklung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klassisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeichnung",
+    "article": "die",
+    "plural": "Zeichnungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "আঁকা ছবি, নকশা",
+      "en": "drawing"
+    },
+    "examples": [
+      {
+        "de": "Die Zeichnungen von Leonardo da Vinci sind sehr bekannt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeichnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "im Freien",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খোলা জায়গায়",
+      "en": "outdoors"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "baden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "গোসল করা, সাঁতার কাটা",
+      "en": "to bathe, to swim"
+    },
+    "examples": [
+      {
+        "de": "Er badet sein Baby jeden Abend."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bade",
+        "du": "badest",
+        "er": "badet",
+        "wir": "baden",
+        "ihr": "badet",
+        "sie": "baden"
+      },
+      "praeteritum": "badete",
+      "partizip2": "gebadet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/baden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Veranstalter",
+    "article": "der",
+    "plural": "Veranstalter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "আয়োজক",
+      "en": "organiser (f. Veranstalterin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Veranstalter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "10-Meter-Turm",
+    "article": "der",
+    "plural": "10-Meter-TurmTürme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "১০ মিটার ডাইভিং টাওয়ার",
+      "en": "10-metre diving tower"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kopfsprung",
+    "article": "der",
+    "plural": "Kopfsprünge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "মাথা নিচু করে ঝাঁপ",
+      "en": "header dive"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kopfsprung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rettungsschwimmer",
+    "article": "der",
+    "plural": "Rettungsschwimmer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জীবনরক্ষী",
+      "en": "lifeguard (f. Rettungsschwimmerin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rettungsschwimmer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Glücksspiel",
+    "article": "das",
+    "plural": "Glücksspiele",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জুয়া",
+      "en": "gambling, game of chance"
+    },
+    "examples": [
+      {
+        "de": "Er gewann beim Glücksspiel fünfzig Euro."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gl%C3%BCcksspiel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spielkasino",
+    "article": "das",
+    "plural": "Spielkasinos",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ক্যাসিনো",
+      "en": "casino"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spielkasino",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Attraktion",
+    "article": "die",
+    "plural": "Attraktionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "আকর্ষণ, দর্শনীয় জিনিস",
+      "en": "attraction"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Attraktion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "boxen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বক্সিং করা",
+      "en": "to box"
+    },
+    "examples": [
+      {
+        "de": "Herbert boxt jeden Samstag im Boxclub um die Ecke."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "boxe",
+        "du": "boxt",
+        "er": "boxt",
+        "wir": "boxen",
+        "ihr": "boxt",
+        "sie": "boxen"
+      },
+      "praeteritum": "boxte",
+      "partizip2": "geboxt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/boxen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erholung",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বিশ্রাম, আরোগ্য",
+      "en": "recovery, relaxation"
+    },
+    "examples": [
+      {
+        "de": "Nach diesen Anstrengungen bedurften wir dringend einer längeren Erholung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erholung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kulturzentrum",
+    "article": "das",
+    "plural": "Kulturzentren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সাংস্কৃতিক কেন্দ্র",
+      "en": "cultural centre"
+    },
+    "examples": [
+      {
+        "de": "Das neue Kulturzentrum der Stadt Koblenz liegt am Zentralplatz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kulturzentrum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Badesee",
+    "article": "der",
+    "plural": "Badeseen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সাঁতারের হ্রদ",
+      "en": "swimming lake"
+    },
+    "examples": [
+      {
+        "de": "Im Sommer ist am Badesee immer viel los."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Badesee",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bundesliga",
+    "article": "die",
+    "plural": "Bundesligen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জার্মান ফুটবল লিগ",
+      "en": "German football league"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bundesliga",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weggehen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "চলে যাওয়া, বাইরে বেড়াতে যাওয়া",
+      "en": "to go away, to go out"
+    },
+    "verb": {
+      "separablePrefix": "weg",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe weg",
+        "du": "gehst weg",
+        "er": "geht weg",
+        "wir": "gehen weg",
+        "ihr": "geht weg",
+        "sie": "gehen weg"
+      },
+      "praeteritum": "ging weg",
+      "partizip2": "weggegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weggehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abenteuer",
+    "article": "das",
+    "plural": "Abenteuer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অভিযান, রোমাঞ্চ",
+      "en": "adventure"
+    },
+    "examples": [
+      {
+        "de": "Mein letztes Abenteuer war, nüchtern betrachtet, nur ein teurer Abend."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abenteuer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich amüsieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "মজা পাওয়া",
+      "en": "to have fun, to be amused"
+    },
+    "examples": [
+      {
+        "de": "Der Gastgeber versucht seine Gäste mit kleinen Sketchen zu amüsieren."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "amüsiere mich",
+        "du": "amüsierst dich",
+        "er": "amüsiert sich",
+        "wir": "amüsieren uns",
+        "ihr": "amüsiert euch",
+        "sie": "amüsieren sich"
+      },
+      "praeteritum": "amüsierte",
+      "partizip2": "amüsiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/am%C3%BCsieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufführen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "মঞ্চস্থ করা, তালিকাভুক্ত করা",
+      "en": "to perform, to list"
+    },
+    "examples": [
+      {
+        "de": "Führ dich doch nicht so seltsam auf!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "führe auf",
+        "du": "führst auf",
+        "er": "führt auf",
+        "wir": "führen auf",
+        "ihr": "führt auf",
+        "sie": "führen auf"
+      },
+      "praeteritum": "führte auf",
+      "partizip2": "aufgeführt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/auff%C3%BChren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auftritt",
+    "article": "der",
+    "plural": "Auftritte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "মঞ্চে উপস্থিতি, পরিবেশনা",
+      "en": "appearance, performance"
+    },
+    "examples": [
+      {
+        "de": "Akte von Theaterstücken werden nach Auftritten gegliedert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auftritt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausgehen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বাইরে যাওয়া, ফুরিয়ে যাওয়া",
+      "en": "to go out, to run out"
+    },
+    "examples": [
+      {
+        "de": "Er ging noch spät aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "gehe aus",
+        "du": "gehst aus",
+        "er": "geht aus",
+        "wir": "gehen aus",
+        "ihr": "geht aus",
+        "sie": "gehen aus"
+      },
+      "praeteritum": "ging aus",
+      "partizip2": "ausgegangen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausgehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausstellen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "প্রদর্শন করা, ইস্যু করা",
+      "en": "to exhibit, to issue"
+    },
+    "examples": [
+      {
+        "de": "Die Galerie stellt Gemälde aus Privatbesitz aus."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stelle aus",
+        "du": "stellst aus",
+        "er": "stellt aus",
+        "wir": "stellen aus",
+        "ihr": "stellt aus",
+        "sie": "stellen aus"
+      },
+      "praeteritum": "stellte aus",
+      "partizip2": "ausgestellt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausstellen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ballett",
+    "article": "das",
+    "plural": "Ballette",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ব্যালে নাচ",
+      "en": "ballet"
+    },
+    "examples": [
+      {
+        "de": "Um Ballett tanzen zu können, ist jahrelanges Training erforderlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ballett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Basketball",
+    "article": "der",
+    "plural": "Basketbälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বাস্কেটবল",
+      "en": "basketball"
+    },
+    "examples": [
+      {
+        "de": "Die Jugendlichen spielen nachmittags auf dem Schulhof Basketball."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Basketball",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "basteln",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "হাতের কাজ করা",
+      "en": "to do handicrafts"
+    },
+    "examples": [
+      {
+        "de": "Meine Mutter bastelt gerne."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bastle",
+        "du": "bastelst",
+        "er": "bastelt",
+        "wir": "basteln",
+        "ihr": "bastelt",
+        "sie": "basteln"
+      },
+      "praeteritum": "bastelte",
+      "partizip2": "gebastelt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/basteln",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Diskothek",
+    "article": "die",
+    "plural": "Diskotheken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ডিস্কো",
+      "en": "disco"
+    },
+    "examples": [
+      {
+        "de": "In der Diskothek der Schule konnte man früher Schallplatten ausleihen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Diskothek",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erlebnis",
+    "article": "das",
+    "plural": "Erlebnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অভিজ্ঞতা",
+      "en": "experience"
+    },
+    "examples": [
+      {
+        "de": "Bahnfahren ist immer wieder ein Erlebnis."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erlebnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erzählung",
+    "article": "die",
+    "plural": "Erzählungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "গল্প, কাহিনি",
+      "en": "story, narrative"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erz%C3%A4hlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fasching",
+    "article": "der",
+    "plural": "Faschings",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কার্নিভাল",
+      "en": "carnival"
+    },
+    "examples": [
+      {
+        "de": "Morgen ist Fasching."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fasching",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "faulenzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অলসভাবে সময় কাটানো",
+      "en": "to laze about"
+    },
+    "examples": [
+      {
+        "de": "Am Wochenende werden wir im Garten sein und faulenzen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "faulenze",
+        "du": "faulenzt",
+        "er": "faulenzt",
+        "wir": "faulenzen",
+        "ihr": "faulenzt",
+        "sie": "faulenzen"
+      },
+      "praeteritum": "faulenzte",
+      "partizip2": "gefaulenzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/faulenzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fotoapparat",
+    "article": "der",
+    "plural": "Fotoapparate",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ক্যামেরা",
+      "en": "camera"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir einen neuen Fotoapparat gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fotoapparat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fotografie",
+    "article": "die",
+    "plural": "Fotografien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ফটোগ্রাফি, ছবি",
+      "en": "photography, photograph"
+    },
+    "examples": [
+      {
+        "de": "Die Schwarz-Weiß-Fotografie ist ein anspruchsvolles künstlerisches Genre."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fotografie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Galerie",
+    "article": "die",
+    "plural": "Galerien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "গ্যালারি",
+      "en": "gallery"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Galerie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gegner",
+    "article": "der",
+    "plural": "Gegner",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "প্রতিপক্ষ",
+      "en": "opponent"
+    },
+    "examples": [
+      {
+        "de": "Der Gegner von Hannover 96 war diesmal der 1. FC Köln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gegner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gewinnen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জেতা",
+      "en": "to win"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gewinne",
+        "du": "gewinnst",
+        "er": "gewinnt",
+        "wir": "gewinnen",
+        "ihr": "gewinnt",
+        "sie": "gewinnen"
+      },
+      "praeteritum": "gewann",
+      "partizip2": "gewonnen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gewinnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Golf",
+    "article": "der",
+    "plural": "Golfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "গলফ",
+      "en": "golf"
+    },
+    "examples": [
+      {
+        "de": "Im Golf von Mexiko wird viel gebadet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Golf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gymnastik",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ব্যায়াম, জিমন্যাস্টিকস",
+      "en": "gymnastics"
+    },
+    "examples": [
+      {
+        "de": "Ausgewogene Ernährung und etwas Gymnastik ist das Beste für den Körper."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gymnastik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hallenbad",
+    "article": "das",
+    "plural": "Hallenbäder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ইনডোর সুইমিং পুল",
+      "en": "indoor swimming pool"
+    },
+    "examples": [
+      {
+        "de": "In unserem Hallenbad riecht es immer so penetrant nach Chlor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hallenbad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Held",
+    "article": "der",
+    "plural": "Helden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "নায়ক",
+      "en": "hero"
+    },
+    "examples": [
+      {
+        "de": "Dieser Held rettete seine Frau und Kinder aus dem brennenden Haus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Held",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heldin",
+    "article": "die",
+    "plural": "Heldinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "নায়িকা",
+      "en": "heroine"
+    },
+    "examples": [
+      {
+        "de": "Diese Heldin rettete ihre Frau und Kinder aus dem brennenden Haus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heldin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Instrument",
+    "article": "das",
+    "plural": "Instrumente",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বাদ্যযন্ত্র, যন্ত্র",
+      "en": "instrument"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Instrument",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kapitel",
+    "article": "das",
+    "plural": "Kapitel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অধ্যায়",
+      "en": "chapter"
+    },
+    "examples": [
+      {
+        "de": "Dieses Buch ist in zehn Kapitel eingeteilt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kapitel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klettern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বেয়ে ওঠা",
+      "en": "to climb"
+    },
+    "examples": [
+      {
+        "de": "Die Katze klettert blitzschnell auf den Baum."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "klettere",
+        "du": "kletterst",
+        "er": "klettert",
+        "wir": "klettern",
+        "ihr": "klettert",
+        "sie": "klettern"
+      },
+      "praeteritum": "kletterte",
+      "partizip2": "geklettert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klettern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "musikalisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সংগীতপ্রেমী",
+      "en": "musical"
+    },
+    "examples": [
+      {
+        "de": "Die Oper XY ist ein musikalisches Meisterwerk."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/musikalisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Musiker",
+    "article": "der",
+    "plural": "Musiker",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সংগীতশিল্পী",
+      "en": "musician"
+    },
+    "examples": [
+      {
+        "de": "Pablo spielt Klavier, aber er ist kein Musiker."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Musiker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Musikerin",
+    "article": "die",
+    "plural": "Musikerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সংগীতশিল্পী (মহিলা)",
+      "en": "musician (female)"
+    },
+    "examples": [
+      {
+        "de": "Petra spielt zwar Klavier, aber sie ist keine Musikerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Musikerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Oper",
+    "article": "die",
+    "plural": "Opern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অপেরা",
+      "en": "opera"
+    },
+    "examples": [
+      {
+        "de": "Die Gattung der Oper entstand um 1600 in Florenz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Oper",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Orchester",
+    "article": "das",
+    "plural": "Orchester",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অর্কেস্ট্রা",
+      "en": "orchestra"
+    },
+    "examples": [
+      {
+        "de": "Pablo ist der Dirigent eines Orchesters."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Orchester",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Picknick",
+    "article": "das",
+    "plural": "Picknicke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পিকনিক",
+      "en": "picnic"
+    },
+    "examples": [
+      {
+        "de": "Wenn es Frühling wird, machen wir ein Picknick am Fluss."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Picknick",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Profisportler",
+    "article": "der",
+    "plural": "Profisportler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পেশাদার খেলোয়াড়",
+      "en": "professional athlete"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Profisportler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Profisportlerin",
+    "article": "die",
+    "plural": "Profisportlerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পেশাদার খেলোয়াড় (মহিলা)",
+      "en": "professional athlete (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Profisportlerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Quiz",
+    "article": "das",
+    "plural": "Quiz",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কুইজ",
+      "en": "quiz"
+    },
+    "examples": [
+      {
+        "de": "Ich habe gestern bei einem Quiz über deutsche Geschichte 100 Euro gewonnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Quiz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rekord",
+    "article": "der",
+    "plural": "Rekorde",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "রেকর্ড",
+      "en": "record"
+    },
+    "examples": [
+      {
+        "de": "Im 100-Meter-Lauf wurde wieder ein neuer Rekord aufgestellt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rekord",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Runde",
+    "article": "die",
+    "plural": "Runden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "রাউন্ড, পাক",
+      "en": "round, lap"
+    },
+    "examples": [
+      {
+        "de": "Der Spaziergänger dreht seine Runde."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Runde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rätsel",
+    "article": "das",
+    "plural": "Rätsel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ধাঁধা",
+      "en": "puzzle, riddle"
+    },
+    "examples": [
+      {
+        "de": "Für dieses mathematische Rätsel gibt es mehrere Lösungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/R%C3%A4tsel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Saal",
+    "article": "der",
+    "plural": "Säle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "হলঘর",
+      "en": "hall"
+    },
+    "examples": [
+      {
+        "de": "Als er in den Saal der tausend Spiegel kam, sah er tausend Hunde."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Saal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Saison",
+    "article": "die",
+    "plural": "Saisons",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "মৌসুম",
+      "en": "season"
+    },
+    "examples": [
+      {
+        "de": "Taschendiebe haben immer Saison."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Saison",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schriftstellerin",
+    "article": "die",
+    "plural": "Schriftstellerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "লেখিকা",
+      "en": "writer (female)"
+    },
+    "examples": [
+      {
+        "de": "Agatha Christie war eine sehr bekannte Schriftstellerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schriftstellerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sieg",
+    "article": "der",
+    "plural": "Siege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জয়",
+      "en": "victory"
+    },
+    "examples": [
+      {
+        "de": "Die Mannschaft freute sich ihres Sieges im Pokalendspiel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sieg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "siegen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "জেতা",
+      "en": "to win"
+    },
+    "examples": [
+      {
+        "de": "Im zweiten Weltkrieg haben die Alliierten gesiegt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "siege",
+        "du": "siegst",
+        "er": "siegt",
+        "wir": "siegen",
+        "ihr": "siegt",
+        "sie": "siegen"
+      },
+      "praeteritum": "siegte",
+      "partizip2": "gesiegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/siegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sieger",
+    "article": "der",
+    "plural": "Sieger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বিজয়ী",
+      "en": "winner"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sieger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Siegerin",
+    "article": "die",
+    "plural": "Siegerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "বিজয়ী (মহিলা)",
+      "en": "winner (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Siegerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "singen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "গান গাওয়া",
+      "en": "to sing"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "singe",
+        "du": "singst",
+        "er": "singt",
+        "wir": "singen",
+        "ihr": "singt",
+        "sie": "singen"
+      },
+      "praeteritum": "sang",
+      "partizip2": "gesungen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/singen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ski",
+    "article": "der",
+    "plural": "Ski",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "স্কি",
+      "en": "ski"
+    },
+    "examples": [
+      {
+        "de": "Der Ski hat stumpfe Kanten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ski",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spiel",
+    "article": "das",
+    "plural": "Spiele",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলা, ম্যাচ",
+      "en": "game, match"
+    },
+    "examples": [
+      {
+        "de": "Wir dachten uns immer neue Spiele aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spiel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "spielen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলা, বাজানো",
+      "en": "to play"
+    },
+    "examples": [
+      {
+        "de": "Kinder lernen am besten spielend."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spiele",
+        "du": "spielst",
+        "er": "spielt",
+        "wir": "spielen",
+        "ihr": "spielt",
+        "sie": "spielen"
+      },
+      "praeteritum": "spielte",
+      "partizip2": "gespielt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/spielen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spieler",
+    "article": "der",
+    "plural": "Spieler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলোয়াড়",
+      "en": "player"
+    },
+    "examples": [
+      {
+        "de": "Eine Fußballmannschaft hat elf Spieler."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spieler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spielerin",
+    "article": "die",
+    "plural": "Spielerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলোয়াড় (মহিলা)",
+      "en": "player (female)"
+    },
+    "examples": [
+      {
+        "de": "Eine Damenfußballmannschaft hat elf Spielerinnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spielerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spielplatz",
+    "article": "der",
+    "plural": "Spielplätze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলার মাঠ",
+      "en": "playground"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Spielplatz herrschte ein munteres Treiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spielplatz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sportart",
+    "article": "die",
+    "plural": "Sportarten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলার ধরন",
+      "en": "type of sport"
+    },
+    "examples": [
+      {
+        "de": "Fußball ist eine beliebte Sportart in Deutschland."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sportart",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sportler",
+    "article": "der",
+    "plural": "Sportler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ক্রীড়াবিদ",
+      "en": "athlete"
+    },
+    "examples": [
+      {
+        "de": "Er ist einer der besten Sportler des Teams."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sportler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sportlerin",
+    "article": "die",
+    "plural": "Sportlerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ক্রীড়াবিদ (মহিলা)",
+      "en": "athlete (female)"
+    },
+    "examples": [
+      {
+        "de": "Sie ist eine der besten Sportlerinnen des Teams."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sportlerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sportlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "খেলাধুলাপ্রিয়",
+      "en": "sporty, athletic"
+    },
+    "examples": [
+      {
+        "de": "Er betreibt so gut wie keine sportlichen Aktivitäten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sportlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "springen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "লাফানো",
+      "en": "to jump"
+    },
+    "examples": [
+      {
+        "de": "Sie springt zwei Meter hoch."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "springe",
+        "du": "springst",
+        "er": "springt",
+        "wir": "springen",
+        "ihr": "springt",
+        "sie": "springen"
+      },
+      "praeteritum": "sprang",
+      "partizip2": "gesprungen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/springen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Start",
+    "article": "der",
+    "plural": "Starts",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "শুরু",
+      "en": "start"
+    },
+    "examples": [
+      {
+        "de": "Start des deutschen Wiktionary war im Mai 2004."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Start",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Szene",
+    "article": "die",
+    "plural": "Szenen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "দৃশ্য",
+      "en": "scene"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Szene",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tanzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "নাচা",
+      "en": "to dance"
+    },
+    "examples": [
+      {
+        "de": "Sie tanzt wunderschön."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tanze",
+        "du": "tanzt",
+        "er": "tanzt",
+        "wir": "tanzen",
+        "ihr": "tanzt",
+        "sie": "tanzen"
+      },
+      "praeteritum": "tanzte",
+      "partizip2": "getanzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tanzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tauchen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ডুব দেওয়া",
+      "en": "to dive"
+    },
+    "examples": [
+      {
+        "de": "Im See tauchen Enten."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "tauche",
+        "du": "tauchst",
+        "er": "taucht",
+        "wir": "tauchen",
+        "ihr": "taucht",
+        "sie": "tauchen"
+      },
+      "praeteritum": "tauchte",
+      "partizip2": "getaucht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tauchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tierpark",
+    "article": "der",
+    "plural": "Tierparks",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "চিড়িয়াখানা",
+      "en": "zoo, wildlife park"
+    },
+    "examples": [
+      {
+        "de": "Im Tierpark leben Tiere wie der Löwe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tierpark",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Trainer",
+    "article": "der",
+    "plural": "Trainer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কোচ, প্রশিক্ষক",
+      "en": "coach, trainer"
+    },
+    "examples": [
+      {
+        "de": "Der Trainer war nach dem schlechten Spiel seiner Mannschaft völlig außer sich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trainer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Trainerin",
+    "article": "die",
+    "plural": "Trainerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কোচ (মহিলা)",
+      "en": "coach, trainer (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trainerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "trainieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অনুশীলন করা",
+      "en": "to train"
+    },
+    "examples": [
+      {
+        "de": "Ich trainiere meine Muskeln jeden Tag im Fitnessstudio."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trainiere",
+        "du": "trainierst",
+        "er": "trainiert",
+        "wir": "trainieren",
+        "ihr": "trainiert",
+        "sie": "trainieren"
+      },
+      "praeteritum": "trainierte",
+      "partizip2": "trainiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/trainieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unentschieden",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "অমীমাংসিত, ড্র",
+      "en": "undecided, draw"
+    },
+    "examples": [
+      {
+        "de": "Die Partie Deutschland gegen Italien endete unentschieden 1:1."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unentschieden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Unterhaltung",
+    "article": "die",
+    "plural": "Unterhaltungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কথোপকথন, বিনোদন",
+      "en": "conversation, entertainment"
+    },
+    "examples": [
+      {
+        "de": "Die Unterhaltung des Hundes kostet mich viel Geld."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Unterhaltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verbringen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "(সময়) কাটানো",
+      "en": "to spend (time)"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verbringe",
+        "du": "verbringst",
+        "er": "verbringt",
+        "wir": "verbringen",
+        "ihr": "verbringt",
+        "sie": "verbringen"
+      },
+      "praeteritum": "verbrachte",
+      "partizip2": "verbracht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verbringen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich vergnügen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "আনন্দ করা",
+      "en": "to enjoy oneself"
+    },
+    "examples": [
+      {
+        "de": "Es vergnügt die Eltern, ihrem Sohn bei der Schulaufführung zuzuschauen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vergnüge mich",
+        "du": "vergnügst dich",
+        "er": "vergnügt sich",
+        "wir": "vergnügen uns",
+        "ihr": "vergnügt euch",
+        "sie": "vergnügen sich"
+      },
+      "praeteritum": "vergnügte",
+      "partizip2": "vergnügt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vergn%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verlierer",
+    "article": "der",
+    "plural": "Verlierer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পরাজিত ব্যক্তি",
+      "en": "loser"
+    },
+    "examples": [
+      {
+        "de": "Ein Verlierer tut gut daran, sich das nächste Mal mehr anzustrengen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verlierer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verliererin",
+    "article": "die",
+    "plural": "Verliererinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "পরাজিত ব্যক্তি (মহিলা)",
+      "en": "loser (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verliererin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Volleyball",
+    "article": "der",
+    "plural": "Volleybälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "ভলিবল",
+      "en": "volleyball"
+    },
+    "examples": [
+      {
+        "de": "Der Volleyball ist rund."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Volleyball",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Witz",
+    "article": "der",
+    "plural": "Witze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "কৌতুক",
+      "en": "joke"
+    },
+    "examples": [
+      {
+        "de": "Er kennt sehr gute Witze."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Witz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zirkus",
+    "article": "der",
+    "plural": "Zirkusse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "সার্কাস",
+      "en": "circus"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zirkus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zuschauen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "দেখা",
+      "en": "to watch"
+    },
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schaue zu",
+        "du": "schaust zu",
+        "er": "schaut zu",
+        "wir": "schauen zu",
+        "ihr": "schaut zu",
+        "sie": "schauen zu"
+      },
+      "praeteritum": "schaute zu",
+      "partizip2": "zugeschaut"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuschauen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zuschauerin",
+    "article": "die",
+    "plural": "Zuschauerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Freizeit und Kultur",
+    "meanings": {
+      "bn": "দর্শক (মহিলা)",
+      "en": "spectator (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zuschauerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

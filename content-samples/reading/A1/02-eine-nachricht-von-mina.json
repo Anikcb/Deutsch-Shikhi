@@ -1,0 +1,92 @@
+{
+  "slug": "eine-nachricht-von-mina",
+  "level": "A1",
+  "title": { "en": "A message from Mina", "bn": "মিনার একটি মেসেজ" },
+  "summary": {
+    "en": "Mina is running late and changes the meeting point.",
+    "bn": "মিনার দেরি হচ্ছে, তাই সে দেখা করার জায়গা বদলায়।"
+  },
+  "textType": "message",
+  "paragraphs": [
+    {
+      "de": "Hallo Sara, tut mir leid! Mein Bus kommt nicht. Ich komme 20 Minuten später.",
+      "en": "Hi Sara, I'm sorry! My bus isn't coming. I'll be 20 minutes late.",
+      "bn": "হ্যালো সারা, দুঃখিত! আমার বাস আসছে না। আমি ২০ মিনিট দেরিতে আসব।"
+    },
+    {
+      "de": "Wir treffen uns nicht am Bahnhof. Wartest du bitte im Café Lotte? Das Café ist neben der Post.",
+      "en": "We won't meet at the station. Will you please wait in Café Lotte? The café is next to the post office.",
+      "bn": "আমরা স্টেশনে দেখা করব না। তুমি কি প্লিজ ক্যাফে লটেতে অপেক্ষা করবে? ক্যাফেটা পোস্ট অফিসের পাশে।"
+    },
+    {
+      "de": "Bestell schon einen Kaffee für mich, mit Milch und ohne Zucker. Ich bezahle!",
+      "en": "Order a coffee for me already, with milk and without sugar. I'll pay!",
+      "bn": "আমার জন্য আগেই একটা কফি অর্ডার করে দাও, দুধ দিয়ে, চিনি ছাড়া। আমি বিল দেব!"
+    },
+    {
+      "de": "Bis gleich, Mina",
+      "en": "See you soon, Mina",
+      "bn": "একটু পরে দেখা হবে, মিনা"
+    }
+  ],
+  "words": [
+    { "forms": ["leid"], "word": "leidtun (tut mir leid)", "level": "A1", "en": "to be sorry (I'm sorry)", "bn": "দুঃখিত হওয়া (আমি দুঃখিত)" },
+    { "forms": ["Bus"], "word": "Bus", "article": "der", "level": "A1", "en": "bus", "bn": "বাস" },
+    { "forms": ["Minuten"], "word": "Minute", "article": "die", "level": "A1", "en": "minute", "bn": "মিনিট" },
+    { "forms": ["später"], "word": "später", "level": "A1", "en": "later", "bn": "পরে" },
+    { "forms": ["treffen"], "word": "sich treffen", "level": "A1", "en": "to meet", "bn": "দেখা করা" },
+    { "forms": ["Bahnhof"], "word": "Bahnhof", "article": "der", "level": "A1", "en": "station", "bn": "রেলস্টেশন" },
+    { "forms": ["Wartest"], "word": "warten", "level": "A1", "en": "to wait", "bn": "অপেক্ষা করা" },
+    { "forms": ["neben"], "word": "neben", "level": "A1", "en": "next to", "bn": "পাশে" },
+    { "forms": ["Post"], "word": "Post", "article": "die", "level": "A1", "en": "post office; mail", "bn": "পোস্ট অফিস; চিঠিপত্র" },
+    { "forms": ["Bestell"], "word": "bestellen", "level": "A1", "en": "to order", "bn": "অর্ডার করা" },
+    { "forms": ["schon"], "word": "schon", "level": "A1", "en": "already", "bn": "আগেই, ইতিমধ্যে" },
+    { "forms": ["Kaffee"], "word": "Kaffee", "article": "der", "level": "A1", "en": "coffee", "bn": "কফি" },
+    { "forms": ["Milch"], "word": "Milch", "article": "die", "level": "A1", "en": "milk", "bn": "দুধ" },
+    { "forms": ["ohne"], "word": "ohne", "level": "A1", "en": "without", "bn": "ছাড়া" },
+    { "forms": ["Zucker"], "word": "Zucker", "article": "der", "level": "A1", "en": "sugar", "bn": "চিনি" },
+    { "forms": ["bezahle"], "word": "bezahlen", "level": "A1", "en": "to pay", "bn": "টাকা দেওয়া, বিল দেওয়া" },
+    { "forms": ["gleich"], "word": "gleich", "level": "A1", "en": "in a moment; same", "bn": "একটু পরেই; একই" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum kommt Mina später?",
+      "options": ["Sie ist krank.", "Ihr Bus kommt nicht.", "Sie arbeitet noch."],
+      "answer": 1,
+      "explain": { "en": "\"Mein Bus kommt nicht.\"", "bn": "\"Mein Bus kommt nicht.\" (বাস আসছে না)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Mina kommt eine Stunde später.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "Only 20 minutes: \"Ich komme 20 Minuten später.\"", "bn": "মাত্র ২০ মিনিট: \"Ich komme 20 Minuten später.\"" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo treffen sich Sara und Mina?",
+      "options": ["Am Bahnhof", "In der Post", "Im Café Lotte"],
+      "answer": 2,
+      "explain": {
+        "en": "\"Wir treffen uns nicht am Bahnhof. Wartest du bitte im Café Lotte?\"",
+        "bn": "স্টেশনে নয়, ক্যাফে লটেতে: \"Wartest du bitte im Café Lotte?\""
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie trinkt Mina ihren Kaffee?",
+      "options": ["Mit Milch, ohne Zucker", "Ohne Milch, mit Zucker", "Mit Milch und Zucker"],
+      "answer": 0,
+      "explain": { "en": "\"mit Milch und ohne Zucker\"", "bn": "\"mit Milch und ohne Zucker\" (দুধ দিয়ে, চিনি ছাড়া)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sara bezahlt den Kaffee.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "Mina pays: \"Ich bezahle!\"", "bn": "মিনা বিল দেবে: \"Ich bezahle!\"" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

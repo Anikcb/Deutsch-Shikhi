@@ -17,7 +17,7 @@ import { RouteLine } from '../../shared/route-line';
       </div>
     </div>
     <p class="intro muted">
-      Every level has its own vocabulary, flashcards, grammar, listening,
+      Every level has its own vocabulary, flashcards, grammar, reading, listening,
       tutorials and mock exams. Pick the level you are studying for.
     </p>
 

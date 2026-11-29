@@ -1,0 +1,103 @@
+{
+  "slug": "eine-email-von-rafi",
+  "level": "A1",
+  "title": { "en": "An email from Rafi", "bn": "রাফির একটি ইমেইল" },
+  "summary": {
+    "en": "Rafi introduces himself to his new German teacher.",
+    "bn": "রাফি তার নতুন জার্মান শিক্ষিকার কাছে নিজের পরিচয় দেয়।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Liebe Frau Weber,",
+      "en": "Dear Ms Weber,",
+      "bn": "প্রিয় ফ্রাউ ভেবার,"
+    },
+    {
+      "de": "mein Name ist Rafi Ahmed. Ich bin 24 Jahre alt und komme aus Dhaka in Bangladesch. Jetzt wohne ich in Köln.",
+      "en": "My name is Rafi Ahmed. I am 24 years old and come from Dhaka in Bangladesh. Now I live in Cologne.",
+      "bn": "আমার নাম রাফি আহমেদ। আমার বয়স ২৪ বছর, আমি বাংলাদেশের ঢাকা থেকে এসেছি। এখন আমি কোলনে থাকি।"
+    },
+    {
+      "de": "Ich bin Informatiker und suche hier eine Arbeit. Deshalb lerne ich Deutsch. Ich spreche Bengali und Englisch, aber Deutsch ist neu für mich.",
+      "en": "I am a computer scientist and am looking for work here. That's why I am learning German. I speak Bengali and English, but German is new for me.",
+      "bn": "আমি একজন কম্পিউটার বিজ্ঞানী এবং এখানে কাজ খুঁজছি। তাই আমি জার্মান শিখছি। আমি বাংলা আর ইংরেজি বলি, কিন্তু জার্মান আমার জন্য নতুন।"
+    },
+    {
+      "de": "Am Montag beginnt der Kurs. Ich habe eine Frage: Brauche ich ein Buch?",
+      "en": "The course starts on Monday. I have a question: do I need a book?",
+      "bn": "সোমবার কোর্স শুরু হবে। আমার একটা প্রশ্ন আছে: আমার কি একটা বই লাগবে?"
+    },
+    {
+      "de": "Viele Grüße\nRafi Ahmed",
+      "en": "Best regards\nRafi Ahmed",
+      "bn": "শুভেচ্ছা সহ\nরাফি আহমেদ"
+    }
+  ],
+  "words": [
+    { "forms": ["Name"], "word": "Name", "article": "der", "level": "A1", "en": "name", "bn": "নাম" },
+    { "forms": ["Jahre"], "word": "Jahr", "article": "das", "level": "A1", "en": "year", "bn": "বছর" },
+    { "forms": ["alt"], "word": "alt", "level": "A1", "en": "old", "bn": "বয়স্ক, পুরোনো" },
+    { "forms": ["komme"], "word": "kommen", "level": "A1", "en": "to come", "bn": "আসা" },
+    { "forms": ["wohne"], "word": "wohnen", "level": "A1", "en": "to live (somewhere)", "bn": "বাস করা, থাকা" },
+    { "forms": ["jetzt"], "word": "jetzt", "level": "A1", "en": "now", "bn": "এখন" },
+    { "forms": ["Informatiker"], "word": "Informatiker", "article": "der", "level": "A1", "en": "computer scientist", "bn": "কম্পিউটার বিজ্ঞানী" },
+    { "forms": ["suche"], "word": "suchen", "level": "A1", "en": "to look for", "bn": "খোঁজা" },
+    { "forms": ["Arbeit"], "word": "Arbeit", "article": "die", "level": "A1", "en": "work, job", "bn": "কাজ" },
+    { "forms": ["deshalb"], "word": "deshalb", "level": "A2", "en": "that's why, therefore", "bn": "সেজন্য, তাই" },
+    { "forms": ["lerne"], "word": "lernen", "level": "A1", "en": "to learn", "bn": "শেখা" },
+    { "forms": ["spreche"], "word": "sprechen", "level": "A1", "en": "to speak", "bn": "বলা, কথা বলা" },
+    { "forms": ["neu"], "word": "neu", "level": "A1", "en": "new", "bn": "নতুন" },
+    { "forms": ["Montag"], "word": "Montag", "article": "der", "level": "A1", "en": "Monday", "bn": "সোমবার" },
+    { "forms": ["beginnt"], "word": "beginnen", "level": "A1", "en": "to begin", "bn": "শুরু হওয়া" },
+    { "forms": ["Kurs"], "word": "Kurs", "article": "der", "level": "A1", "en": "course", "bn": "কোর্স" },
+    { "forms": ["Frage"], "word": "Frage", "article": "die", "level": "A1", "en": "question", "bn": "প্রশ্ন" },
+    { "forms": ["brauche"], "word": "brauchen", "level": "A1", "en": "to need", "bn": "দরকার হওয়া" },
+    { "forms": ["Buch"], "word": "Buch", "article": "das", "level": "A1", "en": "book", "bn": "বই" },
+    { "forms": ["Grüße"], "word": "Gruß", "article": "der", "level": "A1", "en": "greeting", "bn": "শুভেচ্ছা" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Rafi kommt aus Köln.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": {
+        "en": "He comes from Dhaka. He only lives in Köln now: \"Jetzt wohne ich in Köln.\"",
+        "bn": "সে ঢাকা থেকে এসেছে। এখন শুধু কোলনে থাকে: \"Jetzt wohne ich in Köln.\""
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie alt ist Rafi?",
+      "options": ["22 Jahre", "24 Jahre", "42 Jahre"],
+      "answer": 1,
+      "explain": { "en": "\"Ich bin 24 Jahre alt.\"", "bn": "\"Ich bin 24 Jahre alt.\" (২৪ বছর)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum lernt Rafi Deutsch?",
+      "options": ["Er sucht eine Arbeit in Deutschland.", "Er studiert in Köln.", "Seine Frau ist Deutsche."],
+      "answer": 0,
+      "explain": {
+        "en": "\"Ich … suche hier eine Arbeit. Deshalb lerne ich Deutsch.\"",
+        "bn": "\"Ich … suche hier eine Arbeit. Deshalb lerne ich Deutsch.\" (কাজ খুঁজছে, তাই জার্মান শিখছে)"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Rafi spricht schon gut Deutsch.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"Deutsch ist neu für mich.\"", "bn": "\"Deutsch ist neu für mich.\" (জার্মান তার জন্য নতুন)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was möchte Rafi wissen?",
+      "options": ["Wann der Kurs beginnt.", "Ob er ein Buch braucht.", "Wo der Kurs ist."],
+      "answer": 1,
+      "explain": { "en": "\"Brauche ich ein Buch?\"", "bn": "\"Brauche ich ein Buch?\" (বই লাগবে কি না)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

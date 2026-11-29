@@ -24,7 +24,7 @@ public sealed class VocabularyEndpointsTests(ContentApiFactory factory) : IClass
         var levels = await client.GetFromJsonAsync<List<LevelSummary>>(new Uri("/api/content/levels", UriKind.Relative));
 
         Assert.NotNull(levels);
-        Assert.Equal(["A1", "A2"], levels.Select(l => l.Code));
+        Assert.Equal(["A1", "A2", "B1"], levels.Select(l => l.Code));
         Assert.Equal(FileEntries("A1").Count, levels[0].Entries);
         Assert.Equal(levels[0].Entries, levels[0].Topics.Sum(t => t.Entries));
     }
@@ -79,7 +79,7 @@ public sealed class VocabularyEndpointsTests(ContentApiFactory factory) : IClass
     public async Task Unknown_levels_are_not_found_and_empty_levels_return_an_empty_list()
     {
         var unknown = await client.GetAsync(new Uri("/api/content/levels/D9/vocabulary", UriKind.Relative));
-        var empty = await LevelAsync("B1/vocabulary");
+        var empty = await LevelAsync("B2/vocabulary");
 
         Assert.Equal(HttpStatusCode.NotFound, unknown.StatusCode);
         Assert.Empty(empty!);

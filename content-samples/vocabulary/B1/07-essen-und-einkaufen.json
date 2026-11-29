@@ -1,0 +1,2172 @@
+[
+  {
+    "word": "Online-Shop",
+    "article": "der",
+    "plural": "Online-Shops",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "অনলাইন দোকান",
+      "en": "online shop"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Online-Shop",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fett",
+    "article": "das",
+    "plural": "Fette",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "চর্বি, তেল",
+      "en": "fat, grease"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "roh",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কাঁচা",
+      "en": "raw"
+    },
+    "examples": [
+      {
+        "de": "Man nehme ein rohes Ei und schlage es auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/roh",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blazer",
+    "article": "der",
+    "plural": "Blazer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ব্লেজার",
+      "en": "blazer"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blazer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kosmetik",
+    "article": "die",
+    "plural": "Kosmetika",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "প্রসাধনী",
+      "en": "cosmetics"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kosmetik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "konsumieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ভোগ করা, খরচ করা",
+      "en": "to consume"
+    },
+    "examples": [
+      {
+        "de": "Viele Nahrungsmittel müssen bald konsumiert werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "konsumiere",
+        "du": "konsumierst",
+        "er": "konsumiert",
+        "wir": "konsumieren",
+        "ihr": "konsumiert",
+        "sie": "konsumieren"
+      },
+      "praeteritum": "konsumierte",
+      "partizip2": "konsumiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/konsumieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Konsumverhalten",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ভোক্তার আচরণ",
+      "en": "consumer behaviour"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Konsumverhalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verpackung",
+    "article": "die",
+    "plural": "Verpackungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "প্যাকেজিং, মোড়ক",
+      "en": "packaging"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verpackung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Flohmarkt",
+    "article": "der",
+    "plural": "Flohmärkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পুরোনো জিনিসের হাট",
+      "en": "flea market"
+    },
+    "examples": [
+      {
+        "de": "In Hannover findet am Wochenende regelmäßig ein Flohmarkt statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Flohmarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klamotten",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "জামাকাপড় (কথ্য)",
+      "en": "clothes (informal)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Baumarkt",
+    "article": "der",
+    "plural": "Baumärkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "হার্ডওয়্যারের দোকান",
+      "en": "DIY store"
+    },
+    "examples": [
+      {
+        "de": "Gestern Abend musste ich noch wegen zwei Schrauben zum Baumarkt fahren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Baumarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schnäppchen",
+    "article": "das",
+    "plural": "Schnäppchen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "সস্তায় ভালো জিনিস",
+      "en": "bargain"
+    },
+    "examples": [
+      {
+        "de": "Bei Schlussverkäufen kann man oft außergewöhnlich gute Schnäppchen ergattern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schn%C3%A4ppchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sonderangebot",
+    "article": "das",
+    "plural": "Sonderangebote",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বিশেষ অফার",
+      "en": "special offer"
+    },
+    "examples": [
+      {
+        "de": "Ich habe den Anzug als Sonderangebot gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sonderangebot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Apfelmus",
+    "article": "das",
+    "plural": "Apfelmuse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "আপেলের সস",
+      "en": "apple sauce"
+    },
+    "examples": [
+      {
+        "de": "Viele Kinder essen gerne Kartoffelpuffer mit Apfelmus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Apfelmus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "appetitlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "লোভনীয়, সুস্বাদু দেখতে",
+      "en": "appetising"
+    },
+    "examples": [
+      {
+        "de": "adjektivisch: Ich habe uns ein appetitliches Abendbrot zubereitet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/appetitlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zimt",
+    "article": "der",
+    "plural": "Zimte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "দারুচিনি",
+      "en": "cinnamon"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zimt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spirituose",
+    "article": "die",
+    "plural": "Spirituosen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মদ (স্পিরিট)",
+      "en": "spirits (liquor)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spirituose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bier brauen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বিয়ার তৈরি করা",
+      "en": "to brew beer"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blutwurst",
+    "article": "die",
+    "plural": "Blutwürste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "রক্তের সসেজ",
+      "en": "black pudding"
+    },
+    "examples": [
+      {
+        "de": "Die Blutwurst schmeckt lecker."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blutwurst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kartoffelbrei",
+    "article": "der",
+    "plural": "Kartoffelbreie",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "আলুর ভর্তা",
+      "en": "mashed potatoes"
+    },
+    "examples": [
+      {
+        "de": "Dem Kartoffelbrei wird Muskat hinzugefügt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kartoffelbrei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leberwurst",
+    "article": "die",
+    "plural": "Leberwürste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কলিজার সসেজ",
+      "en": "liver sausage"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leberwurst",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Speck",
+    "article": "der",
+    "plural": "Specke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "শূকরের চর্বিযুক্ত মাংস",
+      "en": "bacon"
+    },
+    "examples": [
+      {
+        "de": "Iss doch einfach weniger, sonst wirst du deinen Speck nie loswerden!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Speck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anschaffen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কেনা, সংগ্রহ করা",
+      "en": "to acquire, to buy"
+    },
+    "examples": [
+      {
+        "de": "Wir sollten uns mal ein neues Auto anschaffen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schaffe an",
+        "du": "schaffst an",
+        "er": "schafft an",
+        "wir": "schaffen an",
+        "ihr": "schafft an",
+        "sie": "schaffen an"
+      },
+      "praeteritum": "schaffte an",
+      "partizip2": "angeschafft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anschaffen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aprikose",
+    "article": "die",
+    "plural": "Aprikosen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "খুবানি",
+      "en": "apricot"
+    },
+    "examples": [
+      {
+        "de": "Die Aprikosen blühen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aprikose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auswahl",
+    "article": "die",
+    "plural": "Auswahlen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বাছাই, পছন্দ",
+      "en": "selection, choice"
+    },
+    "examples": [
+      {
+        "de": "Die Auswahl des richtigen Bewerbers für den Posten machte ziemlich viel Mühe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auswahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bezahlen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "দাম দেওয়া",
+      "en": "to pay"
+    },
+    "examples": [
+      {
+        "de": "Für den Stapel Bücher hat er ihr 50 Euro bezahlt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bezahle",
+        "du": "bezahlst",
+        "er": "bezahlt",
+        "wir": "bezahlen",
+        "ihr": "bezahlt",
+        "sie": "bezahlen"
+      },
+      "praeteritum": "bezahlte",
+      "partizip2": "bezahlt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bezahlen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bio-",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "জৈব (উপসর্গ)",
+      "en": "organic (prefix)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bluse",
+    "article": "die",
+    "plural": "Blusen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ব্লাউজ",
+      "en": "blouse"
+    },
+    "examples": [
+      {
+        "de": "Zum seriösen dunklen Hosenanzug passt eine schlichte weiße Bluse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bluse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brieftasche",
+    "article": "die",
+    "plural": "Brieftaschen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মানিব্যাগ",
+      "en": "wallet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brieftasche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brötchen",
+    "article": "das",
+    "plural": "Brötchen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ছোট রুটি (বান)",
+      "en": "bread roll"
+    },
+    "examples": [
+      {
+        "de": "Ich hätte gerne zwei Brötchen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Buchhandlung",
+    "article": "die",
+    "plural": "Buchhandlungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বইয়ের দোকান",
+      "en": "bookshop"
+    },
+    "examples": [
+      {
+        "de": "Dieses Buch habe ich in der Buchhandlung am Marktplatz gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Buchhandlung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Buffet",
+    "article": "das",
+    "plural": "Buffets",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বুফে",
+      "en": "buffet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Buffet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Büchse",
+    "article": "die",
+    "plural": "Büchsen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "টিন, কৌটা",
+      "en": "tin, can"
+    },
+    "examples": [
+      {
+        "de": "In der flachen Büchse sammelte sie die abgetrennten Knöpfe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCchse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Cafeteria",
+    "article": "die",
+    "plural": "Cafeterien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্যাফেটেরিয়া",
+      "en": "cafeteria"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Cafeteria",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Drogerie",
+    "article": "die",
+    "plural": "Drogerien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "প্রসাধনী ও ওষুধের দোকান",
+      "en": "chemist's, drugstore"
+    },
+    "examples": [
+      {
+        "de": "Salben und Pflaster kann man auch in einer Drogerie bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Drogerie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einkauf",
+    "article": "der",
+    "plural": "Einkäufe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কেনাকাটা",
+      "en": "purchase, shopping"
+    },
+    "examples": [
+      {
+        "de": "Der Einkauf im neuen Einkaufszentrum macht Spaß."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einkauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einkaufen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কেনাকাটা করা",
+      "en": "to shop"
+    },
+    "examples": [
+      {
+        "de": "Ich will mal schnell in unserem Laden ein paar Sachen fürs Wochenende einkaufen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kaufe ein",
+        "du": "kaufst ein",
+        "er": "kauft ein",
+        "wir": "kaufen ein",
+        "ihr": "kauft ein",
+        "sie": "kaufen ein"
+      },
+      "praeteritum": "kaufte ein",
+      "partizip2": "eingekauft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einkaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Essig",
+    "article": "der",
+    "plural": "Essige",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ভিনেগার",
+      "en": "vinegar"
+    },
+    "examples": [
+      {
+        "de": "Der Salat ist viel zu sauer, du hast zu viel Essig verwendet!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Essig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fleischhauer",
+    "article": "der",
+    "plural": "Fleischhauer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কসাই (অস্ট্রিয়া)",
+      "en": "butcher (Austrian)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fleischhauer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "frisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "তাজা",
+      "en": "fresh"
+    },
+    "examples": [
+      {
+        "de": "Am liebsten koche ich mit frischem Gemüse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/frisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gaststätte",
+    "article": "die",
+    "plural": "Gaststätten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "রেস্তোরাঁ, সরাইখানা",
+      "en": "restaurant, inn"
+    },
+    "examples": [
+      {
+        "de": "Wanderungen plant man gern in Kenntnis der am Wege liegenden Gaststätten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gastst%C3%A4tte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gebäck",
+    "article": "das",
+    "plural": "Gebäcke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পেস্ট্রি",
+      "en": "pastries"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geb%C3%A4ck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschmack",
+    "article": "der",
+    "plural": "Geschmäcke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "স্বাদ, রুচি",
+      "en": "taste"
+    },
+    "examples": [
+      {
+        "de": "Mein Geschmack täuscht mich nie!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschmack",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grill",
+    "article": "der",
+    "plural": "Grills",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "গ্রিল, বারবিকিউ",
+      "en": "grill, barbecue"
+    },
+    "examples": [
+      {
+        "de": "Heute gibt es Würstchen vom Grill."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grill",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hackfleisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কিমা মাংস",
+      "en": "minced meat"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hackfleisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "haltbar",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "টেকসই, অনেকদিন ভালো থাকে",
+      "en": "durable, long-lasting"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/haltbar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hungrig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্ষুধার্ত",
+      "en": "hungry"
+    },
+    "examples": [
+      {
+        "de": "Ich bin hungrig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hungrig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Imbiss",
+    "article": "der",
+    "plural": "Imbisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "খাবারের ছোট দোকান",
+      "en": "snack bar"
+    },
+    "examples": [
+      {
+        "de": "Auf der Veranda nahmen sie einen kleinen Imbiss ein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Imbiss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kakao",
+    "article": "der",
+    "plural": "Kakaos",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কোকো",
+      "en": "cocoa"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kakao",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kanne",
+    "article": "die",
+    "plural": "Kannen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "জগ, কেটলি",
+      "en": "jug, pot"
+    },
+    "examples": [
+      {
+        "de": "In diese Kanne passen 1,8 Liter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kanne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Katalog",
+    "article": "der",
+    "plural": "Kataloge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্যাটালগ",
+      "en": "catalogue"
+    },
+    "examples": [
+      {
+        "de": "Der Katalog enthält preisgünstige Angebote."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Katalog",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kauf",
+    "article": "der",
+    "plural": "Käufe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্রয়",
+      "en": "purchase"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kaufen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কেনা",
+      "en": "to buy (oneself something)"
+    },
+    "examples": [
+      {
+        "de": "Wenn ich einmal groß bin, kaufe ich mir ein Auto."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kaufe",
+        "du": "kaufst",
+        "er": "kauft",
+        "wir": "kaufen",
+        "ihr": "kauft",
+        "sie": "kaufen"
+      },
+      "praeteritum": "kaufte",
+      "partizip2": "gekauft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kette",
+    "article": "die",
+    "plural": "Ketten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "চেইন, মালা",
+      "en": "chain, necklace"
+    },
+    "examples": [
+      {
+        "de": "Es gibt verschiedene Ketten zum Antrieb, zum Beispiel die Fahrradkette."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kette",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kloß",
+    "article": "der",
+    "plural": "Klöße",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ডাম্পলিং",
+      "en": "dumpling"
+    },
+    "examples": [
+      {
+        "de": "Klöße können jeder Art Suppe beigefügt werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klo%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Knopf",
+    "article": "der",
+    "plural": "Knöpfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বোতাম",
+      "en": "button"
+    },
+    "examples": [
+      {
+        "de": "Ich muss schon wieder Knöpfe annähen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Knopf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Knödel",
+    "article": "der",
+    "plural": "Knödel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ডাম্পলিং (দক্ষিণ জার্মানি)",
+      "en": "dumpling (southern German)"
+    },
+    "examples": [
+      {
+        "de": "Im Hofbräuhaus gab es Schweinebraten mit Knödel und Dunkelbiersauce."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kn%C3%B6del",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Käufer",
+    "article": "der",
+    "plural": "Käufer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্রেতা",
+      "en": "buyer"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4ufer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Käuferin",
+    "article": "die",
+    "plural": "Käuferinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ক্রেতা (মহিলা)",
+      "en": "buyer (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4uferin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leder",
+    "article": "das",
+    "plural": "Leder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "চামড়া",
+      "en": "leather"
+    },
+    "examples": [
+      {
+        "de": "Schuhe macht man aus Leder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leder",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lieferung",
+    "article": "die",
+    "plural": "Lieferungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "সরবরাহ, ডেলিভারি",
+      "en": "delivery"
+    },
+    "examples": [
+      {
+        "de": "Bei der Lieferung ist etwas kaputt gegangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lieferung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lokal",
+    "article": "das",
+    "plural": "Lokale",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "রেস্তোরাঁ, পানশালা",
+      "en": "restaurant, pub"
+    },
+    "examples": [
+      {
+        "de": "Wir gehen gerne in Lokale."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lokal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mager",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "চর্বিহীন, রোগা",
+      "en": "lean, thin"
+    },
+    "examples": [
+      {
+        "de": "Sie ist sehr mager geworden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mager",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Margarine",
+    "article": "die",
+    "plural": "Margarinen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মার্জারিন",
+      "en": "margarine"
+    },
+    "examples": [
+      {
+        "de": "Butter habe ich keine im Haus, du musst Margarine nehmen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Margarine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Metzger",
+    "article": "der",
+    "plural": "Metzger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কসাই",
+      "en": "butcher"
+    },
+    "examples": [
+      {
+        "de": "Wir kaufen unsere Wurst- und Fleischwaren beim Metzger."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Metzger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mineralwasser",
+    "article": "das",
+    "plural": "Mineralwasser",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মিনারেল ওয়াটার",
+      "en": "mineral water"
+    },
+    "examples": [
+      {
+        "de": "Mineralwasser ist ein beliebtes Lebensmittel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mineralwasser",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mode",
+    "article": "die",
+    "plural": "Moden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ফ্যাশন",
+      "en": "fashion"
+    },
+    "examples": [
+      {
+        "de": "Mode unterliegt einem deutlich schnelleren Wandel als Sitte und Brauch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mode",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Möhre",
+    "article": "die",
+    "plural": "Möhren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "গাজর",
+      "en": "carrot"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%B6hre",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müsli",
+    "article": "das",
+    "plural": "Müsli",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মুসলি",
+      "en": "muesli"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCsli",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nahrungsmittel",
+    "article": "das",
+    "plural": "Nahrungsmittel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "খাদ্যদ্রব্য",
+      "en": "food, foodstuff"
+    },
+    "examples": [
+      {
+        "de": "Nur wertvolle Nahrungsmittel sollten den Hunger vieler Kinder stillen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nahrungsmittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflaume",
+    "article": "die",
+    "plural": "Pflaumen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "আলুবোখারা",
+      "en": "plum"
+    },
+    "examples": [
+      {
+        "de": "Die Pflaumen blühen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflaume",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pilz",
+    "article": "der",
+    "plural": "Pilze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মাশরুম",
+      "en": "mushroom"
+    },
+    "examples": [
+      {
+        "de": "Das größte Lebewesen der Welt ist ein Pilz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pilz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rind",
+    "article": "das",
+    "plural": "Rinder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "গরু, গরুর মাংস",
+      "en": "cow, beef"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rind",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schachtel",
+    "article": "die",
+    "plural": "Schachteln",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "ছোট বাক্স",
+      "en": "box (small)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schachtel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schaufenster",
+    "article": "das",
+    "plural": "Schaufenster",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "দোকানের শোকেস",
+      "en": "shop window"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schaufenster",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Soße",
+    "article": "die",
+    "plural": "Soßen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "সস, ঝোল",
+      "en": "sauce"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/So%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Speise-/-speise",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "খাবার (উপসর্গ/প্রত্যয়)",
+      "en": "food, dish (prefix/suffix)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stiefel",
+    "article": "der",
+    "plural": "Stiefel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "বুট জুতা",
+      "en": "boot"
+    },
+    "examples": [
+      {
+        "de": "Im Winter trägt man meistens Stiefel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stiefel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stoff",
+    "article": "der",
+    "plural": "Stoffe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কাপড়, উপাদান",
+      "en": "fabric, material, substance"
+    },
+    "examples": [
+      {
+        "de": "Meerwasser enthält viele gelöste Stoffe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stoff",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Strumpf",
+    "article": "der",
+    "plural": "Strümpfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মোজা",
+      "en": "stocking, sock"
+    },
+    "examples": [
+      {
+        "de": "Im Winter trägt mancher statt Socken lieber Strümpfe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strumpf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tee ziehen lassen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "চা ভিজতে দেওয়া",
+      "en": "to let tea brew"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Torte",
+    "article": "die",
+    "plural": "Torten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কেক",
+      "en": "gateau, cake"
+    },
+    "examples": [
+      {
+        "de": "Ich möchte die Torte mit viel Sahne."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Torte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tuch",
+    "article": "das",
+    "plural": "Tücher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "কাপড়, স্কার্ফ",
+      "en": "cloth, scarf"
+    },
+    "examples": [
+      {
+        "de": "Für einen Anzug ist eine ganze Menge Tuch nötig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tuch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umtausch",
+    "article": "der",
+    "plural": "Umtausche",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পণ্য ফেরত বদল",
+      "en": "exchange (of goods)"
+    },
+    "examples": [
+      {
+        "de": "Reduzierte Ware ist vom Umtausch ausgeschlossen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umtausch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Uniform",
+    "article": "die",
+    "plural": "Uniformen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পোশাক, ইউনিফর্ম",
+      "en": "uniform"
+    },
+    "examples": [
+      {
+        "de": "Die Soldaten trugen Uniformen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Uniform",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verpacken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "মোড়ানো, প্যাক করা",
+      "en": "to pack, to wrap"
+    },
+    "examples": [
+      {
+        "de": "Die neue Verpackungsmaschine verpackt 1000 Portionen in der Stunde."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verpacke",
+        "du": "verpackst",
+        "er": "verpackt",
+        "wir": "verpacken",
+        "ihr": "verpackt",
+        "sie": "verpacken"
+      },
+      "praeteritum": "verpackte",
+      "partizip2": "verpackt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verpacken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verpflegen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "খাওয়ার ব্যবস্থা করা",
+      "en": "to cater for, to feed"
+    },
+    "examples": [
+      {
+        "de": "Ich verpflege mich selbst."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verpflege",
+        "du": "verpflegst",
+        "er": "verpflegt",
+        "wir": "verpflegen",
+        "ihr": "verpflegt",
+        "sie": "verpflegen"
+      },
+      "praeteritum": "verpflegte",
+      "partizip2": "verpflegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verpflegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ware",
+    "article": "die",
+    "plural": "Waren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পণ্য",
+      "en": "goods, product"
+    },
+    "examples": [
+      {
+        "de": "Der Händler bietet seine Waren feil."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ware",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wirt",
+    "article": "der",
+    "plural": "Wirte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "সরাইখানার মালিক",
+      "en": "landlord, innkeeper"
+    },
+    "examples": [
+      {
+        "de": "Heute spielt mein Mann den Wirt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wirt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wirtin",
+    "article": "die",
+    "plural": "Wirtinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "সরাইখানার মালিক (মহিলা)",
+      "en": "landlady"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wirtin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wolle",
+    "article": "die",
+    "plural": "Wollen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "পশম",
+      "en": "wool"
+    },
+    "examples": [
+      {
+        "de": "Die Wolle wird zu Garn gesponnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wolle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zutaten",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Essen und Einkaufen",
+    "meanings": {
+      "bn": "উপকরণ",
+      "en": "ingredients"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  }
+]

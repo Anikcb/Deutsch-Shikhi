@@ -22,6 +22,7 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
     [InlineData("grammar", "A1")]
     [InlineData("grammar", "A2")]
     [InlineData("listening", "A1")]
+    [InlineData("reading", "A1")]
     public async Task A_level_lists_its_lessons_in_file_order(string kind, string level)
     {
         var files = Files(kind, level);
@@ -64,8 +65,24 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
         Assert.True(lesson.GetProperty("lines").GetArrayLength() >= 2);
     }
 
+    [Fact]
+    public async Task A_reading_lesson_is_served_with_its_text_words_and_questions()
+    {
+        var file = Files("reading", "A1").Single(f => f.GetProperty("slug").GetString() == "zimmer-frei");
+
+        using var response = await client.GetAsync(new Uri("/api/content/levels/A1/reading/zimmer-frei", UriKind.Relative));
+        var lesson = JsonDocument.Parse(await response.Content.ReadAsStringAsync()).RootElement;
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Equal("ad", lesson.GetProperty("textType").GetString());
+        Assert.Equal(file.GetProperty("paragraphs").GetArrayLength(), lesson.GetProperty("paragraphs").GetArrayLength());
+        Assert.Equal(file.GetProperty("words").GetArrayLength(), lesson.GetProperty("words").GetArrayLength());
+        Assert.Equal(file.GetProperty("questions").GetArrayLength(), lesson.GetProperty("questions").GetArrayLength());
+    }
+
     [Theory]
     [InlineData("/api/content/levels/A2/grammar/accusative")] // an A1 lesson asked for under A2
+    [InlineData("/api/content/levels/A1/reading/am-bahnhof")] // a listening slug under reading
     [InlineData("/api/content/levels/A1/grammar/no-such-lesson")]
     [InlineData("/api/content/levels/A1/listening/accusative")] // a grammar slug under listening
     [InlineData("/api/content/levels/X9/grammar")]

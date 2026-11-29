@@ -1,0 +1,3440 @@
+[
+  {
+    "word": "Grafikprogramm",
+    "article": "das",
+    "plural": "Grafikprogramme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গ্রাফিক্স প্রোগ্রাম",
+      "en": "graphics program"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Medium",
+    "article": "das",
+    "plural": "Medien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মাধ্যম",
+      "en": "medium (pl. media)"
+    },
+    "examples": [
+      {
+        "de": "Die Medien haben sie in den Tod gehetzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Medium",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "neue Medien",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নতুন মিডিয়া",
+      "en": "new media"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mit jemandem in Kontakt treten",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কারো সাথে যোগাযোগ করা",
+      "en": "to get in touch with someone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betonen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "জোর দেওয়া",
+      "en": "to emphasise"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "betone",
+        "du": "betonst",
+        "er": "betont",
+        "wir": "betonen",
+        "ihr": "betont",
+        "sie": "betonen"
+      },
+      "praeteritum": "betonte",
+      "partizip2": "betont"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betonen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Social Media",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সোশ্যাল মিডিয়া",
+      "en": "social media"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grafikdesign",
+    "article": "das",
+    "plural": "Grafikdesigns",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গ্রাফিক ডিজাইন",
+      "en": "graphic design"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grafikdesign",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anlage",
+    "article": "die",
+    "plural": "Anlagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সংযুক্তি, স্থাপনা",
+      "en": "attachment, enclosure, facility"
+    },
+    "examples": [
+      {
+        "de": "Er hat gute Anlagen für einen Sprinter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anlage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Computerkenntnis",
+    "article": "die",
+    "plural": "Computerkenntnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কম্পিউটার জ্ঞান",
+      "en": "computer skills"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Computerkenntnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Formulierung",
+    "article": "die",
+    "plural": "Formulierungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শব্দচয়ন, প্রকাশভঙ্গি",
+      "en": "wording, phrasing"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Formulierung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommunikation",
+    "article": "die",
+    "plural": "Kommunikationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "যোগাযোগ",
+      "en": "communication"
+    },
+    "examples": [
+      {
+        "de": "Wir müssen dringend über unsere Art der Kommunikation reden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kommunikation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Presse",
+    "article": "die",
+    "plural": "Pressen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সংবাদমাধ্যম",
+      "en": "press"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Presse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "deutlich machen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "স্পষ্ট করে বোঝানো",
+      "en": "to make clear"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fragen stellen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রশ্ন করা",
+      "en": "to ask questions"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chat",
+    "article": "der",
+    "plural": "Chats",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "চ্যাট",
+      "en": "chat"
+    },
+    "examples": [
+      {
+        "de": "Komm heute Abend in den Chat, ich muss dir etwas Wichtiges mitteilen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausdruck",
+    "article": "der",
+    "plural": "Ausdrücke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রকাশ, অভিব্যক্তি",
+      "en": "expression"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausdruck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aufforderung",
+    "article": "die",
+    "plural": "Aufforderungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অনুরোধ, আহ্বান",
+      "en": "request, demand"
+    },
+    "examples": [
+      {
+        "de": "Die Aufforderung galt meinem Bruder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufforderung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Aussage",
+    "article": "die",
+    "plural": "Aussagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বক্তব্য, বিবৃতি",
+      "en": "statement"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aussage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Äußerung",
+    "article": "die",
+    "plural": "Äußerungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মন্তব্য, উক্তি",
+      "en": "remark, comment"
+    },
+    "examples": [
+      {
+        "de": "Die Äußerungen der Redner waren wenig glaubhaft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%84u%C3%9Ferung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommunikationsproblem",
+    "article": "das",
+    "plural": "Kommunikationsprobleme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "যোগাযোগের সমস্যা",
+      "en": "communication problem"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kommunikationsproblem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ans Telefon gehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ফোন ধরা",
+      "en": "to answer the phone"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "äußern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রকাশ করা, বলা",
+      "en": "to express"
+    },
+    "examples": [
+      {
+        "de": "Sie wird sich nicht dazu äußern."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "äußere",
+        "du": "äußerst",
+        "er": "äußert",
+        "wir": "äußern",
+        "ihr": "äußert",
+        "sie": "äußern"
+      },
+      "praeteritum": "äußerte",
+      "partizip2": "geäußert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%A4u%C3%9Fern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ratgeber",
+    "article": "der",
+    "plural": "Ratgeber",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গাইডবই, পরামর্শদাতা",
+      "en": "guidebook, adviser"
+    },
+    "examples": [
+      {
+        "de": "Die Ratgeber des Präsidenten schlugen verschiedene Optionen vor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ratgeber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kopieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কপি করা",
+      "en": "to copy"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kopiere",
+        "du": "kopierst",
+        "er": "kopiert",
+        "wir": "kopieren",
+        "ihr": "kopiert",
+        "sie": "kopieren"
+      },
+      "praeteritum": "kopierte",
+      "partizip2": "kopiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kopieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verneinen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "না বলা, অস্বীকার করা",
+      "en": "to say no to, to deny"
+    },
+    "examples": [
+      {
+        "de": "Er verneinte die Frage ohne zu zögern."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verneine",
+        "du": "verneinst",
+        "er": "verneint",
+        "wir": "verneinen",
+        "ihr": "verneint",
+        "sie": "verneinen"
+      },
+      "praeteritum": "verneinte",
+      "partizip2": "verneint"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verneinen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "melden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "জানানো, রিপোর্ট করা",
+      "en": "to report"
+    },
+    "examples": [
+      {
+        "de": "Der Direktor meldete den Unfall."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "melde",
+        "du": "meldest",
+        "er": "meldet",
+        "wir": "melden",
+        "ihr": "meldet",
+        "sie": "melden"
+      },
+      "praeteritum": "meldete",
+      "partizip2": "gemeldet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/melden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "EDV-Kenntnis",
+    "article": "die",
+    "plural": "EDV-Kenntnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কম্পিউটার জ্ঞান",
+      "en": "computer skills"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Profil",
+    "article": "das",
+    "plural": "Profile",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রোফাইল",
+      "en": "profile"
+    },
+    "examples": [
+      {
+        "de": "Der Scherenschnitt gibt seinen Kopf im Profil wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Profil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zuschicken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কাউকে কিছু পাঠিয়ে দেওয়া",
+      "en": "to send something to someone"
+    },
+    "examples": [
+      {
+        "de": "Ich schicke Ihnen die Bewerbungsunterlagen gerne zu."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schicke zu",
+        "du": "schickst zu",
+        "er": "schickt zu",
+        "wir": "schicken zu",
+        "ihr": "schickt zu",
+        "sie": "schicken zu"
+      },
+      "praeteritum": "schickte zu",
+      "partizip2": "zugeschickt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zuschicken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Neuigkeit",
+    "article": "die",
+    "plural": "Neuigkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নতুন খবর",
+      "en": "piece of news"
+    },
+    "examples": [
+      {
+        "de": "Alles, was jemand zum ersten Male sieht oder hört, ist für ihn eine Neuigkeit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Neuigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bescheid sagen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কাউকে জানিয়ে দেওয়া",
+      "en": "to let someone know"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Netz",
+    "article": "das",
+    "plural": "Netze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নেটওয়ার্ক, জাল",
+      "en": "network, net"
+    },
+    "examples": [
+      {
+        "de": "Fischer fangen mit riesigen Netzen Fische in großer Zahl."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Netz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feedback",
+    "article": "das",
+    "plural": "Feedbacks",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মতামত, ফিডব্যাক",
+      "en": "feedback"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feedback",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Interview",
+    "article": "das",
+    "plural": "Interviews",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সাক্ষাৎকার",
+      "en": "interview"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Interview",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kommentar",
+    "article": "der",
+    "plural": "Kommentare",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মন্তব্য",
+      "en": "comment"
+    },
+    "examples": [
+      {
+        "de": "Dein Kommentar ist jetzt aber überflüssig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kommentar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kommentieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মন্তব্য করা",
+      "en": "to comment on"
+    },
+    "examples": [
+      {
+        "de": "Niemand wollte den Abstieg des bekannten Fußballvereins kommentieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kommentiere",
+        "du": "kommentierst",
+        "er": "kommentiert",
+        "wir": "kommentieren",
+        "ihr": "kommentiert",
+        "sie": "kommentieren"
+      },
+      "praeteritum": "kommentierte",
+      "partizip2": "kommentiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kommentieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "löschen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মুছে ফেলা",
+      "en": "to delete"
+    },
+    "examples": [
+      {
+        "de": "Die Feuerwehr löschte das Feuer."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lösche",
+        "du": "löschst",
+        "er": "löscht",
+        "wir": "löschen",
+        "ihr": "löscht",
+        "sie": "löschen"
+      },
+      "praeteritum": "löschte",
+      "partizip2": "gelöscht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/l%C3%B6schen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Redakteur",
+    "article": "der",
+    "plural": "Redakteure",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সম্পাদক",
+      "en": "editor (f. Redakteurin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Redakteur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Redaktion",
+    "article": "die",
+    "plural": "Redaktionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সম্পাদকীয় দপ্তর",
+      "en": "editorial office"
+    },
+    "examples": [
+      {
+        "de": "Bei der Redaktion sind mir keine groben Fehler aufgefallen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Redaktion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reportage",
+    "article": "die",
+    "plural": "Reportagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রতিবেদন, ফিচার",
+      "en": "report, feature"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reportage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reporter",
+    "article": "der",
+    "plural": "Reporter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সাংবাদিক, রিপোর্টার",
+      "en": "reporter (f. Reporterin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reporter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rubrik",
+    "article": "die",
+    "plural": "Rubriken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিভাগ, কলাম",
+      "en": "column, section"
+    },
+    "examples": [
+      {
+        "de": "Wir sollten die Aufgaben in Rubriken einteilen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rubrik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Überschrift",
+    "article": "die",
+    "plural": "Überschriften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শিরোনাম",
+      "en": "headline"
+    },
+    "examples": [
+      {
+        "de": "Zeitungsartikel werden durch eine Überschrift eingeleitet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cberschrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "berichten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "খবর দেওয়া, রিপোর্ট করা",
+      "en": "to report"
+    },
+    "examples": [
+      {
+        "de": "Der Reporter berichtet über die Verhältnisse in Afrika."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "berichte",
+        "du": "berichtest",
+        "er": "berichtet",
+        "wir": "berichten",
+        "ihr": "berichtet",
+        "sie": "berichten"
+      },
+      "praeteritum": "berichtete",
+      "partizip2": "berichtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/berichten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besprechen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "আলোচনা করা",
+      "en": "to discuss"
+    },
+    "examples": [
+      {
+        "de": "Man sitzt im Konferenzzimmer und bespricht das neue Projekt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bespreche",
+        "du": "besprichst",
+        "er": "bespricht",
+        "wir": "besprechen",
+        "ihr": "besprecht",
+        "sie": "besprechen"
+      },
+      "praeteritum": "besprach",
+      "partizip2": "besprochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besprechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "recherchieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "খোঁজখবর নেওয়া, গবেষণা করা",
+      "en": "to research"
+    },
+    "examples": [
+      {
+        "de": "Um den Artikel zu schreiben, muss ich erst recherchieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "recherchiere",
+        "du": "recherchierst",
+        "er": "recherchiert",
+        "wir": "recherchieren",
+        "ihr": "recherchiert",
+        "sie": "recherchieren"
+      },
+      "praeteritum": "recherchierte",
+      "partizip2": "recherchiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/recherchieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eine Anzeige aufgeben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিজ্ঞাপন দেওয়া",
+      "en": "to place an advert"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausgabe",
+    "article": "die",
+    "plural": "Ausgaben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সংখ্যা, সংস্করণ, খরচ",
+      "en": "issue, edition, expense"
+    },
+    "examples": [
+      {
+        "de": "Die Ausgabe der Briefe fand jeden Morgen nach dem Appell statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausgabe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleinanzeige",
+    "article": "die",
+    "plural": "Kleinanzeigen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শ্রেণিবদ্ধ বিজ্ঞাপন",
+      "en": "classified ad"
+    },
+    "examples": [
+      {
+        "de": "Um sein Auto zu verkaufen, gibt er eine Kleinanzeige auf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleinanzeige",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich eine Meinung bilden",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মত গঠন করা",
+      "en": "to form an opinion"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Meldung",
+    "article": "die",
+    "plural": "Meldungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সংবাদ, খবর",
+      "en": "news item, report"
+    },
+    "examples": [
+      {
+        "de": "Eine Meldung sollte kurz und präzise sein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Meldung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "präsentieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "উপস্থাপন করা",
+      "en": "to present"
+    },
+    "examples": [
+      {
+        "de": "Wir präsentieren euch jetzt unsere neuen Pläne."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "präsentiere",
+        "du": "präsentierst",
+        "er": "präsentiert",
+        "wir": "präsentieren",
+        "ihr": "präsentiert",
+        "sie": "präsentieren"
+      },
+      "praeteritum": "präsentierte",
+      "partizip2": "präsentiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/pr%C3%A4sentieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verbreiten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ছড়ানো",
+      "en": "to spread"
+    },
+    "examples": [
+      {
+        "de": "Das Virus verbreitet sich in der ganzen Population."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verbreite",
+        "du": "verbreitest",
+        "er": "verbreitet",
+        "wir": "verbreiten",
+        "ihr": "verbreitet",
+        "sie": "verbreiten"
+      },
+      "praeteritum": "verbreitete",
+      "partizip2": "verbreitet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verbreiten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Plakat",
+    "article": "das",
+    "plural": "Plakate",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পোস্টার",
+      "en": "poster"
+    },
+    "examples": [
+      {
+        "de": "In der Werbung werden oft Plakate eingesetzt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Plakat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich erkundigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "খোঁজখবর নেওয়া",
+      "en": "to enquire about something"
+    },
+    "examples": [
+      {
+        "de": "Du sollst dich lieber über ihre Probleme erkundigen, wenn du ihr helfen willst."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erkundige mich",
+        "du": "erkundigst dich",
+        "er": "erkundigt sich",
+        "wir": "erkundigen uns",
+        "ihr": "erkundigt euch",
+        "sie": "erkundigen sich"
+      },
+      "praeteritum": "erkundigte",
+      "partizip2": "erkundigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erkundigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ein Video drehen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ভিডিও করা",
+      "en": "to shoot a video"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dokument",
+    "article": "das",
+    "plural": "Dokumente",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নথি, দলিল",
+      "en": "document"
+    },
+    "examples": [
+      {
+        "de": "Amtlich ausgestellte Urkunden sind wichtige Dokumente."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dokument",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wissen lassen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কাউকে কিছু জানানো",
+      "en": "to let someone know something"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abbildung",
+    "article": "die",
+    "plural": "Abbildungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ছবি, চিত্র",
+      "en": "illustration, figure"
+    },
+    "examples": [
+      {
+        "de": "Die untenstehende Abbildung zeigt eine Frau."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abonnement",
+    "article": "das",
+    "plural": "Abonnements",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গ্রাহক চাঁদা, সাবস্ক্রিপশন",
+      "en": "subscription"
+    },
+    "examples": [
+      {
+        "de": "Zähle mal all deine Abonnements auf!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abonnement",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abonnieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গ্রাহক হওয়া",
+      "en": "to subscribe"
+    },
+    "examples": [
+      {
+        "de": "Hast du schon die neue Fernsehzeitung abonniert?"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "abonniere",
+        "du": "abonnierst",
+        "er": "abonniert",
+        "wir": "abonnieren",
+        "ihr": "abonniert",
+        "sie": "abonnieren"
+      },
+      "praeteritum": "abonnierte",
+      "partizip2": "abonniert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abonnieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abschnitt",
+    "article": "der",
+    "plural": "Abschnitte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অংশ, অনুচ্ছেদ",
+      "en": "section, paragraph"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abschnitt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Absender",
+    "article": "der",
+    "plural": "Absender",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রেরক",
+      "en": "sender"
+    },
+    "examples": [
+      {
+        "de": "Ich habe ein Funksignal empfangen, weiß aber nicht, wer der Absender ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Absender",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Absenderin",
+    "article": "die",
+    "plural": "Absenderinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রেরক (মহিলা)",
+      "en": "sender (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Absenderin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Angabe",
+    "article": "die",
+    "plural": "Angaben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "তথ্য, বিবরণ",
+      "en": "information, detail"
+    },
+    "examples": [
+      {
+        "de": "Wir konnten seine Angaben überprüfen und bestätigen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Angabe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "angeben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "উল্লেখ করা, বড়াই করা",
+      "en": "to state, to show off"
+    },
+    "examples": [
+      {
+        "de": "Bei der Versicherung gab er seine neue Adresse an."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "gebe an",
+        "du": "gibst an",
+        "er": "gibt an",
+        "wir": "geben an",
+        "ihr": "gebt an",
+        "sie": "geben an"
+      },
+      "praeteritum": "gab an",
+      "partizip2": "angegeben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/angeben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anklicken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ক্লিক করা",
+      "en": "to click on"
+    },
+    "examples": [
+      {
+        "de": "Klicke den Link an, um auf die Seite zu gelangen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "klicke an",
+        "du": "klickst an",
+        "er": "klickt an",
+        "wir": "klicken an",
+        "ihr": "klickt an",
+        "sie": "klicken an"
+      },
+      "praeteritum": "klickte an",
+      "partizip2": "angeklickt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anklicken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ankündigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ঘোষণা করা",
+      "en": "to announce"
+    },
+    "examples": [
+      {
+        "de": "Es wurde angekündigt, dass der Zug ein paar Minuten Verspätung habe."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "kündige an",
+        "du": "kündigst an",
+        "er": "kündigt an",
+        "wir": "kündigen an",
+        "ihr": "kündigt an",
+        "sie": "kündigen an"
+      },
+      "praeteritum": "kündigte an",
+      "partizip2": "angekündigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ank%C3%BCndigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Annonce",
+    "article": "die",
+    "plural": "Annoncen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিজ্ঞাপন",
+      "en": "advertisement"
+    },
+    "examples": [
+      {
+        "de": "Wir sollten eine Annonce in die Zeitung setzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Annonce",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anrede",
+    "article": "die",
+    "plural": "Anreden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সম্বোধন",
+      "en": "form of address"
+    },
+    "examples": [
+      {
+        "de": "Die Anrede in Geschäftsbriefen richtet sich in Deutschland nach DIN 5008."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anrede",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anrufbeantworter",
+    "article": "der",
+    "plural": "Anrufbeantworter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "আনসারিং মেশিন",
+      "en": "answering machine"
+    },
+    "examples": [
+      {
+        "de": "Bitte hinterlassen Sie eine Nachricht auf dem Anrufbeantworter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anrufbeantworter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ansage",
+    "article": "die",
+    "plural": "Ansagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ঘোষণা",
+      "en": "announcement"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ansage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ansprechen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কারো সাথে কথা বলা, সম্বোধন করা",
+      "en": "to address, to speak to"
+    },
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spreche an",
+        "du": "sprichst an",
+        "er": "spricht an",
+        "wir": "sprechen an",
+        "ihr": "sprecht an",
+        "sie": "sprechen an"
+      },
+      "praeteritum": "sprach an",
+      "partizip2": "angesprochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ansprechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aussprechen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "উচ্চারণ করা, প্রকাশ করা",
+      "en": "to pronounce, to express"
+    },
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "spreche aus",
+        "du": "sprichst aus",
+        "er": "spricht aus",
+        "wir": "sprechen aus",
+        "ihr": "sprecht aus",
+        "sie": "sprechen aus"
+      },
+      "praeteritum": "sprach aus",
+      "partizip2": "ausgesprochen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aussprechen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beantworten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "উত্তর দেওয়া",
+      "en": "to answer"
+    },
+    "examples": [
+      {
+        "de": "Er beantwortet die Fragen blitzschnell."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beantworte",
+        "du": "beantwortest",
+        "er": "beantwortet",
+        "wir": "beantworten",
+        "ihr": "beantwortet",
+        "sie": "beantworten"
+      },
+      "praeteritum": "beantwortete",
+      "partizip2": "beantwortet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beantworten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "begründen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কারণ দেখানো",
+      "en": "to justify, to give reasons"
+    },
+    "examples": [
+      {
+        "de": "Es ist gut, wenn man das, was man tut, gegebenenfalls auch begründen kann."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "begründe",
+        "du": "begründest",
+        "er": "begründet",
+        "wir": "begründen",
+        "ihr": "begründet",
+        "sie": "begründen"
+      },
+      "praeteritum": "begründete",
+      "partizip2": "begründet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/begr%C3%BCnden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Begründung",
+    "article": "die",
+    "plural": "Begründungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কারণ, যুক্তি",
+      "en": "reason, justification"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Begr%C3%BCndung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "behaupten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "দাবি করা",
+      "en": "to claim, to assert"
+    },
+    "examples": [
+      {
+        "de": "Ich behaupte, ich hätte gestern den Mount Everest bestiegen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "behaupte",
+        "du": "behauptest",
+        "er": "behauptet",
+        "wir": "behaupten",
+        "ihr": "behauptet",
+        "sie": "behaupten"
+      },
+      "praeteritum": "behauptete",
+      "partizip2": "behauptet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/behaupten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bekannt geben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ঘোষণা করা",
+      "en": "to announce"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bescheid",
+    "article": "der",
+    "plural": "Bescheide",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নোটিস, বিজ্ঞপ্তি",
+      "en": "notice, notification"
+    },
+    "examples": [
+      {
+        "de": "Wenn ich mehr erfahren habe, gebe ich Ihnen Bescheid."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bescheid",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bescheid geben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কাউকে জানানো",
+      "en": "to let someone know"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beschreibung",
+    "article": "die",
+    "plural": "Beschreibungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বর্ণনা",
+      "en": "description"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beschreibung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Broschüre",
+    "article": "die",
+    "plural": "Broschüren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পুস্তিকা",
+      "en": "brochure"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brosch%C3%BCre",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chipkarte",
+    "article": "die",
+    "plural": "Chipkarten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "চিপ কার্ড",
+      "en": "chip card"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chipkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Datei",
+    "article": "die",
+    "plural": "Dateien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ফাইল",
+      "en": "file"
+    },
+    "examples": [
+      {
+        "de": "Die Datei wurde gelöscht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Datei",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einfügen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সন্নিবেশ করা",
+      "en": "to insert"
+    },
+    "examples": [
+      {
+        "de": "Der neue Absatz muss nach dem Bild eingefügt werden."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "füge ein",
+        "du": "fügst ein",
+        "er": "fügt ein",
+        "wir": "fügen ein",
+        "ihr": "fügt ein",
+        "sie": "fügen ein"
+      },
+      "praeteritum": "fügte ein",
+      "partizip2": "eingefügt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einf%C3%BCgen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einschreiben",
+    "article": "das",
+    "plural": "Einschreiben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "রেজিস্ট্রি চিঠি",
+      "en": "registered letter"
+    },
+    "examples": [
+      {
+        "de": "Besonders wichtige Dinge sollte man als Einschreiben versenden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erklärung",
+    "article": "die",
+    "plural": "Erklärungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ব্যাখ্যা, ঘোষণা",
+      "en": "explanation, declaration"
+    },
+    "examples": [
+      {
+        "de": "Eine Bedienungsanleitung enthält eine Erklärung der Funktion des Gerätes."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erkl%C3%A4rung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Festplatte",
+    "article": "die",
+    "plural": "Festplatten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "হার্ড ড্রাইভ",
+      "en": "hard drive"
+    },
+    "examples": [
+      {
+        "de": "Moderne Festplatten haben Kapazitäten von über einem Terabyte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Festplatte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fortsetzung",
+    "article": "die",
+    "plural": "Fortsetzungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পরবর্তী অংশ",
+      "en": "continuation, sequel"
+    },
+    "examples": [
+      {
+        "de": "Die Fortsetzung der Diskussion wurde beschlossen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fortsetzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Forum",
+    "article": "das",
+    "plural": "Foren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ফোরাম",
+      "en": "forum"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Forum",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "geehrt",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সম্মানিত (চিঠিতে)",
+      "en": "honoured, dear (in letters)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/geehrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grafik",
+    "article": "die",
+    "plural": "Grafiken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গ্রাফিক, চিত্র",
+      "en": "graphic, graph"
+    },
+    "examples": [
+      {
+        "de": "Ihr interessiert euch für Grafik?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grafik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hinweisen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "দৃষ্টি আকর্ষণ করা",
+      "en": "to point out"
+    },
+    "examples": [
+      {
+        "de": "Ich habe den Mieter auf die Hausordnung hingewiesen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "hin",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "weise hin",
+        "du": "weist hin",
+        "er": "weist hin",
+        "wir": "weisen hin",
+        "ihr": "weist hin",
+        "sie": "weisen hin"
+      },
+      "praeteritum": "wies hin",
+      "partizip2": "hingewiesen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hinweisen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hochladen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "আপলোড করা",
+      "en": "to upload"
+    },
+    "examples": [
+      {
+        "de": "Ich werde noch schnell ein paar Bilder hochladen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "hoch",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lade hoch",
+        "du": "lädst hoch",
+        "er": "lädt hoch",
+        "wir": "laden hoch",
+        "ihr": "ladet hoch",
+        "sie": "laden hoch"
+      },
+      "praeteritum": "lud hoch",
+      "partizip2": "hochgeladen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hochladen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hörer",
+    "article": "der",
+    "plural": "Hörer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শ্রোতা, টেলিফোনের রিসিভার",
+      "en": "listener, receiver (phone)"
+    },
+    "examples": [
+      {
+        "de": "Das Programm ist bei den Hörern sehr beliebt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%B6rer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hörerin",
+    "article": "die",
+    "plural": "Hörerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শ্রোতা (মহিলা)",
+      "en": "listener (female)"
+    },
+    "examples": [
+      {
+        "de": "Das Programm ist bei unseren Hörerinnen sehr beliebt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%B6rerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Inserat",
+    "article": "das",
+    "plural": "Inserate",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিজ্ঞাপন",
+      "en": "advertisement"
+    },
+    "examples": [
+      {
+        "de": "Jemand der ein Inserat aufgibt, ist ein Inserent."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Inserat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "installieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ইনস্টল করা",
+      "en": "to install"
+    },
+    "examples": [
+      {
+        "de": "Die ganze Elektrik muss erst noch installiert werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "installiere",
+        "du": "installierst",
+        "er": "installiert",
+        "wir": "installieren",
+        "ihr": "installiert",
+        "sie": "installieren"
+      },
+      "praeteritum": "installierte",
+      "partizip2": "installiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/installieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Journalistin",
+    "article": "die",
+    "plural": "Journalistinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সাংবাদিক (মহিলা)",
+      "en": "journalist (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Journalistin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kabel",
+    "article": "das",
+    "plural": "Kabel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "তার, কেবল",
+      "en": "cable"
+    },
+    "examples": [
+      {
+        "de": "In dem neuen Haus wurden die Kabel vom Elektriker verlegt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kabel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kanal",
+    "article": "der",
+    "plural": "Kanäle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "চ্যানেল, খাল",
+      "en": "channel, canal"
+    },
+    "examples": [
+      {
+        "de": "Viele Orte sind für Schiffe über einen Kanal erreichbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kanal",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kassette",
+    "article": "die",
+    "plural": "Kassetten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ক্যাসেট",
+      "en": "cassette"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kassette",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klick",
+    "article": "der",
+    "plural": "Klicks",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ক্লিক",
+      "en": "click"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klick",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kopie",
+    "article": "die",
+    "plural": "Kopien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কপি",
+      "en": "copy"
+    },
+    "examples": [
+      {
+        "de": "Das Bild ist leider nur eine Kopie - das Original wäre ja unbezahlbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kopie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Laufwerk",
+    "article": "das",
+    "plural": "Laufwerke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ড্রাইভ (কম্পিউটার)",
+      "en": "drive (computer)"
+    },
+    "examples": [
+      {
+        "de": "Der Schreibzugriff auf das Laufwerk E ist deaktiviert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Laufwerk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lautsprecher",
+    "article": "der",
+    "plural": "Lautsprecher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "লাউডস্পিকার",
+      "en": "loudspeaker"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lautsprecher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leser",
+    "article": "der",
+    "plural": "Leser",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পাঠক",
+      "en": "reader"
+    },
+    "examples": [
+      {
+        "de": "Der aufmerksame Leser sieht, was zwischen den Zeilen steht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leser",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Leserin",
+    "article": "die",
+    "plural": "Leserinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "পাঠক (মহিলা)",
+      "en": "reader (female)"
+    },
+    "examples": [
+      {
+        "de": "Sein neuer Roman hat viele begeisterte Leserinnen gefunden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Leserin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Magazin",
+    "article": "das",
+    "plural": "Magazine",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ম্যাগাজিন",
+      "en": "magazine"
+    },
+    "examples": [
+      {
+        "de": "Hol mal ein paar Schrauben aus dem Magazin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Magazin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Medien",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "গণমাধ্যম",
+      "en": "media"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mobilbox",
+    "article": "die",
+    "plural": "Mobilboxen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ভয়েসমেইল",
+      "en": "voicemail"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mobiltelefon",
+    "article": "das",
+    "plural": "Mobiltelefone",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মোবাইল ফোন",
+      "en": "mobile phone"
+    },
+    "examples": [
+      {
+        "de": "Ich bin auf meinem Mobiltelefon überall erreichbar."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mobiltelefon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Monitor",
+    "article": "der",
+    "plural": "Monitore",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "মনিটর, পর্দা",
+      "en": "monitor, screen"
+    },
+    "examples": [
+      {
+        "de": "Welche Auflösung hat dein Monitor?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Monitor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Netzwerk",
+    "article": "das",
+    "plural": "Netzwerke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "নেটওয়ার্ক",
+      "en": "network"
+    },
+    "examples": [
+      {
+        "de": "Im Parlament bildete sich ein Netzwerk der jüngeren Abgeordneten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Netzwerk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Prospekt",
+    "article": "der",
+    "plural": "Prospekte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রচারপত্র",
+      "en": "brochure"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Prospekt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Recherche",
+    "article": "die",
+    "plural": "Recherchen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অনুসন্ধান, খোঁজ",
+      "en": "research"
+    },
+    "examples": [
+      {
+        "de": "Alle noch so genauen Recherchen waren vergeblich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Recherche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rechner",
+    "article": "der",
+    "plural": "Rechner",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কম্পিউটার, ক্যালকুলেটর",
+      "en": "computer, calculator"
+    },
+    "examples": [
+      {
+        "de": "Dieser Rechner kann zwei Zahlen addieren."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rechner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rede",
+    "article": "die",
+    "plural": "Reden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বক্তৃতা",
+      "en": "speech"
+    },
+    "examples": [
+      {
+        "de": "Er hielt eine flammende Rede."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rede",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "কথা বলা",
+      "en": "to talk"
+    },
+    "examples": [
+      {
+        "de": "Sie redet gerne über Politik."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rede",
+        "du": "redest",
+        "er": "redet",
+        "wir": "reden",
+        "ihr": "redet",
+        "sie": "reden"
+      },
+      "praeteritum": "redete",
+      "partizip2": "geredet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reklame",
+    "article": "die",
+    "plural": "Reklamen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বিজ্ঞাপন",
+      "en": "advertising"
+    },
+    "examples": [
+      {
+        "de": "Für die neue Hautcreme macht die Firma seit Wochen Reklame."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reklame",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rufnummer",
+    "article": "die",
+    "plural": "Rufnummern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ফোন নম্বর",
+      "en": "phone number"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rufnummer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sagen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "বলা",
+      "en": "to say"
+    },
+    "examples": [
+      {
+        "de": "Sag noch ein Wort, und ich gehe!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sage",
+        "du": "sagst",
+        "er": "sagt",
+        "wir": "sagen",
+        "ihr": "sagt",
+        "sie": "sagen"
+      },
+      "praeteritum": "sagte",
+      "partizip2": "gesagt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sagen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schweigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "চুপ থাকা",
+      "en": "to be silent"
+    },
+    "examples": [
+      {
+        "de": "Die Menschen schweigen, um den Redner besser zu verstehen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schweige",
+        "du": "schweigst",
+        "er": "schweigt",
+        "wir": "schweigen",
+        "ihr": "schweigt",
+        "sie": "schweigen"
+      },
+      "praeteritum": "schwieg",
+      "partizip2": "geschwiegen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schweigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sender",
+    "article": "der",
+    "plural": "Sender",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সম্প্রচার কেন্দ্র, চ্যানেল, প্রেরক",
+      "en": "broadcaster, channel, sender"
+    },
+    "examples": [
+      {
+        "de": "Die Sonne ist der Sender und Spender der Wärmestrahlung und des Lichts."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sender",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sichern",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "সুরক্ষিত করা, সেভ করা",
+      "en": "to secure, to save (data)"
+    },
+    "examples": [
+      {
+        "de": "Mir wurde das Fahrrad geklaut, dabei hatte ich es mit einem Schloss gesichert."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sichere",
+        "du": "sicherst",
+        "er": "sichert",
+        "wir": "sichern",
+        "ihr": "sichert",
+        "sie": "sichern"
+      },
+      "praeteritum": "sicherte",
+      "partizip2": "gesichert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sichern",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Standpunkt",
+    "article": "der",
+    "plural": "Standpunkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "দৃষ্টিভঙ্গি",
+      "en": "point of view"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Standpunkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studio",
+    "article": "das",
+    "plural": "Studios",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "স্টুডিও",
+      "en": "studio"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studio",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Technologie",
+    "article": "die",
+    "plural": "Technologien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রযুক্তি",
+      "en": "technology"
+    },
+    "examples": [
+      {
+        "de": "Technologie wird an technischen Hochschulen gelehrt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Technologie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Titel",
+    "article": "der",
+    "plural": "Titel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শিরোনাম, উপাধি",
+      "en": "title"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Titel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verlag",
+    "article": "der",
+    "plural": "Verlage",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রকাশনা সংস্থা",
+      "en": "publishing house"
+    },
+    "examples": [
+      {
+        "de": "Der Verlag übernahm das Manuskript und brachte es als Buch heraus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verlag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "veröffentlichen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "প্রকাশ করা",
+      "en": "to publish"
+    },
+    "examples": [
+      {
+        "de": "Das Buch wurde 1958 veröffentlicht."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "veröffentliche",
+        "du": "veröffentlichst",
+        "er": "veröffentlicht",
+        "wir": "veröffentlichen",
+        "ihr": "veröffentlicht",
+        "sie": "veröffentlichen"
+      },
+      "praeteritum": "veröffentlichte",
+      "partizip2": "veröffentlicht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ver%C3%B6ffentlichen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "virtuell",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "ভার্চুয়াল",
+      "en": "virtual"
+    },
+    "examples": [
+      {
+        "de": "Schauen Sie in unseren virtuellen Semesterapparat."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/virtuell",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorwahl",
+    "article": "die",
+    "plural": "Vorwahlen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "এরিয়া কোড",
+      "en": "area code"
+    },
+    "examples": [
+      {
+        "de": "Er kannte die Vorwahl von Bamberg auswendig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorwahl",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zuhörer",
+    "article": "der",
+    "plural": "Zuhörer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শ্রোতা",
+      "en": "listener"
+    },
+    "examples": [
+      {
+        "de": "Die Zuhörer waren von dem Konzert begeistert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zuh%C3%B6rer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zuhörerin",
+    "article": "die",
+    "plural": "Zuhörerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "শ্রোতা (মহিলা)",
+      "en": "listener (female)"
+    },
+    "examples": [
+      {
+        "de": "Bei seinem Vortrag hatte er nur eine Zuhörerin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zuh%C3%B6rerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Übersetzer",
+    "article": "der",
+    "plural": "Übersetzer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অনুবাদক",
+      "en": "translator"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cbersetzer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Übersetzerin",
+    "article": "die",
+    "plural": "Übersetzerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Medien und Kommunikation",
+    "meanings": {
+      "bn": "অনুবাদক (মহিলা)",
+      "en": "translator (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cbersetzerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

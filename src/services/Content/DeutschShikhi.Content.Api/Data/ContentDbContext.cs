@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Design;
 
 namespace DeutschShikhi.Content.Api.Data;
 
-/// <summary>The Content service's own database: vocabulary, grammar and listening lessons.</summary>
+/// <summary>The Content service's own database: vocabulary, grammar, listening and reading lessons.</summary>
 public sealed class ContentDbContext(DbContextOptions<ContentDbContext> options) : DbContext(options)
 {
     public DbSet<VocabularyEntry> Vocabulary => Set<VocabularyEntry>();

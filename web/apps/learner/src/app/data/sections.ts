@@ -1,7 +1,12 @@
 import { IconName } from '../shared/icon';
 
 export type SectionId =
-  'vocabulary' | 'grammar' | 'listening' | 'tutorials' | 'tests';
+  | 'vocabulary'
+  | 'grammar'
+  | 'reading'
+  | 'listening'
+  | 'tutorials'
+  | 'tests';
 
 export interface Section {
   id: SectionId;
@@ -42,6 +47,19 @@ export const SECTIONS: readonly Section[] = [
       'Tables and examples',
       'Common mistakes',
       'Exercises after every topic',
+    ],
+  },
+  {
+    id: 'reading',
+    title: 'Reading',
+    titleBn: 'পড়া',
+    icon: 'search',
+    summary:
+      'Lesen practice with emails, messages, notices and short stories, then questions.',
+    features: [
+      'Tap any key word for its meaning',
+      'Translation in Bengali and English',
+      'Questions after each text',
     ],
   },
   {

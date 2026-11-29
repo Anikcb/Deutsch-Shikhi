@@ -18,7 +18,7 @@ public class ContentApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
     /// <summary>The folder imported on startup; null means no import.</summary>
     protected virtual string? SeedDirectory => Repository.VocabularyDirectory;
 
-    /// <summary>The folder with grammar/ and listening/ imported on startup; null means no import.</summary>
+    /// <summary>The folder with grammar/, listening/ and reading/ imported on startup; null means no import.</summary>
     protected virtual string? LessonsDirectory => Repository.ContentDirectory;
 
     public Task InitializeAsync() => Task.WhenAll(database.StartAsync(), redis.StartAsync());

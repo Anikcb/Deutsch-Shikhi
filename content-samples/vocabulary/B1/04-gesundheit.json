@@ -1,0 +1,2854 @@
+[
+  {
+    "word": "Stressfaktor",
+    "article": "der",
+    "plural": "Stressfaktoren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চাপের কারণ",
+      "en": "stress factor"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Psychologe",
+    "article": "der",
+    "plural": "Psychologen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মনোবিজ্ঞানী",
+      "en": "psychologist (f. Psychologin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Psychologe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leiden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "কষ্ট পাওয়া, ভোগা",
+      "en": "to suffer"
+    },
+    "examples": [
+      {
+        "de": "Sie litt lange Zeit unter schlimmen Kopfschmerzen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "leide",
+        "du": "leidest",
+        "er": "leidet",
+        "wir": "leiden",
+        "ihr": "leidet",
+        "sie": "leiden"
+      },
+      "praeteritum": "litt",
+      "partizip2": "gelitten"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/leiden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "medizinische Versorgung",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চিকিৎসা সেবা",
+      "en": "medical care"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klinik",
+    "article": "die",
+    "plural": "Kliniken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্লিনিক, হাসপাতাল",
+      "en": "clinic, hospital"
+    },
+    "examples": [
+      {
+        "de": "Die Klinik für Chirurgie wurde gerade renoviert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klinik",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "körperlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শারীরিক",
+      "en": "physical"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/k%C3%B6rperlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "psychisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মানসিক",
+      "en": "psychological, mental"
+    },
+    "examples": [
+      {
+        "de": "Ich bin der Sache psychisch nicht gewachsen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/psychisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arzthelfer",
+    "article": "der",
+    "plural": "Arzthelfer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চিকিৎসা সহকারী",
+      "en": "medical assistant (f. Arzthelferin -nen)"
+    },
+    "examples": [
+      {
+        "de": "Der Arzthelfer sah sich in seiner Ausbildung von vielen Arzthelferinnen umgeben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arzthelfer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausdauertraining",
+    "article": "das",
+    "plural": "Ausdauertrainings",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সহনশীলতার ব্যায়াম",
+      "en": "endurance training"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausdauertraining",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blutdruck messen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রক্তচাপ মাপা",
+      "en": "to measure blood pressure"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Check-up",
+    "article": "der",
+    "plural": "Check-ups",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্য পরীক্ষা",
+      "en": "check-up"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Depression",
+    "article": "die",
+    "plural": "Depressionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিষণ্ণতা",
+      "en": "depression"
+    },
+    "examples": [
+      {
+        "de": "Das ist nur eine kleine Depression. Hat sie öfters, das legt sich schon wieder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Depression",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Facharzt",
+    "article": "der",
+    "plural": "Fachärzte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিশেষজ্ঞ ডাক্তার",
+      "en": "specialist doctor (f. Fachärztin)"
+    },
+    "examples": [
+      {
+        "de": "Ich rate Ihnen zu einem Besuch des Facharztes."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Facharzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hausarzt",
+    "article": "der",
+    "plural": "Hausärzte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পারিবারিক ডাক্তার, জিপি",
+      "en": "family doctor, GP (f. Hausärztin)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hausarzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Immunsystem",
+    "article": "das",
+    "plural": "Immunsysteme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রোগ প্রতিরোধ ব্যবস্থা",
+      "en": "immune system"
+    },
+    "examples": [
+      {
+        "de": "Sein Immunsystem war nach seiner Krankheit geschwächt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Immunsystem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "verschreiben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "প্রেসক্রিপশনে ওষুধ লিখে দেওয়া",
+      "en": "to prescribe something to someone"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "verschreibe",
+        "du": "verschreibst",
+        "er": "verschreibt",
+        "wir": "verschreiben",
+        "ihr": "verschreibt",
+        "sie": "verschreiben"
+      },
+      "praeteritum": "verschrieb",
+      "partizip2": "verschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zigarette",
+    "article": "die",
+    "plural": "Zigaretten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সিগারেট",
+      "en": "cigarette"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Essen rauche ich gerne eine Zigarette."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zigarette",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tierarzt",
+    "article": "der",
+    "plural": "Tierärzte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পশু চিকিৎসক",
+      "en": "vet (f. Tierärztin)"
+    },
+    "examples": [
+      {
+        "de": "Mein Hund wurde beim Tierarzt gegen Tollwut geimpft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tierarzt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflege",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "যত্ন, সেবা",
+      "en": "care, nursing"
+    },
+    "examples": [
+      {
+        "de": "Die Pflege eines behinderten Kindes kann nicht jede Familie zu Hause leisten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflege",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schwangerschaft",
+    "article": "die",
+    "plural": "Schwangerschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "গর্ভাবস্থা",
+      "en": "pregnancy"
+    },
+    "examples": [
+      {
+        "de": "Während der Schwangerschaft sind Alkohol und Zigaretten verboten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schwangerschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Paartherapeut",
+    "article": "der",
+    "plural": "Paartherapeuten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "দম্পতিদের থেরাপিস্ট",
+      "en": "couples therapist (f. Paartherapeutin)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Paartherapie",
+    "article": "die",
+    "plural": "Paartherapien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "দম্পতিদের থেরাপি",
+      "en": "couples therapy"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Paartherapie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Therapie",
+    "article": "die",
+    "plural": "Therapien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "থেরাপি, চিকিৎসা",
+      "en": "therapy"
+    },
+    "examples": [
+      {
+        "de": "Bei manchen Erkrankungen sind verschiedene Therapien möglich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Therapie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "atmen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শ্বাস নেওয়া",
+      "en": "to breathe"
+    },
+    "examples": [
+      {
+        "de": "Er atmet sehr schnell."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "atme",
+        "du": "atmest",
+        "er": "atmet",
+        "wir": "atmen",
+        "ihr": "atmet",
+        "sie": "atmen"
+      },
+      "praeteritum": "atmete",
+      "partizip2": "geatmet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/atmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bei Bewusstsein sein",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জ্ঞান থাকা",
+      "en": "to be conscious"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "giftig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিষাক্ত",
+      "en": "poisonous, toxic"
+    },
+    "examples": [
+      {
+        "de": "Viele Pilzarten sind für den Menschen giftig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/giftig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zu sich kommen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জ্ঞান ফেরা",
+      "en": "to come round (regain consciousness)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notruf",
+    "article": "der",
+    "plural": "Notrufe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জরুরি ফোন",
+      "en": "emergency call"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notruf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notrufzentrale",
+    "article": "die",
+    "plural": "Notrufzentralen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জরুরি কল সেন্টার",
+      "en": "emergency call centre"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notrufzentrale",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ohnmächtig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অজ্ঞান",
+      "en": "unconscious, fainted"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ohnm%C3%A4chtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "retten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "উদ্ধার করা, বাঁচানো",
+      "en": "to rescue, to save"
+    },
+    "examples": [
+      {
+        "de": "Sie konnten gerade noch gerettet werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rette",
+        "du": "rettest",
+        "er": "rettet",
+        "wir": "retten",
+        "ihr": "rettet",
+        "sie": "retten"
+      },
+      "praeteritum": "rettete",
+      "partizip2": "gerettet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/retten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Herzinfarkt",
+    "article": "der",
+    "plural": "Herzinfarkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হার্ট অ্যাটাক",
+      "en": "heart attack"
+    },
+    "examples": [
+      {
+        "de": "Mein Vater erlitt einen Herzinfarkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Herzinfarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "krankschreiben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অসুস্থতার ছুটি লিখে দেওয়া",
+      "en": "to put someone on sick leave"
+    },
+    "examples": [
+      {
+        "de": "Peter wurde nach seinem Unfall für drei Wochen krankgeschrieben."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "krank",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schreibe krank",
+        "du": "schreibst krank",
+        "er": "schreibt krank",
+        "wir": "schreiben krank",
+        "ihr": "schreibt krank",
+        "sie": "schreiben krank"
+      },
+      "praeteritum": "schrieb krank",
+      "partizip2": "krankgeschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/krankschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reha",
+    "article": "die",
+    "plural": "Rehas",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পুনর্বাসন চিকিৎসা",
+      "en": "rehab"
+    },
+    "examples": [
+      {
+        "de": "Peter hat nach seinem Schlaganfall eine mehrmonatige Reha gemacht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reha",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stromschlag",
+    "article": "der",
+    "plural": "Stromschläge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বৈদ্যুতিক শক",
+      "en": "electric shock"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stromschlag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wunde",
+    "article": "die",
+    "plural": "Wunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্ষত",
+      "en": "wound"
+    },
+    "examples": [
+      {
+        "de": "Die Kontrahenten fügten sich mit dem Schwert gegenseitig tiefe Wunden zu."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Beschwerde",
+    "article": "die",
+    "plural": "Beschwerden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অভিযোগ, শারীরিক সমস্যা",
+      "en": "complaint, ailment"
+    },
+    "examples": [
+      {
+        "de": "Wir haben bei der Hausverwaltung Beschwerde eingereicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Beschwerde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Knochen",
+    "article": "der",
+    "plural": "Knochen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হাড়",
+      "en": "bone"
+    },
+    "examples": [
+      {
+        "de": "Der Hund kaut an einem Knochen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Knochen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreislauf",
+    "article": "der",
+    "plural": "Kreisläufe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রক্তসঞ্চালন, চক্র",
+      "en": "circulation, cycle"
+    },
+    "examples": [
+      {
+        "de": "Der Kreislauf des Blutes im Körper ist ein spannendes Thema in der Biologie."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreislauf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreislaufproblem",
+    "article": "das",
+    "plural": "Kreislaufprobleme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রক্তসঞ্চালনের সমস্যা",
+      "en": "circulatory problem"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Narbe",
+    "article": "die",
+    "plural": "Narben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্ষতচিহ্ন",
+      "en": "scar"
+    },
+    "examples": [
+      {
+        "de": "Wenn die Wunde gut verheilt, werden kaum Narben bleiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Narbe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schmerzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ব্যথা করা",
+      "en": "to hurt"
+    },
+    "examples": [
+      {
+        "de": "Mein Zahn schmerzt mich seit zwei Tagen, ich muss dringend zum Arzt!"
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schmerze",
+        "du": "schmerzt",
+        "er": "schmerzt",
+        "wir": "schmerzen",
+        "ihr": "schmerzt",
+        "sie": "schmerzen"
+      },
+      "praeteritum": "schmerzte",
+      "partizip2": "geschmerzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schmerzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Symptom",
+    "article": "das",
+    "plural": "Symptome",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "উপসর্গ",
+      "en": "symptom"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Symptom",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wetterfühligkeit",
+    "article": "die",
+    "plural": "Wetterfühligkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আবহাওয়ার প্রতি সংবেদনশীলতা",
+      "en": "sensitivity to weather"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wetterf%C3%BChligkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gehirn",
+    "article": "das",
+    "plural": "Gehirne",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মস্তিষ্ক",
+      "en": "brain"
+    },
+    "examples": [
+      {
+        "de": "Das Gehirn selbst ist schmerzunempfindlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gehirn",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Hustenanfall",
+    "article": "der",
+    "plural": "Hustenanfälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "কাশির দমক",
+      "en": "coughing fit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hustenanfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sanitäter",
+    "article": "der",
+    "plural": "Sanitäter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "প্যারামেডিক",
+      "en": "paramedic (f. Sanitäterin)"
+    },
+    "examples": [
+      {
+        "de": "Im Katastrophenfall kommen auch freiwillige Sanitäter zum Einsatz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sanit%C3%A4ter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "gesundheitlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্যগত",
+      "en": "health-related"
+    },
+    "examples": [
+      {
+        "de": "Aus gesundheitlichen Gründen ist er heute nicht auf der Arbeit erschienen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/gesundheitlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Atem",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "নিঃশ্বাস",
+      "en": "breath"
+    },
+    "examples": [
+      {
+        "de": "Der Atem des Schlafenden war kaum zu hören."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Atem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Auge",
+    "article": "das",
+    "plural": "Augen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চোখ",
+      "en": "eye"
+    },
+    "examples": [
+      {
+        "de": "Ich kann das auf die Entfernung mit meinen Augen schlecht sehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Auge",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "sich ausruhen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিশ্রাম নেওয়া",
+      "en": "to rest"
+    },
+    "examples": [
+      {
+        "de": "Nach dem Fünftausendmeterlauf werde ich mich zunächst ausruhen müssen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ruhe mich aus",
+        "du": "ruhst dich aus",
+        "er": "ruht sich aus",
+        "wir": "ruhen uns aus",
+        "ihr": "ruht euch aus",
+        "sie": "ruhen sich aus"
+      },
+      "praeteritum": "ruhte aus",
+      "partizip2": "ausgeruht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausruhen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bein",
+    "article": "das",
+    "plural": "Beine",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পা",
+      "en": "leg"
+    },
+    "examples": [
+      {
+        "de": "Das machen nur die Beine von Dolores."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bein",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Besserung",
+    "article": "die",
+    "plural": "Besserungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সুস্থ হয়ে ওঠা, উন্নতি",
+      "en": "recovery, improvement"
+    },
+    "examples": [
+      {
+        "de": "Eine Besserung der Krise auf dem Finanzmarkt ist bisher nicht in Sicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Besserung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "betrunken",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মাতাল",
+      "en": "drunk"
+    },
+    "examples": [
+      {
+        "de": "Heike ist jedes Wochenende betrunken."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/betrunken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewegung",
+    "article": "die",
+    "plural": "Bewegungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "নড়াচড়া, ব্যায়াম",
+      "en": "movement, exercise"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewegung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "blass",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ফ্যাকাশে",
+      "en": "pale"
+    },
+    "examples": [
+      {
+        "de": "Er war schon ganz blass im Gesicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/blass",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Blut",
+    "article": "das",
+    "plural": "Blute",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রক্ত",
+      "en": "blood"
+    },
+    "examples": [
+      {
+        "de": "Auf dem Papier ist ein Tropfen Blut."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Blut",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "bluten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রক্ত পড়া",
+      "en": "to bleed"
+    },
+    "examples": [
+      {
+        "de": "Seine Schnittwunde blutete stark."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "blute",
+        "du": "blutest",
+        "er": "blutet",
+        "wir": "bluten",
+        "ihr": "blutet",
+        "sie": "bluten"
+      },
+      "praeteritum": "blutete",
+      "partizip2": "geblutet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bluten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brust",
+    "article": "die",
+    "plural": "Brüste",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বুক",
+      "en": "chest, breast"
+    },
+    "examples": [
+      {
+        "de": "Er hat ständig Schmerzen in der Brust."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brust",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Diät",
+    "article": "die",
+    "plural": "Diäten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "খাদ্যতালিকা, ডায়েট",
+      "en": "diet"
+    },
+    "examples": [
+      {
+        "de": "Der Leistungssportler hält sich streng an seine Diät."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Di%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Doktor",
+    "article": "der",
+    "plural": "Doktoren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ডাক্তার",
+      "en": "doctor"
+    },
+    "examples": [
+      {
+        "de": "Ich bin zu meinem Doktor gegangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Doktor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Doktorin",
+    "article": "die",
+    "plural": "Doktorinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ডাক্তার (মহিলা)",
+      "en": "doctor (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Doktorin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Droge",
+    "article": "die",
+    "plural": "Drogen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মাদক",
+      "en": "drug"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Droge",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "durstig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "তৃষ্ণার্ত",
+      "en": "thirsty"
+    },
+    "examples": [
+      {
+        "de": "Bei den hohen Temperaturen draußen wird man schnell durstig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/durstig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einnehmen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "(ওষুধ) খাওয়া, আয় করা",
+      "en": "to take (medicine), to earn"
+    },
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nehme ein",
+        "du": "nimmst ein",
+        "er": "nimmt ein",
+        "wir": "nehmen ein",
+        "ihr": "nehmt ein",
+        "sie": "nehmen ein"
+      },
+      "praeteritum": "nahm ein",
+      "partizip2": "eingenommen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einnehmen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich erkälten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ঠান্ডা লাগা",
+      "en": "to catch a cold"
+    },
+    "examples": [
+      {
+        "de": "Der Bub erkältete sich schon zum zweiten Mal in diesem Frühjahr."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "erkälte mich",
+        "du": "erkältest dich",
+        "er": "erkältet sich",
+        "wir": "erkälten uns",
+        "ihr": "erkältet euch",
+        "sie": "erkälten sich"
+      },
+      "praeteritum": "erkältete",
+      "partizip2": "erkältet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/erk%C3%A4lten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "erkältet",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সর্দি লেগেছে এমন",
+      "en": "having a cold"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ernähren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "খাওয়ানো, পুষ্টি দেওয়া",
+      "en": "to feed"
+    },
+    "examples": [
+      {
+        "de": "Der Schwerkranke muss künstlich ernährt werden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "ernähre",
+        "du": "ernährst",
+        "er": "ernährt",
+        "wir": "ernähren",
+        "ihr": "ernährt",
+        "sie": "ernähren"
+      },
+      "praeteritum": "ernährte",
+      "partizip2": "ernährt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ern%C3%A4hren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ernährung",
+    "article": "die",
+    "plural": "Ernährungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পুষ্টি, খাদ্যাভ্যাস",
+      "en": "nutrition, diet"
+    },
+    "examples": [
+      {
+        "de": "Bei der Ernährung der Babys ist die Unterstützung der Mütter notwendig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ern%C3%A4hrung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Finger",
+    "article": "der",
+    "plural": "Finger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আঙুল",
+      "en": "finger"
+    },
+    "examples": [
+      {
+        "de": "Wie viele Finger sind das?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Finger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fuß",
+    "article": "der",
+    "plural": "Füße",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পায়ের পাতা",
+      "en": "foot"
+    },
+    "examples": [
+      {
+        "de": "Der Fuß ist mit dem Unterschenkel gelenkig verbunden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9F",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewicht",
+    "article": "das",
+    "plural": "Gewichte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ওজন",
+      "en": "weight"
+    },
+    "examples": [
+      {
+        "de": "Hans muss sein Gewicht verringern, damit er überlebt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewicht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gift",
+    "article": "das",
+    "plural": "Gifte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বিষ",
+      "en": "poison"
+    },
+    "examples": [
+      {
+        "de": "Hamlets Vater wurde vom eigenen Bruder mit Gift ermordet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haar",
+    "article": "das",
+    "plural": "Haare",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চুল",
+      "en": "hair"
+    },
+    "examples": [
+      {
+        "de": "Er hat lange Haare."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Haut",
+    "article": "die",
+    "plural": "Häute",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ত্বক",
+      "en": "skin"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Haut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Infektion",
+    "article": "die",
+    "plural": "Infektionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সংক্রমণ",
+      "en": "infection"
+    },
+    "examples": [
+      {
+        "de": "Die Infektion breitete sich schnell aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Infektion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Knie",
+    "article": "das",
+    "plural": "Knie",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "হাঁটু",
+      "en": "knee"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Knie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kranke",
+    "article": "der",
+    "plural": "Kranken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রোগী",
+      "en": "sick person, patient"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kreuz",
+    "article": "das",
+    "plural": "Kreuze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্রুশ, কোমর",
+      "en": "cross, back (lower back)"
+    },
+    "examples": [
+      {
+        "de": "Das Kreuz ist das Zeichen des Christentums."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kreuz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Körper",
+    "article": "der",
+    "plural": "Körper",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "শরীর",
+      "en": "body"
+    },
+    "examples": [
+      {
+        "de": "Tu mal was für deinen Körper!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/K%C3%B6rper",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lippe",
+    "article": "die",
+    "plural": "Lippen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ঠোঁট",
+      "en": "lip"
+    },
+    "examples": [
+      {
+        "de": "Er biss sich auf die Lippe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lippe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mittel",
+    "article": "das",
+    "plural": "Mittel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "উপায়, ওষুধ",
+      "en": "means, remedy"
+    },
+    "examples": [
+      {
+        "de": "Diese Salbe ist das richtige Mittel für dich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mund",
+    "article": "der",
+    "plural": "Münder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "মুখ",
+      "en": "mouth"
+    },
+    "examples": [
+      {
+        "de": "Ich atme durch den Mund."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mund",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Muskel",
+    "article": "der",
+    "plural": "Muskeln",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "পেশি",
+      "en": "muscle"
+    },
+    "examples": [
+      {
+        "de": "Er präsentierte stolz seine Muskeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Muskel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nerv",
+    "article": "der",
+    "plural": "Nerven",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্নায়ু",
+      "en": "nerve"
+    },
+    "examples": [
+      {
+        "de": "Ein Bandscheibenvorfall kann Nerven einengen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nerv",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nichtraucher",
+    "article": "der",
+    "plural": "Nichtraucher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অধূমপায়ী",
+      "en": "non-smoker"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nichtraucher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nichtraucherin",
+    "article": "die",
+    "plural": "Nichtraucherinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অধূমপায়ী (মহিলা)",
+      "en": "non-smoker (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nichtraucherin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Not-",
+    "partOfSpeech": "other",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জরুরি (উপসর্গ)",
+      "en": "emergency (prefix)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Notaufnahme",
+    "article": "die",
+    "plural": "Notaufnahmen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জরুরি বিভাগ",
+      "en": "emergency department"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Notaufnahme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ohr",
+    "article": "das",
+    "plural": "Ohren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "কান",
+      "en": "ear"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ohr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "operieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "অস্ত্রোপচার করা",
+      "en": "to operate"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "operiere",
+        "du": "operierst",
+        "er": "operiert",
+        "wir": "operieren",
+        "ihr": "operiert",
+        "sie": "operieren"
+      },
+      "praeteritum": "operierte",
+      "partizip2": "operiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/operieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Patient",
+    "article": "der",
+    "plural": "Patienten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রোগী",
+      "en": "patient"
+    },
+    "examples": [
+      {
+        "de": "Patienten müssen in manchen Praxen ziemlich lange warten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Patient",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Patientin",
+    "article": "die",
+    "plural": "Patientinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "রোগী (মহিলা)",
+      "en": "patient (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Patientin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pfleger",
+    "article": "der",
+    "plural": "Pfleger",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সেবক, নার্স",
+      "en": "carer, nurse"
+    },
+    "examples": [
+      {
+        "de": "Der Pfleger brachte ihm eine Flasche Wasser ans Krankenbett."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pfleger",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pflegerin",
+    "article": "die",
+    "plural": "Pflegerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সেবিকা, নার্স (মহিলা)",
+      "en": "carer, nurse (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Pflegerin bringt dem Patienten ein Glas Wasser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pflegerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pille",
+    "article": "die",
+    "plural": "Pillen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বড়ি",
+      "en": "pill"
+    },
+    "examples": [
+      {
+        "de": "Nicht gegen jede Krankheit gibt es eine Pille."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pille",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Praxis",
+    "article": "die",
+    "plural": "Praxen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "চেম্বার, অনুশীলন",
+      "en": "practice (doctor's), practice"
+    },
+    "examples": [
+      {
+        "de": "Die Praxis hat gezeigt, dass nicht alle Theorien nützlich sind."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Praxis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Raucher",
+    "article": "der",
+    "plural": "Raucher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ধূমপায়ী",
+      "en": "smoker"
+    },
+    "examples": [
+      {
+        "de": "Wegen Gruppendruck werden bereits viele Jugendliche zu Rauchern."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Raucher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Raucherin",
+    "article": "die",
+    "plural": "Raucherinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ধূমপায়ী (মহিলা)",
+      "en": "smoker (female)"
+    },
+    "examples": [
+      {
+        "de": "Sieglinde ist schon lange starke Raucherin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Raucherin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schlaf",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ঘুম",
+      "en": "sleep"
+    },
+    "examples": [
+      {
+        "de": "Er versank in einem tiefen Schlaf."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schlaf",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schmerzmittel",
+    "article": "das",
+    "plural": "Schmerzmittel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ব্যথানাশক ওষুধ",
+      "en": "painkiller"
+    },
+    "examples": [
+      {
+        "de": "Gegen ihre Migräne nahm sie schon lange starke Schmerzmittel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schmerzmittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schnupfen",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সর্দি",
+      "en": "cold (runny nose)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schnupfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulter",
+    "article": "die",
+    "plural": "Schultern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "কাঁধ",
+      "en": "shoulder"
+    },
+    "examples": [
+      {
+        "de": "Bei manchen Sportarten wird die Schulter sehr stark beansprucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schwitzen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ঘামা",
+      "en": "to sweat"
+    },
+    "examples": [
+      {
+        "de": "Bei der Hitze schwitzt man so unerträglich viel."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schwitze",
+        "du": "schwitzt",
+        "er": "schwitzt",
+        "wir": "schwitzen",
+        "ihr": "schwitzt",
+        "sie": "schwitzen"
+      },
+      "praeteritum": "schwitzte",
+      "partizip2": "geschwitzt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schwitzen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schädlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ক্ষতিকর",
+      "en": "harmful"
+    },
+    "examples": [
+      {
+        "de": "Quecksilber ist sehr schädlich für die Atemwege."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%A4dlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sprechstunde",
+    "article": "die",
+    "plural": "Sprechstunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "সাক্ষাতের সময় (ডাক্তার)",
+      "en": "consultation hours"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sprechstunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spritze",
+    "article": "die",
+    "plural": "Spritzen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ইনজেকশন, সিরিঞ্জ",
+      "en": "injection, syringe"
+    },
+    "examples": [
+      {
+        "de": "Die Spritze darf nur einmal verwendet werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spritze",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich stoßen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ধাক্কা খাওয়া",
+      "en": "to bump (oneself)"
+    },
+    "examples": [
+      {
+        "de": "Er stieß ihr mit der Faust in die Seite."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "stoße mich",
+        "du": "stößt dich",
+        "er": "stößt sich",
+        "wir": "stoßen uns",
+        "ihr": "stoßt euch",
+        "sie": "stoßen sich"
+      },
+      "praeteritum": "stieß",
+      "partizip2": "gestoßen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sto%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sucht",
+    "article": "die",
+    "plural": "Süchte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আসক্তি",
+      "en": "addiction"
+    },
+    "examples": [
+      {
+        "de": "Die Sucht nach Alkohol ist eine Volkskrankheit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sucht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Suchtmittel",
+    "article": "das",
+    "plural": "Suchtmittel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "নেশাদ্রব্য",
+      "en": "addictive substance"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Suchtmittel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "süchtig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আসক্ত",
+      "en": "addicted"
+    },
+    "examples": [
+      {
+        "de": "Er ist seit Jahren süchtig nach Tabletten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/s%C3%BCchtig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "taub",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "বধির",
+      "en": "deaf"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/taub",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tropfen",
+    "article": "der",
+    "plural": "Tropfen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ফোঁটা",
+      "en": "drops"
+    },
+    "examples": [
+      {
+        "de": "Ein paar Tropfen der Flüssigkeit fielen auf den Boden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tropfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tödlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "প্রাণঘাতী",
+      "en": "fatal, deadly"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/t%C3%B6dlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verletzung",
+    "article": "die",
+    "plural": "Verletzungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "আঘাত",
+      "en": "injury"
+    },
+    "examples": [
+      {
+        "de": "Ich habe mir gestern eine Verletzung der Milz zugezogen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verletzung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Versichertenkarte",
+    "article": "die",
+    "plural": "Versichertenkarten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "স্বাস্থ্যবীমা কার্ড",
+      "en": "health insurance card"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Virus",
+    "article": "das",
+    "plural": "Viren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ভাইরাস",
+      "en": "virus"
+    },
+    "examples": [
+      {
+        "de": "Er hat sich ein(en) Virus eingefangen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Virus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vitamin",
+    "article": "das",
+    "plural": "Vitamine",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ভিটামিন",
+      "en": "vitamin"
+    },
+    "examples": [
+      {
+        "de": "Rohes Obst enthält bekanntermaßen viele Vitamine."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vitamin",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "wach",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "জাগ্রত",
+      "en": "awake"
+    },
+    "examples": [
+      {
+        "de": "Nach einem langen Arbeitstag hat Thomas Schwierigkeiten, wach zu bleiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ärztin",
+    "article": "die",
+    "plural": "Ärztinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Gesundheit",
+    "meanings": {
+      "bn": "ডাক্তার (মহিলা)",
+      "en": "doctor (female)"
+    },
+    "examples": [
+      {
+        "de": "Meine Ärztin hat mir dieses Medikament empfohlen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%84rztin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

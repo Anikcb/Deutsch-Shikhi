@@ -15,7 +15,7 @@ describe('LevelPage', () => {
     }),
   );
 
-  it('shows the level, its five sections and links to its neighbours', async () => {
+  it('shows the level, its six sections and links to its neighbours', async () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/levels/b1', LevelPage);
     const el = harness.routeNativeElement as HTMLElement;
@@ -27,6 +27,7 @@ describe('LevelPage', () => {
     expect(tiles).toEqual([
       '/levels/B1/vocabulary',
       '/levels/B1/grammar',
+      '/levels/B1/reading',
       '/levels/B1/listening',
       '/levels/B1/tutorials',
       '/levels/B1/tests',

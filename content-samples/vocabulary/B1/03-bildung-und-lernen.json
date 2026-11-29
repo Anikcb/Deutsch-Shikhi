@@ -1,0 +1,3101 @@
+[
+  {
+    "word": "Aufnahmeprüfung",
+    "article": "die",
+    "plural": "Aufnahmeprüfungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ভর্তি পরীক্ষা",
+      "en": "entrance exam"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aufnahmepr%C3%BCfung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bilden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "গঠন করা, শিক্ষিত করা",
+      "en": "to form, to educate"
+    },
+    "examples": [
+      {
+        "de": "Fasst euch an den Händen, wir bilden einen Kreis."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bilde",
+        "du": "bildest",
+        "er": "bildet",
+        "wir": "bilden",
+        "ihr": "bildet",
+        "sie": "bilden"
+      },
+      "praeteritum": "bildete",
+      "partizip2": "gebildet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bilden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studiengang",
+    "article": "der",
+    "plural": "Studiengänge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ডিগ্রি প্রোগ্রাম, পাঠক্রম",
+      "en": "degree programme, course of study"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studiengang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Armenisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "আর্মেনীয় ভাষা",
+      "en": "Armenian (language)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eingeschrieben sein",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ভর্তি থাকা, নিবন্ধিত থাকা",
+      "en": "to be enrolled"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lehrveranstaltung",
+    "article": "die",
+    "plural": "Lehrveranstaltungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিশ্ববিদ্যালয়ের ক্লাস, লেকচার",
+      "en": "course, lecture (university)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lehrveranstaltung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Seminar",
+    "article": "das",
+    "plural": "Seminare",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সেমিনার",
+      "en": "seminar"
+    },
+    "examples": [
+      {
+        "de": "Im letzten Semester habe ich ein Seminar über Spieltheorie besucht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Seminar",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studienfach",
+    "article": "das",
+    "plural": "Studienfächer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পড়ার বিষয়",
+      "en": "subject of study"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studienfach",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studienjahr",
+    "article": "das",
+    "plural": "Studienjahre",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষাবর্ষ",
+      "en": "academic year"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studienjahr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studienplatz",
+    "article": "der",
+    "plural": "Studienplätze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিশ্ববিদ্যালয়ে ভর্তির আসন",
+      "en": "university place"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studienplatz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stundenplan",
+    "article": "der",
+    "plural": "Stundenpläne",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ক্লাসের রুটিন",
+      "en": "timetable"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stundenplan",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tutorium",
+    "article": "das",
+    "plural": "Tutorien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "টিউটোরিয়াল ক্লাস",
+      "en": "tutorial"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tutorium",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorlesung",
+    "article": "die",
+    "plural": "Vorlesungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লেকচার, বক্তৃতা",
+      "en": "lecture"
+    },
+    "examples": [
+      {
+        "de": "Zu den Vorlesungen komme ich immer pünktlich."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorlesung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vorlesungsfreie Zeit",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সেমিস্টারের ছুটি",
+      "en": "semester break"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zweisprachig",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "দ্বিভাষিক",
+      "en": "bilingual"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zweisprachig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Betriebswirtschaft",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ব্যবসায় প্রশাসন",
+      "en": "business administration"
+    },
+    "examples": [
+      {
+        "de": "Kommenden Herbst beginne ich ein Studium der Betriebswirtschaft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Betriebswirtschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Komma",
+    "article": "das",
+    "plural": "Kommas",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কমা",
+      "en": "comma"
+    },
+    "examples": [
+      {
+        "de": "Aufzählungen werden in einem Satz durch Kommas abgetrennt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Komma",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich konzentrieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কোনো কিছুতে মনোযোগ দেওয়া",
+      "en": "to concentrate on something"
+    },
+    "examples": [
+      {
+        "de": "In den nächsten Monaten konzentriere ich mich auf mein neues Buch."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "konzentriere mich",
+        "du": "konzentrierst dich",
+        "er": "konzentriert sich",
+        "wir": "konzentrieren uns",
+        "ihr": "konzentriert euch",
+        "sie": "konzentrieren sich"
+      },
+      "praeteritum": "konzentrierte",
+      "partizip2": "konzentriert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/konzentrieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Definition",
+    "article": "die",
+    "plural": "Definitionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সংজ্ঞা",
+      "en": "definition"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Definition",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Polnisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পোলিশ ভাষা",
+      "en": "Polish (language)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Naturwissenschaft",
+    "article": "die",
+    "plural": "Naturwissenschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রাকৃতিক বিজ্ঞান",
+      "en": "natural science"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Naturwissenschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weiterbildung",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "উচ্চতর প্রশিক্ষণ",
+      "en": "further training"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weiterbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bachelor",
+    "article": "der",
+    "plural": "Bachelors",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্নাতক ডিগ্রি",
+      "en": "bachelor's degree"
+    },
+    "examples": [
+      {
+        "de": "Er hat einen Bachelor in Germanistik."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bachelor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fließend in Wort und Schrift",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বলায় ও লেখায় সাবলীল",
+      "en": "fluent in speaking and writing"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grundkenntnisse",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রাথমিক জ্ঞান",
+      "en": "basic knowledge"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gymnasium",
+    "article": "das",
+    "plural": "Gymnasien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "উচ্চ মাধ্যমিক স্কুল (জিমনেশিয়াম)",
+      "en": "grammar school, secondary school"
+    },
+    "examples": [
+      {
+        "de": "Nach der Grundschule besuche ich das Gymnasium, um ein Abitur zu bekommen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gymnasium",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rechtschreibfehler",
+    "article": "der",
+    "plural": "Rechtschreibfehler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বানান ভুল",
+      "en": "spelling mistake"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rechtschreibfehler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulausbildung",
+    "article": "die",
+    "plural": "Schulausbildungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলশিক্ষা",
+      "en": "school education"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulausbildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sprachkenntnis",
+    "article": "die",
+    "plural": "Sprachkenntnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ভাষাজ্ঞান",
+      "en": "language skills"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sprachkenntnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studie",
+    "article": "die",
+    "plural": "Studien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "গবেষণা, সমীক্ষা",
+      "en": "study (research)"
+    },
+    "examples": [
+      {
+        "de": "Zur Wirksamkeit des neuen Produktes wurde noch keine Studie vorgelegt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitsgemeinschaft",
+    "article": "die",
+    "plural": "Arbeitsgemeinschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলের ক্লাব, কর্মদল",
+      "en": "after-school club, working group"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitsgemeinschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausrechnen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "হিসাব করা",
+      "en": "to calculate"
+    },
+    "examples": [
+      {
+        "de": "Ich muss mal ausrechnen, wie viel Geld uns noch zur Verfügung steht."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "rechne aus",
+        "du": "rechnest aus",
+        "er": "rechnet aus",
+        "wir": "rechnen aus",
+        "ihr": "rechnt aus",
+        "sie": "rechnen aus"
+      },
+      "praeteritum": "rechnete aus",
+      "partizip2": "ausgerechnet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausrechnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ausreichend",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পাস করার মতো (গ্রেড ৪)",
+      "en": "sufficient (school grade 4)"
+    },
+    "examples": [
+      {
+        "de": "Durch ausgewogene Kost sind wir ausreichend mit Vitaminen versorgt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ausreichend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "befriedigend",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সন্তোষজনক (গ্রেড ৩)",
+      "en": "satisfactory (school grade 3)"
+    },
+    "examples": [
+      {
+        "de": "Ihre Rede war ein befriedigender Abschluss der Tagung und dafür danken wir."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/befriedigend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Chemie",
+    "article": "die",
+    "plural": "Chemien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "রসায়ন",
+      "en": "chemistry"
+    },
+    "examples": [
+      {
+        "de": "Die Chemie ist die Wissenschaft von den Stoffen und den Stoffumsetzungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Chemie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einschulen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলে ভর্তি করানো",
+      "en": "to enrol someone in school"
+    },
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schule ein",
+        "du": "schulst ein",
+        "er": "schult ein",
+        "wir": "schulen ein",
+        "ihr": "schult ein",
+        "sie": "schulen ein"
+      },
+      "praeteritum": "schulte ein",
+      "partizip2": "eingeschult"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einschulen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mangelhaft",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "দুর্বল (গ্রেড ৫)",
+      "en": "poor (school grade 5)"
+    },
+    "examples": [
+      {
+        "de": "Mangelhafte Ware kann umgetauscht werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/mangelhaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nachhilfe",
+    "article": "die",
+    "plural": "Nachhilfen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রাইভেট পড়া, টিউশন",
+      "en": "tutoring"
+    },
+    "examples": [
+      {
+        "de": "Viele Eltern geben Unsummen für Nachhilfe aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nachhilfe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulalltag",
+    "article": "der",
+    "plural": "Schulalltage",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলের দৈনন্দিন জীবন",
+      "en": "everyday school life"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulalltag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulzeit",
+    "article": "die",
+    "plural": "Schulzeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলজীবন",
+      "en": "school days"
+    },
+    "examples": [
+      {
+        "de": "Während der Schulzeit gilt in dieser Straße Tempo 30."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulzeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulzeugnis",
+    "article": "das",
+    "plural": "Schulzeugnisse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্কুলের রিপোর্ট কার্ড",
+      "en": "school report"
+    },
+    "examples": [
+      {
+        "de": "Aller halben Jahre gibt es Schulzeugnisse."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulzeugnis",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schwarzes Brett",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "নোটিস বোর্ড",
+      "en": "notice board"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sitzen bleiben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ফেল করে একই ক্লাসে থেকে যাওয়া",
+      "en": "to repeat a year (at school)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taschenrechner",
+    "article": "der",
+    "plural": "Taschenrechner",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ক্যালকুলেটর",
+      "en": "calculator"
+    },
+    "examples": [
+      {
+        "de": "Der Taschenrechner zeigt das richtige Ergebnis an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taschenrechner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "ungenügend",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অপর্যাপ্ত (গ্রেড ৬)",
+      "en": "insufficient (school grade 6)"
+    },
+    "examples": [
+      {
+        "de": "Meine Arbeit wurde mit ungenügend bewertet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/ungen%C3%BCgend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Berufsschule",
+    "article": "die",
+    "plural": "Berufsschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বৃত্তিমূলক স্কুল",
+      "en": "vocational school"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Berufsschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fachabitur",
+    "article": "das",
+    "plural": "Fachabiture",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বৃত্তিমূলক উচ্চমাধ্যমিক সনদ",
+      "en": "vocational baccalaureate"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fachabitur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fachhochschule",
+    "article": "die",
+    "plural": "Fachhochschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ফলিত বিজ্ঞান বিশ্ববিদ্যালয়",
+      "en": "university of applied sciences"
+    },
+    "examples": [
+      {
+        "de": "Die Fachhochschule hat 4000 Studenten in 8 Fachbereichen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fachhochschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fachoberschule",
+    "article": "die",
+    "plural": "Fachoberschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কারিগরি মাধ্যমিক স্কুল",
+      "en": "technical secondary school"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fachoberschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gesamtschule",
+    "article": "die",
+    "plural": "Gesamtschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সমন্বিত স্কুল",
+      "en": "comprehensive school"
+    },
+    "examples": [
+      {
+        "de": "Unser Sohn geht auf eine Gesamtschule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gesamtschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hauptschule",
+    "article": "die",
+    "plural": "Hauptschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "হাউপ্টশুলে (মাধ্যমিক স্কুল)",
+      "en": "secondary modern school (Hauptschule)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hauptschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Realschule",
+    "article": "die",
+    "plural": "Realschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "রেয়ালশুলে (মাধ্যমিক স্কুল)",
+      "en": "secondary school (Realschule)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Realschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schulsystem",
+    "article": "das",
+    "plural": "Schulsysteme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষাব্যবস্থা",
+      "en": "school system"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schulsystem",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Übersetzung",
+    "article": "die",
+    "plural": "Übersetzungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অনুবাদ",
+      "en": "translation"
+    },
+    "examples": [
+      {
+        "de": "Ich habe hier die Übersetzung des englischen Textes vorliegen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%9Cbersetzung",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "Einzelunterricht",
+    "article": "der",
+    "plural": "Einzelunterrichte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "একক ক্লাস",
+      "en": "one-to-one lessons"
+    },
+    "examples": [
+      {
+        "de": "Im Einzelunterricht lernt man eine Sprache am schnellsten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einzelunterricht",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Erdkunde",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ভূগোল",
+      "en": "geography"
+    },
+    "examples": [
+      {
+        "de": "Erdkunde war eines meiner Lieblingsfächer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Erdkunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Förderstunde",
+    "article": "die",
+    "plural": "Förderstunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সহায়ক ক্লাস",
+      "en": "remedial lesson"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Karteikarte",
+    "article": "die",
+    "plural": "Karteikarten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ইনডেক্স কার্ড",
+      "en": "index card"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Karteikarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lernfortschritt",
+    "article": "der",
+    "plural": "Lernfortschritte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শেখার অগ্রগতি",
+      "en": "learning progress"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lernfortschritt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Material",
+    "article": "das",
+    "plural": "Materialien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "উপকরণ",
+      "en": "material"
+    },
+    "examples": [
+      {
+        "de": "Zur Herstellung der Körbe verwenden wir nur natürliches Material."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Material",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Privatstunde",
+    "article": "die",
+    "plural": "Privatstunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রাইভেট ক্লাস",
+      "en": "private lesson"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Probestunde",
+    "article": "die",
+    "plural": "Probestunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পরীক্ষামূলক ক্লাস",
+      "en": "trial lesson"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Referat",
+    "article": "das",
+    "plural": "Referate",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রেজেন্টেশন, প্রবন্ধ",
+      "en": "presentation, paper"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Referat",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "weiterführende Schule",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "মাধ্যমিক স্কুল",
+      "en": "secondary school"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Arbeitsblatt",
+    "article": "das",
+    "plural": "Arbeitsblätter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অনুশীলনপত্র",
+      "en": "worksheet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Arbeitsblatt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "austeilen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিলি করা",
+      "en": "to hand out"
+    },
+    "verb": {
+      "separablePrefix": "aus",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "teile aus",
+        "du": "teilst aus",
+        "er": "teilt aus",
+        "wir": "teilen aus",
+        "ihr": "teilt aus",
+        "sie": "teilen aus"
+      },
+      "praeteritum": "teilte aus",
+      "partizip2": "ausgeteilt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/austeilen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "E-Learning",
+    "article": "das",
+    "plural": "E-Learnings",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ই-লার্নিং",
+      "en": "e-learning"
+    },
+    "examples": [
+      {
+        "de": "Beim E-Learning leben deutsche Schulen hinter dem eMond."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/E-Learning",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lernprogramm",
+    "article": "das",
+    "plural": "Lernprogramme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শেখার প্রোগ্রাম",
+      "en": "learning program"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lernprogramm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Online-Kurs",
+    "article": "der",
+    "plural": "Online-Kurse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অনলাইন কোর্স",
+      "en": "online course"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Online-Kurs",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Präsenzkurs",
+    "article": "der",
+    "plural": "Präsenzkurse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সরাসরি ক্লাসের কোর্স",
+      "en": "classroom course"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich weiterbilden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "আরও পড়াশোনা করা",
+      "en": "to continue one's education"
+    },
+    "examples": [
+      {
+        "de": "In dieser Einrichtung bilden wir Berufsschullehrer weiter."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "separablePrefix": "weiter",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bilde mich weiter",
+        "du": "bildest dich weiter",
+        "er": "bildet sich weiter",
+        "wir": "bilden uns weiter",
+        "ihr": "bildet euch weiter",
+        "sie": "bilden sich weiter"
+      },
+      "praeteritum": "bildete weiter",
+      "partizip2": "weitergebildet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/weiterbilden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Weiterbildungsmaßnahme",
+    "article": "die",
+    "plural": "Weiterbildungsmaßnahmen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "উচ্চতর প্রশিক্ষণ কর্মসূচি",
+      "en": "further training measure"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Weiterbildungsma%C3%9Fnahme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Austauschprogramm",
+    "article": "das",
+    "plural": "Austauschprogramme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিনিময় কর্মসূচি",
+      "en": "exchange programme"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hochschule",
+    "article": "die",
+    "plural": "Hochschulen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিশ্ববিদ্যালয়, কলেজ",
+      "en": "university, college"
+    },
+    "examples": [
+      {
+        "de": "Der Dozent lehrt an einer Hochschule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hochschule",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Master",
+    "article": "der",
+    "plural": "Master",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "স্নাতকোত্তর ডিগ্রি",
+      "en": "master's degree"
+    },
+    "examples": [
+      {
+        "de": "Er macht gerade seinen Master."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Master",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Promotion",
+    "article": "die",
+    "plural": "Promotionen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ডক্টরেট ডিগ্রি",
+      "en": "doctorate"
+    },
+    "examples": [
+      {
+        "de": "Nach seiner Promotion ging er in die USA."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Promotion",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studienabschluss",
+    "article": "der",
+    "plural": "Studienabschlüsse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ডিগ্রি অর্জন",
+      "en": "degree"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studienabschluss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studiengebühr",
+    "article": "die",
+    "plural": "Studiengebühren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "টিউশন ফি",
+      "en": "tuition fee"
+    },
+    "examples": [
+      {
+        "de": "Er konnte seine Studiengebühren nicht mehr bezahlen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Studiengeb%C3%BChr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Forschung",
+    "article": "die",
+    "plural": "Forschungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "গবেষণা",
+      "en": "research"
+    },
+    "examples": [
+      {
+        "de": "Die Forschung soll immer neue Erkenntnisse erarbeiten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Forschung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Forscher",
+    "article": "der",
+    "plural": "Forscher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "গবেষক",
+      "en": "researcher (f. Forscherin)"
+    },
+    "examples": [
+      {
+        "de": "Viele Forscher versuchen herauszufinden, wie das Gehirn funktioniert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Forscher",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Statistik",
+    "article": "die",
+    "plural": "Statistiken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পরিসংখ্যান",
+      "en": "statistics"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Statistik",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "statistisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পরিসংখ্যানগত",
+      "en": "statistical"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/statistisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mehrsprachigkeit",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বহুভাষিকতা",
+      "en": "multilingualism"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mehrsprachigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Portugiesisch",
+    "article": "das",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পর্তুগিজ ভাষা",
+      "en": "Portuguese (language)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bildung",
+    "article": "die",
+    "plural": "Bildungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষা",
+      "en": "education"
+    },
+    "examples": [
+      {
+        "de": "Durch die Bildung des Vulkans kam es zu großen Veränderungen auf der Insel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bildung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vortrag",
+    "article": "der",
+    "plural": "Vorträge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বক্তৃতা",
+      "en": "lecture, talk"
+    },
+    "examples": [
+      {
+        "de": "Der Schüler hielt einen Vortrag über die Klimaerwärmung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vortrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "belegen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রমাণ করা, কোর্স নেওয়া",
+      "en": "to prove, to take (a course)"
+    },
+    "examples": [
+      {
+        "de": "Er hat seine Behauptung nicht belegt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "belege",
+        "du": "belegst",
+        "er": "belegt",
+        "wir": "belegen",
+        "ihr": "belegt",
+        "sie": "belegen"
+      },
+      "praeteritum": "belegte",
+      "partizip2": "belegt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/belegen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Integrationskurs",
+    "article": "der",
+    "plural": "Integrationskurse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ইন্টিগ্রেশন কোর্স",
+      "en": "integration course"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Integrationskurs",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zulassungsbescheid",
+    "article": "der",
+    "plural": "Zulassungsbescheide",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ভর্তির অনুমতিপত্র",
+      "en": "letter of admission"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abschreiben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "নকল করা, কপি করা",
+      "en": "to copy"
+    },
+    "examples": [
+      {
+        "de": "In der Abschlussklausur haben viele abgeschrieben."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schreibe ab",
+        "du": "schreibst ab",
+        "er": "schreibt ab",
+        "wir": "schreiben ab",
+        "ihr": "schreibt ab",
+        "sie": "schreiben ab"
+      },
+      "praeteritum": "schrieb ab",
+      "partizip2": "abgeschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alphabet",
+    "article": "das",
+    "plural": "Alphabete",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বর্ণমালা",
+      "en": "alphabet"
+    },
+    "examples": [
+      {
+        "de": "Die deutsche Schrift verwendet das lateinische Alphabet."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Alphabet",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufschreiben",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লিখে রাখা",
+      "en": "to write down"
+    },
+    "examples": [
+      {
+        "de": "Ich muss mir die Telefonnummer aufschreiben, sonst vergesse ich sie."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schreibe auf",
+        "du": "schreibst auf",
+        "er": "schreibt auf",
+        "wir": "schreiben auf",
+        "ihr": "schreibt auf",
+        "sie": "schreiben auf"
+      },
+      "praeteritum": "schrieb auf",
+      "partizip2": "aufgeschrieben"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufschreiben",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Biologie",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "জীববিজ্ঞান",
+      "en": "biology"
+    },
+    "examples": [
+      {
+        "de": "Petra studiert Biologie."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Biologie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "buchstabieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বানান করা",
+      "en": "to spell"
+    },
+    "examples": [
+      {
+        "de": "Besonders Eigennamen muss man oft buchstabieren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "buchstabiere",
+        "du": "buchstabierst",
+        "er": "buchstabiert",
+        "wir": "buchstabieren",
+        "ihr": "buchstabiert",
+        "sie": "buchstabieren"
+      },
+      "praeteritum": "buchstabierte",
+      "partizip2": "buchstabiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/buchstabieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Diplom",
+    "article": "das",
+    "plural": "Diplome",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ডিপ্লোমা",
+      "en": "diploma"
+    },
+    "examples": [
+      {
+        "de": "Sie absolvierte ihr Jodel-Diplom bei Loriot."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Diplom",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Direktorin",
+    "article": "die",
+    "plural": "Direktorinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পরিচালক, প্রধান শিক্ষিকা",
+      "en": "director, head teacher (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Direktorin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fließend",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সাবলীল, প্রবহমান",
+      "en": "fluent, running"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/flie%C3%9Fend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fremdsprache",
+    "article": "die",
+    "plural": "Fremdsprachen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিদেশি ভাষা",
+      "en": "foreign language"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fremdsprache",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Institut",
+    "article": "das",
+    "plural": "Institute",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "প্রতিষ্ঠান, ইনস্টিটিউট",
+      "en": "institute"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Institut",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kenntnisse",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "জ্ঞান, দক্ষতা",
+      "en": "knowledge, skills"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kindergarten",
+    "article": "der",
+    "plural": "Kindergärten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কিন্ডারগার্টেন",
+      "en": "kindergarten"
+    },
+    "examples": [
+      {
+        "de": "Lena geht noch in den Kindergarten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kindergarten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klassenarbeit",
+    "article": "die",
+    "plural": "Klassenarbeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ক্লাস টেস্ট",
+      "en": "class test"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klassenarbeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kugelschreiber",
+    "article": "der",
+    "plural": "Kugelschreiber",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বলপয়েন্ট কলম",
+      "en": "ballpoint pen"
+    },
+    "examples": [
+      {
+        "de": "In der Schule dürfen wir nicht mit Kugelschreibern schreiben."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kugelschreiber",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kuli",
+    "article": "der",
+    "plural": "Kulis",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কলম (কথ্য)",
+      "en": "pen (informal)"
+    },
+    "examples": [
+      {
+        "de": "Reich mir mal deinen Kuli!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kuli",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kursleiter",
+    "article": "der",
+    "plural": "Kursleiter",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "কোর্স শিক্ষক",
+      "en": "course instructor"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kursleiter",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "lernen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শেখা",
+      "en": "to learn"
+    },
+    "examples": [
+      {
+        "de": "Man lernt jeden Tag etwas Neues."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lerne",
+        "du": "lernst",
+        "er": "lernt",
+        "wir": "lernen",
+        "ihr": "lernt",
+        "sie": "lernen"
+      },
+      "praeteritum": "lernte",
+      "partizip2": "gelernt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/lernen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lerner",
+    "article": "der",
+    "plural": "Lerner",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষার্থী",
+      "en": "learner"
+    },
+    "examples": [
+      {
+        "de": "Der Lerner büffelt neue Vokabeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lerner",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lernerin",
+    "article": "die",
+    "plural": "Lernerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষার্থী (মহিলা)",
+      "en": "learner (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Lernerin büffelt täglich neue Vokabeln."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lernerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lexikon",
+    "article": "das",
+    "plural": "Lexika",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিশ্বকোষ",
+      "en": "encyclopedia"
+    },
+    "examples": [
+      {
+        "de": "In diesem Lexikon stehen alle Länder der Erde drin."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lexikon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mappe",
+    "article": "die",
+    "plural": "Mappen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "ফোল্ডার, ব্যাগ",
+      "en": "folder, briefcase"
+    },
+    "examples": [
+      {
+        "de": "Ich habe die Zeichnungen in dieser Mappe."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mappe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "markieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "চিহ্নিত করা",
+      "en": "to mark"
+    },
+    "examples": [
+      {
+        "de": "Er hat sich die wichtigen Stellen mit gelbem Marker markiert."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "markiere",
+        "du": "markierst",
+        "er": "markiert",
+        "wir": "markieren",
+        "ihr": "markiert",
+        "sie": "markieren"
+      },
+      "praeteritum": "markierte",
+      "partizip2": "markiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/markieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Methode",
+    "article": "die",
+    "plural": "Methoden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "পদ্ধতি",
+      "en": "method"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Methode",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Muttersprache",
+    "article": "die",
+    "plural": "Muttersprachen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "মাতৃভাষা",
+      "en": "mother tongue"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Muttersprache",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "mündlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "মৌখিক",
+      "en": "oral, verbal"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCndlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nachschlagen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "(অভিধানে) খুঁজে দেখা",
+      "en": "to look up"
+    },
+    "examples": [
+      {
+        "de": "Er wusste nichts darüber, aber er wollte es nachschlagen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "nach",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schlage nach",
+        "du": "schlägst nach",
+        "er": "schlägt nach",
+        "wir": "schlagen nach",
+        "ihr": "schlagt nach",
+        "sie": "schlagen nach"
+      },
+      "praeteritum": "schlug nach",
+      "partizip2": "nachgeschlagen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/nachschlagen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "notieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লিখে রাখা",
+      "en": "to note down"
+    },
+    "examples": [
+      {
+        "de": "Sie sind notiert."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "notiere",
+        "du": "notierst",
+        "er": "notiert",
+        "wir": "notieren",
+        "ihr": "notiert",
+        "sie": "notieren"
+      },
+      "praeteritum": "notierte",
+      "partizip2": "notiert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/notieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Professor",
+    "article": "der",
+    "plural": "Professoren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অধ্যাপক",
+      "en": "professor"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Professor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Professorin",
+    "article": "die",
+    "plural": "Professorinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অধ্যাপক (মহিলা)",
+      "en": "professor (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Professorin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Präsentation",
+    "article": "die",
+    "plural": "Präsentationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "উপস্থাপনা",
+      "en": "presentation"
+    },
+    "examples": [
+      {
+        "de": "Die Präsentation ist dir diesmal gut gelungen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pr%C3%A4sentation",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schrift",
+    "article": "die",
+    "plural": "Schriften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লিপি, লেখা",
+      "en": "writing, script"
+    },
+    "examples": [
+      {
+        "de": "Devanagari, Hieroglyphen, Keilschrift und Tengwar sind weitere Schriften."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schrift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schriftlich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লিখিত",
+      "en": "written, in writing"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schriftlich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stilistisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শৈলীগত",
+      "en": "stylistic"
+    },
+    "examples": [
+      {
+        "de": "Das Manuskript muss noch stilistisch überarbeitet werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/stilistisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Studierende",
+    "article": "der",
+    "plural": "Studierenden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "শিক্ষার্থী",
+      "en": "student"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tabelle",
+    "article": "die",
+    "plural": "Tabellen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "টেবিল, ছক",
+      "en": "table (chart)"
+    },
+    "examples": [
+      {
+        "de": "Am besten stellen wir die Daten in einer Tabelle zusammen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tabelle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teilnehmer",
+    "article": "der",
+    "plural": "Teilnehmer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অংশগ্রহণকারী",
+      "en": "participant"
+    },
+    "examples": [
+      {
+        "de": "Die Teilnehmer an der Tagung müssen einen Tagungsbeitrag leisten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teilnehmer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Teilnehmerin",
+    "article": "die",
+    "plural": "Teilnehmerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "অংশগ্রহণকারী (মহিলা)",
+      "en": "participant (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Teilnehmerinnen an der Tagung müssen einen Tagungsbeitrag leisten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Teilnehmerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Text",
+    "article": "der",
+    "plural": "Texte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লেখা, টেক্সট",
+      "en": "text"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Text",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "theoretisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "তাত্ত্বিক",
+      "en": "theoretical"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/theoretisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Theorie",
+    "article": "die",
+    "plural": "Theorien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "তত্ত্ব",
+      "en": "theory"
+    },
+    "examples": [
+      {
+        "de": "Das ist eine wirklich unglaubliche Theorie."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Theorie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "unterstreichen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "দাগ টানা, জোর দেওয়া",
+      "en": "to underline"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "unterstreiche",
+        "du": "unterstreichst",
+        "er": "unterstreicht",
+        "wir": "unterstreichen",
+        "ihr": "unterstreicht",
+        "sie": "unterstreichen"
+      },
+      "praeteritum": "unterstrich",
+      "partizip2": "unterstrichen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/unterstreichen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wissenschaft",
+    "article": "die",
+    "plural": "Wissenschaften",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিজ্ঞান",
+      "en": "science"
+    },
+    "examples": [
+      {
+        "de": "Er betreibt Heimatkunde mehr als Hobby denn als Wissenschaft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wissenschaft",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wissenschaftlerin",
+    "article": "die",
+    "plural": "Wissenschaftlerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "বিজ্ঞানী (মহিলা)",
+      "en": "scientist (female)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wissenschaftlerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeile",
+    "article": "die",
+    "plural": "Zeilen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "লাইন (লেখার)",
+      "en": "line (of text)"
+    },
+    "examples": [
+      {
+        "de": "Die Hauptstraße führt an der Zeile von Häusern entlang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeile",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zusammenfassen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "সংক্ষেপ করা",
+      "en": "to summarise"
+    },
+    "examples": [
+      {
+        "de": "Der Aufsatz fasst die wichtigsten Grundsätze der Optimalitätstheorie zusammen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zusammen",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fasse zusammen",
+        "du": "fasst zusammen",
+        "er": "fasst zusammen",
+        "wir": "fassen zusammen",
+        "ihr": "fasst zusammen",
+        "sie": "fassen zusammen"
+      },
+      "praeteritum": "fasste zusammen",
+      "partizip2": "zusammengefasst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zusammenfassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zweitsprache",
+    "article": "die",
+    "plural": "Zweitsprachen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Bildung und Lernen",
+    "meanings": {
+      "bn": "দ্বিতীয় ভাষা",
+      "en": "second language"
+    },
+    "examples": [
+      {
+        "de": "Meine Zweitsprache war Latein."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zweitsprache",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+]

@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using DeutschShikhi.Content.Api.Data;
 using DeutschShikhi.Content.Api.Importing;
 using Microsoft.EntityFrameworkCore;
@@ -10,11 +11,12 @@ public static class LessonKinds
 {
     public const string Grammar = "grammar";
     public const string Listening = "listening";
+    public const string Reading = "reading";
 
-    public static readonly IReadOnlyList<string> All = [Grammar, Listening];
+    public static readonly IReadOnlyList<string> All = [Grammar, Listening, Reading];
 
     /// <summary>The array of exercises in a lesson of this kind.</summary>
-    public static string ExercisesProperty(string kind) => kind == Listening ? "questions" : "exercises";
+    public static string ExercisesProperty(string kind) => kind == Grammar ? "exercises" : "questions";
 }
 
 /// <summary>
@@ -171,6 +173,11 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
                 }
             }
 
+            if (kind == LessonKinds.Reading)
+            {
+                CheckWordForms(root, name, problems);
+            }
+
             if (problems.Count > fileProblems)
             {
                 continue;
@@ -194,6 +201,45 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
 
         return (lessons, problems);
     }
+
+    /// <summary>
+    /// A reading lesson's words are what a learner can tap, so every form must be a word of the
+    /// text (ignoring case) and belong to one entry only; a typo would leave a word without help.
+    /// </summary>
+    private static void CheckWordForms(JsonElement root, string name, List<ImportProblem> problems)
+    {
+        var text = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var paragraph in root.GetProperty("paragraphs").EnumerateArray())
+        {
+            foreach (Match word in TextWord().Matches(paragraph.GetProperty("de").GetString()!))
+            {
+                text.Add(word.Value);
+            }
+        }
+
+        var owner = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        var index = 0;
+        foreach (var entry in root.GetProperty("words").EnumerateArray())
+        {
+            foreach (var form in entry.GetProperty("forms").EnumerateArray().Select(f => f.GetString()!))
+            {
+                if (!text.Contains(form))
+                {
+                    problems.Add(new ImportProblem(name, $"/words/{index}/forms", $"'{form}' is not a word of the text."));
+                }
+                else if (!owner.TryAdd(form, index))
+                {
+                    problems.Add(new ImportProblem(name, $"/words/{index}/forms", $"'{form}' is already a form of /words/{owner[form]}."));
+                }
+            }
+
+            index++;
+        }
+    }
+
+    /// <summary>A word as the learner app splits text: letters, with inner hyphens (S-Bahn).</summary>
+    [GeneratedRegex(@"\p{L}+(?:-\p{L}+)*")]
+    private static partial Regex TextWord();
 
     [LoggerMessage(Level = LogLevel.Warning, Message = "{Kind} import rejected: {Count} problems, nothing was written.")]
     private static partial void LogRejected(ILogger logger, string kind, int count);

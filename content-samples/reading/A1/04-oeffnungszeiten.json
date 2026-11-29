@@ -1,0 +1,100 @@
+{
+  "slug": "oeffnungszeiten",
+  "level": "A1",
+  "title": { "en": "Opening hours", "bn": "খোলার সময়" },
+  "summary": {
+    "en": "A sign on the door of a doctor's practice.",
+    "bn": "একটি ডাক্তারের চেম্বারের দরজায় লাগানো নোটিস।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Praxis Dr. Hoffmann – Allgemeinmedizin",
+      "en": "Dr Hoffmann's practice – general medicine",
+      "bn": "ডা. হফমানের চেম্বার – সাধারণ চিকিৎসা"
+    },
+    {
+      "de": "Montag bis Freitag: 8 bis 12 Uhr\nMontag und Donnerstag: auch 15 bis 18 Uhr\nMittwochnachmittag geschlossen",
+      "en": "Monday to Friday: 8 to 12 o'clock\nMonday and Thursday: also 15 to 18 o'clock\nClosed on Wednesday afternoon",
+      "bn": "সোমবার থেকে শুক্রবার: ৮টা থেকে ১২টা\nসোমবার ও বৃহস্পতিবার: বিকেল ৩টা থেকে ৬টাও\nবুধবার বিকেল বন্ধ"
+    },
+    {
+      "de": "Bitte machen Sie einen Termin. Sie können anrufen oder online einen Termin buchen.",
+      "en": "Please make an appointment. You can phone or book an appointment online.",
+      "bn": "অনুগ্রহ করে অ্যাপয়েন্টমেন্ট নিন। আপনি ফোন করতে পারেন অথবা অনলাইনে অ্যাপয়েন্টমেন্ট বুক করতে পারেন।"
+    },
+    {
+      "de": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+      "en": "Please bring your health insurance card.",
+      "bn": "অনুগ্রহ করে আপনার স্বাস্থ্যবীমা কার্ড সঙ্গে আনুন।"
+    },
+    {
+      "de": "Im Notfall am Wochenende: Telefon 116 117",
+      "en": "In an emergency at the weekend: phone 116 117",
+      "bn": "সপ্তাহান্তে জরুরি অবস্থায়: ফোন ১১৬ ১১৭"
+    }
+  ],
+  "words": [
+    { "forms": ["Praxis"], "word": "Praxis", "article": "die", "level": "A1", "en": "(doctor's) practice", "bn": "ডাক্তারের চেম্বার" },
+    { "forms": ["Montag"], "word": "Montag", "article": "der", "level": "A1", "en": "Monday", "bn": "সোমবার" },
+    { "forms": ["Freitag"], "word": "Freitag", "article": "der", "level": "A1", "en": "Friday", "bn": "শুক্রবার" },
+    { "forms": ["Uhr"], "word": "Uhr", "article": "die", "level": "A1", "en": "o'clock; clock", "bn": "টা (সময়); ঘড়ি" },
+    { "forms": ["Donnerstag"], "word": "Donnerstag", "article": "der", "level": "A1", "en": "Thursday", "bn": "বৃহস্পতিবার" },
+    { "forms": ["auch"], "word": "auch", "level": "A1", "en": "also, too", "bn": "ও, এছাড়াও" },
+    { "forms": ["Mittwochnachmittag"], "word": "Mittwochnachmittag", "article": "der", "level": "A1", "en": "Wednesday afternoon", "bn": "বুধবার বিকেল" },
+    { "forms": ["geschlossen"], "word": "geschlossen", "level": "A1", "en": "closed", "bn": "বন্ধ" },
+    { "forms": ["Termin"], "word": "Termin", "article": "der", "level": "A1", "en": "appointment", "bn": "অ্যাপয়েন্টমেন্ট" },
+    { "forms": ["können"], "word": "können", "level": "A1", "en": "can, to be able to", "bn": "পারা" },
+    { "forms": ["anrufen"], "word": "anrufen", "level": "A1", "en": "to call (phone)", "bn": "ফোন করা" },
+    { "forms": ["buchen"], "word": "buchen", "level": "A1", "en": "to book", "bn": "বুক করা" },
+    { "forms": ["Bringen", "mit"], "word": "mitbringen", "level": "A1", "en": "to bring (along)", "bn": "সঙ্গে আনা" },
+    { "forms": ["Versichertenkarte"], "word": "Versichertenkarte", "article": "die", "level": "A2", "en": "health insurance card", "bn": "স্বাস্থ্যবীমা কার্ড" },
+    { "forms": ["Notfall"], "word": "Notfall", "article": "der", "level": "A2", "en": "emergency", "bn": "জরুরি অবস্থা" },
+    { "forms": ["Wochenende"], "word": "Wochenende", "article": "das", "level": "A1", "en": "weekend", "bn": "সপ্তাহান্ত" },
+    { "forms": ["Telefon"], "word": "Telefon", "article": "das", "level": "A1", "en": "telephone", "bn": "টেলিফোন" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Die Praxis ist am Montagnachmittag offen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "explain": { "en": "\"Montag und Donnerstag: auch 15 bis 18 Uhr\"", "bn": "\"Montag und Donnerstag: auch 15 bis 18 Uhr\" (সোমবার বিকেলেও খোলা)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sie möchten am Mittwoch um 16 Uhr kommen. Geht das?",
+      "options": ["Ja", "Nein"],
+      "answer": 1,
+      "explain": { "en": "\"Mittwochnachmittag geschlossen\"", "bn": "\"Mittwochnachmittag geschlossen\" (বুধবার বিকেল বন্ধ)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie bekommt man einen Termin?",
+      "options": ["Nur am Telefon", "Am Telefon oder online", "Man braucht keinen Termin."],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sie können anrufen oder online einen Termin buchen.\"",
+        "bn": "\"Sie können anrufen oder online einen Termin buchen.\" (ফোনে বা অনলাইনে)"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was müssen Sie mitbringen?",
+      "options": ["Den Pass", "Die Versichertenkarte", "Geld"],
+      "answer": 1,
+      "explain": { "en": "\"Bringen Sie bitte Ihre Versichertenkarte mit.\"", "bn": "\"Bringen Sie bitte Ihre Versichertenkarte mit.\" (স্বাস্থ্যবীমা কার্ড)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Am Samstag sind Sie krank. Was machen Sie?",
+      "options": ["Ich rufe 116 117 an.", "Ich gehe am Samstag in die Praxis.", "Ich buche online einen Termin für Samstag."],
+      "answer": 0,
+      "explain": {
+        "en": "The practice is closed at the weekend: \"Im Notfall am Wochenende: Telefon 116 117\".",
+        "bn": "সপ্তাহান্তে চেম্বার বন্ধ: \"Im Notfall am Wochenende: Telefon 116 117\"।"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

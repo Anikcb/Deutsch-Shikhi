@@ -17,6 +17,7 @@ describe('navGroups', () => {
       '/levels/A2/flashcards',
       '/levels/A2/articles',
       '/levels/A2/grammar',
+      '/levels/A2/reading',
       '/levels/A2/listening',
       '/levels/A2/tutorials',
       '/levels/A2/tests',

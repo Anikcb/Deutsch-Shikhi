@@ -1,0 +1,2861 @@
+[
+  {
+    "word": "sich zu Hause fühlen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নিজের বাড়ির মতো লাগা",
+      "en": "to feel at home"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Heimatstadt",
+    "article": "die",
+    "plural": "Heimatstädte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নিজের শহর",
+      "en": "hometown"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Heimatstadt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich ein neues Leben aufbauen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নতুন জীবন গড়ে তোলা",
+      "en": "to build a new life"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mauer",
+    "article": "die",
+    "plural": "Mauern",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দেয়াল",
+      "en": "wall"
+    },
+    "examples": [
+      {
+        "de": "Wenn wir diese Mauer einreißen, bricht das Haus zusammen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mauer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schrott",
+    "article": "der",
+    "plural": "Schrotte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভাঙারি, আবর্জনা",
+      "en": "scrap, junk"
+    },
+    "examples": [
+      {
+        "de": "Schrott kann man einschmelzen und dann das Metall wieder verwerten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schrott",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zusammenklappen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভাঁজ করে বন্ধ করা",
+      "en": "to fold up"
+    },
+    "examples": [
+      {
+        "de": "Bitte klappen Sie die Liegestühle selbst zusammen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zusammen",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "klappe zusammen",
+        "du": "klappst zusammen",
+        "er": "klappt zusammen",
+        "wir": "klappen zusammen",
+        "ihr": "klappt zusammen",
+        "sie": "klappen zusammen"
+      },
+      "praeteritum": "klappte zusammen",
+      "partizip2": "zusammengeklappt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zusammenklappen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geruch",
+    "article": "der",
+    "plural": "Gerüche",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "গন্ধ",
+      "en": "smell"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geruch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sperren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বন্ধ করে দেওয়া, ব্লক করা",
+      "en": "to block, to close off"
+    },
+    "examples": [
+      {
+        "de": "Wegen einer Bombenentschärfung wurde ein Teilstück der Bahnhofstraße gesperrt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "sperre",
+        "du": "sperrst",
+        "er": "sperrt",
+        "wir": "sperren",
+        "ihr": "sperrt",
+        "sie": "sperren"
+      },
+      "praeteritum": "sperrte",
+      "partizip2": "gesperrt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sperren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "leise stellen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আওয়াজ কমানো",
+      "en": "to turn something down (volume)"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stören",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বিরক্ত করা, ব্যাঘাত ঘটানো",
+      "en": "to disturb someone"
+    },
+    "examples": [
+      {
+        "de": "Dieser Lärm stört mich bei der Arbeit."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "störe",
+        "du": "störst",
+        "er": "stört",
+        "wir": "stören",
+        "ihr": "stört",
+        "sie": "stören"
+      },
+      "praeteritum": "störte",
+      "partizip2": "gestört"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/st%C3%B6ren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "beantragen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আবেদন করা",
+      "en": "to apply for"
+    },
+    "examples": [
+      {
+        "de": "Ich beantrage hiermit den Sichterstatus."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "beantrage",
+        "du": "beantragst",
+        "er": "beantragt",
+        "wir": "beantragen",
+        "ihr": "beantragt",
+        "sie": "beantragen"
+      },
+      "praeteritum": "beantragte",
+      "partizip2": "beantragt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/beantragen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Putzplan",
+    "article": "der",
+    "plural": "Putzpläne",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "পরিষ্কারের রুটিন",
+      "en": "cleaning rota"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "brennen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "জ্বলা, পোড়া; আগুন লেগেছে",
+      "en": "to burn, there is a fire"
+    },
+    "examples": [
+      {
+        "de": "Die Flammen schlugen von der brennenden Scheune auf das Haus über."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "brenne",
+        "du": "brennst",
+        "er": "brennt",
+        "wir": "brennen",
+        "ihr": "brennt",
+        "sie": "brennen"
+      },
+      "praeteritum": "brannte",
+      "partizip2": "gebrannt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/brennen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Werkzeug",
+    "article": "das",
+    "plural": "Werkzeuge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "যন্ত্রপাতি",
+      "en": "tool"
+    },
+    "examples": [
+      {
+        "de": "Die sinnvolle Benutzung eines Werkzeuges unterscheidet den Mensch von Tier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Werkzeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Innenstadt",
+    "article": "die",
+    "plural": "Innenstädte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শহরের কেন্দ্র",
+      "en": "city centre"
+    },
+    "examples": [
+      {
+        "de": "Ich geh mal in die Innenstadt einkaufen!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Innenstadt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stromleitung",
+    "article": "die",
+    "plural": "Stromleitungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বিদ্যুতের লাইন",
+      "en": "power line"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stromleitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "abschalten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বন্ধ করা (যন্ত্র)",
+      "en": "to switch off"
+    },
+    "examples": [
+      {
+        "de": "Schalt doch mal den Rasensprenger ab, es regnet gleich!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ab",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schalte ab",
+        "du": "schaltest ab",
+        "er": "schaltet ab",
+        "wir": "schalten ab",
+        "ihr": "schaltet ab",
+        "sie": "schalten ab"
+      },
+      "praeteritum": "schaltete ab",
+      "partizip2": "abgeschaltet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/abschalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tonne",
+    "article": "die",
+    "plural": "Tonnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লার বিন, টন",
+      "en": "bin, ton"
+    },
+    "examples": [
+      {
+        "de": "Heute leert die Müllabfuhr die Tonnen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tonne",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bau",
+    "article": "der",
+    "plural": "Bauten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নির্মাণ",
+      "en": "construction, building"
+    },
+    "examples": [
+      {
+        "de": "Der Bau eines Hauses ist teuer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bau",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "vermieten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভাড়া দেওয়া",
+      "en": "to rent something out to someone"
+    },
+    "examples": [
+      {
+        "de": "Er vermietet seine Wohnung an ein junges Ehepaar."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "vermiete",
+        "du": "vermietest",
+        "er": "vermietet",
+        "wir": "vermieten",
+        "ihr": "vermietet",
+        "sie": "vermieten"
+      },
+      "praeteritum": "vermietete",
+      "partizip2": "vermietet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/vermieten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Batterie",
+    "article": "die",
+    "plural": "Batterien",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ব্যাটারি",
+      "en": "battery"
+    },
+    "examples": [
+      {
+        "de": "Für meinen Walkman brauche ich neue Batterien."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Batterie",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Container",
+    "article": "der",
+    "plural": "Container",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কন্টেইনার",
+      "en": "container"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Container",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stadtteil",
+    "article": "der",
+    "plural": "Stadtteile",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শহরের এলাকা",
+      "en": "district"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stadtteil",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wohnungsmarkt",
+    "article": "der",
+    "plural": "Wohnungsmärkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বাসার বাজার",
+      "en": "housing market"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wohnungsmarkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich frisch machen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ফ্রেশ হওয়া",
+      "en": "to freshen up"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schnarchen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নাক ডাকা",
+      "en": "to snore"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schnarche",
+        "du": "schnarchst",
+        "er": "schnarcht",
+        "wir": "schnarchen",
+        "ihr": "schnarcht",
+        "sie": "schnarchen"
+      },
+      "praeteritum": "schnarchte",
+      "partizip2": "geschnarcht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schnarchen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schütten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ঢেলে ফেলা",
+      "en": "to spill something over something"
+    },
+    "examples": [
+      {
+        "de": "Ich schütte Wasser auf den Boden."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schütte",
+        "du": "schüttest",
+        "er": "schüttet",
+        "wir": "schütten",
+        "ihr": "schüttet",
+        "sie": "schütten"
+      },
+      "praeteritum": "schüttete",
+      "partizip2": "geschüttet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%BCtten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Toilettenpapier",
+    "article": "das",
+    "plural": "Toilettenpapiere",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "টয়লেট পেপার",
+      "en": "toilet paper"
+    },
+    "examples": [
+      {
+        "de": "Ich benutze ausschließlich weiches Toilettenpapier."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Toilettenpapier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hof",
+    "article": "der",
+    "plural": "Höfe",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "উঠোন, খামার",
+      "en": "courtyard, farm"
+    },
+    "examples": [
+      {
+        "de": "Das Gut war im Geviert gebaut und umschloss einen geräumigen Hof."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hof",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müllcontainer",
+    "article": "der",
+    "plural": "Müllcontainer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লার কন্টেইনার",
+      "en": "rubbish container"
+    },
+    "examples": [
+      {
+        "de": "Der Müllcontainer wird immer montags entleert."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCllcontainer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Brunnen",
+    "article": "der",
+    "plural": "Brunnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ফোয়ারা, কুয়া",
+      "en": "fountain, well"
+    },
+    "examples": [
+      {
+        "de": "Moderne Brunnen verfügen meist über eine elektrische Pumpe zur Wasserentnahme."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Brunnen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Häuschen",
+    "article": "das",
+    "plural": "Häuschen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ছোট বাড়ি",
+      "en": "little house"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4uschen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kleingarten",
+    "article": "der",
+    "plural": "Kleingärten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ছোট বাগান (বরাদ্দকৃত)",
+      "en": "allotment garden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kleingarten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schrebergarten",
+    "article": "der",
+    "plural": "Schrebergärten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শহরের ছোট বাগান",
+      "en": "allotment garden"
+    },
+    "examples": [
+      {
+        "de": "Schrebergärten dienen der Erholung von Stadtmenschen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schrebergarten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wohnungsbauprojekt",
+    "article": "das",
+    "plural": "Wohnungsbauprojekte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আবাসন নির্মাণ প্রকল্প",
+      "en": "housing construction project"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hereinlassen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কাউকে ভেতরে ঢুকতে দেওয়া",
+      "en": "to let someone in"
+    },
+    "verb": {
+      "separablePrefix": "herein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "lasse herein",
+        "du": "lässt herein",
+        "er": "lässt herein",
+        "wir": "lassen herein",
+        "ihr": "lasst herein",
+        "sie": "lassen herein"
+      },
+      "praeteritum": "ließ herein",
+      "partizip2": "hereingelassen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hereinlassen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "städtisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শহুরে, পৌর",
+      "en": "urban, municipal"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/st%C3%A4dtisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Antrag",
+    "article": "der",
+    "plural": "Anträge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আবেদন",
+      "en": "application"
+    },
+    "examples": [
+      {
+        "de": "Um eine Verlängerung zu bekommen, muss man einen Antrag einreichen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Antrag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einen Antrag stellen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আবেদন জমা দেওয়া",
+      "en": "to submit an application"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Papierkram",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কাগজপত্রের ঝামেলা",
+      "en": "paperwork"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Papierkram",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Waschsalon",
+    "article": "der",
+    "plural": "Waschsalons",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "লন্ড্রি দোকান",
+      "en": "launderette"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Waschsalon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "selbst machen",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "নিজে বানানো",
+      "en": "to do something yourself"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Antragsteller",
+    "article": "der",
+    "plural": "Antragsteller",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আবেদনকারী",
+      "en": "applicant (f. Antragstellerin)"
+    },
+    "examples": [
+      {
+        "de": "Es fiel eine Entscheidung zugunsten des Antragstellers."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Antragsteller",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abfalleimer",
+    "article": "der",
+    "plural": "Abfalleimer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লার ঝুড়ি",
+      "en": "rubbish bin"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Abfalleimer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Abwart",
+    "article": "der",
+    "plural": "Abwarte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "তত্ত্বাবধায়ক (সুইস)",
+      "en": "caretaker (Swiss)"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alarm",
+    "article": "der",
+    "plural": "Alarme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "অ্যালার্ম",
+      "en": "alarm"
+    },
+    "examples": [
+      {
+        "de": "Die Feuerwehr löste rechtzeitig einen Alarm aus."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Alarm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Alltag",
+    "article": "der",
+    "plural": "Alltage",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দৈনন্দিন জীবন",
+      "en": "everyday life"
+    },
+    "examples": [
+      {
+        "de": "Für viele Menschen sind die Tage zwischen den Sonntagen Alltag."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Alltag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "alltäglich",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "প্রতিদিনের, সাধারণ",
+      "en": "everyday, ordinary"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/allt%C3%A4glich",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anschließen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সংযোগ দেওয়া",
+      "en": "to connect"
+    },
+    "examples": [
+      {
+        "de": "Wartet auf mich, ich schließe mich euch an!"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schließe an",
+        "du": "schließt an",
+        "er": "schließt an",
+        "wir": "schließen an",
+        "ihr": "schließt an",
+        "sie": "schließen an"
+      },
+      "praeteritum": "schloss an",
+      "partizip2": "angeschlossen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anschlie%C3%9Fen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Apartment",
+    "article": "das",
+    "plural": "Apartments",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "অ্যাপার্টমেন্ট",
+      "en": "apartment"
+    },
+    "examples": [
+      {
+        "de": "Manche mieten ein Apartment an ihrem Arbeitsort als Zweitwohnung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Apartment",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "aufstehen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ঘুম থেকে ওঠা",
+      "en": "to get up"
+    },
+    "examples": [
+      {
+        "de": "Ich bin heute extra früh aufgestanden."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "auf",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "stehe auf",
+        "du": "stehst auf",
+        "er": "steht auf",
+        "wir": "stehen auf",
+        "ihr": "steht auf",
+        "sie": "stehen auf"
+      },
+      "praeteritum": "stand auf",
+      "partizip2": "aufgestanden"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/aufstehen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bedienungsanleitung",
+    "article": "die",
+    "plural": "Bedienungsanleitungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ব্যবহারবিধি",
+      "en": "user manual"
+    },
+    "examples": [
+      {
+        "de": "Die beigelegte Bedienungsanleitung ist in mehreren Sprachen verfasst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bedienungsanleitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bewohnerin",
+    "article": "die",
+    "plural": "Bewohnerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বাসিন্দা (মহিলা)",
+      "en": "resident (female)"
+    },
+    "examples": [
+      {
+        "de": "Später traf ich zwei Bewohnerinnen der Bauwagen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bewohnerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Decke",
+    "article": "die",
+    "plural": "Decken",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কম্বল, ছাদ",
+      "en": "blanket, ceiling"
+    },
+    "examples": [
+      {
+        "de": "Der See hat eine dicke Eisdecke."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Decke",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "dekorieren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সাজানো",
+      "en": "to decorate"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "dekoriere",
+        "du": "dekorierst",
+        "er": "dekoriert",
+        "wir": "dekorieren",
+        "ihr": "dekoriert",
+        "sie": "dekorieren"
+      },
+      "praeteritum": "dekorierte",
+      "partizip2": "dekoriert"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/dekorieren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dreck",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লা",
+      "en": "dirt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dreck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Dusche",
+    "article": "die",
+    "plural": "Duschen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শাওয়ার",
+      "en": "shower"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Dusche",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Eingang",
+    "article": "der",
+    "plural": "Eingänge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "প্রবেশপথ",
+      "en": "entrance"
+    },
+    "examples": [
+      {
+        "de": "Der Eingang befindet sich rechts."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Eingang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einrichten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সাজানো, স্থাপন করা",
+      "en": "to furnish, to set up"
+    },
+    "examples": [
+      {
+        "de": "Für einen Termin hätte ich Zeit um 15:00 Uhr. Können Sie das einrichten?"
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "richte ein",
+        "du": "richtest ein",
+        "er": "richtet ein",
+        "wir": "richten ein",
+        "ihr": "richtet ein",
+        "sie": "richten ein"
+      },
+      "praeteritum": "richtete ein",
+      "partizip2": "eingerichtet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einrichten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "einschalten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "চালু করা",
+      "en": "to switch on"
+    },
+    "examples": [
+      {
+        "de": "Man brauchte nur eine Zigarette zu rauchen, um die Warnanlage einzuschalten."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schalte ein",
+        "du": "schaltest ein",
+        "er": "schaltet ein",
+        "wir": "schalten ein",
+        "ihr": "schaltet ein",
+        "sie": "schalten ein"
+      },
+      "praeteritum": "schaltete ein",
+      "partizip2": "eingeschaltet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/einschalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "eintragen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "লিখে দেওয়া, নিবন্ধন করা",
+      "en": "to enter, to register"
+    },
+    "examples": [
+      {
+        "de": "Mit dieser Leistung konnte er sich ins Buch der Rekorde eintragen lassen."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "ein",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "trage ein",
+        "du": "trägst ein",
+        "er": "trägt ein",
+        "wir": "tragen ein",
+        "ihr": "tragt ein",
+        "sie": "tragen ein"
+      },
+      "praeteritum": "trug ein",
+      "partizip2": "eingetragen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/eintragen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einwohnerin",
+    "article": "die",
+    "plural": "Einwohnerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বাসিন্দা (মহিলা)",
+      "en": "resident, inhabitant (female)"
+    },
+    "examples": [
+      {
+        "de": "Kusinnen sind Einwohnerinnen von Kusistan."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einwohnerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fernbedienung",
+    "article": "die",
+    "plural": "Fernbedienungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "রিমোট কন্ট্রোল",
+      "en": "remote control"
+    },
+    "examples": [
+      {
+        "de": "Gib mir mal die Fernbedienung! Ich möchte umschalten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fernbedienung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Feuerzeug",
+    "article": "das",
+    "plural": "Feuerzeuge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "লাইটার",
+      "en": "lighter"
+    },
+    "examples": [
+      {
+        "de": "Die Frau zündet sich mit dem Feuerzeug eine Zigarette an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Feuerzeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fleck",
+    "article": "der",
+    "plural": "Flecke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দাগ",
+      "en": "stain, spot"
+    },
+    "examples": [
+      {
+        "de": "Mein Kleid hat einen Fleck und muss zur Reinigung/gewaschen werden."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fleck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gebrauchsanweisung",
+    "article": "die",
+    "plural": "Gebrauchsanweisungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ব্যবহারবিধি",
+      "en": "instructions for use"
+    },
+    "examples": [
+      {
+        "de": "Lesen Sie bitte zunächst die Gebrauchsanweisung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gebrauchsanweisung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gegend",
+    "article": "die",
+    "plural": "Gegenden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "এলাকা, অঞ্চল",
+      "en": "area, region"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gegend",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gewohnheit",
+    "article": "die",
+    "plural": "Gewohnheiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "অভ্যাস",
+      "en": "habit"
+    },
+    "examples": [
+      {
+        "de": "Er hat schon aus Gewohnheit angefangen, sich auf japanisch zu entschuldigen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gewohnheit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Grundstück",
+    "article": "das",
+    "plural": "Grundstücke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "জমি, প্লট",
+      "en": "plot of land"
+    },
+    "examples": [
+      {
+        "de": "Dieses Grundstück ist ein Bauplatz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Grundst%C3%BCck",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Halle",
+    "article": "die",
+    "plural": "Hallen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "হলঘর",
+      "en": "hall"
+    },
+    "examples": [
+      {
+        "de": "Die Veranstaltung findet in der großen Halle im ersten Stock statt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Halle",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Hammer",
+    "article": "der",
+    "plural": "Hämmer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "হাতুড়ি",
+      "en": "hammer"
+    },
+    "examples": [
+      {
+        "de": "Der Hammer gehört zur Grundausrüstung des Zimmermanns."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hammer",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "word": "heim",
+    "partOfSpeech": "adverb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বাড়ির দিকে",
+      "en": "home"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heim",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heizen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "গরম করা",
+      "en": "to heat"
+    },
+    "examples": [
+      {
+        "de": "Wir heizen das Haus mit Gas."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "heize",
+        "du": "heizt",
+        "er": "heizt",
+        "wir": "heizen",
+        "ihr": "heizt",
+        "sie": "heizen"
+      },
+      "praeteritum": "heizte",
+      "partizip2": "geheizt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heizen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "kaputtmachen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভেঙে ফেলা",
+      "en": "to break"
+    },
+    "examples": [
+      {
+        "de": "Du hast gerade die Schraube kaputtgemacht."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "kaputt",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache kaputt",
+        "du": "machst kaputt",
+        "er": "macht kaputt",
+        "wir": "machen kaputt",
+        "ihr": "macht kaputt",
+        "sie": "machen kaputt"
+      },
+      "praeteritum": "machte kaputt",
+      "partizip2": "kaputtgemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/kaputtmachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kasten",
+    "article": "der",
+    "plural": "Kästen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বাক্স, ক্রেট",
+      "en": "box, crate"
+    },
+    "examples": [
+      {
+        "de": "Unser Kleiner kriegt einen Kasten Bausteine zu Weihnachten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kasten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klimaanlage",
+    "article": "die",
+    "plural": "Klimaanlagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শীতাতপ নিয়ন্ত্রণ যন্ত্র",
+      "en": "air conditioning"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klimaanlage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Klingel",
+    "article": "die",
+    "plural": "Klingeln",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কলিং বেল",
+      "en": "doorbell"
+    },
+    "examples": [
+      {
+        "de": "Die Klingel des Hauses ist defekt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Klingel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "klopfen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "টোকা দেওয়া",
+      "en": "to knock"
+    },
+    "examples": [
+      {
+        "de": "Seit sie ausgebombt wurde, klopft ihr Herz Synkopen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "klopfe",
+        "du": "klopfst",
+        "er": "klopft",
+        "wir": "klopfen",
+        "ihr": "klopft",
+        "sie": "klopfen"
+      },
+      "praeteritum": "klopfte",
+      "partizip2": "geklopft"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/klopfen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Korridor",
+    "article": "der",
+    "plural": "Korridore",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বারান্দা, করিডর",
+      "en": "corridor"
+    },
+    "examples": [
+      {
+        "de": "Wenn man die Wohnung betritt, kommt man zunächst in den Korridor."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Korridor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Lift",
+    "article": "der",
+    "plural": "Lifte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "লিফট",
+      "en": "lift, elevator"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Lift",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Metropole",
+    "article": "die",
+    "plural": "Metropolen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "মহানগর",
+      "en": "metropolis"
+    },
+    "examples": [
+      {
+        "de": "Paris ist die französische Metropole."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Metropole",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Müllabfuhr",
+    "article": "die",
+    "plural": "Müllabfuhren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লা সংগ্রহ সেবা",
+      "en": "refuse collection"
+    },
+    "examples": [
+      {
+        "de": "Am Freitag kommt die Müllabfuhr."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/M%C3%BCllabfuhr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nadel",
+    "article": "die",
+    "plural": "Nadeln",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সুই",
+      "en": "needle"
+    },
+    "examples": [
+      {
+        "de": "Der Schneider führt eine flinke Nadel."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nadel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nagel",
+    "article": "der",
+    "plural": "Nägel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "পেরেক, নখ",
+      "en": "nail"
+    },
+    "examples": [
+      {
+        "de": "Bei der Maniküre werden die Nägel gepflegt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Nagel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Nähe",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কাছাকাছি",
+      "en": "proximity, nearby"
+    },
+    "examples": [
+      {
+        "de": "Der Bodyguard befand sich in der Nähe des Politikers."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/N%C3%A4he",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "nähen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সেলাই করা",
+      "en": "to sew"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "nähe",
+        "du": "nähst",
+        "er": "näht",
+        "wir": "nähen",
+        "ihr": "näht",
+        "sie": "nähen"
+      },
+      "praeteritum": "nähte",
+      "partizip2": "genäht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/n%C3%A4hen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ordnung",
+    "article": "die",
+    "plural": "Ordnungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শৃঙ্খলা, পরিপাটি",
+      "en": "order, tidiness"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ordnung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Personalien",
+    "article": "die",
+    "plural": null,
+    "pluralOnly": true,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ব্যক্তিগত তথ্য",
+      "en": "personal details"
+    },
+    "needsReview": [
+      "article",
+      "plural",
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Personenstand",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বৈবাহিক অবস্থা",
+      "en": "marital status"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Personenstand",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ruhe",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "শান্তি, নীরবতা",
+      "en": "quiet, peace"
+    },
+    "examples": [
+      {
+        "de": "Endlich ist Ruhe im Kinderzimmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ruhe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sack",
+    "article": "der",
+    "plural": "Säcke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বস্তা, থলে",
+      "en": "sack, bag"
+    },
+    "examples": [
+      {
+        "de": "Ich habe noch einen Sack Kartoffeln übrig."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sack",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Salon",
+    "article": "der",
+    "plural": "Salons",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সেলুন, বৈঠকখানা",
+      "en": "salon"
+    },
+    "examples": [
+      {
+        "de": "Dein Empfangszimmer ist ein atemberaubend schöner Salon."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Salon",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schere",
+    "article": "die",
+    "plural": "Scheren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "কাঁচি",
+      "en": "scissors"
+    },
+    "examples": [
+      {
+        "de": "Die Schere ist ein klassisches Bastelutensil."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schere",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schirm",
+    "article": "der",
+    "plural": "Schirme",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ছাতা",
+      "en": "umbrella"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schirm",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schmutz",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ময়লা",
+      "en": "dirt"
+    },
+    "examples": [
+      {
+        "de": "Nach Befahren der Uferstraße war das Auto voll Schmutz."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schmutz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "staubsaugen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভ্যাকুয়াম ক্লিনার দিয়ে পরিষ্কার করা",
+      "en": "to vacuum"
+    },
+    "examples": [
+      {
+        "de": "Ich habe die Fenster geputzt, jetzt will ich noch staubsaugen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "staubsauge",
+        "du": "staubsaugst",
+        "er": "staubsaugt",
+        "wir": "staubsaugen",
+        "ihr": "staubsaugt",
+        "sie": "staubsaugen"
+      },
+      "praeteritum": "staubsaugte",
+      "partizip2": "gestaubsaugt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/staubsaugen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steckdose",
+    "article": "die",
+    "plural": "Steckdosen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বৈদ্যুতিক সকেট",
+      "en": "socket"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Steckdose",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stecker",
+    "article": "der",
+    "plural": "Stecker",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "প্লাগ",
+      "en": "plug"
+    },
+    "examples": [
+      {
+        "de": "Der Fernseher funktioniert nicht, weil der Stecker nicht eingesteckt ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stecker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Stockwerk",
+    "article": "das",
+    "plural": "Stockwerke",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "তলা",
+      "en": "floor, storey"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Stockwerk",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Streichholz",
+    "article": "das",
+    "plural": "Streichhölzer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দিয়াশলাই",
+      "en": "match (for fire)"
+    },
+    "examples": [
+      {
+        "de": "Ich zünde mit dem Streichholz eine Kerze an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Streichholz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taschentuch",
+    "article": "das",
+    "plural": "Taschentücher",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "রুমাল, টিস্যু",
+      "en": "handkerchief, tissue"
+    },
+    "examples": [
+      {
+        "de": "Brauchst du ein Taschentuch?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taschentuch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Treffpunkt",
+    "article": "der",
+    "plural": "Treffpunkte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দেখা করার জায়গা",
+      "en": "meeting point"
+    },
+    "examples": [
+      {
+        "de": "Er war bereits fünfzehn Minuten früher am verabredeten Treffpunkt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Treffpunkt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umgebung",
+    "article": "die",
+    "plural": "Umgebungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "আশপাশ",
+      "en": "surroundings"
+    },
+    "examples": [
+      {
+        "de": "In der Umgebung von Göttingen gibt es viele Wälder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umgebung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Urkunde",
+    "article": "die",
+    "plural": "Urkunden",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "সনদ, দলিল",
+      "en": "certificate, document"
+    },
+    "examples": [
+      {
+        "de": "Ich bekomme eine Urkunde für die Teilnahme an der Sportveranstaltung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Urkunde",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vase",
+    "article": "die",
+    "plural": "Vasen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ফুলদানি",
+      "en": "vase"
+    },
+    "examples": [
+      {
+        "de": "Mir ist die Vase heruntergefallen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vase",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vermietung",
+    "article": "die",
+    "plural": "Vermietungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ভাড়া দেওয়া",
+      "en": "renting out"
+    },
+    "examples": [
+      {
+        "de": "Die Vermietung von Wohnungen ist oft ein gutes Geschäft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vermietung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wecken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "ঘুম ভাঙানো",
+      "en": "to wake (someone)"
+    },
+    "examples": [
+      {
+        "de": "Leider muss ich Dich jetzt schon wecken."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wecke",
+        "du": "weckst",
+        "er": "weckt",
+        "wir": "wecken",
+        "ihr": "weckt",
+        "sie": "wecken"
+      },
+      "praeteritum": "weckte",
+      "partizip2": "geweckt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wecken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wecker",
+    "article": "der",
+    "plural": "Wecker",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "অ্যালার্ম ঘড়ি",
+      "en": "alarm clock"
+    },
+    "examples": [
+      {
+        "de": "Wenn du den Wecker nicht einschaltest, klingelt er auch nicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wecker",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Wohnsitz",
+    "article": "der",
+    "plural": "Wohnsitze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "স্থায়ী ঠিকানা",
+      "en": "place of residence"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Wohnsitz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zahncreme",
+    "article": "die",
+    "plural": "Zahncremes",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "টুথপেস্ট",
+      "en": "toothpaste"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zahncreme",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zange",
+    "article": "die",
+    "plural": "Zangen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "প্লায়ার্স",
+      "en": "pliers"
+    },
+    "examples": [
+      {
+        "de": "Für diesen Nagel brauche ich mal die Zange."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zange",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zeug",
+    "article": "das",
+    "plural": "Zeuge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "জিনিসপত্র",
+      "en": "stuff, things"
+    },
+    "examples": [
+      {
+        "de": "Räum mal dein Zeug hier weg!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zu sein",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বন্ধ থাকা",
+      "en": "to be closed"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zumachen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "বন্ধ করা",
+      "en": "to close"
+    },
+    "examples": [
+      {
+        "de": "Er machte das Fenster zu."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zu",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "mache zu",
+        "du": "machst zu",
+        "er": "macht zu",
+        "wir": "machen zu",
+        "ihr": "macht zu",
+        "sie": "machen zu"
+      },
+      "praeteritum": "machte zu",
+      "partizip2": "zugemacht"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zumachen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zündholz",
+    "article": "das",
+    "plural": "Zündhölzer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Alltag und Wohnen",
+    "meanings": {
+      "bn": "দিয়াশলাই (অস্ট্রিয়া/সুইস)",
+      "en": "match (Austrian/Swiss)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Z%C3%BCndholz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

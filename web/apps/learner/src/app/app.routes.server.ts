@@ -24,6 +24,8 @@ export const serverRoutes: ServerRoute[] = [
   // Lessons come from the Content API and results live on the device.
   { path: 'levels/:code/grammar', renderMode: RenderMode.Client },
   { path: 'levels/:code/grammar/:slug', renderMode: RenderMode.Client },
+  { path: 'levels/:code/reading', renderMode: RenderMode.Client },
+  { path: 'levels/:code/reading/:slug', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening/:slug', renderMode: RenderMode.Client },
   { path: 'dashboard', renderMode: RenderMode.Client },

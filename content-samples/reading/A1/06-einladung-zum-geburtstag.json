@@ -1,0 +1,102 @@
+{
+  "slug": "einladung-zum-geburtstag",
+  "level": "A1",
+  "title": { "en": "A birthday invitation", "bn": "জন্মদিনের দাওয়াত" },
+  "summary": {
+    "en": "Tom invites his classmates to his birthday party.",
+    "bn": "টম তার ক্লাসের বন্ধুদের জন্মদিনের পার্টিতে দাওয়াত দেয়।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Hallo zusammen,",
+      "en": "Hi everyone,",
+      "bn": "সবাইকে হ্যালো,"
+    },
+    {
+      "de": "am Samstag werde ich 30 Jahre alt! Ich mache eine Party und lade euch alle ein.",
+      "en": "On Saturday I'm turning 30! I'm having a party and I'm inviting you all.",
+      "bn": "শনিবার আমার ৩০ বছর পূর্ণ হচ্ছে! আমি একটা পার্টি দিচ্ছি, আর তোমাদের সবাইকে দাওয়াত দিচ্ছি।"
+    },
+    {
+      "de": "Die Party beginnt um 19 Uhr. Wir feiern bei mir zu Hause, in der Gartenstraße 12. Nehmt die Straßenbahn Linie 4 bis zur Haltestelle „Rathaus“.",
+      "en": "The party starts at 7 pm. We are celebrating at my place, Gartenstraße 12. Take tram line 4 to the stop \"Rathaus\".",
+      "bn": "পার্টি শুরু সন্ধ্যা ৭টায়। আমরা আমার বাসায় উদযাপন করব, গার্টেনস্ট্রাসে ১২-তে। ৪ নম্বর ট্রাম নিয়ে „রাটহাউস“ স্টপে নামো।"
+    },
+    {
+      "de": "Es gibt Pizza, Salat und Getränke. Könnt ihr vielleicht einen Kuchen oder Musik mitbringen? Geschenke sind nicht nötig!",
+      "en": "There will be pizza, salad and drinks. Could you maybe bring a cake or music? Presents are not necessary!",
+      "bn": "পিৎজা, সালাদ আর পানীয় থাকবে। তোমরা কি হয়তো একটা কেক বা গান নিয়ে আসতে পারবে? উপহারের দরকার নেই!"
+    },
+    {
+      "de": "Bitte antwortet bis Donnerstag. Ich freue mich auf euch!\nTom",
+      "en": "Please reply by Thursday. I'm looking forward to seeing you!\nTom",
+      "bn": "বৃহস্পতিবারের মধ্যে উত্তর দিও। তোমাদের দেখার অপেক্ষায় আছি!\nটম"
+    }
+  ],
+  "words": [
+    { "forms": ["Samstag"], "word": "Samstag", "article": "der", "level": "A1", "en": "Saturday", "bn": "শনিবার" },
+    { "forms": ["werde"], "word": "werden", "level": "A1", "en": "to become (here: to turn 30)", "bn": "হওয়া (এখানে: ৩০ বছর হওয়া)" },
+    { "forms": ["Party"], "word": "Party", "article": "die", "level": "A1", "en": "party", "bn": "পার্টি" },
+    { "forms": ["lade", "ein"], "word": "einladen", "level": "A1", "en": "to invite", "bn": "দাওয়াত দেওয়া" },
+    { "forms": ["feiern"], "word": "feiern", "level": "A1", "en": "to celebrate", "bn": "উদযাপন করা" },
+    { "forms": ["Hause"], "word": "zu Hause", "level": "A1", "en": "at home", "bn": "বাসায়" },
+    { "forms": ["Nehmt"], "word": "nehmen", "level": "A1", "en": "to take", "bn": "নেওয়া" },
+    { "forms": ["Straßenbahn"], "word": "Straßenbahn", "article": "die", "level": "A1", "en": "tram", "bn": "ট্রাম" },
+    { "forms": ["Linie"], "word": "Linie", "article": "die", "level": "A1", "en": "line (bus, tram)", "bn": "লাইন (বাস, ট্রাম)" },
+    { "forms": ["Haltestelle"], "word": "Haltestelle", "article": "die", "level": "A1", "en": "stop (bus, tram)", "bn": "স্টপ, থামার জায়গা" },
+    { "forms": ["gibt"], "word": "es gibt", "level": "A1", "en": "there is / there are", "bn": "আছে, থাকবে" },
+    { "forms": ["Salat"], "word": "Salat", "article": "der", "level": "A1", "en": "salad", "bn": "সালাদ" },
+    { "forms": ["Getränke"], "word": "Getränk", "article": "das", "level": "A1", "en": "drink", "bn": "পানীয়" },
+    { "forms": ["vielleicht"], "word": "vielleicht", "level": "A1", "en": "maybe, perhaps", "bn": "হয়তো" },
+    { "forms": ["Kuchen"], "word": "Kuchen", "article": "der", "level": "A1", "en": "cake", "bn": "কেক" },
+    { "forms": ["Musik"], "word": "Musik", "article": "die", "level": "A1", "en": "music", "bn": "গান, সংগীত" },
+    { "forms": ["mitbringen"], "word": "mitbringen", "level": "A1", "en": "to bring (along)", "bn": "সঙ্গে আনা" },
+    { "forms": ["Geschenke"], "word": "Geschenk", "article": "das", "level": "A1", "en": "present, gift", "bn": "উপহার" },
+    { "forms": ["nötig"], "word": "nötig", "level": "A2", "en": "necessary", "bn": "দরকারি" },
+    { "forms": ["antwortet"], "word": "antworten", "level": "A1", "en": "to answer, to reply", "bn": "উত্তর দেওয়া" },
+    { "forms": ["Donnerstag"], "word": "Donnerstag", "article": "der", "level": "A1", "en": "Thursday", "bn": "বৃহস্পতিবার" },
+    { "forms": ["freue"], "word": "sich freuen (auf)", "level": "A1", "en": "to look forward (to)", "bn": "অপেক্ষায় থাকা, খুশি হওয়া" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum macht Tom eine Party?",
+      "options": ["Er hat Geburtstag.", "Er hat eine neue Wohnung.", "Er hat eine neue Arbeit."],
+      "answer": 0,
+      "explain": { "en": "\"am Samstag werde ich 30 Jahre alt\" – it's his birthday.", "bn": "\"am Samstag werde ich 30 Jahre alt\" – তার জন্মদিন।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Party ist in einem Restaurant.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"Wir feiern bei mir zu Hause\" – at his home.", "bn": "\"Wir feiern bei mir zu Hause\" – তার বাসায়।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie kommen die Gäste zu Tom?",
+      "options": ["Mit dem Bus Linie 4", "Mit der Straßenbahn Linie 4", "Mit der U-Bahn"],
+      "answer": 1,
+      "explain": { "en": "\"Nehmt die Straßenbahn Linie 4\"", "bn": "\"Nehmt die Straßenbahn Linie 4\" (৪ নম্বর ট্রাম)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sollen die Gäste vielleicht mitbringen?",
+      "options": ["Pizza oder Salat", "Ein Geschenk", "Kuchen oder Musik"],
+      "answer": 2,
+      "explain": {
+        "en": "\"Könnt ihr vielleicht einen Kuchen oder Musik mitbringen?\" Pizza and salad are already there, and presents are not necessary.",
+        "bn": "\"einen Kuchen oder Musik\"। পিৎজা আর সালাদ থাকবে, উপহারের দরকার নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bis wann sollen die Gäste antworten?",
+      "options": ["Bis Donnerstag", "Bis Samstag", "Bis 19 Uhr"],
+      "answer": 0,
+      "explain": { "en": "\"Bitte antwortet bis Donnerstag.\"", "bn": "\"bis Donnerstag\" (বৃহস্পতিবারের মধ্যে)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

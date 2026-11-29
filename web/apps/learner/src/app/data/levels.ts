@@ -11,7 +11,7 @@ export interface Level {
   topics: string[];
   /** True when the level's vocabulary list is published. */
   hasVocabulary?: boolean;
-  /** True when the level has grammar and listening lessons. */
+  /** True when the level has grammar, reading and listening lessons. */
   hasLessons?: boolean;
 }
 
@@ -48,6 +48,7 @@ export const LEVELS: readonly Level[] = [
     summary:
       'Describe experiences, plans and opinions. Often needed for visas and Ausbildung.',
     topics: ['Opinions', 'Media', 'Jobs', 'Living in Germany'],
+    hasVocabulary: true,
   },
   {
     code: 'B2',

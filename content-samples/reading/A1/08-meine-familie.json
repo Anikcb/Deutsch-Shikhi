@@ -1,0 +1,99 @@
+{
+  "slug": "meine-familie",
+  "level": "A1",
+  "title": { "en": "My family", "bn": "আমার পরিবার" },
+  "summary": {
+    "en": "Arif writes about his family in Bangladesh and in Germany.",
+    "bn": "আরিফ বাংলাদেশ আর জার্মানিতে থাকা তার পরিবারের কথা লেখে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ich heiße Arif und wohne mit meiner Frau Lima in Hamburg. Wir sind seit drei Jahren verheiratet. Wir haben eine Tochter. Sie heißt Ayesha und ist zwei Jahre alt.",
+      "en": "My name is Arif and I live with my wife Lima in Hamburg. We have been married for three years. We have a daughter. Her name is Ayesha and she is two years old.",
+      "bn": "আমার নাম আরিফ, আমি আমার স্ত্রী লিমার সাথে হামবুর্গে থাকি। আমরা তিন বছর ধরে বিবাহিত। আমাদের একটা মেয়ে আছে। ওর নাম আয়েশা, বয়স দুই বছর।"
+    },
+    {
+      "de": "Meine Eltern wohnen in Chittagong. Mein Vater ist Lehrer, meine Mutter ist Hausfrau. Ich habe auch einen Bruder und eine Schwester.",
+      "en": "My parents live in Chittagong. My father is a teacher, my mother is a housewife. I also have a brother and a sister.",
+      "bn": "আমার বাবা-মা চট্টগ্রামে থাকেন। আমার বাবা শিক্ষক, আমার মা গৃহিণী। আমার একটা ভাই আর একটা বোনও আছে।"
+    },
+    {
+      "de": "Mein Bruder Karim ist 19 und studiert Medizin. Meine Schwester ist verheiratet und hat zwei Söhne.",
+      "en": "My brother Karim is 19 and studies medicine. My sister is married and has two sons.",
+      "bn": "আমার ভাই করিমের বয়স ১৯, সে মেডিসিন পড়ে। আমার বোন বিবাহিত, তার দুই ছেলে।"
+    },
+    {
+      "de": "Ich sehe meine Familie nicht oft. Aber wir telefonieren jeden Sonntag mit Video. Im Dezember fliegen wir nach Bangladesch. Meine Eltern sehen Ayesha dann zum ersten Mal!",
+      "en": "I don't see my family often. But we talk on a video call every Sunday. In December we are flying to Bangladesh. My parents will see Ayesha for the first time then!",
+      "bn": "আমি আমার পরিবারকে প্রায়ই দেখি না। কিন্তু প্রতি রবিবার আমরা ভিডিও কলে কথা বলি। ডিসেম্বরে আমরা বাংলাদেশে যাচ্ছি। আমার বাবা-মা তখন প্রথমবার আয়েশাকে দেখবেন!"
+    }
+  ],
+  "words": [
+    { "forms": ["Frau"], "word": "Frau", "article": "die", "level": "A1", "en": "wife; woman", "bn": "স্ত্রী; মহিলা" },
+    { "forms": ["seit"], "word": "seit", "level": "A1", "en": "since, for (time)", "bn": "থেকে, ধরে (সময়)" },
+    { "forms": ["verheiratet"], "word": "verheiratet", "level": "A1", "en": "married", "bn": "বিবাহিত" },
+    { "forms": ["Tochter"], "word": "Tochter", "article": "die", "level": "A1", "en": "daughter", "bn": "মেয়ে, কন্যা" },
+    { "forms": ["Eltern"], "word": "Eltern", "level": "A1", "en": "parents (plural only)", "bn": "বাবা-মা" },
+    { "forms": ["Vater"], "word": "Vater", "article": "der", "level": "A1", "en": "father", "bn": "বাবা" },
+    { "forms": ["Lehrer"], "word": "Lehrer", "article": "der", "level": "A1", "en": "teacher", "bn": "শিক্ষক" },
+    { "forms": ["Mutter"], "word": "Mutter", "article": "die", "level": "A1", "en": "mother", "bn": "মা" },
+    { "forms": ["Hausfrau"], "word": "Hausfrau", "article": "die", "level": "A1", "en": "housewife", "bn": "গৃহিণী" },
+    { "forms": ["Bruder"], "word": "Bruder", "article": "der", "level": "A1", "en": "brother", "bn": "ভাই" },
+    { "forms": ["Schwester"], "word": "Schwester", "article": "die", "level": "A1", "en": "sister", "bn": "বোন" },
+    { "forms": ["studiert"], "word": "studieren", "level": "A1", "en": "to study (at university)", "bn": "পড়াশোনা করা (বিশ্ববিদ্যালয়ে)" },
+    { "forms": ["Medizin"], "word": "Medizin", "article": "die", "level": "A2", "en": "medicine", "bn": "চিকিৎসাবিদ্যা, ওষুধ" },
+    { "forms": ["Söhne"], "word": "Sohn", "article": "der", "level": "A1", "en": "son", "bn": "ছেলে, পুত্র" },
+    { "forms": ["sehe", "sehen"], "word": "sehen", "level": "A1", "en": "to see", "bn": "দেখা" },
+    { "forms": ["Familie"], "word": "Familie", "article": "die", "level": "A1", "en": "family", "bn": "পরিবার" },
+    { "forms": ["telefonieren"], "word": "telefonieren", "level": "A1", "en": "to talk on the phone", "bn": "ফোনে কথা বলা" },
+    { "forms": ["jeden"], "word": "jeder / jede / jedes", "level": "A1", "en": "every, each", "bn": "প্রতি, প্রত্যেক" },
+    { "forms": ["Dezember"], "word": "Dezember", "article": "der", "level": "A1", "en": "December", "bn": "ডিসেম্বর" },
+    { "forms": ["fliegen"], "word": "fliegen", "level": "A1", "en": "to fly", "bn": "বিমানে যাওয়া, ওড়া" },
+    { "forms": ["Mal"], "word": "Mal", "article": "das", "level": "A1", "en": "time (zum ersten Mal = for the first time)", "bn": "বার (zum ersten Mal = প্রথমবার)" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo wohnt Arif?",
+      "options": ["In Chittagong", "In Hamburg", "In Berlin"],
+      "answer": 1,
+      "explain": { "en": "\"Ich … wohne mit meiner Frau Lima in Hamburg.\"", "bn": "\"… in Hamburg\" (হামবুর্গে)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Arif und Lima haben zwei Kinder.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": {
+        "en": "They have one daughter, Ayesha. The two sons belong to Arif's sister.",
+        "bn": "তাদের একটাই মেয়ে, আয়েশা। দুই ছেলে আরিফের বোনের।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht Arifs Vater?",
+      "options": ["Er ist Lehrer.", "Er ist Arzt.", "Er studiert Medizin."],
+      "answer": 0,
+      "explain": { "en": "\"Mein Vater ist Lehrer.\" It is his brother Karim who studies medicine.", "bn": "\"Mein Vater ist Lehrer.\" মেডিসিন পড়ে তার ভাই করিম।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann telefoniert Arif mit seiner Familie?",
+      "options": ["Jeden Tag", "Jeden Sonntag", "Nur im Dezember"],
+      "answer": 1,
+      "explain": { "en": "\"wir telefonieren jeden Sonntag mit Video\"", "bn": "\"jeden Sonntag\" (প্রতি রবিবার)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Arifs Eltern kennen Ayesha schon.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Eltern sehen Ayesha dann zum ersten Mal!\" – in December, for the first time.",
+        "bn": "\"zum ersten Mal\" – ডিসেম্বরে প্রথমবার দেখবেন।"
+      }
+    }
+  ],
+  "needsReview": ["bn"]
+}

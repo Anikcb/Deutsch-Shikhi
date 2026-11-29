@@ -1,0 +1,104 @@
+{
+  "slug": "mein-tag",
+  "level": "A1",
+  "title": { "en": "My day", "bn": "আমার দিন" },
+  "summary": {
+    "en": "Nadia describes a normal working day in Frankfurt.",
+    "bn": "নাদিয়া ফ্রাঙ্কফুর্টে একটি সাধারণ কাজের দিনের কথা বলে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ich heiße Nadia und bin Krankenschwester in Frankfurt. Mein Tag beginnt früh: Ich stehe um sechs Uhr auf.",
+      "en": "My name is Nadia and I am a nurse in Frankfurt. My day starts early: I get up at six o'clock.",
+      "bn": "আমার নাম নাদিয়া, আমি ফ্রাঙ্কফুর্টে একজন নার্স। আমার দিন শুরু হয় সকাল সকাল: আমি ছয়টায় ঘুম থেকে উঠি।"
+    },
+    {
+      "de": "Zuerst dusche ich. Dann frühstücke ich: Brot mit Käse und eine Tasse Tee. Um sieben Uhr fahre ich mit der S-Bahn zum Krankenhaus.",
+      "en": "First I shower. Then I have breakfast: bread with cheese and a cup of tea. At seven o'clock I take the S-Bahn to the hospital.",
+      "bn": "প্রথমে আমি গোসল করি। তারপর নাস্তা করি: পনির দিয়ে রুটি আর এক কাপ চা। সাতটায় আমি এস-বান ট্রেনে হাসপাতালে যাই।"
+    },
+    {
+      "de": "Ich arbeite von halb acht bis vier Uhr. Die Arbeit ist anstrengend, aber ich mag meine Kollegen. Mittags essen wir zusammen in der Kantine.",
+      "en": "I work from half past seven until four o'clock. The work is tiring, but I like my colleagues. At lunchtime we eat together in the canteen.",
+      "bn": "আমি সাড়ে সাতটা থেকে চারটা পর্যন্ত কাজ করি। কাজটা ক্লান্তিকর, কিন্তু সহকর্মীদের আমার ভালো লাগে। দুপুরে আমরা একসাথে ক্যান্টিনে খাই।"
+    },
+    {
+      "de": "Am Abend koche ich oft Reis mit Gemüse. Danach rufe ich meine Mutter in Sylhet an. Um zehn Uhr gehe ich ins Bett.",
+      "en": "In the evening I often cook rice with vegetables. After that I call my mother in Sylhet. At ten o'clock I go to bed.",
+      "bn": "সন্ধ্যায় আমি প্রায়ই সবজি দিয়ে ভাত রান্না করি। তারপর সিলেটে আমার মাকে ফোন করি। দশটায় আমি ঘুমাতে যাই।"
+    }
+  ],
+  "words": [
+    { "forms": ["heiße"], "word": "heißen", "level": "A1", "en": "to be called", "bn": "নাম হওয়া" },
+    { "forms": ["Krankenschwester"], "word": "Krankenschwester", "article": "die", "level": "A1", "en": "nurse", "bn": "নার্স" },
+    { "forms": ["früh"], "word": "früh", "level": "A1", "en": "early", "bn": "সকাল সকাল, তাড়াতাড়ি" },
+    { "forms": ["stehe", "auf"], "word": "aufstehen", "level": "A1", "en": "to get up", "bn": "ঘুম থেকে ওঠা" },
+    { "forms": ["zuerst"], "word": "zuerst", "level": "A1", "en": "first", "bn": "প্রথমে" },
+    { "forms": ["dusche"], "word": "duschen", "level": "A1", "en": "to shower", "bn": "গোসল করা (শাওয়ারে)" },
+    { "forms": ["dann"], "word": "dann", "level": "A1", "en": "then", "bn": "তারপর" },
+    { "forms": ["frühstücke"], "word": "frühstücken", "level": "A1", "en": "to have breakfast", "bn": "নাস্তা করা" },
+    { "forms": ["Brot"], "word": "Brot", "article": "das", "level": "A1", "en": "bread", "bn": "রুটি" },
+    { "forms": ["Käse"], "word": "Käse", "article": "der", "level": "A1", "en": "cheese", "bn": "পনির" },
+    { "forms": ["Tasse"], "word": "Tasse", "article": "die", "level": "A1", "en": "cup", "bn": "কাপ" },
+    { "forms": ["fahre"], "word": "fahren", "level": "A1", "en": "to go (by vehicle)", "bn": "(যানবাহনে) যাওয়া" },
+    { "forms": ["Krankenhaus"], "word": "Krankenhaus", "article": "das", "level": "A1", "en": "hospital", "bn": "হাসপাতাল" },
+    { "forms": ["arbeite"], "word": "arbeiten", "level": "A1", "en": "to work", "bn": "কাজ করা" },
+    { "forms": ["halb"], "word": "halb", "level": "A1", "en": "half (halb acht = 7:30)", "bn": "অর্ধেক (halb acht = সাড়ে সাতটা)" },
+    { "forms": ["anstrengend"], "word": "anstrengend", "level": "A2", "en": "tiring, exhausting", "bn": "ক্লান্তিকর" },
+    { "forms": ["mag"], "word": "mögen", "level": "A1", "en": "to like", "bn": "পছন্দ করা" },
+    { "forms": ["Kollegen"], "word": "Kollege", "article": "der", "level": "A1", "en": "colleague", "bn": "সহকর্মী" },
+    { "forms": ["mittags"], "word": "mittags", "level": "A1", "en": "at midday", "bn": "দুপুরে" },
+    { "forms": ["zusammen"], "word": "zusammen", "level": "A1", "en": "together", "bn": "একসাথে" },
+    { "forms": ["Kantine"], "word": "Kantine", "article": "die", "level": "A2", "en": "canteen", "bn": "ক্যান্টিন" },
+    { "forms": ["Abend"], "word": "Abend", "article": "der", "level": "A1", "en": "evening", "bn": "সন্ধ্যা" },
+    { "forms": ["koche"], "word": "kochen", "level": "A1", "en": "to cook", "bn": "রান্না করা" },
+    { "forms": ["oft"], "word": "oft", "level": "A1", "en": "often", "bn": "প্রায়ই" },
+    { "forms": ["Reis"], "word": "Reis", "article": "der", "level": "A1", "en": "rice", "bn": "ভাত, চাল" },
+    { "forms": ["Gemüse"], "word": "Gemüse", "article": "das", "level": "A1", "en": "vegetables", "bn": "সবজি" },
+    { "forms": ["danach"], "word": "danach", "level": "A1", "en": "after that", "bn": "তারপর" },
+    { "forms": ["rufe", "an"], "word": "anrufen", "level": "A1", "en": "to call (phone)", "bn": "ফোন করা" },
+    { "forms": ["Mutter"], "word": "Mutter", "article": "die", "level": "A1", "en": "mother", "bn": "মা" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was ist Nadia von Beruf?",
+      "options": ["Ärztin", "Krankenschwester", "Köchin"],
+      "answer": 1,
+      "explain": { "en": "\"Ich … bin Krankenschwester in Frankfurt.\"", "bn": "\"Ich … bin Krankenschwester.\" (নার্স)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Nadia steht um sieben Uhr auf.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": {
+        "en": "She gets up at six: \"Ich stehe um sechs Uhr auf.\" At seven she takes the S-Bahn.",
+        "bn": "সে ছয়টায় ওঠে: \"Ich stehe um sechs Uhr auf.\" সাতটায় ট্রেনে যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie fährt Nadia zur Arbeit?",
+      "options": ["Mit dem Auto", "Mit dem Bus", "Mit der S-Bahn"],
+      "answer": 2,
+      "explain": { "en": "\"fahre ich mit der S-Bahn zum Krankenhaus\"", "bn": "\"mit der S-Bahn\" (এস-বান ট্রেনে)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo isst Nadia mittags?",
+      "options": ["Zu Hause", "In der Kantine", "Im Restaurant"],
+      "answer": 1,
+      "explain": { "en": "\"Mittags essen wir zusammen in der Kantine.\"", "bn": "\"in der Kantine\" (ক্যান্টিনে)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Am Abend telefoniert Nadia mit ihrer Mutter.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "explain": { "en": "\"Danach rufe ich meine Mutter in Sylhet an.\"", "bn": "\"Danach rufe ich meine Mutter in Sylhet an.\" (মাকে ফোন করে)" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

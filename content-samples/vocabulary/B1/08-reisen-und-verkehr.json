@@ -1,0 +1,2227 @@
+[
+  {
+    "word": "Moped",
+    "article": "das",
+    "plural": "Mopeds",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মোপেড",
+      "en": "moped"
+    },
+    "examples": [
+      {
+        "de": "Erwin fährt mit seinem Moped zur Schule."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Moped",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "zurückkehren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ফিরে আসা",
+      "en": "to return"
+    },
+    "examples": [
+      {
+        "de": "Nach einer langen Reise kehrte er endlich zurück."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "zurück",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "kehre zurück",
+        "du": "kehrst zurück",
+        "er": "kehrt zurück",
+        "wir": "kehren zurück",
+        "ihr": "kehrt zurück",
+        "sie": "kehren zurück"
+      },
+      "praeteritum": "kehrte zurück",
+      "partizip2": "zurückgekehrt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/zur%C3%BCckkehren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Strafzettel",
+    "article": "der",
+    "plural": "Strafzettel",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পার্কিং জরিমানার টিকিট",
+      "en": "parking ticket"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Strafzettel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anschlusszug",
+    "article": "der",
+    "plural": "Anschlusszüge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সংযোগ ট্রেন",
+      "en": "connecting train"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anschlusszug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Politeur",
+    "article": "der",
+    "plural": "Politeure",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্রাফিক কর্মী (পার্কিং)",
+      "en": "traffic warden (f. Politesse)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Politeur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sportwagen",
+    "article": "der",
+    "plural": "Sportwagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "স্পোর্টস কার",
+      "en": "sports car"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sportwagen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Steward",
+    "article": "der",
+    "plural": "Stewards",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বিমানবালক / বিমানবালা",
+      "en": "steward / stewardess (f. Stewardess)"
+    },
+    "examples": [
+      {
+        "de": "Der Steward brachte ihm ein Glas Wasser."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Steward",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Autohaus",
+    "article": "das",
+    "plural": "Autohäuser",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গাড়ির শোরুম",
+      "en": "car dealership"
+    },
+    "examples": [
+      {
+        "de": "Sein neues Auto hatte er vor einer Woche bei einem Autohaus gekauft."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Autohaus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anfahren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গাড়ি দিয়ে ধাক্কা দেওয়া",
+      "en": "to hit (with a vehicle)"
+    },
+    "examples": [
+      {
+        "de": "Ich versuchte anzufahren, aber der Motor streikte."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "fahre an",
+        "du": "fährst an",
+        "er": "fährt an",
+        "wir": "fahren an",
+        "ihr": "fahrt an",
+        "sie": "fahren an"
+      },
+      "praeteritum": "fuhr an",
+      "partizip2": "angefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anfahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fußgängerüberweg",
+    "article": "der",
+    "plural": "Fußgängerüberwege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পথচারী পারাপার",
+      "en": "pedestrian crossing"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fg%C3%A4nger%C3%BCberweg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fußgängerweg",
+    "article": "der",
+    "plural": "Fußgängerwege",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ফুটপাত, পায়ে চলার পথ",
+      "en": "footpath"
+    },
+    "examples": [
+      {
+        "de": "Von der Kirche führt ein schmaler Fußgängerweg zur Gemeindehalle."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fg%C3%A4ngerweg",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verkehrsunfall",
+    "article": "der",
+    "plural": "Verkehrsunfälle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সড়ক দুর্ঘটনা",
+      "en": "traffic accident"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verkehrsunfall",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "tanken",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "তেল ভরা (গাড়িতে)",
+      "en": "to refuel"
+    },
+    "examples": [
+      {
+        "de": "Bei nächster Gelegenheit müssen wir dringend tanken."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "tanke",
+        "du": "tankst",
+        "er": "tankt",
+        "wir": "tanken",
+        "ihr": "tankt",
+        "sie": "tanken"
+      },
+      "praeteritum": "tankte",
+      "partizip2": "getankt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/tanken",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Durchsage",
+    "article": "die",
+    "plural": "Durchsagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ঘোষণা",
+      "en": "announcement"
+    },
+    "examples": [
+      {
+        "de": "Die Durchsage machte mich darauf aufmerksam, dass der Zug Verspätung hatte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Durchsage",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "öffentliches Verkehrsmittel",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গণপরিবহন",
+      "en": "public transport"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Pendler",
+    "article": "der",
+    "plural": "Pendler",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "নিত্যযাত্রী",
+      "en": "commuter (f. Pendlerin)"
+    },
+    "examples": [
+      {
+        "de": "Mein Kollege ist Pendler und verbringt jeden Tag über drei Stunden in der Bahn."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Pendler",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Motor",
+    "article": "der",
+    "plural": "Motoren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ইঞ্জিন, মোটর",
+      "en": "engine, motor"
+    },
+    "examples": [
+      {
+        "de": "Das Auto fährt nicht mehr, da der Motor kaputt ist."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Motor",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "E-Auto",
+    "article": "das",
+    "plural": "E-Autos",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বৈদ্যুতিক গাড়ি",
+      "en": "electric car"
+    },
+    "examples": [
+      {
+        "de": "Den alten Benziner haben wir verkauft, wir fahren jetzt ein E-Auto."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/E-Auto",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "landen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "অবতরণ করা, গিয়ে পড়া",
+      "en": "to land on/in something"
+    },
+    "examples": [
+      {
+        "de": "Kolumbus landete zuerst auf Hispaniola."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "lande",
+        "du": "landest",
+        "er": "landet",
+        "wir": "landen",
+        "ihr": "landet",
+        "sie": "landen"
+      },
+      "praeteritum": "landete",
+      "partizip2": "gelandet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/landen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Taxifahrt",
+    "article": "die",
+    "plural": "Taxifahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্যাক্সিতে যাত্রা",
+      "en": "taxi ride"
+    },
+    "examples": [
+      {
+        "de": "Ich spare mir die teure Taxifahrt und nehme lieber die Straßenbahn."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Taxifahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Landkarte",
+    "article": "die",
+    "plural": "Landkarten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মানচিত্র",
+      "en": "map"
+    },
+    "examples": [
+      {
+        "de": "Wir haben uns verlaufen, reich mir bitte mal die Landkarte."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Landkarte",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "touristisch",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পর্যটন-সংক্রান্ত",
+      "en": "touristy, tourist"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/touristisch",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Schifffahrt",
+    "article": "die",
+    "plural": "Schifffahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "নৌপরিবহন",
+      "en": "shipping"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Schifffahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reiseziel",
+    "article": "das",
+    "plural": "Reiseziele",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ভ্রমণের গন্তব্য",
+      "en": "travel destination"
+    },
+    "examples": [
+      {
+        "de": "Nach sechs Stunden hatten sie ihr Reiseziel erreicht."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reiseziel",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ortsangabe",
+    "article": "die",
+    "plural": "Ortsangaben",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "স্থানের নাম, ঠিকানা",
+      "en": "place name, location"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ortsangabe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "heimkehren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বাড়ি ফেরা",
+      "en": "to return home"
+    },
+    "examples": [
+      {
+        "de": "Opa ist im Krieg geblieben, er ist nicht mehr heimgekehrt."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "heim",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "kehre heim",
+        "du": "kehrst heim",
+        "er": "kehrt heim",
+        "wir": "kehren heim",
+        "ihr": "kehrt heim",
+        "sie": "kehren heim"
+      },
+      "praeteritum": "kehrte heim",
+      "partizip2": "heimgekehrt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/heimkehren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Anschluss",
+    "article": "der",
+    "plural": "Anschlüsse",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সংযোগ",
+      "en": "connection"
+    },
+    "examples": [
+      {
+        "de": "Habt ihr schon euren Anschluss für das Telefon bekommen?"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Anschluss",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "anschnallen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সিটবেল্ট বাঁধা",
+      "en": "to fasten one's seatbelt"
+    },
+    "examples": [
+      {
+        "de": "Für den Transport schnallen wir die Möbel besser an."
+      }
+    ],
+    "verb": {
+      "separablePrefix": "an",
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schnalle an",
+        "du": "schnallst an",
+        "er": "schnallt an",
+        "wir": "schnallen an",
+        "ihr": "schnallt an",
+        "sie": "schnallen an"
+      },
+      "praeteritum": "schnallte an",
+      "partizip2": "angeschnallt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anschnallen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Ausfahrt",
+    "article": "die",
+    "plural": "Ausfahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বের হওয়ার পথ",
+      "en": "exit (motorway, garage)"
+    },
+    "examples": [
+      {
+        "de": "Bitte die Ausfahrt freihalten!"
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Ausfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "besichtigen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ঘুরে দেখা",
+      "en": "to view, to visit (sights)"
+    },
+    "examples": [
+      {
+        "de": "Wenn Sie Zeit haben, dann besichtigen Sie auch die Altstadt."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "besichtige",
+        "du": "besichtigst",
+        "er": "besichtigt",
+        "wir": "besichtigen",
+        "ihr": "besichtigt",
+        "sie": "besichtigen"
+      },
+      "praeteritum": "besichtigte",
+      "partizip2": "besichtigt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/besichtigen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Billett",
+    "article": "das",
+    "plural": "Billetts",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "টিকিট (সুইস)",
+      "en": "ticket (Swiss)"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Billett",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Boot",
+    "article": "das",
+    "plural": "Boote",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "নৌকা",
+      "en": "boat"
+    },
+    "examples": [
+      {
+        "de": "Wir können mit dem Boot über den Fluss setzen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Boot",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Bremse",
+    "article": "die",
+    "plural": "Bremsen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ব্রেক",
+      "en": "brake"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Bremse",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "bremsen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ব্রেক করা",
+      "en": "to brake"
+    },
+    "examples": [
+      {
+        "de": "Als ich den Unfall sah, konnte ich gerade noch rechtzeitig bremsen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "bremse",
+        "du": "bremst",
+        "er": "bremst",
+        "wir": "bremsen",
+        "ihr": "bremst",
+        "sie": "bremsen"
+      },
+      "praeteritum": "bremste",
+      "partizip2": "gebremst"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/bremsen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einbahnstraße",
+    "article": "die",
+    "plural": "Einbahnstraßen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "একমুখী রাস্তা",
+      "en": "one-way street"
+    },
+    "examples": [
+      {
+        "de": "Ich bin in der falschen Richtung in eine Einbahnstraße eingebogen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einbahnstra%C3%9Fe",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Einfahrt",
+    "article": "die",
+    "plural": "Einfahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "প্রবেশপথ (গাড়ির)",
+      "en": "entrance (for vehicles), driveway"
+    },
+    "examples": [
+      {
+        "de": "Die Einfahrt in andere europäische Länder blieb ihnen verwehrt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Einfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Eisenbahn",
+    "article": "die",
+    "plural": "Eisenbahnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "রেলপথ",
+      "en": "railway"
+    },
+    "examples": [
+      {
+        "de": "Die Wiege der Eisenbahn ist Großbritannien."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Eisenbahn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Entfernung",
+    "article": "die",
+    "plural": "Entfernungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "দূরত্ব",
+      "en": "distance"
+    },
+    "examples": [
+      {
+        "de": "Ich schätze, der Unfallort liegt in 25&nbsp;m Entfernung von der Kreuzung."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Entfernung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "entlang",
+    "partOfSpeech": "preposition",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বরাবর",
+      "en": "along"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/entlang",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrbahn",
+    "article": "die",
+    "plural": "Fahrbahnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "রাস্তার গাড়ি চলার অংশ",
+      "en": "road surface, carriageway"
+    },
+    "examples": [
+      {
+        "de": "Die Fahrbahn wurde durch einen Bagger aufgerissen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrbahn",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "fahren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গাড়ি চালানো, যাওয়া",
+      "en": "to drive, to go"
+    },
+    "examples": [
+      {
+        "de": "Ich fahre morgen nach Paris."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie": "fahren"
+      },
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/fahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fahrer",
+    "article": "der",
+    "plural": "Fahrer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "চালক",
+      "en": "driver"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fahrer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fußgängerin",
+    "article": "die",
+    "plural": "Fußgängerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পথচারী (মহিলা)",
+      "en": "pedestrian (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Fußgängerin lief die Straße bis zur Kreuzung entlang."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Fu%C3%9Fg%C3%A4ngerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Fähre",
+    "article": "die",
+    "plural": "Fähren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ফেরি",
+      "en": "ferry"
+    },
+    "examples": [
+      {
+        "de": "Wir fuhren mit der Fähre über den Bodensee."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/F%C3%A4hre",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Gehsteig",
+    "article": "der",
+    "plural": "Gehsteige",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ফুটপাত",
+      "en": "pavement"
+    },
+    "examples": [
+      {
+        "de": "Wir gingen auf dem Gehsteig weiter."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Gehsteig",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschwindigkeit",
+    "article": "die",
+    "plural": "Geschwindigkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গতি",
+      "en": "speed"
+    },
+    "examples": [
+      {
+        "de": "Meine Geschwindigkeit beträgt 8&nbsp;km/h."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschwindigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Geschwindigkeitsbeschränkung",
+    "article": "die",
+    "plural": "Geschwindigkeitsbeschränkungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গতিসীমা",
+      "en": "speed limit"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Geschwindigkeitsbeschr%C3%A4nkung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Halbpension",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "হাফ বোর্ড (দুই বেলা খাবার)",
+      "en": "half board"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Halbpension",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "hupen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "হর্ন বাজানো",
+      "en": "to honk"
+    },
+    "examples": [
+      {
+        "de": "Nachts ist es verboten zu hupen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "hupe",
+        "du": "hupst",
+        "er": "hupt",
+        "wir": "hupen",
+        "ihr": "hupt",
+        "sie": "hupen"
+      },
+      "praeteritum": "hupte",
+      "partizip2": "gehupt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/hupen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kabine",
+    "article": "die",
+    "plural": "Kabinen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "কেবিন, বুথ",
+      "en": "cabin, booth"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kabine",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kennzeichen",
+    "article": "das",
+    "plural": "Kennzeichen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বৈশিষ্ট্য, গাড়ির নম্বর প্লেট",
+      "en": "feature, number plate"
+    },
+    "examples": [
+      {
+        "de": "Ein besonderes Kennzeichen des Täters ist eine Narbe über dem rechten Auge."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kennzeichen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kraftfahrzeug",
+    "article": "das",
+    "plural": "Kraftfahrzeuge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "মোটরযান",
+      "en": "motor vehicle"
+    },
+    "examples": [
+      {
+        "de": "Ein Amphibienfahrzeug an Land ist auch ein Kraftfahrzeug."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kraftfahrzeug",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Kurve",
+    "article": "die",
+    "plural": "Kurven",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বাঁক",
+      "en": "curve, bend"
+    },
+    "examples": [
+      {
+        "de": "Eine Parabel ist eine spezielle Kurve."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kurve",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Landung",
+    "article": "die",
+    "plural": "Landungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "অবতরণ",
+      "en": "landing"
+    },
+    "examples": [
+      {
+        "de": "Der Pilot führte eine Landung durch."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Landung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Laster",
+    "article": "das",
+    "plural": "Laster",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "লরি (কথ্য)",
+      "en": "lorry (informal)"
+    },
+    "examples": [
+      {
+        "de": "Das Rauchen war nicht Karls einziges Laster."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Laster",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "losfahren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "রওনা দেওয়া",
+      "en": "to set off"
+    },
+    "verb": {
+      "separablePrefix": "los",
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "fahre los",
+        "du": "fährst los",
+        "er": "fährt los",
+        "wir": "fahren los",
+        "ihr": "fahrt los",
+        "sie": "fahren los"
+      },
+      "praeteritum": "fuhr los",
+      "partizip2": "losgefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/losfahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Mobilität",
+    "article": "die",
+    "plural": "Mobilitäten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "চলাচলের সুবিধা",
+      "en": "mobility"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Mobilit%C3%A4t",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Passagier",
+    "article": "der",
+    "plural": "Passagiere",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "যাত্রী",
+      "en": "passenger"
+    },
+    "examples": [
+      {
+        "de": "Jeder Passagier muss vor Beginn der Reise eine Fahrkarte lösen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Passagier",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Passagierin",
+    "article": "die",
+    "plural": "Passagierinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "যাত্রী (মহিলা)",
+      "en": "passenger (female)"
+    },
+    "examples": [
+      {
+        "de": "Jede Passagierin muss vor Beginn der Reise ihre Fahrkarte lösen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Passagierin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rad",
+    "article": "das",
+    "plural": "Räder",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "চাকা, সাইকেল",
+      "en": "wheel, bicycle"
+    },
+    "examples": [
+      {
+        "de": "Ein Fahrrad hat zwei Räder."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rad",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Radfahrer",
+    "article": "der",
+    "plural": "Radfahrer",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সাইকেলচালক",
+      "en": "cyclist"
+    },
+    "examples": [
+      {
+        "de": "Auch als Radfahrer muss man auf den Verkehr achten."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radfahrer",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Radfahrerin",
+    "article": "die",
+    "plural": "Radfahrerinnen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সাইকেলচালক (মহিলা)",
+      "en": "cyclist (female)"
+    },
+    "examples": [
+      {
+        "de": "Die Radfahrerin beobachtete aufmerksam die anderen Verkehrsteilnehmer."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Radfahrerin",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "reisen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ভ্রমণ করা",
+      "en": "to travel"
+    },
+    "examples": [
+      {
+        "de": "Statt hier zu bleiben würden wir lieber weiter reisen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "reise",
+        "du": "reist",
+        "er": "reist",
+        "wir": "reisen",
+        "ihr": "reist",
+        "sie": "reisen"
+      },
+      "praeteritum": "reiste",
+      "partizip2": "gereist"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/reisen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Reservierung",
+    "article": "die",
+    "plural": "Reservierungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সংরক্ষণ, বুকিং",
+      "en": "reservation"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Reservierung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rundfahrt",
+    "article": "die",
+    "plural": "Rundfahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ঘোরাঘুরি, ভ্রমণ",
+      "en": "tour, round trip"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Rundfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Rückkehr",
+    "article": "die",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "প্রত্যাবর্তন",
+      "en": "return"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/R%C3%BCckkehr",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "schalten",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "সুইচ চাপা, গিয়ার বদলানো",
+      "en": "to switch, to change gear"
+    },
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "schalte",
+        "du": "schaltest",
+        "er": "schaltet",
+        "wir": "schalten",
+        "ihr": "schaltet",
+        "sie": "schalten"
+      },
+      "praeteritum": "schaltete",
+      "partizip2": "geschaltet"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/schalten",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sehenswürdigkeit",
+    "article": "die",
+    "plural": "Sehenswürdigkeiten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "দর্শনীয় স্থান",
+      "en": "sight, attraction"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sehensw%C3%BCrdigkeit",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Sitz",
+    "article": "der",
+    "plural": "Sitze",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "আসন",
+      "en": "seat"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Sitz",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Souvenir",
+    "article": "das",
+    "plural": "Souvenirs",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "স্মারক উপহার",
+      "en": "souvenir"
+    },
+    "examples": [
+      {
+        "de": "Ich bringe aus jedem Urlaub ein Souvenir mit."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Souvenir",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Speisewagen",
+    "article": "der",
+    "plural": "Speisewagen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্রেনের খাবারের বগি",
+      "en": "dining car"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Speisewagen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Spur",
+    "article": "die",
+    "plural": "Spuren",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "চিহ্ন, লেন",
+      "en": "trace, track, lane"
+    },
+    "examples": [
+      {
+        "de": "Von den Einbrechern fehlt jede Spur."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Spur",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Station",
+    "article": "die",
+    "plural": "Stationen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "স্টেশন, হাসপাতালের ওয়ার্ড",
+      "en": "station, ward"
+    },
+    "examples": [
+      {
+        "de": "An der nächsten Station müssen wir aussteigen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Station",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "stehen bleiben",
+    "partOfSpeech": "phrase",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "থেমে যাওয়া",
+      "en": "to stop, to stand still"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tempo",
+    "article": "das",
+    "plural": "Tempi",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গতি",
+      "en": "speed, pace"
+    },
+    "examples": [
+      {
+        "de": "Dieser Satz enthält drei verschiedene Tempi."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tempo",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tourismus",
+    "article": "der",
+    "plural": null,
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পর্যটন",
+      "en": "tourism"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tourismus",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Tram",
+    "article": "die",
+    "plural": "Trams",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্রাম (সুইস)",
+      "en": "tram (Swiss)"
+    },
+    "examples": [
+      {
+        "de": "Nimm doch die Tram und lass das Auto stehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Tram",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Transport",
+    "article": "der",
+    "plural": "Transporte",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পরিবহন",
+      "en": "transport"
+    },
+    "examples": [
+      {
+        "de": "Der Transport kam trotz Verkehrsstaus noch rechtzeitig an."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Transport",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Trottoir",
+    "article": "das",
+    "plural": "Trottoirs",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ফুটপাত (সুইস)",
+      "en": "pavement (Swiss)"
+    },
+    "examples": [
+      {
+        "de": "Die Kinder müssen auf dem Trottoir gehen."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Trottoir",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Umleitung",
+    "article": "die",
+    "plural": "Umleitungen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "বিকল্প পথ",
+      "en": "diversion, detour"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Umleitung",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Verkehrszeichen",
+    "article": "das",
+    "plural": "Verkehrszeichen",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ট্রাফিক চিহ্ন",
+      "en": "traffic sign"
+    },
+    "examples": [
+      {
+        "de": "Ein rotes Verkehrszeichen signalisiert, dass man anhalten soll."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Verkehrszeichen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "sich verlaufen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "পথ হারিয়ে ফেলা",
+      "en": "to get lost"
+    },
+    "examples": [
+      {
+        "de": "Hänsel und Gretel haben sich im Wald verlaufen."
+      }
+    ],
+    "verb": {
+      "reflexive": true,
+      "auxiliary": "sein",
+      "praesens": {
+        "ich": "verlaufe mich",
+        "du": "verläufst dich",
+        "er": "verläuft sich",
+        "wir": "verlaufen uns",
+        "ihr": "verlauft euch",
+        "sie": "verlaufen sich"
+      },
+      "praeteritum": "verlief",
+      "partizip2": "verlaufen"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/verlaufen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Vorfahrt",
+    "article": "die",
+    "plural": "Vorfahrten",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "আগে যাওয়ার অধিকার",
+      "en": "right of way"
+    },
+    "examples": [
+      {
+        "de": "Du hast Vorfahrt."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Vorfahrt",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "wenden",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ঘোরানো",
+      "en": "to turn"
+    },
+    "examples": [
+      {
+        "de": "Er wendete das Auto mitten auf der Kreuzung, wodurch es zum Unfall kam."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "wende",
+        "du": "wendest",
+        "er": "wendet",
+        "wir": "wenden",
+        "ihr": "wendet",
+        "sie": "wenden"
+      },
+      "praeteritum": "wandte",
+      "partizip2": "gewandt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/wenden",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zoll",
+    "article": "der",
+    "plural": "Zölle",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "শুল্ক, কাস্টমস",
+      "en": "customs, duty"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zoll",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "Zuschlag",
+    "article": "der",
+    "plural": "Zuschläge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "অতিরিক্ত ভাড়া",
+      "en": "surcharge"
+    },
+    "examples": [
+      {
+        "de": "Der Zuschlag durch erhöhte Transportkosten wird laufend angepasst."
+      }
+    ],
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Zuschlag",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überfahren",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "গাড়ি চাপা দেওয়া",
+      "en": "to run over"
+    },
+    "examples": [
+      {
+        "de": "Ich habe heute aus Versehen eine Katze überfahren."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überfahre",
+        "du": "überfährst",
+        "er": "überfährt",
+        "wir": "überfahren",
+        "ihr": "überfahrt",
+        "sie": "überfahren"
+      },
+      "praeteritum": "überfuhr",
+      "partizip2": "übergefahren"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberfahren",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  },
+  {
+    "word": "überholen",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "topic": "Reisen und Verkehr",
+    "meanings": {
+      "bn": "ওভারটেক করা",
+      "en": "to overtake"
+    },
+    "examples": [
+      {
+        "de": "Bei diesem Tempo kann uns auch ein Traktor überholen."
+      }
+    ],
+    "verb": {
+      "auxiliary": "haben",
+      "praesens": {
+        "ich": "überhole",
+        "du": "überholst",
+        "er": "überholt",
+        "wir": "überholen",
+        "ihr": "überholt",
+        "sie": "überholen"
+      },
+      "praeteritum": "überholte",
+      "partizip2": "überholt"
+    },
+    "source": {
+      "name": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/%C3%BCberholen",
+      "license": "CC BY-SA 4.0"
+    },
+    "needsReview": [
+      "meanings.bn"
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "slug": "der-kursplan",
+  "level": "A1",
+  "title": { "en": "The course timetable", "bn": "কোর্সের সময়সূচি" },
+  "summary": {
+    "en": "A language school's notice about German courses and a change of room.",
+    "bn": "জার্মান কোর্স আর রুম বদলের বিষয়ে একটি ভাষা স্কুলের নোটিস।"
+  },
+  "textType": "schedule",
+  "paragraphs": [
+    {
+      "de": "Sprachschule Lingua – Deutschkurse im Herbst",
+      "en": "Lingua language school – German courses in autumn",
+      "bn": "লিঙ্গুয়া ভাষা স্কুল – শরৎকালের জার্মান কোর্স"
+    },
+    {
+      "de": "A1 Intensiv: Montag bis Freitag, 9:00 bis 12:30 Uhr, Raum 3\nA1 Abendkurs: Dienstag und Donnerstag, 18:00 bis 20:30 Uhr, Raum 5\nA2 Wochenende: Samstag, 10:00 bis 15:00 Uhr, Raum 2",
+      "en": "A1 intensive: Monday to Friday, 9:00 to 12:30, room 3\nA1 evening course: Tuesday and Thursday, 18:00 to 20:30, room 5\nA2 weekend: Saturday, 10:00 to 15:00, room 2",
+      "bn": "A1 ইনটেনসিভ: সোমবার থেকে শুক্রবার, ৯:০০ থেকে ১২:৩০, রুম ৩\nA1 সান্ধ্য কোর্স: মঙ্গলবার ও বৃহস্পতিবার, ১৮:০০ থেকে ২০:৩০, রুম ৫\nA2 সপ্তাহান্ত: শনিবার, ১০:০০ থেকে ১৫:০০, রুম ২"
+    },
+    {
+      "de": "Achtung: Diese Woche ist der Abendkurs in Raum 7. Raum 5 ist kaputt – die Heizung funktioniert nicht.",
+      "en": "Attention: this week the evening course is in room 7. Room 5 is out of order – the heating isn't working.",
+      "bn": "লক্ষ্য করুন: এই সপ্তাহে সান্ধ্য কোর্স হবে রুম ৭-এ। রুম ৫ নষ্ট – হিটার কাজ করছে না।"
+    },
+    {
+      "de": "Der Kurs kostet 290 Euro für vier Wochen. Das Buch kostet 25 Euro extra. Anmeldung im Büro, Erdgeschoss, oder auf unserer Webseite.",
+      "en": "The course costs 290 euros for four weeks. The book costs 25 euros extra. Registration in the office, ground floor, or on our website.",
+      "bn": "কোর্সের খরচ চার সপ্তাহের জন্য ২৯০ ইউরো। বইয়ের জন্য আলাদা ২৫ ইউরো। ভর্তি অফিসে, নিচতলায়, অথবা আমাদের ওয়েবসাইটে।"
+    }
+  ],
+  "words": [
+    { "forms": ["Sprachschule"], "word": "Sprachschule", "article": "die", "level": "A1", "en": "language school", "bn": "ভাষা শেখার স্কুল" },
+    { "forms": ["Deutschkurse"], "word": "Deutschkurs", "article": "der", "level": "A1", "en": "German course", "bn": "জার্মান কোর্স" },
+    { "forms": ["Herbst"], "word": "Herbst", "article": "der", "level": "A1", "en": "autumn", "bn": "শরৎকাল" },
+    { "forms": ["Raum"], "word": "Raum", "article": "der", "level": "A1", "en": "room", "bn": "রুম, কক্ষ" },
+    { "forms": ["Abendkurs"], "word": "Abendkurs", "article": "der", "level": "A1", "en": "evening course", "bn": "সান্ধ্য কোর্স" },
+    { "forms": ["Dienstag"], "word": "Dienstag", "article": "der", "level": "A1", "en": "Tuesday", "bn": "মঙ্গলবার" },
+    { "forms": ["Donnerstag"], "word": "Donnerstag", "article": "der", "level": "A1", "en": "Thursday", "bn": "বৃহস্পতিবার" },
+    { "forms": ["Wochenende"], "word": "Wochenende", "article": "das", "level": "A1", "en": "weekend", "bn": "সপ্তাহান্ত" },
+    { "forms": ["Achtung"], "word": "Achtung", "level": "A1", "en": "attention!", "bn": "লক্ষ্য করুন!" },
+    { "forms": ["Woche", "Wochen"], "word": "Woche", "article": "die", "level": "A1", "en": "week", "bn": "সপ্তাহ" },
+    { "forms": ["kaputt"], "word": "kaputt", "level": "A1", "en": "broken", "bn": "নষ্ট, ভাঙা" },
+    { "forms": ["Heizung"], "word": "Heizung", "article": "die", "level": "A2", "en": "heating", "bn": "হিটার, গরম করার ব্যবস্থা" },
+    { "forms": ["funktioniert"], "word": "funktionieren", "level": "A1", "en": "to work, to function", "bn": "কাজ করা, চলা" },
+    { "forms": ["kostet"], "word": "kosten", "level": "A1", "en": "to cost", "bn": "দাম হওয়া, খরচ হওয়া" },
+    { "forms": ["extra"], "word": "extra", "level": "A1", "en": "extra, separately", "bn": "আলাদা করে" },
+    { "forms": ["Anmeldung"], "word": "Anmeldung", "article": "die", "level": "A1", "en": "registration", "bn": "নিবন্ধন, ভর্তি" },
+    { "forms": ["Büro"], "word": "Büro", "article": "das", "level": "A1", "en": "office", "bn": "অফিস" },
+    { "forms": ["Erdgeschoss"], "word": "Erdgeschoss", "article": "das", "level": "A1", "en": "ground floor", "bn": "নিচতলা" },
+    { "forms": ["Webseite"], "word": "Webseite", "article": "die", "level": "A1", "en": "website", "bn": "ওয়েবসাইট" }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Sie arbeiten am Vormittag. Welcher A1-Kurs passt?",
+      "options": ["A1 Intensiv", "A1 Abendkurs", "A2 Wochenende"],
+      "answer": 1,
+      "explain": {
+        "en": "The intensive course is in the morning (9:00–12:30). The A1 evening course is at 18:00.",
+        "bn": "ইনটেনসিভ কোর্স সকালে (৯:০০–১২:৩০)। A1 সান্ধ্য কোর্স ১৮:০০-তে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Diese Woche ist der Abendkurs in Raum 5.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"Diese Woche ist der Abendkurs in Raum 7.\"", "bn": "\"in Raum 7\" – এই সপ্তাহে রুম ৭-এ।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist in Raum 5 kaputt?",
+      "options": ["Das Licht", "Die Heizung", "Die Tür"],
+      "answer": 1,
+      "explain": { "en": "\"die Heizung funktioniert nicht\"", "bn": "\"die Heizung funktioniert nicht\" (হিটার কাজ করছে না)" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kosten der Kurs und das Buch zusammen?",
+      "options": ["290 Euro", "315 Euro", "265 Euro"],
+      "answer": 1,
+      "explain": { "en": "290 euros + 25 euros for the book = 315 euros.", "bn": "২৯০ ইউরো + বইয়ের ২৫ ইউরো = ৩১৫ ইউরো।" }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man kann sich nur im Büro anmelden.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "explain": { "en": "\"im Büro … oder auf unserer Webseite\" – online too.", "bn": "\"oder auf unserer Webseite\" – অনলাইনেও করা যায়।" }
+    }
+  ],
+  "needsReview": ["bn"]
+}

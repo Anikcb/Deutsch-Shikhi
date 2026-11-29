@@ -11,9 +11,11 @@ import {
   GrammarLesson,
   LessonSummary,
   ListeningLesson,
+  ReadingLesson,
 } from '../../data/lessons';
 import { GrammarLessonPage } from '../grammar/grammar-lesson';
 import { ListeningLessonPage } from '../listening/listening-lesson';
+import { ReadingLessonPage } from '../reading/reading-lesson';
 import { LessonListPage } from './lesson-list';
 
 const text = (en: string) => ({ en, bn: en + ' (bn)' });
@@ -99,6 +101,34 @@ const LISTENING: ListeningLesson = {
   ],
 };
 
+const READING: ReadingLesson = {
+  slug: 'mein-tag',
+  level: 'A1',
+  title: text('My day'),
+  summary: text('…'),
+  textType: 'story',
+  paragraphs: [
+    {
+      de: 'Ich stehe früh auf.\nDann Kaffee!',
+      en: 'I get up early.\nThen coffee!',
+      bn: 'আমি তাড়াতাড়ি উঠি।\nতারপর কফি!',
+    },
+  ],
+  words: [
+    { forms: ['stehe', 'auf'], word: 'aufstehen', level: 'A1', en: 'to get up', bn: 'ঘুম থেকে ওঠা' },
+    { forms: ['Kaffee'], word: 'Kaffee', article: 'der', level: 'A1', en: 'coffee', bn: 'কফি' },
+  ],
+  questions: [
+    {
+      type: 'choice',
+      prompt: 'Nadia steht spät auf.',
+      options: ['Richtig', 'Falsch'],
+      answer: 1,
+      explain: text('früh'),
+    },
+  ],
+};
+
 describe('lesson pages', () => {
   let harness: RouterTestingHarness;
   let http: HttpTestingController;
@@ -124,6 +154,10 @@ describe('lesson pages', () => {
             {
               path: 'levels/:code/listening/:slug',
               component: ListeningLessonPage,
+            },
+            {
+              path: 'levels/:code/reading/:slug',
+              component: ReadingLessonPage,
             },
           ],
           withComponentInputBinding(),
@@ -228,6 +262,33 @@ describe('lesson pages', () => {
     expect(lines).toEqual(['Was möchten Sie?', 'Einen Tee, bitte.']);
     expect(el().querySelector('.transcript .who')?.textContent).toBe(
       'Kellnerin',
+    );
+  });
+
+  it('shows a reading text whose key words open their meaning', async () => {
+    await harness.navigateByUrl('/levels/A1/reading/mein-tag');
+    http.expectOne('/api/content/levels/A1/reading/mein-tag').flush(READING);
+    http.expectOne('/api/content/levels/A1/reading').flush([]);
+    await harness.fixture.whenStable();
+
+    const lines = Array.from(el().querySelectorAll('.text .line')).map(
+      (l) => l.textContent,
+    );
+    expect(lines).toEqual(['Ich stehe früh auf.', 'Dann Kaffee!']);
+    const words = Array.from(el().querySelectorAll<HTMLButtonElement>('.w'));
+    expect(words.map((w) => w.textContent)).toEqual(['stehe', 'auf', 'Kaffee']);
+    expect(el().querySelector('.text .bn')).toBeNull();
+
+    words[2].click();
+    await harness.fixture.whenStable();
+
+    const card = el().querySelector('.word-card');
+    expect(card?.querySelector('.headword')?.textContent).toContain('der');
+    expect(card?.querySelector('.headword')?.textContent).toContain('Kaffee');
+    expect(card?.querySelector('.meaning-bn')?.textContent).toBe('কফি');
+    expect(el().querySelector('.levels')?.textContent).toContain('A1');
+    expect(el().querySelector('.questions')?.textContent).toContain(
+      'Nadia steht spät auf.',
     );
   });
 });
