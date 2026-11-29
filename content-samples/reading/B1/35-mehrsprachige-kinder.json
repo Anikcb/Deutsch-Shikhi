@@ -1,0 +1,711 @@
+{
+  "slug": "mehrsprachige-kinder",
+  "level": "B1",
+  "title": {
+    "en": "Children growing up with several languages",
+    "bn": "একাধিক ভাষায় বেড়ে ওঠা শিশু"
+  },
+  "summary": {
+    "en": "A speech therapist answers parents' questions about bilingual children.",
+    "bn": "একজন স্পিচ থেরাপিস্ট দ্বিভাষিক শিশু নিয়ে অভিভাবকদের প্রশ্নের উত্তর দেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Viele Eltern fragen mich: „Wird mein Kind verwirrt, wenn es zu Hause Bengali und in der Kita Deutsch hört?“ Meine Antwort ist klar: Nein. Kinder können problemlos zwei oder sogar drei Sprachen gleichzeitig lernen. Mehrsprachigkeit ist ein großer Vorteil, kein Problem.",
+      "en": "Many parents ask me: \"Will my child get confused if it hears Bengali at home and German at nursery?\" My answer is clear: no. Children can easily learn two or even three languages at the same time. Multilingualism is a big advantage, not a problem.",
+      "bn": "অনেক অভিভাবক আমাকে জিজ্ঞেস করেন: „বাসায় বাংলা আর ডে-কেয়ারে জার্মান শুনলে আমার সন্তান কি গুলিয়ে ফেলবে?“ আমার উত্তর পরিষ্কার: না। শিশুরা সহজেই একসাথে দুই বা এমনকি তিনটি ভাষা শিখতে পারে। বহুভাষিকতা বড় সুবিধা, সমস্যা নয়।"
+    },
+    {
+      "de": "Es ist normal, dass mehrsprachige Kinder manchmal Wörter aus beiden Sprachen mischen oder etwas später sprechen. Das geht vorbei. Wichtig ist, dass Eltern mit ihrem Kind in der Sprache sprechen, die sie selbst am besten können. Wer zu Hause schlechtes Deutsch spricht, hilft dem Kind weniger als mit gutem Bengali.",
+      "en": "It's normal for multilingual children to sometimes mix words from both languages or to speak a little later. That passes. It's important that parents speak to their child in the language they know best themselves. Speaking bad German at home helps the child less than speaking good Bengali.",
+      "bn": "বহুভাষী শিশুদের মাঝে মাঝে দুই ভাষার শব্দ মিশিয়ে ফেলা বা একটু দেরিতে কথা বলা স্বাভাবিক। এটা কেটে যায়। জরুরি হলো বাবা-মা যে ভাষা নিজেরা সবচেয়ে ভালো জানেন, সন্তানের সাথে সেই ভাষায় কথা বলবেন। বাসায় দুর্বল জার্মান বলার চেয়ে ভালো বাংলা বললে শিশুর বেশি উপকার হয়।"
+    },
+    {
+      "de": "Lesen Sie viel vor, singen Sie Lieder und erzählen Sie Geschichten aus Ihrer Heimat. Deutsch lernt Ihr Kind in der Kita und mit Freunden. Wenn ein Kind mit vier Jahren aber in keiner Sprache ganze Sätze spricht, sollten Sie mit dem Kinderarzt sprechen.",
+      "en": "Read aloud a lot, sing songs and tell stories from your homeland. Your child will learn German at nursery and with friends. But if a child doesn't speak whole sentences in any language at the age of four, you should talk to the paediatrician.",
+      "bn": "অনেক পড়ে শোনান, গান গান আর নিজের দেশের গল্প বলুন। জার্মান আপনার সন্তান ডে-কেয়ারে আর বন্ধুদের সাথে শিখবে। তবে চার বছর বয়সে কোনো শিশু কোনো ভাষাতেই পূর্ণ বাক্য না বললে শিশু বিশেষজ্ঞের সাথে কথা বলা উচিত।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Eltern"
+      ],
+      "word": "Eltern",
+      "article": "die",
+      "level": "A1",
+      "en": "parents",
+      "bn": "বাবা-মা"
+    },
+    {
+      "forms": [
+        "fragen"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "Wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Kind",
+        "Kinder"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Kita"
+      ],
+      "word": "Kita",
+      "article": "die",
+      "level": "B1",
+      "en": "daycare centre",
+      "bn": "ডে-কেয়ার সেন্টার"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "hört"
+      ],
+      "word": "hören",
+      "level": "A1",
+      "en": "to hear; to listen",
+      "bn": "শোনা"
+    },
+    {
+      "forms": [
+        "Antwort"
+      ],
+      "word": "Antwort",
+      "article": "die",
+      "level": "A1",
+      "en": "answer",
+      "bn": "উত্তর"
+    },
+    {
+      "forms": [
+        "klar"
+      ],
+      "word": "klar",
+      "level": "A2",
+      "en": "clear; (adv.) of course",
+      "bn": "পরিষ্কার; অবশ্যই"
+    },
+    {
+      "forms": [
+        "Nein"
+      ],
+      "word": "nein",
+      "level": "A1",
+      "en": "no",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Sprachen",
+        "Sprache"
+      ],
+      "word": "Sprache",
+      "article": "die",
+      "level": "A1",
+      "en": "language",
+      "bn": "ভাষা"
+    },
+    {
+      "forms": [
+        "gleichzeitig"
+      ],
+      "word": "gleichzeitig",
+      "level": "B1",
+      "en": "at the same time, simultaneous",
+      "bn": "একই সময়ে"
+    },
+    {
+      "forms": [
+        "lernen",
+        "lernt"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "Mehrsprachigkeit"
+      ],
+      "word": "Mehrsprachigkeit",
+      "article": "die",
+      "level": "B1",
+      "en": "multilingualism",
+      "bn": "বহুভাষিকতা"
+    },
+    {
+      "forms": [
+        "großer"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Vorteil"
+      ],
+      "word": "Vorteil",
+      "article": "der",
+      "level": "A2",
+      "en": "advantage",
+      "bn": "সুবিধা"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Problem"
+      ],
+      "word": "Problem",
+      "article": "das",
+      "level": "A1",
+      "en": "problem",
+      "bn": "সমস্যা"
+    },
+    {
+      "forms": [
+        "normal"
+      ],
+      "word": "normal",
+      "level": "A1",
+      "en": "normal",
+      "bn": "স্বাভাবিক"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "Wörter"
+      ],
+      "word": "Wort",
+      "article": "das",
+      "level": "A1",
+      "en": "word",
+      "bn": "শব্দ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "mischen"
+      ],
+      "word": "mischen",
+      "level": "A1",
+      "en": "to mix",
+      "bn": "মেশানো"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "später"
+      ],
+      "word": "später",
+      "level": "A1",
+      "en": "later",
+      "bn": "পরে"
+    },
+    {
+      "forms": [
+        "sprechen",
+        "spricht"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "geht"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "vorbei"
+      ],
+      "word": "vorbei",
+      "level": "A2",
+      "en": "past, over",
+      "bn": "পার হয়ে, শেষ"
+    },
+    {
+      "forms": [
+        "Wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "schlechtes"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "gutem"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Lesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "singen"
+      ],
+      "word": "singen",
+      "level": "A1",
+      "en": "to sing",
+      "bn": "গান গাওয়া"
+    },
+    {
+      "forms": [
+        "Lieder"
+      ],
+      "word": "Lied",
+      "article": "das",
+      "level": "A1",
+      "en": "song",
+      "bn": "গান"
+    },
+    {
+      "forms": [
+        "erzählen"
+      ],
+      "word": "erzählen",
+      "level": "A2",
+      "en": "tell",
+      "bn": "গল্প বলা, বর্ণনা করা"
+    },
+    {
+      "forms": [
+        "Geschichten"
+      ],
+      "word": "Geschichte",
+      "article": "die",
+      "level": "A2",
+      "en": "history; story",
+      "bn": "ইতিহাস; গল্প"
+    },
+    {
+      "forms": [
+        "Heimat"
+      ],
+      "word": "Heimat",
+      "article": "die",
+      "level": "A1",
+      "en": "home, home country",
+      "bn": "জন্মভূমি, নিজের দেশ"
+    },
+    {
+      "forms": [
+        "Freunden"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "ganze"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Sätze"
+      ],
+      "word": "Satz",
+      "article": "der",
+      "level": "A1",
+      "en": "sentence",
+      "bn": "বাক্য"
+    },
+    {
+      "forms": [
+        "sollten"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Werden Kinder durch zwei Sprachen verwirrt?",
+      "options": [
+        "Ja, immer.",
+        "Nein.",
+        "Nur bis zur Schule."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Antwort ist klar: Nein.\"",
+        "bn": "না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist bei mehrsprachigen Kindern normal?",
+      "options": [
+        "Sie mischen manchmal Wörter.",
+        "Sie sprechen nie.",
+        "Sie vergessen ihre Muttersprache."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"manchmal Wörter aus beiden Sprachen mischen\"",
+        "bn": "মাঝে মাঝে শব্দ মেশায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welche Sprache sollen Eltern zu Hause sprechen?",
+      "options": [
+        "Immer Deutsch",
+        "Die Sprache, die sie am besten können",
+        "Englisch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in der Sprache sprechen, die sie selbst am besten können\"",
+        "bn": "যে ভাষা সবচেয়ে ভালো জানেন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Expertin empfiehlt, zu Hause nur Deutsch zu sprechen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Good Bengali helps more than bad German.",
+        "bn": "ভালো বাংলা বেশি উপকারী।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann sollte man zum Kinderarzt gehen?",
+      "options": [
+        "Wenn das Kind zwei Sprachen mischt",
+        "Wenn das Kind mit vier Jahren keine ganzen Sätze spricht",
+        "Wenn das Kind Lieder singt"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"mit vier Jahren aber in keiner Sprache ganze Sätze spricht\"",
+        "bn": "চার বছরে পূর্ণ বাক্য না বললে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "slug": "bankkonto-eroeffnen",
+  "level": "B1",
+  "title": {
+    "en": "Opening a bank account",
+    "bn": "ব্যাংক অ্যাকাউন্ট খোলা"
+  },
+  "summary": {
+    "en": "Tips for opening a first bank account in Germany.",
+    "bn": "জার্মানিতে প্রথম ব্যাংক অ্যাকাউন্ট খোলার পরামর্শ।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ohne deutsches Bankkonto ist das Leben in Deutschland schwierig. Der Arbeitgeber überweist das Gehalt auf das Konto, und auch die Miete, der Handyvertrag und die Krankenkasse werden meistens per Lastschrift bezahlt.",
+      "en": "Without a German bank account, life in Germany is difficult. The employer transfers the salary to the account, and the rent, the mobile phone contract and health insurance are usually paid by direct debit too.",
+      "bn": "জার্মান ব্যাংক অ্যাকাউন্ট ছাড়া জার্মানিতে জীবন কঠিন। নিয়োগকর্তা বেতন অ্যাকাউন্টে পাঠান, আর ভাড়া, মোবাইলের চুক্তি আর স্বাস্থ্যবীমাও সাধারণত সরাসরি অ্যাকাউন্ট থেকে কেটে নেওয়া হয়।"
+    },
+    {
+      "de": "Man kann ein Konto bei einer Filialbank oder bei einer Onlinebank eröffnen. Bei einer Filialbank kann man persönlich beraten werden, aber das Konto kostet oft monatliche Gebühren. Onlinebanken sind meistens günstiger, aber man macht alles mit dem Handy.",
+      "en": "You can open an account at a bank with branches or at an online bank. At a branch bank you can get personal advice, but the account often has monthly fees. Online banks are usually cheaper, but you do everything with your phone.",
+      "bn": "শাখাওয়ালা ব্যাংক বা অনলাইন ব্যাংকে অ্যাকাউন্ট খোলা যায়। শাখাওয়ালা ব্যাংকে সরাসরি পরামর্শ পাওয়া যায়, তবে অ্যাকাউন্টে প্রায়ই মাসিক ফি লাগে। অনলাইন ব্যাংক সাধারণত সস্তা, তবে সব কাজ মোবাইল দিয়ে করতে হয়।"
+    },
+    {
+      "de": "Für die Kontoeröffnung braucht man einen Pass und meistens die Meldebescheinigung. Bei einer Onlinebank zeigt man seinen Ausweis in einem Videoanruf. Jeder Mensch in Deutschland hat übrigens das Recht auf ein Basiskonto – auch ohne festen Wohnsitz oder Einkommen.",
+      "en": "To open an account you need a passport and usually the registration certificate. At an online bank you show your ID in a video call. By the way, everyone in Germany has the right to a basic account – even without a fixed address or income.",
+      "bn": "অ্যাকাউন্ট খুলতে পাসপোর্ট আর সাধারণত নিবন্ধন সনদ লাগে। অনলাইন ব্যাংকে ভিডিও কলে পরিচয়পত্র দেখাতে হয়। প্রসঙ্গত, জার্মানিতে প্রত্যেকের একটা বেসিক অ্যাকাউন্টের অধিকার আছে – স্থায়ী ঠিকানা বা আয় না থাকলেও।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "Leben"
+      ],
+      "word": "Leben",
+      "article": "das",
+      "level": "A1",
+      "en": "life",
+      "bn": "জীবন"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "schwierig"
+      ],
+      "word": "schwierig",
+      "level": "A2",
+      "en": "difficult",
+      "bn": "কঠিন"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "überweist"
+      ],
+      "word": "überweisen",
+      "level": "A2",
+      "en": "to transfer (money)",
+      "bn": "(টাকা) পাঠানো, ট্রান্সফার করা"
+    },
+    {
+      "forms": [
+        "Gehalt"
+      ],
+      "word": "Gehalt",
+      "article": "das",
+      "level": "A2",
+      "en": "salary",
+      "bn": "বেতন"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Konto"
+      ],
+      "word": "Konto",
+      "article": "das",
+      "level": "A2",
+      "en": "account",
+      "bn": "অ্যাকাউন্ট, হিসাব"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Miete"
+      ],
+      "word": "Miete",
+      "article": "die",
+      "level": "A1",
+      "en": "rent",
+      "bn": "ভাড়া"
+    },
+    {
+      "forms": [
+        "Krankenkasse"
+      ],
+      "word": "Krankenkasse",
+      "article": "die",
+      "level": "A2",
+      "en": "health insurance fund",
+      "bn": "স্বাস্থ্যবিমা প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "per"
+      ],
+      "word": "per",
+      "level": "A2",
+      "en": "by, via",
+      "bn": "মাধ্যমে"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "eröffnen"
+      ],
+      "word": "eröffnen",
+      "level": "A2",
+      "en": "to open (an account, a shop)",
+      "bn": "খোলা (অ্যাকাউন্ট, দোকান)"
+    },
+    {
+      "forms": [
+        "persönlich"
+      ],
+      "word": "persönlich",
+      "level": "A2",
+      "en": "personal; in person",
+      "bn": "ব্যক্তিগত; সরাসরি"
+    },
+    {
+      "forms": [
+        "beraten"
+      ],
+      "word": "beraten",
+      "level": "B1",
+      "en": "to advise",
+      "bn": "পরামর্শ দেওয়া"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "Gebühren"
+      ],
+      "word": "Gebühr",
+      "article": "die",
+      "level": "A2",
+      "en": "fee",
+      "bn": "ফি, মাশুল"
+    },
+    {
+      "forms": [
+        "günstiger"
+      ],
+      "word": "günstig",
+      "level": "A1",
+      "en": "inexpensive, good value",
+      "bn": "সস্তা, সাশ্রয়ী"
+    },
+    {
+      "forms": [
+        "macht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Handy"
+      ],
+      "word": "Handy",
+      "article": "das",
+      "level": "A1",
+      "en": "mobile phone",
+      "bn": "মোবাইল ফোন"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "braucht"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "Pass"
+      ],
+      "word": "Pass",
+      "article": "der",
+      "level": "A1",
+      "en": "passport",
+      "bn": "পাসপোর্ট"
+    },
+    {
+      "forms": [
+        "Meldebescheinigung"
+      ],
+      "word": "Meldebescheinigung",
+      "article": "die",
+      "level": "A2",
+      "en": "certificate of registration (address)",
+      "bn": "ঠিকানা নিবন্ধনের সনদ"
+    },
+    {
+      "forms": [
+        "zeigt"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "Ausweis"
+      ],
+      "word": "Ausweis",
+      "article": "der",
+      "level": "A2",
+      "en": "ID card",
+      "bn": "পরিচয়পত্র"
+    },
+    {
+      "forms": [
+        "Jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "Mensch"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "übrigens"
+      ],
+      "word": "übrigens",
+      "level": "A2",
+      "en": "by the way",
+      "bn": "প্রসঙ্গত"
+    },
+    {
+      "forms": [
+        "Recht"
+      ],
+      "word": "Recht",
+      "article": "das",
+      "level": "A2",
+      "en": "right; law",
+      "bn": "অধিকার; আইন"
+    },
+    {
+      "forms": [
+        "Wohnsitz"
+      ],
+      "word": "Wohnsitz",
+      "article": "der",
+      "level": "A2",
+      "en": "place of residence",
+      "bn": "স্থায়ী ঠিকানা"
+    },
+    {
+      "forms": [
+        "Einkommen"
+      ],
+      "word": "Einkommen",
+      "article": "das",
+      "level": "A2",
+      "en": "income",
+      "bn": "আয়"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum braucht man ein deutsches Konto?",
+      "options": [
+        "Für Gehalt, Miete und Verträge",
+        "Nur zum Sparen",
+        "Für das Visum"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Salary, rent, phone contract and health insurance go through the account.",
+        "bn": "বেতন, ভাড়া আর চুক্তির জন্য।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist ein Vorteil der Filialbank?",
+      "options": [
+        "Sie ist kostenlos.",
+        "Man wird persönlich beraten.",
+        "Man braucht keinen Pass."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Bei einer Filialbank kann man persönlich beraten werden\"",
+        "bn": "সরাসরি পরামর্শ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Onlinebanken sind meistens teurer.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Onlinebanken sind meistens günstiger\"",
+        "bn": "সাধারণত সস্তা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie zeigt man bei einer Onlinebank den Ausweis?",
+      "options": [
+        "Per Post",
+        "In einem Videoanruf",
+        "In einer Filiale"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"zeigt man seinen Ausweis in einem Videoanruf\"",
+        "bn": "ভিডিও কলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer hat Recht auf ein Basiskonto?",
+      "options": [
+        "Nur Deutsche",
+        "Jeder Mensch in Deutschland",
+        "Nur Menschen mit Arbeit"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Jeder Mensch in Deutschland hat … das Recht auf ein Basiskonto\"",
+        "bn": "জার্মানিতে প্রত্যেকে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

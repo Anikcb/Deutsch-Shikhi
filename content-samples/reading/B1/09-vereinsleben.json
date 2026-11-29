@@ -1,0 +1,724 @@
+{
+  "slug": "vereinsleben",
+  "level": "B1",
+  "title": {
+    "en": "Clubs and associations",
+    "bn": "ক্লাব ও সংগঠন"
+  },
+  "summary": {
+    "en": "Why clubs are important in German life.",
+    "bn": "জার্মান জীবনে ক্লাব কেন গুরুত্বপূর্ণ।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ein bekannter Spruch sagt: „Wenn sich drei Deutsche treffen, gründen sie einen Verein.“ Tatsächlich gibt es in Deutschland über 600.000 Vereine – für Sport, Musik, Kultur, Gärten, Tiere und vieles mehr. Fast die Hälfte der Deutschen ist Mitglied in mindestens einem Verein.",
+      "en": "A well-known saying goes: \"When three Germans meet, they found a club.\" In fact there are over 600,000 clubs in Germany – for sport, music, culture, gardens, animals and much more. Almost half of all Germans are members of at least one club.",
+      "bn": "একটা পরিচিত কথা আছে: „তিনজন জার্মান একত্র হলে তারা একটা ক্লাব প্রতিষ্ঠা করে।“ আসলেই জার্মানিতে ৬,০০,০০০-এর বেশি ক্লাব আছে – খেলা, গান, সংস্কৃতি, বাগান, প্রাণী আর আরও অনেক কিছুর জন্য। প্রায় অর্ধেক জার্মান অন্তত একটা ক্লাবের সদস্য।"
+    },
+    {
+      "de": "Ein Verein wird nicht von einer Firma geführt, sondern von den Mitgliedern selbst. Sie wählen einen Vorstand und bezahlen einen jährlichen Beitrag. Dieser ist meistens nicht hoch, beim Fußballverein zum Beispiel oft unter 100 Euro im Jahr. Viele Aufgaben machen die Mitglieder ehrenamtlich.",
+      "en": "A club is not run by a company but by the members themselves. They elect a committee and pay an annual fee. This is usually not high – at a football club, for example, often under 100 euros a year. The members do many tasks on a voluntary basis.",
+      "bn": "ক্লাব কোনো কোম্পানি চালায় না, সদস্যরা নিজেরাই চালায়। তারা একটা কমিটি নির্বাচন করে আর বার্ষিক চাঁদা দেয়। চাঁদা সাধারণত বেশি নয়, যেমন ফুটবল ক্লাবে প্রায়ই বছরে ১০০ ইউরোর কম। অনেক কাজ সদস্যরা স্বেচ্ছায় করে।"
+    },
+    {
+      "de": "Für Zugewanderte ist ein Verein eine gute Möglichkeit, Kontakte zu knüpfen und Deutsch zu üben. Mein Mann spielt seit einem Jahr Cricket in einem Verein in Bonn. Dort spielen Menschen aus Indien, Pakistan, England und Deutschland zusammen. Nach dem Training sitzen sie oft noch zusammen und reden.",
+      "en": "For immigrants a club is a good way to make contacts and practise German. My husband has been playing cricket in a club in Bonn for a year. People from India, Pakistan, England and Germany play there together. After training they often sit together and chat.",
+      "bn": "অভিবাসীদের জন্য ক্লাব হলো পরিচিতি তৈরি আর জার্মান অনুশীলনের ভালো উপায়। আমার স্বামী এক বছর ধরে বনের একটা ক্লাবে ক্রিকেট খেলে। সেখানে ভারত, পাকিস্তান, ইংল্যান্ড আর জার্মানির মানুষ একসাথে খেলে। অনুশীলনের পর তারা প্রায়ই একসাথে বসে গল্প করে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "bekannter"
+      ],
+      "word": "bekannt",
+      "level": "A1",
+      "en": "well-known, famous",
+      "bn": "পরিচিত, বিখ্যাত"
+    },
+    {
+      "forms": [
+        "sagt"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "treffen"
+      ],
+      "word": "treffen",
+      "level": "A1",
+      "en": "to meet",
+      "bn": "দেখা করা"
+    },
+    {
+      "forms": [
+        "gründen"
+      ],
+      "word": "gründen",
+      "level": "A2",
+      "en": "to found, to set up",
+      "bn": "প্রতিষ্ঠা করা"
+    },
+    {
+      "forms": [
+        "Verein",
+        "Vereine"
+      ],
+      "word": "Verein",
+      "article": "der",
+      "level": "A2",
+      "en": "club, association",
+      "bn": "ক্লাব, সমিতি"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Sport"
+      ],
+      "word": "Sport",
+      "article": "der",
+      "level": "A1",
+      "en": "sport",
+      "bn": "খেলাধুলা, ব্যায়াম"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "Kultur"
+      ],
+      "word": "Kultur",
+      "article": "die",
+      "level": "A1",
+      "en": "culture",
+      "bn": "সংস্কৃতি"
+    },
+    {
+      "forms": [
+        "Gärten"
+      ],
+      "word": "Garten",
+      "article": "der",
+      "level": "A1",
+      "en": "garden",
+      "bn": "বাগান"
+    },
+    {
+      "forms": [
+        "Tiere"
+      ],
+      "word": "Tier",
+      "article": "das",
+      "level": "A2",
+      "en": "animal, beast",
+      "bn": "প্রাণী"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "Fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Hälfte"
+      ],
+      "word": "Hälfte",
+      "article": "die",
+      "level": "A1",
+      "en": "half",
+      "bn": "অর্ধেক"
+    },
+    {
+      "forms": [
+        "Mitglied",
+        "Mitgliedern",
+        "Mitglieder"
+      ],
+      "word": "Mitglied",
+      "article": "das",
+      "level": "A2",
+      "en": "member",
+      "bn": "সদস্য"
+    },
+    {
+      "forms": [
+        "mindestens"
+      ],
+      "word": "mindestens",
+      "level": "A2",
+      "en": "at least",
+      "bn": "অন্তত"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Firma"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "geführt"
+      ],
+      "word": "führen",
+      "level": "B1",
+      "en": "to lead, to guide",
+      "bn": "নেতৃত্ব দেওয়া, পরিচালনা করা"
+    },
+    {
+      "forms": [
+        "sondern"
+      ],
+      "word": "sondern",
+      "level": "A2",
+      "en": "but (rather)",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "wählen"
+      ],
+      "word": "wählen",
+      "level": "A2",
+      "en": "to choose; to vote; to dial",
+      "bn": "বেছে নেওয়া; ভোট দেওয়া; ডায়াল করা"
+    },
+    {
+      "forms": [
+        "bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "jährlichen"
+      ],
+      "word": "jährlich",
+      "level": "B1",
+      "en": "annual, yearly",
+      "bn": "বার্ষিক"
+    },
+    {
+      "forms": [
+        "Beitrag"
+      ],
+      "word": "Beitrag",
+      "article": "der",
+      "level": "A2",
+      "en": "contribution; fee",
+      "bn": "অবদান; চাঁদা"
+    },
+    {
+      "forms": [
+        "Dieser"
+      ],
+      "word": "dieser",
+      "level": "A1",
+      "en": "this (dieser, diese, dieses)",
+      "bn": "এই"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "hoch"
+      ],
+      "word": "hoch",
+      "level": "A1",
+      "en": "high, tall",
+      "bn": "উঁচু"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Aufgaben"
+      ],
+      "word": "Aufgabe",
+      "article": "die",
+      "level": "A2",
+      "en": "task; exercise",
+      "bn": "দায়িত্ব; অনুশীলনী"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "ehrenamtlich"
+      ],
+      "word": "ehrenamtlich",
+      "level": "A2",
+      "en": "voluntary, unpaid",
+      "bn": "স্বেচ্ছাসেবী"
+    },
+    {
+      "forms": [
+        "gute"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Möglichkeit"
+      ],
+      "word": "Möglichkeit",
+      "article": "die",
+      "level": "A2",
+      "en": "possibility",
+      "bn": "সম্ভাবনা, সুযোগ"
+    },
+    {
+      "forms": [
+        "Kontakte"
+      ],
+      "word": "Kontakt",
+      "article": "der",
+      "level": "A1",
+      "en": "contact",
+      "bn": "যোগাযোগ"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "üben"
+      ],
+      "word": "üben",
+      "level": "A1",
+      "en": "to practise",
+      "bn": "অনুশীলন করা"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "spielt",
+        "spielen"
+      ],
+      "word": "spielen",
+      "level": "A1",
+      "en": "to play",
+      "bn": "খেলা, বাজানো"
+    },
+    {
+      "forms": [
+        "seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Training"
+      ],
+      "word": "Training",
+      "article": "das",
+      "level": "A1",
+      "en": "training",
+      "bn": "অনুশীলন, প্রশিক্ষণ"
+    },
+    {
+      "forms": [
+        "sitzen"
+      ],
+      "word": "sitzen",
+      "level": "A1",
+      "en": "to sit",
+      "bn": "বসে থাকা"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "reden"
+      ],
+      "word": "reden",
+      "level": "B1",
+      "en": "to talk",
+      "bn": "কথা বলা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viele Vereine gibt es in Deutschland ungefähr?",
+      "options": [
+        "60.000",
+        "Über 600.000",
+        "6 Millionen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"über 600.000 Vereine\"",
+        "bn": "৬,০০,০০০-এর বেশি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer führt einen Verein?",
+      "options": [
+        "Eine Firma",
+        "Die Mitglieder",
+        "Die Stadt"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"von den Mitgliedern selbst\"",
+        "bn": "সদস্যরা নিজেরাই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Der Beitrag beim Fußballverein ist meistens sehr hoch.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"oft unter 100 Euro im Jahr\"",
+        "bn": "প্রায়ই বছরে ১০০ ইউরোর কম।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum ist ein Verein gut für Zugewanderte?",
+      "options": [
+        "Man bekommt dort Arbeit.",
+        "Man findet Kontakte und übt Deutsch.",
+        "Man muss keine Steuern zahlen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine gute Möglichkeit, Kontakte zu knüpfen und Deutsch zu üben\"",
+        "bn": "পরিচিতি আর জার্মান অনুশীলন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht der Mann der Autorin?",
+      "options": [
+        "Er spielt Fußball.",
+        "Er spielt Cricket.",
+        "Er ist im Vorstand."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mein Mann spielt … Cricket in einem Verein\"",
+        "bn": "ক্রিকেট খেলে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "slug": "arztpraxis-bereitschaftsdienst",
+  "level": "B1",
+  "title": {
+    "en": "When the doctor's practice is closed",
+    "bn": "ডাক্তারের চেম্বার বন্ধ থাকলে"
+  },
+  "summary": {
+    "en": "Information about medical help outside opening hours.",
+    "bn": "চেম্বার বন্ধ থাকার সময় চিকিৎসা সহায়তার তথ্য।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Hinweis für unsere Patientinnen und Patienten",
+      "en": "Note for our patients",
+      "bn": "আমাদের রোগীদের জন্য নির্দেশনা"
+    },
+    {
+      "de": "Unsere Praxis ist vom 14. bis 25. Juli wegen Urlaub geschlossen. In dringenden Fällen wenden Sie sich bitte an unsere Vertretung, Dr. Yıldız, Marktplatz 3, Telefon 0421 55 66 70. Bitte bringen Sie Ihre Versichertenkarte und Ihre aktuelle Medikamentenliste mit.",
+      "en": "Our practice is closed for holidays from 14 to 25 July. In urgent cases please contact our stand-in, Dr Yıldız, Marktplatz 3, telephone 0421 55 66 70. Please bring your insurance card and your current list of medicines.",
+      "bn": "ছুটির কারণে ১৪ থেকে ২৫ জুলাই আমাদের চেম্বার বন্ধ থাকবে। জরুরি প্রয়োজনে আমাদের বদলি ডাক্তার ড. ইলদিজের সাথে যোগাযোগ করুন, মার্কটপ্লাৎস ৩, ফোন 0421 55 66 70। অনুগ্রহ করে বীমা কার্ড আর বর্তমান ওষুধের তালিকা সঙ্গে আনুন।"
+    },
+    {
+      "de": "Abends, nachts und am Wochenende erreichen Sie den ärztlichen Bereitschaftsdienst unter der kostenlosen Nummer 116 117. Dort hilft man Ihnen bei Krankheiten, mit denen Sie normalerweise zum Hausarzt gehen würden, zum Beispiel bei hohem Fieber oder starken Bauchschmerzen.",
+      "en": "In the evenings, at night and at weekends you can reach the out-of-hours medical service on the free number 116 117. There they help you with illnesses for which you would normally go to your GP, for example high fever or severe stomach ache.",
+      "bn": "সন্ধ্যা, রাত আর সপ্তাহান্তে বিনামূল্যের ১১৬ ১১৭ নম্বরে জরুরি চিকিৎসা সেবায় যোগাযোগ করতে পারেন। সেখানে এমন অসুখে সাহায্য করা হয় যার জন্য সাধারণত পারিবারিক ডাক্তারের কাছে যেতেন, যেমন বেশি জ্বর বা তীব্র পেটব্যথা।"
+    },
+    {
+      "de": "Bei lebensgefährlichen Notfällen, zum Beispiel bei Atemnot, Brustschmerzen oder nach einem schweren Unfall, rufen Sie sofort den Rettungsdienst unter 112.",
+      "en": "In life-threatening emergencies, for example shortness of breath, chest pain or after a serious accident, call the ambulance service immediately on 112.",
+      "bn": "প্রাণঘাতী জরুরি অবস্থায়, যেমন শ্বাসকষ্ট, বুকে ব্যথা বা গুরুতর দুর্ঘটনার পর, সঙ্গে সঙ্গে ১১২ নম্বরে অ্যাম্বুলেন্স ডাকুন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Hinweis"
+      ],
+      "word": "Hinweis",
+      "article": "der",
+      "level": "A2",
+      "en": "hint, note",
+      "bn": "ইঙ্গিত, নির্দেশনা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Patientinnen"
+      ],
+      "word": "Patientin",
+      "article": "die",
+      "level": "A1",
+      "en": "patient (female)",
+      "bn": "রোগী (মহিলা)"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Patienten"
+      ],
+      "word": "Patient",
+      "article": "der",
+      "level": "A1",
+      "en": "patient",
+      "bn": "রোগী"
+    },
+    {
+      "forms": [
+        "Praxis"
+      ],
+      "word": "Praxis",
+      "article": "die",
+      "level": "A2",
+      "en": "practice (doctor's), practice",
+      "bn": "চেম্বার, অনুশীলন"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Juli"
+      ],
+      "word": "Juli",
+      "article": "der",
+      "level": "A1",
+      "en": "July",
+      "bn": "জুলাই"
+    },
+    {
+      "forms": [
+        "wegen"
+      ],
+      "word": "wegen",
+      "level": "A2",
+      "en": "because of",
+      "bn": "কারণে"
+    },
+    {
+      "forms": [
+        "Urlaub"
+      ],
+      "word": "Urlaub",
+      "article": "der",
+      "level": "A1",
+      "en": "holiday, vacation",
+      "bn": "ছুটি"
+    },
+    {
+      "forms": [
+        "geschlossen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "dringenden"
+      ],
+      "word": "dringend",
+      "level": "A2",
+      "en": "urgent",
+      "bn": "জরুরি"
+    },
+    {
+      "forms": [
+        "Fällen"
+      ],
+      "word": "Fall",
+      "article": "der",
+      "level": "B1",
+      "en": "case, fall",
+      "bn": "ঘটনা, পতন"
+    },
+    {
+      "forms": [
+        "wenden"
+      ],
+      "word": "wenden",
+      "level": "B1",
+      "en": "to turn",
+      "bn": "ঘোরানো"
+    },
+    {
+      "forms": [
+        "bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Vertretung"
+      ],
+      "word": "Vertretung",
+      "article": "die",
+      "level": "A2",
+      "en": "representation, substitute",
+      "bn": "প্রতিনিধিত্ব, বদলি"
+    },
+    {
+      "forms": [
+        "Telefon"
+      ],
+      "word": "Telefon",
+      "article": "das",
+      "level": "A1",
+      "en": "telephone",
+      "bn": "টেলিফোন"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Versichertenkarte"
+      ],
+      "word": "Versichertenkarte",
+      "article": "die",
+      "level": "A2",
+      "en": "health insurance card",
+      "bn": "স্বাস্থ্যবীমা কার্ড"
+    },
+    {
+      "forms": [
+        "aktuelle"
+      ],
+      "word": "aktuell",
+      "level": "A2",
+      "en": "current",
+      "bn": "বর্তমান, হালনাগাদ"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "erreichen"
+      ],
+      "word": "erreichen",
+      "level": "A1",
+      "en": "to reach; to achieve",
+      "bn": "পৌঁছানো; অর্জন করা"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "kostenlosen"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "Nummer"
+      ],
+      "word": "Nummer",
+      "article": "die",
+      "level": "A1",
+      "en": "number",
+      "bn": "নম্বর"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Krankheiten"
+      ],
+      "word": "Krankheit",
+      "article": "die",
+      "level": "A1",
+      "en": "illness, disease",
+      "bn": "অসুখ, রোগ"
+    },
+    {
+      "forms": [
+        "normalerweise"
+      ],
+      "word": "normalerweise",
+      "level": "A1",
+      "en": "normally, usually",
+      "bn": "সাধারণত"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Hausarzt"
+      ],
+      "word": "Hausarzt",
+      "article": "der",
+      "level": "B1",
+      "en": "family doctor, GP (f. Hausärztin)",
+      "bn": "পারিবারিক ডাক্তার, জিপি"
+    },
+    {
+      "forms": [
+        "gehen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Fieber"
+      ],
+      "word": "Fieber",
+      "article": "das",
+      "level": "A1",
+      "en": "fever",
+      "bn": "জ্বর"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "starken"
+      ],
+      "word": "stark",
+      "level": "A2",
+      "en": "powerful, strong",
+      "bn": "শক্তিশালী"
+    },
+    {
+      "forms": [
+        "Notfällen"
+      ],
+      "word": "Notfall",
+      "article": "der",
+      "level": "A1",
+      "en": "emergency",
+      "bn": "জরুরি অবস্থা"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "schweren"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "Unfall"
+      ],
+      "word": "Unfall",
+      "article": "der",
+      "level": "A1",
+      "en": "accident",
+      "bn": "দুর্ঘটনা"
+    },
+    {
+      "forms": [
+        "rufen"
+      ],
+      "word": "rufen",
+      "level": "A2",
+      "en": "to call, to shout",
+      "bn": "ডাকা"
+    },
+    {
+      "forms": [
+        "sofort"
+      ],
+      "word": "sofort",
+      "level": "A2",
+      "en": "immediately",
+      "bn": "এখনই, সঙ্গে সঙ্গে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum ist die Praxis geschlossen?",
+      "options": [
+        "Wegen Umbau",
+        "Wegen Urlaub",
+        "Der Arzt ist krank."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"wegen Urlaub geschlossen\"",
+        "bn": "ছুটির কারণে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wohin geht man in dringenden Fällen während der Ferien?",
+      "options": [
+        "Zu Dr. Yıldız",
+        "Ins Krankenhaus",
+        "Zur Apotheke"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"wenden Sie sich bitte an unsere Vertretung, Dr. Yıldız\"",
+        "bn": "ড. ইলদিজের কাছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Nummer 116 117 kostet Geld.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"unter der kostenlosen Nummer 116 117\"",
+        "bn": "বিনামূল্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann ruft man 116 117 an?",
+      "options": [
+        "Bei hohem Fieber am Wochenende",
+        "Bei einem schweren Unfall",
+        "Um einen Termin zu machen"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "For illnesses you'd normally see your GP about, e.g. high fever.",
+        "bn": "যেমন বেশি জ্বর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht man bei Brustschmerzen?",
+      "options": [
+        "Man wartet bis Montag.",
+        "Man ruft sofort die 112 an.",
+        "Man schreibt eine E-Mail."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Bei lebensgefährlichen Notfällen … rufen Sie sofort … 112.\"",
+        "bn": "সঙ্গে সঙ্গে ১১২।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

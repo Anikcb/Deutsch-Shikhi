@@ -1,0 +1,703 @@
+{
+  "slug": "urlaub-beantragen",
+  "level": "B1",
+  "title": {
+    "en": "Asking for leave",
+    "bn": "ছুটির আবেদন"
+  },
+  "summary": {
+    "en": "An employee asks his manager for a long holiday.",
+    "bn": "একজন কর্মী তার ম্যানেজারের কাছে লম্বা ছুটির আবেদন করেন।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Liebe Frau Schneider,",
+      "en": "Dear Ms Schneider,",
+      "bn": "প্রিয় ফ্রাউ শ্নাইডার,"
+    },
+    {
+      "de": "ich möchte Sie um Urlaub vom 2. bis zum 27. Dezember bitten. Meine Schwester heiratet in Sylhet, und ich möchte bei der Hochzeit dabei sein. Da die Reise lang und teuer ist, würde ich gern vier Wochen bleiben.",
+      "en": "I would like to ask you for leave from 2 to 27 December. My sister is getting married in Sylhet and I would like to be at the wedding. As the journey is long and expensive, I would like to stay four weeks.",
+      "bn": "আমি ২ থেকে ২৭ ডিসেম্বর পর্যন্ত ছুটির আবেদন করতে চাই। সিলেটে আমার বোনের বিয়ে, আর আমি বিয়েতে উপস্থিত থাকতে চাই। যাত্রাটা দীর্ঘ আর ব্যয়বহুল বলে আমি চার সপ্তাহ থাকতে চাই।"
+    },
+    {
+      "de": "Mir ist klar, dass im Dezember viel zu tun ist. Deshalb habe ich schon mit meinem Kollegen Herrn Weber gesprochen. Er kann mich in dieser Zeit vertreten. Vor meinem Urlaub schließe ich das Projekt für die Firma Krämer ab und schreibe für Herrn Weber eine genaue Übergabe.",
+      "en": "I'm aware that there's a lot to do in December. That's why I've already spoken to my colleague Mr Weber. He can stand in for me during this time. Before my leave I will finish the project for the Krämer company and write a detailed handover for Mr Weber.",
+      "bn": "আমি জানি ডিসেম্বরে অনেক কাজ থাকে। তাই আমি ইতিমধ্যে সহকর্মী হের ভেবারের সাথে কথা বলেছি। এই সময়ে তিনি আমার কাজ সামলাতে পারবেন। ছুটির আগে আমি ক্রেমার কোম্পানির প্রজেক্টটা শেষ করব আর হের ভেবারের জন্য বিস্তারিত দায়িত্ব হস্তান্তরের নোট লিখব।"
+    },
+    {
+      "de": "Ich habe noch 26 Urlaubstage für dieses Jahr. Falls vier Wochen nicht möglich sind, könnte ich auch am 20. Dezember zurückkommen. Über eine baldige Antwort würde ich mich freuen, damit ich den Flug buchen kann.\nViele Grüße\nTanvir Ahmed",
+      "en": "I still have 26 days of leave for this year. If four weeks aren't possible, I could also come back on 20 December. I'd be glad of a reply soon so that I can book the flight.\nBest regards\nTanvir Ahmed",
+      "bn": "এ বছর আমার এখনো ২৬ দিন ছুটি বাকি আছে। চার সপ্তাহ সম্ভব না হলে ২০ ডিসেম্বরেও ফিরে আসতে পারি। শিগগির উত্তর পেলে খুশি হব, যাতে বিমানের টিকিট বুক করতে পারি।\nশুভেচ্ছা সহ\nতানভীর আহমেদ"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Urlaub"
+      ],
+      "word": "Urlaub",
+      "article": "der",
+      "level": "A1",
+      "en": "holiday, vacation",
+      "bn": "ছুটি"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Dezember"
+      ],
+      "word": "Dezember",
+      "article": "der",
+      "level": "A1",
+      "en": "December",
+      "bn": "ডিসেম্বর"
+    },
+    {
+      "forms": [
+        "bitten"
+      ],
+      "word": "bitten",
+      "level": "A2",
+      "en": "to ask (for), to request",
+      "bn": "অনুরোধ করা"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Schwester"
+      ],
+      "word": "Schwester",
+      "article": "die",
+      "level": "A1",
+      "en": "sister",
+      "bn": "বোন"
+    },
+    {
+      "forms": [
+        "heiratet"
+      ],
+      "word": "heiraten",
+      "level": "A2",
+      "en": "to marry",
+      "bn": "বিয়ে করা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Hochzeit"
+      ],
+      "word": "Hochzeit",
+      "article": "die",
+      "level": "A1",
+      "en": "wedding",
+      "bn": "বিয়ে"
+    },
+    {
+      "forms": [
+        "dabei"
+      ],
+      "word": "dabei",
+      "level": "A1",
+      "en": "with it, at the same time, there",
+      "bn": "সাথে, একই সময়ে"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "Da"
+      ],
+      "word": "da",
+      "level": "A1",
+      "en": "there, because",
+      "bn": "সেখানে, কারণ"
+    },
+    {
+      "forms": [
+        "Reise"
+      ],
+      "word": "Reise",
+      "article": "die",
+      "level": "A1",
+      "en": "trip, journey",
+      "bn": "ভ্রমণ, যাত্রা"
+    },
+    {
+      "forms": [
+        "lang"
+      ],
+      "word": "lang",
+      "level": "A1",
+      "en": "long",
+      "bn": "লম্বা"
+    },
+    {
+      "forms": [
+        "teuer"
+      ],
+      "word": "teuer",
+      "level": "A1",
+      "en": "expensive",
+      "bn": "দামি"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Wochen"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "bleiben"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "klar"
+      ],
+      "word": "klar",
+      "level": "A2",
+      "en": "clear; (adv.) of course",
+      "bn": "পরিষ্কার; অবশ্যই"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "tun"
+      ],
+      "word": "tun",
+      "level": "A1",
+      "en": "to do",
+      "bn": "করা"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "gesprochen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "dieser"
+      ],
+      "word": "dieser",
+      "level": "A1",
+      "en": "this (dieser, diese, dieses)",
+      "bn": "এই"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "vertreten"
+      ],
+      "word": "vertreten",
+      "level": "B1",
+      "en": "to represent, to stand in for",
+      "bn": "প্রতিনিধিত্ব করা, কারো বদলে কাজ করা"
+    },
+    {
+      "forms": [
+        "Vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "schließe"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "Projekt"
+      ],
+      "word": "Projekt",
+      "article": "das",
+      "level": "A2",
+      "en": "project",
+      "bn": "প্রকল্প"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Firma"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "schreibe"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "Falls"
+      ],
+      "word": "falls",
+      "level": "A2",
+      "en": "in case, if",
+      "bn": "যদি, যদি এমন হয়"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "möglich"
+      ],
+      "word": "möglich",
+      "level": "A2",
+      "en": "possible",
+      "bn": "সম্ভব"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "zurückkommen"
+      ],
+      "word": "zurückkommen",
+      "level": "A2",
+      "en": "to come back",
+      "bn": "ফিরে আসা"
+    },
+    {
+      "forms": [
+        "Über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Antwort"
+      ],
+      "word": "Antwort",
+      "article": "die",
+      "level": "A1",
+      "en": "answer",
+      "bn": "উত্তর"
+    },
+    {
+      "forms": [
+        "freuen"
+      ],
+      "word": "sich freuen",
+      "level": "A2",
+      "en": "be happy, be pleased, rejoice",
+      "bn": "খুশি হওয়া"
+    },
+    {
+      "forms": [
+        "damit"
+      ],
+      "word": "damit",
+      "level": "A2",
+      "en": "so that",
+      "bn": "যাতে"
+    },
+    {
+      "forms": [
+        "Flug"
+      ],
+      "word": "Flug",
+      "article": "der",
+      "level": "A2",
+      "en": "flight",
+      "bn": "ফ্লাইট"
+    },
+    {
+      "forms": [
+        "buchen"
+      ],
+      "word": "buchen",
+      "level": "A1",
+      "en": "to book",
+      "bn": "বুক করা"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Grüße"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum möchte Herr Ahmed Urlaub?",
+      "options": [
+        "Er zieht um.",
+        "Seine Schwester heiratet.",
+        "Er ist krank."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Schwester heiratet in Sylhet\"",
+        "bn": "বোনের বিয়ে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer vertritt ihn während des Urlaubs?",
+      "options": [
+        "Frau Schneider",
+        "Herr Weber",
+        "Niemand"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Er [Herr Weber] kann mich in dieser Zeit vertreten.\"",
+        "bn": "হের ভেবার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht er vor dem Urlaub?",
+      "options": [
+        "Er bucht ein Hotel.",
+        "Er schließt ein Projekt ab und schreibt eine Übergabe.",
+        "Er macht Überstunden."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"schließe ich das Projekt … ab und schreibe … eine genaue Übergabe\"",
+        "bn": "প্রজেক্ট শেষ আর হস্তান্তর নোট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Herr Ahmed hat keine Urlaubstage mehr.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich habe noch 26 Urlaubstage\"",
+        "bn": "২৬ দিন বাকি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum möchte er schnell eine Antwort?",
+      "options": [
+        "Damit er den Flug buchen kann",
+        "Damit seine Schwester planen kann",
+        "Weil er krank ist"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"damit ich den Flug buchen kann\"",
+        "bn": "বিমানের টিকিট বুক করতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

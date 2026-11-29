@@ -1,0 +1,791 @@
+{
+  "slug": "lebensmittel-retten",
+  "level": "B1",
+  "title": {
+    "en": "Saving food",
+    "bn": "খাবার বাঁচানো"
+  },
+  "summary": {
+    "en": "How a family throws away less food.",
+    "bn": "একটি পরিবার কীভাবে কম খাবার ফেলে দেয়।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "In Deutschland landen jedes Jahr Millionen Tonnen Lebensmittel im Müll, ein großer Teil davon in privaten Haushalten. Auch bei uns zu Hause war das früher so: Brot wurde hart, Gemüse wurde schlecht, und Reste vom Abendessen haben wir oft vergessen.",
+      "en": "In Germany millions of tonnes of food end up in the bin every year, a large part of it in private households. It used to be like that in our home too: bread went hard, vegetables went bad, and we often forgot leftovers from dinner.",
+      "bn": "জার্মানিতে প্রতি বছর লক্ষ লক্ষ টন খাবার ময়লায় যায়, তার বড় অংশ বাসাবাড়িতে। আগে আমাদের বাসায়ও এমন হতো: রুটি শক্ত হয়ে যেত, সবজি নষ্ট হতো, আর রাতের খাবারের বাকিটা প্রায়ই ভুলে যেতাম।"
+    },
+    {
+      "de": "Heute machen wir es anders. Vor dem Einkaufen schauen wir in den Kühlschrank und schreiben eine Liste. Wir kaufen lieber öfter kleine Mengen. Aus altem Brot machen wir Croutons oder Brotpudding. Und wir haben gelernt: Das Mindesthaltbarkeitsdatum bedeutet nicht, dass ein Produkt danach schlecht ist. Joghurt oder Nudeln kann man oft noch lange essen. Man sollte einfach schauen, riechen und probieren.",
+      "en": "Today we do it differently. Before shopping we look in the fridge and write a list. We prefer to buy small amounts more often. We make croutons or bread pudding from old bread. And we have learned: the best-before date doesn't mean that a product is bad after that. Yoghurt or pasta can often still be eaten for a long time. You should simply look, smell and taste.",
+      "bn": "এখন আমরা অন্যভাবে করি। কেনাকাটার আগে ফ্রিজ দেখে একটা তালিকা লিখি। আমরা বরং বারবার অল্প পরিমাণে কিনি। পুরোনো রুটি দিয়ে ক্রুটন বা রুটির পুডিং বানাই। আর শিখেছি: „সর্বনিম্ন মেয়াদ“ এর তারিখ মানে এই নয় যে এরপর পণ্যটা নষ্ট। দই বা পাস্তা প্রায়ই অনেক দিন পরেও খাওয়া যায়। শুধু দেখে, গন্ধ নিয়ে আর চেখে বুঝতে হয়।"
+    },
+    {
+      "de": "Was wir trotzdem nicht schaffen, teilen wir. In unserer Nachbarschaft gibt es einen „Fairteiler“, einen öffentlichen Kühlschrank. Dort kann jeder Lebensmittel hineinlegen oder herausnehmen – kostenlos. Bei Fleisch und Fisch ist das allerdings nicht erlaubt.",
+      "en": "What we still can't manage, we share. In our neighbourhood there is a \"Fairteiler\", a public fridge. Anyone can put food in or take it out – free of charge. However, this is not allowed for meat and fish.",
+      "bn": "যা তবুও শেষ করতে পারি না, তা ভাগ করে দিই। আমাদের পাড়ায় একটা „ফেয়ারটাইলার“ আছে, একটা সবার জন্য ফ্রিজ। যে কেউ সেখানে খাবার রাখতে বা নিতে পারে – বিনামূল্যে। তবে মাংস আর মাছের জন্য এটা অনুমোদিত নয়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "landen"
+      ],
+      "word": "landen",
+      "level": "B1",
+      "en": "to land on/in something",
+      "bn": "অবতরণ করা, গিয়ে পড়া"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "Tonnen"
+      ],
+      "word": "Tonne",
+      "article": "die",
+      "level": "B1",
+      "en": "bin, ton",
+      "bn": "ময়লার বিন, টন"
+    },
+    {
+      "forms": [
+        "Lebensmittel"
+      ],
+      "word": "Lebensmittel",
+      "article": "das",
+      "level": "A1",
+      "en": "food, groceries",
+      "bn": "খাদ্যদ্রব্য, মুদি সামগ্রী"
+    },
+    {
+      "forms": [
+        "Müll"
+      ],
+      "word": "Müll",
+      "article": "der",
+      "level": "A1",
+      "en": "rubbish, garbage",
+      "bn": "ময়লা, আবর্জনা"
+    },
+    {
+      "forms": [
+        "großer"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Teil"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "privaten"
+      ],
+      "word": "privat",
+      "level": "A2",
+      "en": "private",
+      "bn": "ব্যক্তিগত"
+    },
+    {
+      "forms": [
+        "Haushalten"
+      ],
+      "word": "Haushalt",
+      "article": "der",
+      "level": "A1",
+      "en": "household; housework",
+      "bn": "সংসার, ঘরকন্না"
+    },
+    {
+      "forms": [
+        "Auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "früher"
+      ],
+      "word": "früher",
+      "level": "A2",
+      "en": "earlier, in the past",
+      "bn": "আগে, অতীতে"
+    },
+    {
+      "forms": [
+        "so"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "Brot"
+      ],
+      "word": "Brot",
+      "article": "das",
+      "level": "A1",
+      "en": "bread",
+      "bn": "রুটি"
+    },
+    {
+      "forms": [
+        "wurde"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "hart"
+      ],
+      "word": "hart",
+      "level": "B1",
+      "en": "hard, tough",
+      "bn": "কঠিন, শক্ত"
+    },
+    {
+      "forms": [
+        "Gemüse"
+      ],
+      "word": "Gemüse",
+      "article": "das",
+      "level": "A1",
+      "en": "vegetables",
+      "bn": "শাকসবজি"
+    },
+    {
+      "forms": [
+        "schlecht"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Reste"
+      ],
+      "word": "Rest",
+      "article": "der",
+      "level": "A1",
+      "en": "rest, remainder",
+      "bn": "বাকি অংশ"
+    },
+    {
+      "forms": [
+        "Abendessen"
+      ],
+      "word": "Abendessen",
+      "article": "das",
+      "level": "A1",
+      "en": "dinner",
+      "bn": "রাতের খাবার"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "vergessen"
+      ],
+      "word": "vergessen",
+      "level": "A1",
+      "en": "to forget",
+      "bn": "ভুলে যাওয়া"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "anders"
+      ],
+      "word": "anders",
+      "level": "B1",
+      "en": "different, differently",
+      "bn": "অন্যরকম, ভিন্নভাবে"
+    },
+    {
+      "forms": [
+        "Vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "schauen"
+      ],
+      "word": "schauen",
+      "level": "A2",
+      "en": "to look",
+      "bn": "তাকানো, দেখা"
+    },
+    {
+      "forms": [
+        "Kühlschrank"
+      ],
+      "word": "Kühlschrank",
+      "article": "der",
+      "level": "A1",
+      "en": "fridge, refrigerator",
+      "bn": "ফ্রিজ"
+    },
+    {
+      "forms": [
+        "schreiben"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "Liste"
+      ],
+      "word": "Liste",
+      "article": "die",
+      "level": "A1",
+      "en": "list",
+      "bn": "তালিকা"
+    },
+    {
+      "forms": [
+        "kaufen"
+      ],
+      "word": "kaufen",
+      "level": "A1",
+      "en": "to buy (oneself something)",
+      "bn": "কেনা"
+    },
+    {
+      "forms": [
+        "lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "öfter"
+      ],
+      "word": "öfter",
+      "level": "A2",
+      "en": "more often",
+      "bn": "আরও প্রায়ই"
+    },
+    {
+      "forms": [
+        "kleine"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Mengen"
+      ],
+      "word": "Menge",
+      "article": "die",
+      "level": "A1",
+      "en": "amount, quantity",
+      "bn": "পরিমাণ"
+    },
+    {
+      "forms": [
+        "Aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "altem"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "gelernt"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "bedeutet"
+      ],
+      "word": "bedeuten",
+      "level": "B1",
+      "en": "to mean",
+      "bn": "অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "Produkt"
+      ],
+      "word": "Produkt",
+      "article": "das",
+      "level": "A1",
+      "en": "product",
+      "bn": "পণ্য"
+    },
+    {
+      "forms": [
+        "danach"
+      ],
+      "word": "danach",
+      "level": "A1",
+      "en": "after that",
+      "bn": "এরপর"
+    },
+    {
+      "forms": [
+        "Joghurt"
+      ],
+      "word": "Joghurt",
+      "article": "der",
+      "level": "A1",
+      "en": "yoghurt",
+      "bn": "দই"
+    },
+    {
+      "forms": [
+        "Nudeln"
+      ],
+      "word": "Nudel",
+      "article": "die",
+      "level": "A1",
+      "en": "noodle; (pl.) pasta",
+      "bn": "নুডলস, পাস্তা"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "essen"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "sollte"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "einfach"
+      ],
+      "word": "einfach",
+      "level": "A2",
+      "en": "easy, simple",
+      "bn": "সহজ"
+    },
+    {
+      "forms": [
+        "riechen"
+      ],
+      "word": "riechen",
+      "level": "A2",
+      "en": "to smell",
+      "bn": "গন্ধ পাওয়া, গন্ধ ছড়ানো"
+    },
+    {
+      "forms": [
+        "probieren"
+      ],
+      "word": "probieren",
+      "level": "A2",
+      "en": "try, taste",
+      "bn": "চেখে দেখা, চেষ্টা করা"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "schaffen"
+      ],
+      "word": "schaffen",
+      "level": "A2",
+      "en": "to manage, to make it",
+      "bn": "পেরে ওঠা, সফল হওয়া"
+    },
+    {
+      "forms": [
+        "teilen"
+      ],
+      "word": "teilen",
+      "level": "A1",
+      "en": "to share; to divide",
+      "bn": "ভাগ করা, শেয়ার করা"
+    },
+    {
+      "forms": [
+        "Nachbarschaft"
+      ],
+      "word": "Nachbarschaft",
+      "article": "die",
+      "level": "A2",
+      "en": "neighbourhood",
+      "bn": "পাড়া, প্রতিবেশী এলাকা"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "öffentlichen"
+      ],
+      "word": "öffentlich",
+      "level": "B1",
+      "en": "public",
+      "bn": "প্রকাশ্য, সরকারি"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "Fleisch"
+      ],
+      "word": "Fleisch",
+      "article": "das",
+      "level": "A1",
+      "en": "meat",
+      "bn": "মাংস"
+    },
+    {
+      "forms": [
+        "Fisch"
+      ],
+      "word": "Fisch",
+      "article": "der",
+      "level": "A1",
+      "en": "fish",
+      "bn": "মাছ"
+    },
+    {
+      "forms": [
+        "allerdings"
+      ],
+      "word": "allerdings",
+      "level": "B1",
+      "en": "however, admittedly",
+      "bn": "তবে, অবশ্য"
+    },
+    {
+      "forms": [
+        "erlaubt"
+      ],
+      "word": "erlauben",
+      "level": "A2",
+      "en": "to allow",
+      "bn": "অনুমতি দেওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo wird viel Essen weggeworfen?",
+      "options": [
+        "Nur in Restaurants",
+        "Auch in privaten Haushalten",
+        "Nur in Supermärkten"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"ein großer Teil davon in privaten Haushalten\"",
+        "bn": "বাসাবাড়িতেও।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht die Familie vor dem Einkaufen?",
+      "options": [
+        "Sie schaut in den Kühlschrank und schreibt eine Liste.",
+        "Sie kocht viel.",
+        "Sie ruft den Supermarkt an."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"schauen wir in den Kühlschrank und schreiben eine Liste\"",
+        "bn": "ফ্রিজ দেখে তালিকা লেখে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Nach dem Mindesthaltbarkeitsdatum muss man ein Produkt wegwerfen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "It doesn't mean the product is bad afterwards.",
+        "bn": "এরপরও প্রায়ই খাওয়া যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist ein „Fairteiler“?",
+      "options": [
+        "Ein Supermarkt",
+        "Ein öffentlicher Kühlschrank",
+        "Ein Restaurant"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einen öffentlichen Kühlschrank\"",
+        "bn": "সবার জন্য ফ্রিজ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was darf man nicht in den „Fairteiler“ legen?",
+      "options": [
+        "Brot",
+        "Gemüse",
+        "Fleisch und Fisch"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Bei Fleisch und Fisch ist das allerdings nicht erlaubt.\"",
+        "bn": "মাংস আর মাছ।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

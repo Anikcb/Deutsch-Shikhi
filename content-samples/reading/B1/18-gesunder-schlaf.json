@@ -1,0 +1,723 @@
+{
+  "slug": "gesunder-schlaf",
+  "level": "B1",
+  "title": {
+    "en": "Healthy sleep",
+    "bn": "স্বাস্থ্যকর ঘুম"
+  },
+  "summary": {
+    "en": "A magazine article with tips for sleeping better.",
+    "bn": "ভালো ঘুমের পরামর্শ নিয়ে একটি ম্যাগাজিনের লেখা।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Fast jeder dritte Erwachsene in Deutschland schläft schlecht. Die Folgen kennt man: Man ist tagsüber müde, kann sich schlecht konzentrieren und ist schneller gestresst. Langfristig kann zu wenig Schlaf auch krank machen.",
+      "en": "Almost one in three adults in Germany sleeps badly. The consequences are well known: you are tired during the day, can't concentrate well and get stressed more quickly. In the long term, too little sleep can also make you ill.",
+      "bn": "জার্মানিতে প্রায় প্রতি তিনজন প্রাপ্তবয়স্কের একজন খারাপ ঘুমায়। এর ফল সবার জানা: দিনে ক্লান্ত লাগে, মনোযোগ দিতে অসুবিধা হয়, আর দ্রুত চাপে পড়ে। দীর্ঘ মেয়াদে কম ঘুম অসুস্থও করে তুলতে পারে।"
+    },
+    {
+      "de": "Experten empfehlen, jeden Tag ungefähr zur gleichen Zeit ins Bett zu gehen und aufzustehen – auch am Wochenende. Das Schlafzimmer sollte dunkel, ruhig und eher kühl sein, ideal sind etwa 18 Grad.",
+      "en": "Experts recommend going to bed and getting up at about the same time every day – even at the weekend. The bedroom should be dark, quiet and rather cool; about 18 degrees is ideal.",
+      "bn": "বিশেষজ্ঞরা পরামর্শ দেন প্রতিদিন প্রায় একই সময়ে ঘুমাতে যাওয়া আর ওঠা – সপ্তাহান্তেও। শোবার ঘর অন্ধকার, শান্ত আর একটু ঠান্ডা হওয়া উচিত, প্রায় ১৮ ডিগ্রি আদর্শ।"
+    },
+    {
+      "de": "Eine Stunde vor dem Schlafen sollte man das Handy weglegen, denn das helle Licht des Bildschirms macht wach. Auch Kaffee am Nachmittag und schweres Essen am Abend stören den Schlaf. Besser sind ein Spaziergang, ein Buch oder ruhige Musik. Wer trotzdem wochenlang nicht gut schläft, sollte zum Arzt gehen.",
+      "en": "You should put your phone away an hour before sleeping, because the bright light of the screen keeps you awake. Coffee in the afternoon and heavy food in the evening also disturb sleep. A walk, a book or calm music are better. Anyone who still doesn't sleep well for weeks should see a doctor.",
+      "bn": "ঘুমানোর এক ঘণ্টা আগে মোবাইল সরিয়ে রাখা উচিত, কারণ পর্দার উজ্জ্বল আলো ঘুম তাড়িয়ে দেয়। বিকেলের কফি আর রাতের ভারী খাবারও ঘুমে ব্যাঘাত ঘটায়। হাঁটা, বই পড়া বা শান্ত গান ভালো। তবুও যে কয়েক সপ্তাহ ধরে ভালো ঘুমায় না, তার ডাক্তারের কাছে যাওয়া উচিত।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "dritte"
+      ],
+      "word": "dritte",
+      "level": "A1",
+      "en": "third (dritter, dritte, drittes)",
+      "bn": "তৃতীয়"
+    },
+    {
+      "forms": [
+        "Erwachsene"
+      ],
+      "word": "Erwachsene",
+      "article": "der",
+      "level": "A2",
+      "en": "adult (der/die Erwachsene)",
+      "bn": "প্রাপ্তবয়স্ক ব্যক্তি"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "schläft"
+      ],
+      "word": "schlafen",
+      "level": "A1",
+      "en": "to sleep",
+      "bn": "ঘুমানো"
+    },
+    {
+      "forms": [
+        "schlecht"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "Folgen"
+      ],
+      "word": "Folge",
+      "article": "die",
+      "level": "B1",
+      "en": "consequence, episode",
+      "bn": "পরিণাম, পর্ব"
+    },
+    {
+      "forms": [
+        "kennt"
+      ],
+      "word": "kennen",
+      "level": "A1",
+      "en": "to know (a person, a place)",
+      "bn": "চেনা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "müde"
+      ],
+      "word": "müde",
+      "level": "A1",
+      "en": "tired",
+      "bn": "ক্লান্ত"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "konzentrieren"
+      ],
+      "word": "sich konzentrieren",
+      "level": "B1",
+      "en": "to concentrate on something",
+      "bn": "কোনো কিছুতে মনোযোগ দেওয়া"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "schneller"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "gestresst"
+      ],
+      "word": "gestresst",
+      "level": "B1",
+      "en": "stressed",
+      "bn": "চাপগ্রস্ত, স্ট্রেসড"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "wenig"
+      ],
+      "word": "wenig",
+      "level": "A1",
+      "en": "little, not much",
+      "bn": "কম, অল্প"
+    },
+    {
+      "forms": [
+        "Schlaf"
+      ],
+      "word": "Schlaf",
+      "article": "der",
+      "level": "A2",
+      "en": "sleep",
+      "bn": "ঘুম"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "krank"
+      ],
+      "word": "krank",
+      "level": "A1",
+      "en": "sick, ill",
+      "bn": "অসুস্থ"
+    },
+    {
+      "forms": [
+        "machen",
+        "macht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "empfehlen"
+      ],
+      "word": "empfehlen",
+      "level": "A2",
+      "en": "to recommend",
+      "bn": "সুপারিশ করা"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "ungefähr"
+      ],
+      "word": "ungefähr",
+      "level": "A1",
+      "en": "about, approximately",
+      "bn": "প্রায়, আনুমানিক"
+    },
+    {
+      "forms": [
+        "gleichen"
+      ],
+      "word": "gleich",
+      "level": "A1",
+      "en": "same; (adv.) right away",
+      "bn": "একই; এখনই"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "Bett"
+      ],
+      "word": "Bett",
+      "article": "das",
+      "level": "A1",
+      "en": "bed",
+      "bn": "বিছানা, খাট"
+    },
+    {
+      "forms": [
+        "gehen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "Schlafzimmer"
+      ],
+      "word": "Schlafzimmer",
+      "article": "das",
+      "level": "A1",
+      "en": "bedroom",
+      "bn": "শোবার ঘর"
+    },
+    {
+      "forms": [
+        "sollte"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "dunkel"
+      ],
+      "word": "dunkel",
+      "level": "A1",
+      "en": "dark",
+      "bn": "অন্ধকার; গাঢ়"
+    },
+    {
+      "forms": [
+        "ruhig",
+        "ruhige"
+      ],
+      "word": "ruhig",
+      "level": "A1",
+      "en": "quiet, calm",
+      "bn": "শান্ত, নীরব"
+    },
+    {
+      "forms": [
+        "eher"
+      ],
+      "word": "eher",
+      "level": "A2",
+      "en": "rather, sooner",
+      "bn": "বরং, আগে"
+    },
+    {
+      "forms": [
+        "kühl"
+      ],
+      "word": "kühl",
+      "level": "A1",
+      "en": "cool",
+      "bn": "শীতল, ঠান্ডা ঠান্ডা"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "ideal"
+      ],
+      "word": "ideal",
+      "level": "A2",
+      "en": "ideal",
+      "bn": "আদর্শ"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Grad"
+      ],
+      "word": "Grad",
+      "article": "der",
+      "level": "A1",
+      "en": "degree (temperature)",
+      "bn": "ডিগ্রি (তাপমাত্রা)"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Handy"
+      ],
+      "word": "Handy",
+      "article": "das",
+      "level": "A1",
+      "en": "mobile phone",
+      "bn": "মোবাইল ফোন"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "helle"
+      ],
+      "word": "hell",
+      "level": "A1",
+      "en": "bright, light",
+      "bn": "উজ্জ্বল, আলোকিত"
+    },
+    {
+      "forms": [
+        "Licht"
+      ],
+      "word": "Licht",
+      "article": "das",
+      "level": "A1",
+      "en": "light",
+      "bn": "আলো"
+    },
+    {
+      "forms": [
+        "Bildschirms"
+      ],
+      "word": "Bildschirm",
+      "article": "der",
+      "level": "A1",
+      "en": "screen, monitor",
+      "bn": "পর্দা, মনিটর"
+    },
+    {
+      "forms": [
+        "wach"
+      ],
+      "word": "wach",
+      "level": "A2",
+      "en": "awake",
+      "bn": "জাগ্রত"
+    },
+    {
+      "forms": [
+        "Kaffee"
+      ],
+      "word": "Kaffee",
+      "article": "der",
+      "level": "A1",
+      "en": "coffee",
+      "bn": "কফি"
+    },
+    {
+      "forms": [
+        "Nachmittag"
+      ],
+      "word": "Nachmittag",
+      "article": "der",
+      "level": "A1",
+      "en": "afternoon",
+      "bn": "বিকেল"
+    },
+    {
+      "forms": [
+        "schweres"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "stören"
+      ],
+      "word": "stören",
+      "level": "B1",
+      "en": "to disturb someone",
+      "bn": "বিরক্ত করা, ব্যাঘাত ঘটানো"
+    },
+    {
+      "forms": [
+        "Besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "Spaziergang"
+      ],
+      "word": "Spaziergang",
+      "article": "der",
+      "level": "A1",
+      "en": "walk, stroll",
+      "bn": "হাঁটাহাঁটি"
+    },
+    {
+      "forms": [
+        "Buch"
+      ],
+      "word": "Buch",
+      "article": "das",
+      "level": "A1",
+      "en": "book",
+      "bn": "বই"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "word": "Arzt",
+      "article": "der",
+      "level": "A1",
+      "en": "doctor (male)",
+      "bn": "ডাক্তার (পুরুষ)"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viele Erwachsene schlafen schlecht?",
+      "options": [
+        "Jeder zehnte",
+        "Fast jeder dritte",
+        "Die Hälfte"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Fast jeder dritte Erwachsene … schläft schlecht.\"",
+        "bn": "প্রায় প্রতি তিনজনে একজন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was empfehlen Experten für das Wochenende?",
+      "options": [
+        "Lange ausschlafen",
+        "Zur gleichen Zeit aufstehen wie sonst",
+        "Nachmittags schlafen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"zur gleichen Zeit … – auch am Wochenende\"",
+        "bn": "সপ্তাহান্তেও একই সময়ে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie warm sollte das Schlafzimmer sein?",
+      "options": [
+        "Etwa 18 Grad",
+        "Etwa 24 Grad",
+        "Etwa 12 Grad"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"ideal sind etwa 18 Grad\"",
+        "bn": "প্রায় ১৮ ডিগ্রি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum soll man das Handy weglegen?",
+      "options": [
+        "Es ist zu laut.",
+        "Das helle Licht macht wach.",
+        "Es kostet Strom."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"das helle Licht des Bildschirms macht wach\"",
+        "bn": "উজ্জ্বল আলো ঘুম তাড়ায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Kaffee am Nachmittag hilft beim Einschlafen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Auch Kaffee am Nachmittag … stören den Schlaf.\"",
+        "bn": "কফি ঘুমে ব্যাঘাত ঘটায়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

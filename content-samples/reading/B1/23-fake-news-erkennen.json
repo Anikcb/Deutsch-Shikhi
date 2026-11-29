@@ -1,0 +1,752 @@
+{
+  "slug": "fake-news-erkennen",
+  "level": "B1",
+  "title": {
+    "en": "Spotting fake news",
+    "bn": "ভুয়া খবর চেনা"
+  },
+  "summary": {
+    "en": "How to tell whether a message on social media is true.",
+    "bn": "সোশ্যাল মিডিয়ার কোনো খবর সত্য কি না কীভাবে বুঝবেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Jeden Tag sehen wir auf dem Handy Hunderte von Nachrichten, Bildern und Videos. Nicht alles davon ist wahr. Manche Meldungen sind absichtlich falsch, um Menschen zu ärgern, Angst zu machen oder Geld zu verdienen. Man nennt sie „Fake News“.",
+      "en": "Every day we see hundreds of news items, pictures and videos on our phones. Not all of it is true. Some reports are deliberately false, to annoy people, frighten them or make money. They are called \"fake news\".",
+      "bn": "প্রতিদিন আমরা মোবাইলে শত শত খবর, ছবি আর ভিডিও দেখি। এর সবকিছু সত্য নয়। কিছু খবর ইচ্ছে করে ভুয়া বানানো হয়, মানুষকে রাগাতে, ভয় দেখাতে বা টাকা কামাতে। এগুলোকে „ফেক নিউজ“ বলা হয়।"
+    },
+    {
+      "de": "Bevor Sie eine Nachricht teilen, stellen Sie sich ein paar Fragen: Wer hat sie geschrieben? Gibt es eine seriöse Quelle, zum Beispiel eine bekannte Zeitung oder einen Fernsehsender? Berichten auch andere Medien darüber? Ist die Überschrift sehr dramatisch, mit vielen Ausrufezeichen? Das ist oft ein schlechtes Zeichen.",
+      "en": "Before you share a message, ask yourself a few questions: who wrote it? Is there a reliable source, for example a well-known newspaper or a TV channel? Are other media reporting on it too? Is the headline very dramatic, with lots of exclamation marks? That's often a bad sign.",
+      "bn": "কোনো খবর শেয়ার করার আগে নিজেকে কয়েকটা প্রশ্ন করুন: এটা কে লিখেছে? কোনো নির্ভরযোগ্য সূত্র আছে কি, যেমন পরিচিত পত্রিকা বা টিভি চ্যানেল? অন্য মিডিয়াও কি এ নিয়ে খবর দিচ্ছে? শিরোনাম কি খুব নাটকীয়, অনেক বিস্ময়চিহ্নসহ? এটা প্রায়ই খারাপ লক্ষণ।"
+    },
+    {
+      "de": "Auch Fotos können täuschen: Manchmal ist ein Bild echt, aber zehn Jahre alt oder aus einem anderen Land. Mit einer umgekehrten Bildersuche im Internet kann man das prüfen. Unser Tipp: Lieber einmal weniger teilen als eine falsche Information verbreiten.",
+      "en": "Photos can also be misleading: sometimes a picture is real, but ten years old or from another country. You can check this with a reverse image search on the internet. Our tip: better to share one thing less than to spread false information.",
+      "bn": "ছবিও ধোঁকা দিতে পারে: কখনো কোনো ছবি আসল, কিন্তু দশ বছর পুরোনো বা অন্য দেশের। ইন্টারনেটে উল্টো ছবি অনুসন্ধান করে এটা যাচাই করা যায়। আমাদের পরামর্শ: ভুল তথ্য ছড়ানোর চেয়ে একটা কম শেয়ার করাই ভালো।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "sehen"
+      ],
+      "word": "sehen",
+      "level": "A1",
+      "en": "to see",
+      "bn": "দেখা"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Handy"
+      ],
+      "word": "Handy",
+      "article": "das",
+      "level": "A1",
+      "en": "mobile phone",
+      "bn": "মোবাইল ফোন"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Nachrichten",
+        "Nachricht"
+      ],
+      "word": "Nachricht",
+      "article": "die",
+      "level": "A1",
+      "en": "message; (pl.) the news",
+      "bn": "বার্তা; খবর"
+    },
+    {
+      "forms": [
+        "Bildern",
+        "Bild"
+      ],
+      "word": "Bild",
+      "article": "das",
+      "level": "A1",
+      "en": "picture",
+      "bn": "ছবি"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Videos"
+      ],
+      "word": "Video",
+      "article": "das",
+      "level": "A2",
+      "en": "video",
+      "bn": "ভিডিও"
+    },
+    {
+      "forms": [
+        "Nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "wahr"
+      ],
+      "word": "wahr",
+      "level": "A2",
+      "en": "true",
+      "bn": "সত্য"
+    },
+    {
+      "forms": [
+        "Manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "Meldungen"
+      ],
+      "word": "Meldung",
+      "article": "die",
+      "level": "B1",
+      "en": "news item, report",
+      "bn": "সংবাদ, খবর"
+    },
+    {
+      "forms": [
+        "falsch",
+        "falsche"
+      ],
+      "word": "falsch",
+      "level": "A1",
+      "en": "wrong",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "ärgern"
+      ],
+      "word": "sich ärgern",
+      "level": "A2",
+      "en": "to be annoyed",
+      "bn": "বিরক্ত হওয়া"
+    },
+    {
+      "forms": [
+        "Angst"
+      ],
+      "word": "Angst",
+      "article": "die",
+      "level": "A1",
+      "en": "fear",
+      "bn": "ভয়"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "verdienen"
+      ],
+      "word": "verdienen",
+      "level": "A2",
+      "en": "earn",
+      "bn": "উপার্জন করা"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "nennt"
+      ],
+      "word": "nennen",
+      "level": "A2",
+      "en": "to name, to call",
+      "bn": "নাম বলা, উল্লেখ করা"
+    },
+    {
+      "forms": [
+        "Bevor"
+      ],
+      "word": "bevor",
+      "level": "B1",
+      "en": "before (conjunction)",
+      "bn": "আগে, তার আগে"
+    },
+    {
+      "forms": [
+        "teilen"
+      ],
+      "word": "teilen",
+      "level": "A1",
+      "en": "to share; to divide",
+      "bn": "ভাগ করা, শেয়ার করা"
+    },
+    {
+      "forms": [
+        "stellen"
+      ],
+      "word": "stellen",
+      "level": "A2",
+      "en": "to put (upright)",
+      "bn": "দাঁড় করিয়ে রাখা"
+    },
+    {
+      "forms": [
+        "Fragen"
+      ],
+      "word": "Frage",
+      "article": "die",
+      "level": "A1",
+      "en": "question",
+      "bn": "প্রশ্ন"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "geschrieben"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "Gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "seriöse"
+      ],
+      "word": "seriös",
+      "level": "B1",
+      "en": "respectable, serious",
+      "bn": "নির্ভরযোগ্য, বিশ্বস্ত"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "bekannte"
+      ],
+      "word": "bekannt",
+      "level": "A1",
+      "en": "well-known, famous",
+      "bn": "পরিচিত, বিখ্যাত"
+    },
+    {
+      "forms": [
+        "Zeitung"
+      ],
+      "word": "Zeitung",
+      "article": "die",
+      "level": "A1",
+      "en": "newspaper",
+      "bn": "খবরের কাগজ, পত্রিকা"
+    },
+    {
+      "forms": [
+        "Berichten"
+      ],
+      "word": "berichten",
+      "level": "B1",
+      "en": "to report",
+      "bn": "খবর দেওয়া, রিপোর্ট করা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "andere"
+      ],
+      "word": "andere",
+      "level": "A1",
+      "en": "other (anderer, andere, anderes)",
+      "bn": "অন্য"
+    },
+    {
+      "forms": [
+        "Medien"
+      ],
+      "word": "Medien",
+      "article": "die",
+      "level": "B1",
+      "en": "media",
+      "bn": "গণমাধ্যম"
+    },
+    {
+      "forms": [
+        "Überschrift"
+      ],
+      "word": "Überschrift",
+      "article": "die",
+      "level": "B1",
+      "en": "headline",
+      "bn": "শিরোনাম"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "schlechtes"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "Zeichen"
+      ],
+      "word": "Zeichen",
+      "article": "das",
+      "level": "A2",
+      "en": "sign, signal",
+      "bn": "চিহ্ন, সংকেত"
+    },
+    {
+      "forms": [
+        "Fotos"
+      ],
+      "word": "Foto",
+      "article": "das",
+      "level": "A1",
+      "en": "photo",
+      "bn": "ছবি, ফটো"
+    },
+    {
+      "forms": [
+        "können",
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "echt"
+      ],
+      "word": "echt",
+      "level": "A2",
+      "en": "real; (adv.) really",
+      "bn": "আসল; সত্যিই"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "zehn"
+      ],
+      "word": "zehn",
+      "level": "A1",
+      "en": "ten (10)",
+      "bn": "দশ (১০)"
+    },
+    {
+      "forms": [
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "alt"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Land"
+      ],
+      "word": "Land",
+      "article": "das",
+      "level": "A1",
+      "en": "country; countryside",
+      "bn": "দেশ; গ্রামাঞ্চল"
+    },
+    {
+      "forms": [
+        "umgekehrten"
+      ],
+      "word": "umgekehrt",
+      "level": "B1",
+      "en": "the other way round",
+      "bn": "উল্টো"
+    },
+    {
+      "forms": [
+        "Internet"
+      ],
+      "word": "Internet",
+      "article": "das",
+      "level": "A1",
+      "en": "internet",
+      "bn": "ইন্টারনেট"
+    },
+    {
+      "forms": [
+        "prüfen"
+      ],
+      "word": "prüfen",
+      "level": "B1",
+      "en": "to check, to examine",
+      "bn": "পরীক্ষা করা, যাচাই করা"
+    },
+    {
+      "forms": [
+        "Unser"
+      ],
+      "word": "unser",
+      "level": "A1",
+      "en": "our",
+      "bn": "আমাদের"
+    },
+    {
+      "forms": [
+        "Tipp"
+      ],
+      "word": "Tipp",
+      "article": "der",
+      "level": "A1",
+      "en": "tip, hint",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "Lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "Information"
+      ],
+      "word": "Information",
+      "article": "die",
+      "level": "A1",
+      "en": "information",
+      "bn": "তথ্য"
+    },
+    {
+      "forms": [
+        "verbreiten"
+      ],
+      "word": "verbreiten",
+      "level": "B1",
+      "en": "to spread",
+      "bn": "ছড়ানো"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum verbreiten manche Menschen Fake News?",
+      "options": [
+        "Aus Versehen immer",
+        "Um Angst zu machen oder Geld zu verdienen",
+        "Weil die Zeitung es will"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"um Menschen zu ärgern, Angst zu machen oder Geld zu verdienen\"",
+        "bn": "ভয় দেখাতে বা টাকা কামাতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist ein gutes Zeichen für eine wahre Nachricht?",
+      "options": [
+        "Viele Ausrufezeichen",
+        "Andere seriöse Medien berichten auch.",
+        "Sie ist sehr dramatisch."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "If other media report on it, that's a good sign.",
+        "bn": "অন্য মিডিয়াও খবর দিলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Eine dramatische Überschrift mit vielen Ausrufezeichen ist oft ein schlechtes Zeichen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Das ist oft ein schlechtes Zeichen.\"",
+        "bn": "হ্যাঁ, প্রায়ই খারাপ লক্ষণ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie kann man ein Foto prüfen?",
+      "options": [
+        "Mit einer umgekehrten Bildersuche",
+        "Man fragt einen Freund.",
+        "Man vergrößert es."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Mit einer umgekehrten Bildersuche im Internet\"",
+        "bn": "উল্টো ছবি অনুসন্ধান।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist der Tipp am Ende?",
+      "options": [
+        "Alles schnell teilen",
+        "Lieber weniger teilen",
+        "Keine Nachrichten mehr lesen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Lieber einmal weniger teilen als eine falsche Information verbreiten.\"",
+        "bn": "কম শেয়ার করা ভালো।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

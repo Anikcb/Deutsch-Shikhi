@@ -1,0 +1,427 @@
+{
+  "slug": "nachricht-vom-nachbarn",
+  "level": "A2",
+  "title": {
+    "en": "A note from the neighbour",
+    "bn": "প্রতিবেশীর চিরকুট"
+  },
+  "summary": {
+    "en": "A neighbour leaves a note about a parcel.",
+    "bn": "একজন প্রতিবেশী একটি পার্সেল নিয়ে চিরকুট রেখে যান।"
+  },
+  "textType": "message",
+  "paragraphs": [
+    {
+      "de": "Hallo Herr Islam,",
+      "en": "Hello Mr Islam,",
+      "bn": "হ্যালো হের ইসলাম,"
+    },
+    {
+      "de": "heute Vormittag war der Paketbote da. Sie waren nicht zu Hause, deshalb habe ich Ihr Paket angenommen. Es ist ziemlich groß und schwer!",
+      "en": "This morning the parcel courier came. You weren't at home, so I took your parcel. It's quite big and heavy!",
+      "bn": "আজ সকালে পার্সেলওয়ালা এসেছিল। আপনি বাসায় ছিলেন না, তাই আমি আপনার পার্সেলটা রেখে দিয়েছি। এটা বেশ বড় আর ভারী!"
+    },
+    {
+      "de": "Sie können es heute ab 18 Uhr bei mir abholen. Morgen bin ich den ganzen Tag bei der Arbeit, aber meine Tochter ist ab 14 Uhr zu Hause.",
+      "en": "You can collect it from me today from 6 pm. Tomorrow I'm at work all day, but my daughter is at home from 2 pm.",
+      "bn": "আজ সন্ধ্যা ৬টার পর আমার কাছ থেকে নিতে পারেন। কাল আমি সারাদিন অফিসে থাকব, তবে আমার মেয়ে দুপুর ২টার পর বাসায় থাকবে।"
+    },
+    {
+      "de": "Einfach bei Müller klingeln, 1. Stock rechts.\nViele Grüße\nSabine Müller",
+      "en": "Just ring at Müller, 1st floor right.\nBest wishes\nSabine Müller",
+      "bn": "শুধু ম্যুলারের বেল বাজাবেন, দোতলায় ডান দিকে।\nশুভেচ্ছা সহ\nজাবিনে ম্যুলার"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Hallo"
+      ],
+      "word": "Hallo",
+      "level": "A1",
+      "en": "hello",
+      "bn": "হ্যালো"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "Vormittag"
+      ],
+      "word": "Vormittag",
+      "article": "der",
+      "level": "A1",
+      "en": "morning (before noon)",
+      "bn": "দুপুরের আগের সময়"
+    },
+    {
+      "forms": [
+        "da"
+      ],
+      "word": "da",
+      "level": "A1",
+      "en": "there, because",
+      "bn": "সেখানে, কারণ"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Paket"
+      ],
+      "word": "Paket",
+      "article": "das",
+      "level": "A2",
+      "en": "parcel, package",
+      "bn": "পার্সেল"
+    },
+    {
+      "forms": [
+        "angenommen"
+      ],
+      "word": "annehmen",
+      "level": "B1",
+      "en": "to accept, to assume",
+      "bn": "গ্রহণ করা, ধরে নেওয়া"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "ziemlich"
+      ],
+      "word": "ziemlich",
+      "level": "A1",
+      "en": "quite, rather",
+      "bn": "বেশ, মোটামুটি"
+    },
+    {
+      "forms": [
+        "groß"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "schwer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "abholen"
+      ],
+      "word": "abholen",
+      "level": "A2",
+      "en": "to pick up, to collect",
+      "bn": "নিয়ে আসা, তুলে নেওয়া"
+    },
+    {
+      "forms": [
+        "Morgen"
+      ],
+      "word": "Morgen",
+      "article": "der",
+      "level": "A1",
+      "en": "morning",
+      "bn": "সকাল"
+    },
+    {
+      "forms": [
+        "ganzen"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Arbeit"
+      ],
+      "word": "Arbeit",
+      "article": "die",
+      "level": "A1",
+      "en": "work, job",
+      "bn": "কাজ, চাকরি"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Tochter"
+      ],
+      "word": "Tochter",
+      "article": "die",
+      "level": "A1",
+      "en": "daughter",
+      "bn": "মেয়ে, কন্যা"
+    },
+    {
+      "forms": [
+        "Einfach"
+      ],
+      "word": "einfach",
+      "level": "A2",
+      "en": "easy, simple",
+      "bn": "সহজ"
+    },
+    {
+      "forms": [
+        "klingeln"
+      ],
+      "word": "klingeln",
+      "level": "A2",
+      "en": "to ring",
+      "bn": "বেল বাজানো"
+    },
+    {
+      "forms": [
+        "Stock"
+      ],
+      "word": "Stock",
+      "article": "der",
+      "level": "A1",
+      "en": "floor, storey",
+      "bn": "তলা"
+    },
+    {
+      "forms": [
+        "rechts"
+      ],
+      "word": "rechts",
+      "level": "A1",
+      "en": "right, on the right",
+      "bn": "ডানে"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Grüße"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum hat Frau Müller das Paket?",
+      "options": [
+        "Herr Islam war nicht zu Hause.",
+        "Es war für sie.",
+        "Der Paketbote hat sich geirrt."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Sie waren nicht zu Hause, deshalb habe ich Ihr Paket angenommen.\"",
+        "bn": "হের ইসলাম বাসায় ছিলেন না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Das Paket ist klein und leicht.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Es ist ziemlich groß und schwer!\"",
+        "bn": "পার্সেলটা বড় আর ভারী।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann kann Herr Islam das Paket heute holen?",
+      "options": [
+        "Ab 14 Uhr",
+        "Ab 18 Uhr",
+        "Den ganzen Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"heute ab 18 Uhr\"",
+        "bn": "আজ সন্ধ্যা ৬টার পর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer ist morgen ab 14 Uhr zu Hause?",
+      "options": [
+        "Frau Müller",
+        "Die Tochter von Frau Müller",
+        "Der Paketbote"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"meine Tochter ist ab 14 Uhr zu Hause\"",
+        "bn": "ম্যুলারের মেয়ে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo wohnt Frau Müller?",
+      "options": [
+        "Im Erdgeschoss",
+        "Im 1. Stock rechts",
+        "Im 2. Stock links"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"1. Stock rechts\"",
+        "bn": "দোতলায় ডান দিকে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

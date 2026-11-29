@@ -1,0 +1,688 @@
+{
+  "slug": "dialekte-in-deutschland",
+  "level": "B1",
+  "title": {
+    "en": "Dialects in Germany",
+    "bn": "জার্মানির আঞ্চলিক ভাষা"
+  },
+  "summary": {
+    "en": "A learner is surprised by German dialects.",
+    "bn": "একজন শিক্ষার্থী জার্মান আঞ্চলিক ভাষায় অবাক হয়।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Nach zwei Jahren Deutschkurs in Dhaka dachte ich, dass ich ganz gut Deutsch verstehe. Dann habe ich eine Stelle in einem kleinen Dorf in Bayern bekommen. Am ersten Tag sagte mein Kollege: „Griaß di! Mogst an Kaffee?“ Ich habe kein Wort verstanden.",
+      "en": "After two years of German courses in Dhaka, I thought I understood German quite well. Then I got a job in a small village in Bavaria. On the first day my colleague said: \"Griaß di! Mogst an Kaffee?\" I didn't understand a word.",
+      "bn": "ঢাকায় দুই বছর জার্মান কোর্স করার পর ভেবেছিলাম আমি বেশ ভালো জার্মান বুঝি। তারপর বাভারিয়ার একটা ছোট গ্রামে চাকরি পেলাম। প্রথম দিন আমার সহকর্মী বলল: „গ্রিয়াস দি! মগস্ট আন কাফে?“ আমি একটা শব্দও বুঝিনি।"
+    },
+    {
+      "de": "Er meinte: „Grüß dich! Möchtest du einen Kaffee?“ In Deutschland gibt es viele Dialekte, zum Beispiel Bairisch, Schwäbisch, Sächsisch oder Plattdeutsch im Norden. Manche Wörter sind ganz anders: In Bayern sagt man „Semmel“ statt „Brötchen“, in Berlin „Schrippe“.",
+      "en": "He meant: \"Hi! Would you like a coffee?\" In Germany there are many dialects, for example Bavarian, Swabian, Saxon or Low German in the north. Some words are completely different: in Bavaria they say \"Semmel\" instead of \"Brötchen\", in Berlin \"Schrippe\".",
+      "bn": "সে বলতে চেয়েছিল: „হ্যালো! কফি খাবে?“ জার্মানিতে অনেক আঞ্চলিক ভাষা আছে, যেমন বাভারীয়, শোয়াবীয়, স্যাক্সন বা উত্তরে প্লাটডয়েচ। কিছু শব্দ একদম আলাদা: বাভারিয়ায় „ব্রোটশেন“ (ছোট রুটি)-কে বলে „জেমেল“, বার্লিনে „শ্রিপে“।"
+    },
+    {
+      "de": "Zum Glück sprechen fast alle Menschen auch Hochdeutsch, wenn man sie darum bittet. Inzwischen verstehe ich meine Kollegen viel besser und sage selbst manchmal „Servus“. Meine Freunde in Hamburg lachen darüber. Ich habe gelernt: Ein Dialekt ist kein falsches Deutsch, sondern ein Stück Heimat.",
+      "en": "Fortunately almost everyone also speaks standard German if you ask them to. In the meantime I understand my colleagues much better and sometimes say \"Servus\" myself. My friends in Hamburg laugh about it. I have learned: a dialect is not wrong German, but a piece of home.",
+      "bn": "সৌভাগ্যবশত অনুরোধ করলে প্রায় সবাই প্রমিত জার্মানও বলে। এখন আমি সহকর্মীদের অনেক ভালো বুঝি, আর মাঝে মাঝে নিজেও „সারভুস“ বলি। হামবুর্গে আমার বন্ধুরা এ নিয়ে হাসে। আমি শিখেছি: আঞ্চলিক ভাষা ভুল জার্মান নয়, বরং জন্মভূমির একটা অংশ।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "Deutschkurs"
+      ],
+      "word": "Deutschkurs",
+      "article": "der",
+      "level": "A1",
+      "en": "German course",
+      "bn": "জার্মান কোর্স"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "dachte"
+      ],
+      "word": "denken",
+      "level": "A1",
+      "en": "to think",
+      "bn": "চিন্তা করা, ভাবা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "ganz"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "verstehe",
+        "verstanden"
+      ],
+      "word": "verstehen",
+      "level": "A1",
+      "en": "to understand",
+      "bn": "বোঝা"
+    },
+    {
+      "forms": [
+        "Dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Dorf"
+      ],
+      "word": "Dorf",
+      "article": "das",
+      "level": "A2",
+      "en": "village",
+      "bn": "গ্রাম"
+    },
+    {
+      "forms": [
+        "bekommen"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "sagte",
+        "sagt",
+        "sage"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Kollege",
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Kaffee"
+      ],
+      "word": "Kaffee",
+      "article": "der",
+      "level": "A1",
+      "en": "coffee",
+      "bn": "কফি"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Wort",
+        "Wörter"
+      ],
+      "word": "Wort",
+      "article": "das",
+      "level": "A1",
+      "en": "word",
+      "bn": "শব্দ"
+    },
+    {
+      "forms": [
+        "meinte",
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Möchtest"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Dialekte",
+        "Dialekt"
+      ],
+      "word": "Dialekt",
+      "article": "der",
+      "level": "A2",
+      "en": "dialect",
+      "bn": "আঞ্চলিক ভাষা"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "anders"
+      ],
+      "word": "anders",
+      "level": "B1",
+      "en": "different, differently",
+      "bn": "অন্যরকম, ভিন্নভাবে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "statt"
+      ],
+      "word": "statt",
+      "level": "A2",
+      "en": "instead of",
+      "bn": "-এর বদলে"
+    },
+    {
+      "forms": [
+        "Brötchen"
+      ],
+      "word": "Brötchen",
+      "article": "das",
+      "level": "A1",
+      "en": "bread roll",
+      "bn": "ছোট রুটি (বান)"
+    },
+    {
+      "forms": [
+        "Glück"
+      ],
+      "word": "Glück",
+      "article": "das",
+      "level": "A1",
+      "en": "luck; happiness",
+      "bn": "ভাগ্য; সুখ"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "darum"
+      ],
+      "word": "darum",
+      "level": "B1",
+      "en": "therefore, that's why",
+      "bn": "সেজন্য, তাই"
+    },
+    {
+      "forms": [
+        "bittet"
+      ],
+      "word": "bitten",
+      "level": "A2",
+      "en": "to ask (for), to request",
+      "bn": "অনুরোধ করা"
+    },
+    {
+      "forms": [
+        "Inzwischen"
+      ],
+      "word": "inzwischen",
+      "level": "A2",
+      "en": "meanwhile, by now",
+      "bn": "ইতিমধ্যে"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "lachen"
+      ],
+      "word": "lachen",
+      "level": "A1",
+      "en": "to laugh",
+      "bn": "হাসা"
+    },
+    {
+      "forms": [
+        "gelernt"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "falsches"
+      ],
+      "word": "falsch",
+      "level": "A1",
+      "en": "wrong",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "sondern"
+      ],
+      "word": "sondern",
+      "level": "A2",
+      "en": "but (rather)",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "Stück"
+      ],
+      "word": "Stück",
+      "article": "das",
+      "level": "A1",
+      "en": "piece",
+      "bn": "টুকরা"
+    },
+    {
+      "forms": [
+        "Heimat"
+      ],
+      "word": "Heimat",
+      "article": "die",
+      "level": "A1",
+      "en": "home, home country",
+      "bn": "জন্মভূমি, নিজের দেশ"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo arbeitet der Autor?",
+      "options": [
+        "In Hamburg",
+        "In einem Dorf in Bayern",
+        "In Dhaka"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine Stelle in einem kleinen Dorf in Bayern\"",
+        "bn": "বাভারিয়ার একটা গ্রামে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bedeutet „Mogst an Kaffee?“",
+      "options": [
+        "Wo ist der Kaffee?",
+        "Möchtest du einen Kaffee?",
+        "Der Kaffee ist kalt."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "He meant: \"Möchtest du einen Kaffee?\"",
+        "bn": "কফি খাবে?"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie sagt man in Berlin zu einem Brötchen?",
+      "options": [
+        "Semmel",
+        "Schrippe",
+        "Servus"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in Berlin „Schrippe“\"",
+        "bn": "শ্রিপে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die meisten Menschen können nur Dialekt sprechen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"fast alle Menschen [sprechen] auch Hochdeutsch\"",
+        "bn": "প্রায় সবাই প্রমিত জার্মানও বলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat der Autor über Dialekte gelernt?",
+      "options": [
+        "Sie sind falsches Deutsch.",
+        "Sie sind ein Stück Heimat.",
+        "Man sollte sie nicht lernen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ein Dialekt ist kein falsches Deutsch, sondern ein Stück Heimat.\"",
+        "bn": "জন্মভূমির অংশ।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

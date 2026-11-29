@@ -1,0 +1,736 @@
+{
+  "slug": "ramadan-im-buero",
+  "level": "B1",
+  "title": {
+    "en": "Ramadan at work",
+    "bn": "অফিসে রমজান"
+  },
+  "summary": {
+    "en": "An employee explains how she manages fasting at work.",
+    "bn": "একজন কর্মী অফিসে রোজা রাখার অভিজ্ঞতা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Seit fünf Jahren arbeite ich als Buchhalterin in einer Firma in Frankfurt. Im Ramadan faste ich von morgens früh bis zum Sonnenuntergang. Im Sommer sind das in Deutschland manchmal über 17 Stunden – viel länger als in Bangladesch.",
+      "en": "I have been working as an accountant in a company in Frankfurt for five years. During Ramadan I fast from early morning until sunset. In summer that's sometimes over 17 hours in Germany – much longer than in Bangladesh.",
+      "bn": "পাঁচ বছর ধরে আমি ফ্রাঙ্কফুর্টের একটা কোম্পানিতে হিসাবরক্ষক হিসেবে কাজ করছি। রমজানে আমি ভোর থেকে সূর্যাস্ত পর্যন্ত রোজা রাখি। গ্রীষ্মে জার্মানিতে এটা কখনো ১৭ ঘণ্টার বেশি – বাংলাদেশের চেয়ে অনেক লম্বা।"
+    },
+    {
+      "de": "Am Anfang wusste ich nicht, ob ich mit meinem Chef darüber sprechen soll. Dann habe ich es einfach erklärt. Er war sehr verständnisvoll. Im Ramadan darf ich früher anfangen und früher nach Hause gehen. Wichtige Besprechungen legen wir möglichst auf den Vormittag, wenn ich noch fit bin.",
+      "en": "At first I didn't know whether I should talk to my boss about it. Then I just explained it. He was very understanding. During Ramadan I'm allowed to start earlier and go home earlier. We try to put important meetings in the morning, when I'm still fresh.",
+      "bn": "শুরুতে জানতাম না বসের সাথে এ নিয়ে কথা বলব কি না। তারপর সহজভাবে ব্যাখ্যা করলাম। উনি খুব সহানুভূতিশীল ছিলেন। রমজানে আমি আগে কাজ শুরু করে আগে বাসায় যেতে পারি। জরুরি মিটিংগুলো আমরা যতটা সম্ভব সকালে রাখি, যখন আমি সতেজ থাকি।"
+    },
+    {
+      "de": "Meine Kollegen waren neugierig und haben viele Fragen gestellt: „Darfst du wirklich kein Wasser trinken?“ Am Ende des Monats habe ich zum Eid süße Speisen ins Büro mitgebracht. Jetzt fragen sie jedes Jahr, wann der Ramadan beginnt, und freuen sich schon auf meine Süßigkeiten.",
+      "en": "My colleagues were curious and asked lots of questions: \"Are you really not allowed to drink water?\" At the end of the month I brought sweet dishes to the office for Eid. Now they ask every year when Ramadan begins and are already looking forward to my sweets.",
+      "bn": "সহকর্মীরা কৌতূহলী ছিল আর অনেক প্রশ্ন করেছিল: „তুমি কি সত্যিই পানিও খেতে পারো না?“ মাসের শেষে ঈদ উপলক্ষে আমি অফিসে মিষ্টি খাবার নিয়ে গিয়েছিলাম। এখন তারা প্রতি বছর জিজ্ঞেস করে রমজান কবে শুরু, আর আমার মিষ্টির অপেক্ষায় থাকে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "fünf"
+      ],
+      "word": "fünf",
+      "level": "A1",
+      "en": "five (5)",
+      "bn": "পাঁচ (৫)"
+    },
+    {
+      "forms": [
+        "Jahren",
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Firma"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "morgens"
+      ],
+      "word": "morgens",
+      "level": "A1",
+      "en": "in the morning",
+      "bn": "সকালে"
+    },
+    {
+      "forms": [
+        "früh"
+      ],
+      "word": "früh",
+      "level": "A1",
+      "en": "early",
+      "bn": "সকাল সকাল, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Sonnenuntergang"
+      ],
+      "word": "Sonnenuntergang",
+      "article": "der",
+      "level": "A2",
+      "en": "sunset",
+      "bn": "সূর্যাস্ত"
+    },
+    {
+      "forms": [
+        "Sommer"
+      ],
+      "word": "Sommer",
+      "article": "der",
+      "level": "A1",
+      "en": "summer",
+      "bn": "গ্রীষ্মকাল"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Stunden"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "wusste"
+      ],
+      "word": "wissen",
+      "level": "A1",
+      "en": "to know (a fact)",
+      "bn": "জানা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Chef"
+      ],
+      "word": "Chef",
+      "article": "der",
+      "level": "A1",
+      "en": "boss (male)",
+      "bn": "বস (পুরুষ)"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "soll"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "Dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "einfach"
+      ],
+      "word": "einfach",
+      "level": "A2",
+      "en": "easy, simple",
+      "bn": "সহজ"
+    },
+    {
+      "forms": [
+        "erklärt"
+      ],
+      "word": "erklären",
+      "level": "A2",
+      "en": "explain",
+      "bn": "ব্যাখ্যা করা"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "verständnisvoll"
+      ],
+      "word": "verständnisvoll",
+      "level": "B1",
+      "en": "understanding (adj.)",
+      "bn": "সহানুভূতিশীল"
+    },
+    {
+      "forms": [
+        "darf",
+        "Darfst"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "früher"
+      ],
+      "word": "früher",
+      "level": "A2",
+      "en": "earlier, in the past",
+      "bn": "আগে, অতীতে"
+    },
+    {
+      "forms": [
+        "anfangen"
+      ],
+      "word": "anfangen",
+      "level": "A1",
+      "en": "to begin, to start",
+      "bn": "শুরু করা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "gehen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Wichtige"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "Besprechungen"
+      ],
+      "word": "Besprechung",
+      "article": "die",
+      "level": "A2",
+      "en": "meeting, discussion",
+      "bn": "মিটিং, আলোচনা"
+    },
+    {
+      "forms": [
+        "legen"
+      ],
+      "word": "legen",
+      "level": "A2",
+      "en": "to lay, to put (down flat)",
+      "bn": "শুইয়ে রাখা, রাখা"
+    },
+    {
+      "forms": [
+        "möglichst"
+      ],
+      "word": "möglichst",
+      "level": "B1",
+      "en": "as ... as possible",
+      "bn": "যতটা সম্ভব"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Vormittag"
+      ],
+      "word": "Vormittag",
+      "article": "der",
+      "level": "A1",
+      "en": "morning (before noon)",
+      "bn": "দুপুরের আগের সময়"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "neugierig"
+      ],
+      "word": "neugierig",
+      "level": "A2",
+      "en": "curious",
+      "bn": "কৌতূহলী"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Fragen"
+      ],
+      "word": "Frage",
+      "article": "die",
+      "level": "A1",
+      "en": "question",
+      "bn": "প্রশ্ন"
+    },
+    {
+      "forms": [
+        "gestellt"
+      ],
+      "word": "stellen",
+      "level": "A2",
+      "en": "to put (upright)",
+      "bn": "দাঁড় করিয়ে রাখা"
+    },
+    {
+      "forms": [
+        "wirklich"
+      ],
+      "word": "wirklich",
+      "level": "A1",
+      "en": "really",
+      "bn": "সত্যিই"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "word": "Wasser",
+      "article": "das",
+      "level": "A1",
+      "en": "water",
+      "bn": "পানি"
+    },
+    {
+      "forms": [
+        "trinken"
+      ],
+      "word": "trinken",
+      "level": "A1",
+      "en": "to drink",
+      "bn": "পান করা"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "Monats"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "süße"
+      ],
+      "word": "süß",
+      "level": "A1",
+      "en": "sweet",
+      "bn": "মিষ্টি"
+    },
+    {
+      "forms": [
+        "Büro"
+      ],
+      "word": "Büro",
+      "article": "das",
+      "level": "A1",
+      "en": "office",
+      "bn": "অফিস"
+    },
+    {
+      "forms": [
+        "mitgebracht"
+      ],
+      "word": "mitbringen",
+      "level": "A1",
+      "en": "to bring along",
+      "bn": "সাথে করে আনা"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "wann"
+      ],
+      "word": "wann",
+      "level": "A1",
+      "en": "when",
+      "bn": "কখন"
+    },
+    {
+      "forms": [
+        "beginnt"
+      ],
+      "word": "beginnen",
+      "level": "A1",
+      "en": "to begin, to start",
+      "bn": "শুরু করা"
+    },
+    {
+      "forms": [
+        "freuen"
+      ],
+      "word": "sich freuen",
+      "level": "A2",
+      "en": "be happy, be pleased, rejoice",
+      "bn": "খুশি হওয়া"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was ist die Autorin von Beruf?",
+      "options": [
+        "Lehrerin",
+        "Buchhalterin",
+        "Ärztin"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"als Buchhalterin\"",
+        "bn": "হিসাবরক্ষক।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum ist das Fasten in Deutschland im Sommer schwerer?",
+      "options": [
+        "Die Tage sind sehr lang.",
+        "Es ist sehr heiß.",
+        "Es gibt kein Essen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"manchmal über 17 Stunden\"",
+        "bn": "দিন অনেক লম্বা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie hat der Chef reagiert?",
+      "options": [
+        "Er war verständnisvoll.",
+        "Er war dagegen.",
+        "Er hat nichts gesagt."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Er war sehr verständnisvoll.\"",
+        "bn": "সহানুভূতিশীল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Im Ramadan sind wichtige Besprechungen am Nachmittag.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wichtige Besprechungen legen wir möglichst auf den Vormittag\"",
+        "bn": "সকালে রাখা হয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat sie zum Eid mitgebracht?",
+      "options": [
+        "Blumen",
+        "Süße Speisen",
+        "Geschenke"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"habe ich zum Eid süße Speisen ins Büro mitgebracht\"",
+        "bn": "মিষ্টি খাবার।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

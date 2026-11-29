@@ -1,0 +1,522 @@
+{
+  "slug": "minijob-im-cafe",
+  "level": "A2",
+  "title": {
+    "en": "Part-time job in a café",
+    "bn": "ক্যাফেতে খণ্ডকালীন চাকরি"
+  },
+  "summary": {
+    "en": "A café is looking for help at the weekend.",
+    "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের লোক খুঁজছে।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Café Sonnenschein sucht Aushilfe (m/w/d) für das Wochenende!",
+      "en": "Café Sonnenschein is looking for a temp (m/f/d) for the weekend!",
+      "bn": "ক্যাফে সনেনশাইন সপ্তাহান্তের জন্য একজন অস্থায়ী কর্মী (ছেলে/মেয়ে/অন্যান্য) খুঁজছে!"
+    },
+    {
+      "de": "Arbeitszeit: Samstag und Sonntag, 8 bis 14 Uhr\nLohn: 13,50 Euro pro Stunde plus Trinkgeld",
+      "en": "Working hours: Saturday and Sunday, 8 am to 2 pm\nPay: €13.50 per hour plus tips",
+      "bn": "কাজের সময়: শনি ও রবিবার, সকাল ৮টা থেকে দুপুর ২টা\nবেতন: ঘণ্টায় ১৩,৫০ ইউরো, সাথে বখশিশ"
+    },
+    {
+      "de": "Ihre Aufgaben: Gäste bedienen, Kaffee kochen, Tische abräumen und die Kasse machen.",
+      "en": "Your tasks: serving guests, making coffee, clearing tables and working the till.",
+      "bn": "আপনার কাজ: অতিথিদের সেবা করা, কফি বানানো, টেবিল পরিষ্কার করা আর ক্যাশ সামলানো।"
+    },
+    {
+      "de": "Das bringen Sie mit: Sie sind freundlich, pünktlich und sprechen gut Deutsch. Erfahrung ist nicht nötig, wir zeigen Ihnen alles.",
+      "en": "What you bring: you are friendly, punctual and speak good German. Experience is not necessary – we will show you everything.",
+      "bn": "আপনার যা থাকা দরকার: আপনি বন্ধুসুলভ, সময়নিষ্ঠ আর ভালো জার্মান বলেন। অভিজ্ঞতা লাগবে না, আমরা সব শিখিয়ে দেব।"
+    },
+    {
+      "de": "Interesse? Kommen Sie einfach vorbei oder schreiben Sie eine kurze E-Mail an jobs@cafe-sonnenschein.de.",
+      "en": "Interested? Just drop by or write a short email to jobs@cafe-sonnenschein.de.",
+      "bn": "আগ্রহী? সরাসরি চলে আসুন বা jobs@cafe-sonnenschein.de ঠিকানায় একটা ছোট ইমেইল লিখুন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Café"
+      ],
+      "word": "Café",
+      "article": "das",
+      "level": "A1",
+      "en": "café",
+      "bn": "ক্যাফে"
+    },
+    {
+      "forms": [
+        "sucht"
+      ],
+      "word": "suchen",
+      "level": "A1",
+      "en": "to look for, to search",
+      "bn": "খোঁজা"
+    },
+    {
+      "forms": [
+        "Aushilfe"
+      ],
+      "word": "Aushilfe",
+      "article": "die",
+      "level": "A2",
+      "en": "temporary help, temp",
+      "bn": "অস্থায়ী সহকারী"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "Arbeitszeit"
+      ],
+      "word": "Arbeitszeit",
+      "article": "die",
+      "level": "A1",
+      "en": "working hours",
+      "bn": "কাজের সময়"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Lohn"
+      ],
+      "word": "Lohn",
+      "article": "der",
+      "level": "A2",
+      "en": "wage",
+      "bn": "মজুরি"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "Trinkgeld"
+      ],
+      "word": "Trinkgeld",
+      "article": "das",
+      "level": "A1",
+      "en": "tip",
+      "bn": "বকশিশ"
+    },
+    {
+      "forms": [
+        "Aufgaben"
+      ],
+      "word": "Aufgabe",
+      "article": "die",
+      "level": "A2",
+      "en": "task; exercise",
+      "bn": "দায়িত্ব; অনুশীলনী"
+    },
+    {
+      "forms": [
+        "bedienen"
+      ],
+      "word": "bedienen",
+      "level": "A2",
+      "en": "to serve (customers)",
+      "bn": "পরিবেশন করা, সেবা দেওয়া"
+    },
+    {
+      "forms": [
+        "Kaffee"
+      ],
+      "word": "Kaffee",
+      "article": "der",
+      "level": "A1",
+      "en": "coffee",
+      "bn": "কফি"
+    },
+    {
+      "forms": [
+        "kochen"
+      ],
+      "word": "kochen",
+      "level": "A1",
+      "en": "to cook; to boil",
+      "bn": "রান্না করা; ফোটানো"
+    },
+    {
+      "forms": [
+        "Tische"
+      ],
+      "word": "Tisch",
+      "article": "der",
+      "level": "A1",
+      "en": "table",
+      "bn": "টেবিল"
+    },
+    {
+      "forms": [
+        "Kasse"
+      ],
+      "word": "Kasse",
+      "article": "die",
+      "level": "A2",
+      "en": "till, checkout",
+      "bn": "ক্যাশ কাউন্টার"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "freundlich"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "pünktlich"
+      ],
+      "word": "pünktlich",
+      "level": "A2",
+      "en": "punctual",
+      "bn": "সময়মতো"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "Erfahrung"
+      ],
+      "word": "Erfahrung",
+      "article": "die",
+      "level": "A2",
+      "en": "experience",
+      "bn": "অভিজ্ঞতা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "nötig"
+      ],
+      "word": "nötig",
+      "level": "A2",
+      "en": "necessary",
+      "bn": "প্রয়োজনীয়"
+    },
+    {
+      "forms": [
+        "zeigen"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "Interesse"
+      ],
+      "word": "Interesse",
+      "article": "das",
+      "level": "A2",
+      "en": "interest",
+      "bn": "আগ্রহ"
+    },
+    {
+      "forms": [
+        "Kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "einfach"
+      ],
+      "word": "einfach",
+      "level": "A2",
+      "en": "easy, simple",
+      "bn": "সহজ"
+    },
+    {
+      "forms": [
+        "vorbei"
+      ],
+      "word": "vorbei",
+      "level": "A2",
+      "en": "past, over",
+      "bn": "পার হয়ে, শেষ"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "schreiben"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "kurze"
+      ],
+      "word": "kurz",
+      "level": "A1",
+      "en": "short",
+      "bn": "ছোট, খাটো"
+    },
+    {
+      "forms": [
+        "E-Mail"
+      ],
+      "word": "E-Mail",
+      "article": "die",
+      "level": "A1",
+      "en": "e-mail",
+      "bn": "ই-মেইল"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann arbeitet man im Café?",
+      "options": [
+        "Montag bis Freitag",
+        "Samstag und Sonntag",
+        "Nur abends"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Samstag und Sonntag, 8 bis 14 Uhr\"",
+        "bn": "শনি ও রবিবার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man bekommt nur 13,50 Euro pro Stunde, kein Trinkgeld.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"13,50 Euro pro Stunde plus Trinkgeld\"",
+        "bn": "বেতনের সাথে বখশিশও পাওয়া যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist keine Aufgabe?",
+      "options": [
+        "Kaffee kochen",
+        "Kuchen backen",
+        "Die Kasse machen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Baking cake is not on the list.",
+        "bn": "কেক বানানো কাজের তালিকায় নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Braucht man Erfahrung?",
+      "options": [
+        "Ja, zwei Jahre.",
+        "Nein.",
+        "Nur in einem Café."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Erfahrung ist nicht nötig\"",
+        "bn": "অভিজ্ঞতা লাগবে না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie kann man sich bewerben?",
+      "options": [
+        "Nur per Telefon",
+        "Vorbeikommen oder eine E-Mail schreiben",
+        "Einen Brief schicken"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Kommen Sie einfach vorbei oder schreiben Sie eine kurze E-Mail\"",
+        "bn": "সরাসরি আসা বা ইমেইল।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

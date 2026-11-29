@@ -1,0 +1,460 @@
+{
+  "slug": "fitnessstudio-angebot",
+  "level": "A2",
+  "title": {
+    "en": "Gym offer",
+    "bn": "জিমের অফার"
+  },
+  "summary": {
+    "en": "A new gym advertises its prices and courses.",
+    "bn": "একটি নতুন জিম তাদের দাম আর ক্লাসের বিজ্ঞাপন দেয়।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "FitPoint – jetzt neu in der Bahnhofstraße!",
+      "en": "FitPoint – now new on Bahnhofstraße!",
+      "bn": "ফিটপয়েন্ট – এখন বানহফস্ট্রাসেতে নতুন!"
+    },
+    {
+      "de": "Geöffnet: Montag bis Freitag 6 bis 23 Uhr, Samstag und Sonntag 8 bis 20 Uhr",
+      "en": "Open: Monday to Friday 6 am to 11 pm, Saturday and Sunday 8 am to 8 pm",
+      "bn": "খোলা: সোমবার থেকে শুক্রবার সকাল ৬টা থেকে রাত ১১টা, শনি ও রবিবার সকাল ৮টা থেকে রাত ৮টা"
+    },
+    {
+      "de": "Normaler Preis: 29,90 Euro im Monat. Für Schüler und Studenten nur 19,90 Euro. Wer im Oktober kommt, bezahlt den ersten Monat nicht!",
+      "en": "Normal price: €29.90 a month. For pupils and students only €19.90. If you join in October, you don't pay for the first month!",
+      "bn": "সাধারণ দাম: মাসে ২৯,৯০ ইউরো। স্কুল ও বিশ্ববিদ্যালয়ের ছাত্রছাত্রীদের জন্য মাত্র ১৯,৯০ ইউরো। অক্টোবরে ভর্তি হলে প্রথম মাসের টাকা লাগবে না!"
+    },
+    {
+      "de": "Kurse: Yoga, Rückentraining und Zumba – alle Kurse sind im Preis inklusive. Duschen und Handtücher gibt es auch. Der Vertrag läuft mindestens zwölf Monate.",
+      "en": "Courses: yoga, back training and Zumba – all courses are included in the price. There are also showers and towels. The contract runs for at least twelve months.",
+      "bn": "ক্লাস: যোগব্যায়াম, পিঠের ব্যায়াম আর জুম্বা – সব ক্লাস দামের মধ্যে। গোসলের ব্যবস্থা আর তোয়ালেও আছে। চুক্তি কমপক্ষে বারো মাসের।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "neu"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Geöffnet"
+      ],
+      "word": "öffnen",
+      "level": "A1",
+      "en": "to open",
+      "bn": "খোলা"
+    },
+    {
+      "forms": [
+        "Montag"
+      ],
+      "word": "Montag",
+      "article": "der",
+      "level": "A1",
+      "en": "Monday",
+      "bn": "সোমবার"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Freitag"
+      ],
+      "word": "Freitag",
+      "article": "der",
+      "level": "A1",
+      "en": "Friday",
+      "bn": "শুক্রবার"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "Normaler"
+      ],
+      "word": "normal",
+      "level": "A1",
+      "en": "normal",
+      "bn": "স্বাভাবিক"
+    },
+    {
+      "forms": [
+        "Preis"
+      ],
+      "word": "Preis",
+      "article": "der",
+      "level": "A1",
+      "en": "price",
+      "bn": "দাম"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Monat",
+        "Monate"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Schüler"
+      ],
+      "word": "Schüler",
+      "article": "der",
+      "level": "A1",
+      "en": "pupil (male)",
+      "bn": "ছাত্র (স্কুলের)"
+    },
+    {
+      "forms": [
+        "Studenten"
+      ],
+      "word": "Student",
+      "article": "der",
+      "level": "A1",
+      "en": "student (male)",
+      "bn": "ছাত্র (বিশ্ববিদ্যালয়ের)"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "Oktober"
+      ],
+      "word": "Oktober",
+      "article": "der",
+      "level": "A1",
+      "en": "October",
+      "bn": "অক্টোবর"
+    },
+    {
+      "forms": [
+        "kommt"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "Yoga"
+      ],
+      "word": "Yoga",
+      "article": "der",
+      "level": "A1",
+      "en": "yoga",
+      "bn": "যোগব্যায়াম"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Kurse"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "inklusive"
+      ],
+      "word": "inklusive",
+      "level": "A2",
+      "en": "including",
+      "bn": "সহ"
+    },
+    {
+      "forms": [
+        "Duschen"
+      ],
+      "word": "duschen",
+      "level": "A1",
+      "en": "to shower",
+      "bn": "শাওয়ারে গোসল করা"
+    },
+    {
+      "forms": [
+        "Handtücher"
+      ],
+      "word": "Handtuch",
+      "article": "das",
+      "level": "A1",
+      "en": "towel",
+      "bn": "তোয়ালে, গামছা"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Vertrag"
+      ],
+      "word": "Vertrag",
+      "article": "der",
+      "level": "A1",
+      "en": "contract",
+      "bn": "চুক্তি"
+    },
+    {
+      "forms": [
+        "läuft"
+      ],
+      "word": "laufen",
+      "level": "A1",
+      "en": "to run; to walk",
+      "bn": "দৌড়ানো; হাঁটা"
+    },
+    {
+      "forms": [
+        "mindestens"
+      ],
+      "word": "mindestens",
+      "level": "A2",
+      "en": "at least",
+      "bn": "অন্তত"
+    },
+    {
+      "forms": [
+        "zwölf"
+      ],
+      "word": "zwölf",
+      "level": "A1",
+      "en": "twelve (12)",
+      "bn": "বারো (১২)"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann ist das Studio am Sonntag offen?",
+      "options": [
+        "6 bis 23 Uhr",
+        "8 bis 20 Uhr",
+        "Gar nicht"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Samstag und Sonntag 8 bis 20 Uhr\"",
+        "bn": "রবিবার সকাল ৮টা থেকে রাত ৮টা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bezahlt eine Studentin im Monat?",
+      "options": [
+        "29,90 Euro",
+        "19,90 Euro",
+        "Nichts"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Für Schüler und Studenten nur 19,90 Euro.\"",
+        "bn": "ছাত্রছাত্রীদের জন্য ১৯,৯০ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer im Oktober kommt, bezahlt das ganze Jahr nichts.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Only the first month is free.",
+        "bn": "শুধু প্রথম মাস ফ্রি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Kosten die Kurse extra?",
+      "options": [
+        "Ja, 5 Euro pro Kurs.",
+        "Nein, sie sind inklusive.",
+        "Nur Yoga kostet extra."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"alle Kurse sind im Preis inklusive\"",
+        "bn": "সব ক্লাস দামের মধ্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange läuft der Vertrag mindestens?",
+      "options": [
+        "Einen Monat",
+        "Sechs Monate",
+        "Zwölf Monate"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"mindestens zwölf Monate\"",
+        "bn": "কমপক্ষে বারো মাস।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "slug": "flohmarkt-im-park",
+  "level": "A2",
+  "title": {
+    "en": "Flea market in the park",
+    "bn": "পার্কে পুরোনো জিনিসের হাট"
+  },
+  "summary": {
+    "en": "A poster for a neighbourhood flea market.",
+    "bn": "পাড়ার একটি পুরোনো জিনিসের হাটের পোস্টার।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Großer Familienflohmarkt im Stadtpark!",
+      "en": "Big family flea market in the city park!",
+      "bn": "নগর পার্কে বড় পারিবারিক পুরোনো জিনিসের হাট!"
+    },
+    {
+      "de": "Sonntag, 14. September, 10 bis 16 Uhr\nKleidung, Spielzeug, Bücher, Möbel und vieles mehr",
+      "en": "Sunday 14 September, 10 am to 4 pm\nClothes, toys, books, furniture and much more",
+      "bn": "রবিবার, ১৪ সেপ্টেম্বর, সকাল ১০টা থেকে বিকেল ৪টা\nজামাকাপড়, খেলনা, বই, আসবাব আর আরও অনেক কিছু"
+    },
+    {
+      "de": "Sie möchten selbst etwas verkaufen? Ein Stand kostet 8 Euro. Bitte melden Sie sich bis zum 7. September im Stadtteilbüro an. Profi-Händler sind nicht erlaubt.",
+      "en": "Would you like to sell something yourself? A stall costs 8 euros. Please register at the neighbourhood office by 7 September. Professional traders are not allowed.",
+      "bn": "আপনি নিজে কিছু বিক্রি করতে চান? একটা স্টলের ভাড়া ৮ ইউরো। ৭ সেপ্টেম্বরের মধ্যে পাড়ার অফিসে নিবন্ধন করুন। পেশাদার ব্যবসায়ীদের অনুমতি নেই।"
+    },
+    {
+      "de": "Für Kinder gibt es Kinderschminken und eine Hüpfburg. Kaffee und Kuchen verkauft der Elternverein der Grundschule. Bei Regen findet der Flohmarkt in der Turnhalle statt.",
+      "en": "For children there is face painting and a bouncy castle. The primary school parents' association sells coffee and cake. If it rains, the flea market takes place in the gym.",
+      "bn": "শিশুদের জন্য মুখে রং করা আর বাউন্সি ক্যাসল আছে। প্রাথমিক স্কুলের অভিভাবক সমিতি কফি আর কেক বিক্রি করবে। বৃষ্টি হলে হাট বসবে ব্যায়ামাগারে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Großer"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "September"
+      ],
+      "word": "September",
+      "article": "der",
+      "level": "A1",
+      "en": "September",
+      "bn": "সেপ্টেম্বর"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Kleidung"
+      ],
+      "word": "Kleidung",
+      "article": "die",
+      "level": "A1",
+      "en": "clothing, clothes",
+      "bn": "পোশাক, জামাকাপড়"
+    },
+    {
+      "forms": [
+        "Spielzeug"
+      ],
+      "word": "Spielzeug",
+      "article": "das",
+      "level": "A2",
+      "en": "toy",
+      "bn": "খেলনা"
+    },
+    {
+      "forms": [
+        "Bücher"
+      ],
+      "word": "Buch",
+      "article": "das",
+      "level": "A1",
+      "en": "book",
+      "bn": "বই"
+    },
+    {
+      "forms": [
+        "Möbel"
+      ],
+      "word": "Möbel",
+      "article": "das",
+      "level": "A1",
+      "en": "piece of furniture; (pl.) furniture",
+      "bn": "আসবাবপত্র"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "möchten"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "verkaufen",
+        "verkauft"
+      ],
+      "word": "verkaufen",
+      "level": "A1",
+      "en": "to sell",
+      "bn": "বিক্রি করা"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "melden"
+      ],
+      "word": "sich melden",
+      "level": "A2",
+      "en": "to get in touch",
+      "bn": "যোগাযোগ করা"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "erlaubt"
+      ],
+      "word": "erlauben",
+      "level": "A2",
+      "en": "to allow",
+      "bn": "অনুমতি দেওয়া"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Kinder"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "Kaffee"
+      ],
+      "word": "Kaffee",
+      "article": "der",
+      "level": "A1",
+      "en": "coffee",
+      "bn": "কফি"
+    },
+    {
+      "forms": [
+        "Kuchen"
+      ],
+      "word": "Kuchen",
+      "article": "der",
+      "level": "A1",
+      "en": "cake",
+      "bn": "কেক"
+    },
+    {
+      "forms": [
+        "Grundschule"
+      ],
+      "word": "Grundschule",
+      "article": "die",
+      "level": "A2",
+      "en": "primary school",
+      "bn": "প্রাথমিক বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Regen"
+      ],
+      "word": "Regen",
+      "article": "der",
+      "level": "A1",
+      "en": "rain",
+      "bn": "বৃষ্টি"
+    },
+    {
+      "forms": [
+        "findet"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "Flohmarkt"
+      ],
+      "word": "Flohmarkt",
+      "article": "der",
+      "level": "B1",
+      "en": "flea market",
+      "bn": "পুরোনো জিনিসের হাট"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "statt"
+      ],
+      "word": "statt",
+      "level": "A2",
+      "en": "instead of",
+      "bn": "-এর বদলে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann ist der Flohmarkt?",
+      "options": [
+        "Samstag, 7. September",
+        "Sonntag, 14. September",
+        "Jeden Sonntag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sonntag, 14. September\"",
+        "bn": "রবিবার, ১৪ সেপ্টেম্বর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet ein Stand?",
+      "options": [
+        "Nichts",
+        "8 Euro",
+        "16 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ein Stand kostet 8 Euro.\"",
+        "bn": "৮ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Jeder darf auf dem Flohmarkt verkaufen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Profi-Händler sind nicht erlaubt.\"",
+        "bn": "পেশাদার ব্যবসায়ীদের অনুমতি নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer verkauft Kaffee und Kuchen?",
+      "options": [
+        "Ein Café",
+        "Der Elternverein der Grundschule",
+        "Das Stadtteilbüro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Kaffee und Kuchen verkauft der Elternverein der Grundschule.\"",
+        "bn": "প্রাথমিক স্কুলের অভিভাবক সমিতি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was passiert bei Regen?",
+      "options": [
+        "Der Flohmarkt fällt aus.",
+        "Er ist in der Turnhalle.",
+        "Er ist eine Woche später."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Bei Regen findet der Flohmarkt in der Turnhalle statt.\"",
+        "bn": "ব্যায়ামাগারে হবে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

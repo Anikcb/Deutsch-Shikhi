@@ -1,0 +1,742 @@
+{
+  "slug": "nebenkostenabrechnung",
+  "level": "B1",
+  "title": {
+    "en": "The utility bill",
+    "bn": "সেবা খরচের হিসাব"
+  },
+  "summary": {
+    "en": "A tenant explains the yearly service charge statement.",
+    "bn": "একজন ভাড়াটে বার্ষিক সেবা খরচের হিসাব ব্যাখ্যা করেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Im Frühling lag ein Brief von meiner Hausverwaltung im Briefkasten: die Nebenkostenabrechnung. Ich musste 340 Euro nachzahlen! Zuerst war ich geschockt, aber dann habe ich mir die Abrechnung genau angesehen.",
+      "en": "In spring there was a letter from my property management in the letterbox: the service charge statement. I had to pay 340 euros extra! At first I was shocked, but then I looked at the statement carefully.",
+      "bn": "বসন্তে আমার বাড়ি ব্যবস্থাপনা অফিস থেকে চিঠিবাক্সে একটা চিঠি এল: সেবা খরচের হিসাব। আমাকে অতিরিক্ত ৩৪০ ইউরো দিতে হবে! প্রথমে আমি হতভম্ব হয়েছিলাম, তারপর হিসাবটা মনোযোগ দিয়ে দেখলাম।"
+    },
+    {
+      "de": "Die Miete besteht aus zwei Teilen: der Kaltmiete für die Wohnung selbst und den Nebenkosten. Zu den Nebenkosten gehören zum Beispiel Heizung, Wasser, Müllabfuhr und die Reinigung des Treppenhauses. Jeden Monat bezahlt man dafür einen festen Betrag, eine Vorauszahlung.",
+      "en": "The rent consists of two parts: the basic rent for the flat itself and the service charges. Service charges include, for example, heating, water, refuse collection and cleaning the stairwell. Every month you pay a fixed amount for them, an advance payment.",
+      "bn": "ভাড়ার দুটি অংশ: বাসার মূল ভাড়া আর সেবা খরচ। সেবা খরচের মধ্যে আছে যেমন হিটিং, পানি, ময়লা সংগ্রহ আর সিঁড়িঘর পরিষ্কার। প্রতি মাসে এর জন্য একটা নির্দিষ্ট অঙ্ক দিতে হয়, অগ্রিম হিসেবে।"
+    },
+    {
+      "de": "Einmal im Jahr rechnet der Vermieter ab, wie viel man wirklich verbraucht hat. Wer mehr geheizt hat, muss nachzahlen. Wer sparsam war, bekommt Geld zurück. Bei mir war der Winter sehr kalt, und ich habe oft zu Hause gearbeitet. Jetzt lüfte ich kurz und kräftig, statt das Fenster lange offen zu lassen.",
+      "en": "Once a year the landlord calculates how much you really used. Anyone who heated more has to pay extra. Anyone who was economical gets money back. In my case the winter was very cold and I often worked from home. Now I air the room briefly and thoroughly instead of leaving the window open for a long time.",
+      "bn": "বছরে একবার বাড়িওয়ালা হিসাব করেন আসলে কতটা ব্যবহার হয়েছে। যে বেশি হিটিং চালিয়েছে, তাকে বাড়তি দিতে হয়। যে মিতব্যয়ী ছিল, সে টাকা ফেরত পায়। আমার বেলায় শীতটা খুব ঠান্ডা ছিল, আর আমি প্রায়ই বাসা থেকে কাজ করেছি। এখন জানালা অনেকক্ষণ খোলা না রেখে অল্প সময় পুরো খুলে বাতাস চলাচল করাই।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Frühling"
+      ],
+      "word": "Frühling",
+      "article": "der",
+      "level": "A1",
+      "en": "spring",
+      "bn": "বসন্তকাল"
+    },
+    {
+      "forms": [
+        "lag"
+      ],
+      "word": "liegen",
+      "level": "A1",
+      "en": "to lie, to be located",
+      "bn": "শুয়ে থাকা, অবস্থিত হওয়া"
+    },
+    {
+      "forms": [
+        "Brief"
+      ],
+      "word": "Brief",
+      "article": "der",
+      "level": "A1",
+      "en": "letter",
+      "bn": "চিঠি"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Briefkasten"
+      ],
+      "word": "Briefkasten",
+      "article": "der",
+      "level": "A1",
+      "en": "letterbox",
+      "bn": "চিঠির বাক্স"
+    },
+    {
+      "forms": [
+        "musste",
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Zuerst"
+      ],
+      "word": "zuerst",
+      "level": "A1",
+      "en": "first, at first",
+      "bn": "প্রথমে"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "habe",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "genau"
+      ],
+      "word": "genau",
+      "level": "A2",
+      "en": "exactly",
+      "bn": "ঠিক তাই"
+    },
+    {
+      "forms": [
+        "angesehen"
+      ],
+      "word": "ansehen",
+      "level": "A2",
+      "en": "to look at, to watch",
+      "bn": "দেখা, তাকিয়ে দেখা"
+    },
+    {
+      "forms": [
+        "Miete"
+      ],
+      "word": "Miete",
+      "article": "die",
+      "level": "A1",
+      "en": "rent",
+      "bn": "ভাড়া"
+    },
+    {
+      "forms": [
+        "besteht"
+      ],
+      "word": "bestehen",
+      "level": "A2",
+      "en": "pass (an exam)",
+      "bn": "পাস করা"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Teilen"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "Kaltmiete"
+      ],
+      "word": "Kaltmiete",
+      "article": "die",
+      "level": "A2",
+      "en": "basic rent (without bills)",
+      "bn": "মূল ভাড়া (বিল ছাড়া)"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Nebenkosten"
+      ],
+      "word": "Nebenkosten",
+      "article": "die",
+      "level": "A2",
+      "en": "additional costs (bills)",
+      "bn": "আনুষঙ্গিক খরচ"
+    },
+    {
+      "forms": [
+        "Zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "gehören"
+      ],
+      "word": "gehören",
+      "level": "A2",
+      "en": "to belong (to)",
+      "bn": "কারও হওয়া, অন্তর্ভুক্ত হওয়া"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Heizung"
+      ],
+      "word": "Heizung",
+      "article": "die",
+      "level": "A1",
+      "en": "heating, heater",
+      "bn": "হিটার, ঘর গরম রাখার ব্যবস্থা"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "word": "Wasser",
+      "article": "das",
+      "level": "A1",
+      "en": "water",
+      "bn": "পানি"
+    },
+    {
+      "forms": [
+        "Müllabfuhr"
+      ],
+      "word": "Müllabfuhr",
+      "article": "die",
+      "level": "A2",
+      "en": "refuse collection",
+      "bn": "ময়লা সংগ্রহ সেবা"
+    },
+    {
+      "forms": [
+        "Reinigung"
+      ],
+      "word": "Reinigung",
+      "article": "die",
+      "level": "A1",
+      "en": "cleaning; dry cleaner's",
+      "bn": "পরিষ্কার করা; লন্ড্রি"
+    },
+    {
+      "forms": [
+        "Treppenhauses"
+      ],
+      "word": "Treppenhaus",
+      "article": "das",
+      "level": "A2",
+      "en": "stairwell",
+      "bn": "সিঁড়িঘর"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "dafür"
+      ],
+      "word": "dafür",
+      "level": "A1",
+      "en": "for it, in favour",
+      "bn": "এর জন্য, পক্ষে"
+    },
+    {
+      "forms": [
+        "Betrag"
+      ],
+      "word": "Betrag",
+      "article": "der",
+      "level": "A1",
+      "en": "amount, sum",
+      "bn": "টাকার অঙ্ক"
+    },
+    {
+      "forms": [
+        "Einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "rechnet"
+      ],
+      "word": "rechnen",
+      "level": "A2",
+      "en": "to calculate",
+      "bn": "হিসাব করা"
+    },
+    {
+      "forms": [
+        "Vermieter"
+      ],
+      "word": "Vermieter",
+      "article": "der",
+      "level": "A1",
+      "en": "landlord",
+      "bn": "বাড়িওয়ালা"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "wirklich"
+      ],
+      "word": "wirklich",
+      "level": "A1",
+      "en": "really",
+      "bn": "সত্যিই"
+    },
+    {
+      "forms": [
+        "verbraucht"
+      ],
+      "word": "verbrauchen",
+      "level": "A2",
+      "en": "to use up, to consume",
+      "bn": "খরচ করা, ব্যবহার করে ফেলা"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "geheizt"
+      ],
+      "word": "heizen",
+      "level": "A2",
+      "en": "to heat",
+      "bn": "গরম করা"
+    },
+    {
+      "forms": [
+        "sparsam"
+      ],
+      "word": "sparsam",
+      "level": "B1",
+      "en": "economical, thrifty",
+      "bn": "মিতব্যয়ী"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Winter"
+      ],
+      "word": "Winter",
+      "article": "der",
+      "level": "A1",
+      "en": "winter",
+      "bn": "শীতকাল"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "kalt"
+      ],
+      "word": "kalt",
+      "level": "A1",
+      "en": "cold",
+      "bn": "ঠান্ডা"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "gearbeitet"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "kurz"
+      ],
+      "word": "kurz",
+      "level": "A1",
+      "en": "short",
+      "bn": "ছোট, খাটো"
+    },
+    {
+      "forms": [
+        "kräftig"
+      ],
+      "word": "kräftig",
+      "level": "B1",
+      "en": "strong, powerful",
+      "bn": "শক্তিশালী"
+    },
+    {
+      "forms": [
+        "statt"
+      ],
+      "word": "statt",
+      "level": "A2",
+      "en": "instead of",
+      "bn": "-এর বদলে"
+    },
+    {
+      "forms": [
+        "Fenster"
+      ],
+      "word": "Fenster",
+      "article": "das",
+      "level": "A1",
+      "en": "window",
+      "bn": "জানালা"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "offen"
+      ],
+      "word": "offen",
+      "level": "A2",
+      "en": "open",
+      "bn": "খোলা; খোলামেলা"
+    },
+    {
+      "forms": [
+        "lassen"
+      ],
+      "word": "lassen",
+      "level": "B1",
+      "en": "to let, to have something done",
+      "bn": "দেওয়া, করানো"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viel musste die Autorin nachzahlen?",
+      "options": [
+        "34 Euro",
+        "340 Euro",
+        "1.200 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich musste 340 Euro nachzahlen!\"",
+        "bn": "৩৪০ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was gehört nicht zu den Nebenkosten?",
+      "options": [
+        "Wasser",
+        "Heizung",
+        "Die Kaltmiete"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "The Kaltmiete is the rent for the flat itself, the other part.",
+        "bn": "মূল ভাড়া সেবা খরচের অংশ নয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie oft rechnet der Vermieter ab?",
+      "options": [
+        "Jeden Monat",
+        "Einmal im Jahr",
+        "Alle fünf Jahre"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Einmal im Jahr rechnet der Vermieter ab\"",
+        "bn": "বছরে একবার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer sparsam war, bekommt Geld zurück.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Wer sparsam war, bekommt Geld zurück.\"",
+        "bn": "হ্যাঁ, টাকা ফেরত পায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht die Autorin jetzt anders?",
+      "options": [
+        "Sie heizt nicht mehr.",
+        "Sie lüftet kurz und kräftig.",
+        "Sie arbeitet nur im Büro."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Jetzt lüfte ich kurz und kräftig\"",
+        "bn": "অল্প সময় পুরো জানালা খোলে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

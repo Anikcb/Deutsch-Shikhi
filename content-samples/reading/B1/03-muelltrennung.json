@@ -1,0 +1,671 @@
+{
+  "slug": "muelltrennung",
+  "level": "B1",
+  "title": {
+    "en": "Separating rubbish",
+    "bn": "আবর্জনা আলাদা করা"
+  },
+  "summary": {
+    "en": "An information sheet for new tenants about recycling bins.",
+    "bn": "নতুন ভাড়াটেদের জন্য ময়লার বিন সম্পর্কে তথ্যপত্র।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Liebe Mieterinnen und Mieter, in unserem Haus trennen wir den Müll. Bitte beachten Sie die Farben der Tonnen:",
+      "en": "Dear tenants, in our building we separate the rubbish. Please note the colours of the bins:",
+      "bn": "প্রিয় ভাড়াটেগণ, আমাদের বাড়িতে আমরা আবর্জনা আলাদা করি। অনুগ্রহ করে বিনগুলোর রং খেয়াল করুন:"
+    },
+    {
+      "de": "Gelbe Tonne: Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher, Dosen und Folien.\nBlaue Tonne: Papier und Karton. Bitte die Kartons klein machen!\nBraune Tonne: Bioabfall wie Obst- und Gemüsereste, Kaffeefilter und Eierschalen.\nSchwarze Tonne: Restmüll, zum Beispiel Windeln, Staubsaugerbeutel und alte Zahnbürsten.",
+      "en": "Yellow bin: plastic and metal packaging, for example yoghurt pots, cans and film.\nBlue bin: paper and cardboard. Please flatten the boxes!\nBrown bin: organic waste such as fruit and vegetable scraps, coffee filters and eggshells.\nBlack bin: residual waste, for example nappies, vacuum cleaner bags and old toothbrushes.",
+      "bn": "হলুদ বিন: প্লাস্টিক আর ধাতুর মোড়ক, যেমন দইয়ের কাপ, টিনের কৌটা আর পলিথিন।\nনীল বিন: কাগজ আর কার্টন। কার্টনগুলো ভাঁজ করে ছোট করুন!\nবাদামি বিন: জৈব আবর্জনা যেমন ফল-সবজির উচ্ছিষ্ট, কফি ফিল্টার আর ডিমের খোসা।\nকালো বিন: অবশিষ্ট আবর্জনা, যেমন ডায়াপার, ভ্যাকুয়াম ক্লিনারের ব্যাগ আর পুরোনো টুথব্রাশ।"
+    },
+    {
+      "de": "Glas gehört nicht in die Tonnen. Bringen Sie Flaschen und Gläser bitte zum Glascontainer an der Ecke – nach Farben getrennt: weiß, grün und braun. Wegen der Nachbarn bitte nur werktags zwischen 8 und 20 Uhr.",
+      "en": "Glass does not go in the bins. Please take bottles and jars to the bottle bank on the corner – separated by colour: white, green and brown. Because of the neighbours, please only on weekdays between 8 am and 8 pm.",
+      "bn": "কাচ বিনে ফেলা যাবে না। বোতল আর কাচের বয়াম মোড়ের কাচের কন্টেইনারে দিন – রং অনুযায়ী আলাদা করে: সাদা, সবুজ আর বাদামি। প্রতিবেশীদের কথা ভেবে শুধু কর্মদিবসে সকাল ৮টা থেকে রাত ৮টার মধ্যে।"
+    },
+    {
+      "de": "Wenn der Müll falsch getrennt ist, nimmt die Müllabfuhr die Tonne manchmal nicht mit. Dann müssen alle Mieter mehr bezahlen. Vielen Dank für Ihre Hilfe!",
+      "en": "If the rubbish is separated wrongly, the refuse collection sometimes doesn't take the bin. Then all tenants have to pay more. Thank you for your help!",
+      "bn": "ভুলভাবে আলাদা করলে ময়লা সংগ্রহকারীরা মাঝে মাঝে বিন নেয় না। তখন সব ভাড়াটেকে বেশি টাকা দিতে হয়। আপনাদের সহযোগিতার জন্য ধন্যবাদ!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "Mieterinnen"
+      ],
+      "word": "Mieterin",
+      "article": "die",
+      "level": "A1",
+      "en": "tenant (female)",
+      "bn": "ভাড়াটে (নারী)"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Mieter"
+      ],
+      "word": "Mieter",
+      "article": "der",
+      "level": "A1",
+      "en": "tenant (male)",
+      "bn": "ভাড়াটে (পুরুষ)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Haus"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    },
+    {
+      "forms": [
+        "trennen",
+        "getrennt"
+      ],
+      "word": "sich trennen",
+      "level": "A2",
+      "en": "to separate, to split up",
+      "bn": "আলাদা হয়ে যাওয়া"
+    },
+    {
+      "forms": [
+        "Müll"
+      ],
+      "word": "Müll",
+      "article": "der",
+      "level": "A1",
+      "en": "rubbish, garbage",
+      "bn": "ময়লা, আবর্জনা"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "beachten"
+      ],
+      "word": "beachten",
+      "level": "B1",
+      "en": "to pay attention to, to observe",
+      "bn": "খেয়াল রাখা, মেনে চলা"
+    },
+    {
+      "forms": [
+        "Farben"
+      ],
+      "word": "Farbe",
+      "article": "die",
+      "level": "A1",
+      "en": "colour",
+      "bn": "রং"
+    },
+    {
+      "forms": [
+        "Tonnen",
+        "Tonne"
+      ],
+      "word": "Tonne",
+      "article": "die",
+      "level": "B1",
+      "en": "bin, ton",
+      "bn": "ময়লার বিন, টন"
+    },
+    {
+      "forms": [
+        "Gelbe"
+      ],
+      "word": "gelb",
+      "level": "A1",
+      "en": "yellow",
+      "bn": "হলুদ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Plastik"
+      ],
+      "word": "Plastik",
+      "article": "das",
+      "level": "A2",
+      "en": "plastic",
+      "bn": "প্লাস্টিক"
+    },
+    {
+      "forms": [
+        "Metall"
+      ],
+      "word": "Metall",
+      "article": "das",
+      "level": "A2",
+      "en": "metal",
+      "bn": "ধাতু"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Dosen"
+      ],
+      "word": "Dose",
+      "article": "die",
+      "level": "A1",
+      "en": "tin, can",
+      "bn": "কৌটা, টিন"
+    },
+    {
+      "forms": [
+        "Blaue"
+      ],
+      "word": "blau",
+      "level": "A1",
+      "en": "blue",
+      "bn": "নীল"
+    },
+    {
+      "forms": [
+        "Papier"
+      ],
+      "word": "Papier",
+      "article": "das",
+      "level": "A1",
+      "en": "paper",
+      "bn": "কাগজ"
+    },
+    {
+      "forms": [
+        "Karton",
+        "Kartons"
+      ],
+      "word": "Karton",
+      "article": "der",
+      "level": "A2",
+      "en": "cardboard box",
+      "bn": "কার্টন"
+    },
+    {
+      "forms": [
+        "klein"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "Braune",
+        "braun"
+      ],
+      "word": "braun",
+      "level": "A1",
+      "en": "brown",
+      "bn": "বাদামি"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "Obst"
+      ],
+      "word": "Obst",
+      "article": "das",
+      "level": "A1",
+      "en": "fruit",
+      "bn": "ফল"
+    },
+    {
+      "forms": [
+        "Restmüll"
+      ],
+      "word": "Restmüll",
+      "article": "der",
+      "level": "B1",
+      "en": "residual waste",
+      "bn": "অবশিষ্ট আবর্জনা"
+    },
+    {
+      "forms": [
+        "alte"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "Zahnbürsten"
+      ],
+      "word": "Zahnbürste",
+      "article": "die",
+      "level": "A1",
+      "en": "toothbrush",
+      "bn": "টুথব্রাশ"
+    },
+    {
+      "forms": [
+        "Glas",
+        "Gläser"
+      ],
+      "word": "Glas",
+      "article": "das",
+      "level": "A1",
+      "en": "glass",
+      "bn": "গ্লাস; কাচ"
+    },
+    {
+      "forms": [
+        "gehört"
+      ],
+      "word": "hören",
+      "level": "A1",
+      "en": "to hear; to listen",
+      "bn": "শোনা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "Bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Flaschen"
+      ],
+      "word": "Flasche",
+      "article": "die",
+      "level": "A1",
+      "en": "bottle",
+      "bn": "বোতল"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Ecke"
+      ],
+      "word": "Ecke",
+      "article": "die",
+      "level": "A1",
+      "en": "corner",
+      "bn": "কোণ, মোড়"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "weiß"
+      ],
+      "word": "weiß",
+      "level": "A1",
+      "en": "white",
+      "bn": "সাদা"
+    },
+    {
+      "forms": [
+        "grün"
+      ],
+      "word": "grün",
+      "level": "A1",
+      "en": "green",
+      "bn": "সবুজ"
+    },
+    {
+      "forms": [
+        "Wegen"
+      ],
+      "word": "wegen",
+      "level": "A2",
+      "en": "because of",
+      "bn": "কারণে"
+    },
+    {
+      "forms": [
+        "Nachbarn"
+      ],
+      "word": "Nachbar",
+      "article": "der",
+      "level": "A1",
+      "en": "neighbour (male)",
+      "bn": "প্রতিবেশী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "zwischen"
+      ],
+      "word": "zwischen",
+      "level": "A1",
+      "en": "between",
+      "bn": "মাঝে, মধ্যে"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "falsch"
+      ],
+      "word": "falsch",
+      "level": "A1",
+      "en": "wrong",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "nimmt"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "Müllabfuhr"
+      ],
+      "word": "Müllabfuhr",
+      "article": "die",
+      "level": "A2",
+      "en": "refuse collection",
+      "bn": "ময়লা সংগ্রহ সেবা"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "müssen"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "Dank"
+      ],
+      "word": "Dank",
+      "article": "der",
+      "level": "A1",
+      "en": "thanks",
+      "bn": "ধন্যবাদ, কৃতজ্ঞতা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Hilfe"
+      ],
+      "word": "Hilfe",
+      "article": "die",
+      "level": "A1",
+      "en": "help",
+      "bn": "সাহায্য"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wohin gehört eine leere Dose?",
+      "options": [
+        "In die gelbe Tonne",
+        "In die blaue Tonne",
+        "In die braune Tonne"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Yellow bin: \"Dosen\".",
+        "bn": "হলুদ বিনে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wohin gehören Eierschalen?",
+      "options": [
+        "In die schwarze Tonne",
+        "In die braune Tonne",
+        "In den Glascontainer"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Brown bin: \"Eierschalen\".",
+        "bn": "বাদামি বিনে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Alte Flaschen kann man in die gelbe Tonne werfen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Glas gehört nicht in die Tonnen.\"",
+        "bn": "কাচ যাবে কন্টেইনারে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann darf man Glas zum Container bringen?",
+      "options": [
+        "Jeden Tag rund um die Uhr",
+        "Werktags von 8 bis 20 Uhr",
+        "Nur am Sonntag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"nur werktags zwischen 8 und 20 Uhr\"",
+        "bn": "কর্মদিবসে ৮টা থেকে ৮টা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was passiert, wenn der Müll falsch getrennt ist?",
+      "options": [
+        "Nichts.",
+        "Die Mieter müssen vielleicht mehr bezahlen.",
+        "Der Hausmeister trennt ihn neu."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Dann müssen alle Mieter mehr bezahlen.\"",
+        "bn": "সবাইকে বেশি টাকা দিতে হতে পারে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "slug": "kita-platz-suchen",
+  "level": "B1",
+  "title": {
+    "en": "Looking for a nursery place",
+    "bn": "শিশুর ডে-কেয়ার খোঁজা"
+  },
+  "summary": {
+    "en": "A mother describes her search for childcare.",
+    "bn": "একজন মা শিশুর দেখাশোনার জায়গা খোঁজার অভিজ্ঞতা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "In Deutschland hat jedes Kind ab dem ersten Geburtstag einen Rechtsanspruch auf einen Platz in einer Kita oder bei einer Tagesmutter. In der Praxis ist es aber gerade in großen Städten oft schwer, einen Platz zu finden.",
+      "en": "In Germany every child from its first birthday has a legal right to a place in a nursery or with a childminder. In practice, though, it is often hard to find a place, especially in big cities.",
+      "bn": "জার্মানিতে প্রথম জন্মদিন থেকে প্রত্যেক শিশুর ডে-কেয়ার বা শিশু-পরিচারিকার কাছে একটা জায়গা পাওয়ার আইনি অধিকার আছে। কিন্তু বাস্তবে, বিশেষ করে বড় শহরগুলোতে, জায়গা পাওয়া প্রায়ই কঠিন।"
+    },
+    {
+      "de": "Wir haben unsere Tochter schon während der Schwangerschaft bei acht Kitas angemeldet. Viele Kitas haben lange Wartelisten. Ich habe immer wieder angerufen und gefragt, ob ein Platz frei geworden ist. Nach zehn Monaten hatten wir endlich Glück: eine kleine Kita, nur zehn Minuten zu Fuß von unserer Wohnung.",
+      "en": "We registered our daughter with eight nurseries while I was still pregnant. Many nurseries have long waiting lists. I called again and again to ask whether a place had become free. After ten months we were finally lucky: a small nursery, only ten minutes' walk from our flat.",
+      "bn": "আমরা গর্ভাবস্থার সময়েই আমাদের মেয়েকে আটটা ডে-কেয়ারে নিবন্ধন করেছিলাম। অনেক ডে-কেয়ারের দীর্ঘ অপেক্ষা তালিকা থাকে। আমি বারবার ফোন করে জিজ্ঞেস করেছি কোনো জায়গা খালি হয়েছে কি না। দশ মাস পর অবশেষে কপাল খুলল: একটা ছোট ডে-কেয়ার, বাসা থেকে হেঁটে মাত্র দশ মিনিট।"
+    },
+    {
+      "de": "Die ersten Wochen waren nicht leicht. Bei der „Eingewöhnung“ bleiben die Eltern am Anfang mit in der Kita, und jeden Tag wird die Zeit ohne Eltern ein bisschen länger. Heute geht unsere Tochter gern hin. Sie spricht jetzt Bengali mit uns und Deutsch mit den Erzieherinnen.",
+      "en": "The first weeks were not easy. During the \"settling-in period\", parents stay at the nursery at first, and every day the time without the parents gets a little longer. Today our daughter likes going there. She now speaks Bengali with us and German with the carers.",
+      "bn": "প্রথম কয়েক সপ্তাহ সহজ ছিল না। „মানিয়ে নেওয়ার“ সময়ে শুরুতে বাবা-মা ডে-কেয়ারে সাথে থাকেন, আর প্রতিদিন বাবা-মা ছাড়া সময়টা একটু একটু বাড়ে। এখন আমাদের মেয়ে আনন্দ নিয়ে যায়। সে এখন আমাদের সাথে বাংলা আর শিক্ষিকাদের সাথে জার্মান বলে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "hat",
+        "haben",
+        "habe",
+        "hatten"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Kind"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Geburtstag"
+      ],
+      "word": "Geburtstag",
+      "article": "der",
+      "level": "A1",
+      "en": "birthday",
+      "bn": "জন্মদিন"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Platz"
+      ],
+      "word": "Platz",
+      "article": "der",
+      "level": "A1",
+      "en": "space, room; seat; square",
+      "bn": "জায়গা; আসন; চত্বর"
+    },
+    {
+      "forms": [
+        "Kita",
+        "Kitas"
+      ],
+      "word": "Kita",
+      "article": "die",
+      "level": "B1",
+      "en": "daycare centre",
+      "bn": "ডে-কেয়ার সেন্টার"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Tagesmutter"
+      ],
+      "word": "Tagesmutter",
+      "article": "die",
+      "level": "A2",
+      "en": "childminder",
+      "bn": "বাসায় শিশু দেখাশোনাকারী"
+    },
+    {
+      "forms": [
+        "Praxis"
+      ],
+      "word": "Praxis",
+      "article": "die",
+      "level": "A2",
+      "en": "practice (doctor's), practice",
+      "bn": "চেম্বার, অনুশীলন"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "gerade"
+      ],
+      "word": "gerade",
+      "level": "A1",
+      "en": "just now; straight",
+      "bn": "এইমাত্র; সোজা"
+    },
+    {
+      "forms": [
+        "großen"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Städten"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "schwer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "Tochter"
+      ],
+      "word": "Tochter",
+      "article": "die",
+      "level": "A1",
+      "en": "daughter",
+      "bn": "মেয়ে, কন্যা"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "während"
+      ],
+      "word": "während",
+      "level": "B1",
+      "en": "while, during",
+      "bn": "যখন, চলাকালীন"
+    },
+    {
+      "forms": [
+        "Schwangerschaft"
+      ],
+      "word": "Schwangerschaft",
+      "article": "die",
+      "level": "B1",
+      "en": "pregnancy",
+      "bn": "গর্ভাবস্থা"
+    },
+    {
+      "forms": [
+        "acht"
+      ],
+      "word": "acht",
+      "level": "A1",
+      "en": "eight (8)",
+      "bn": "আট (৮)"
+    },
+    {
+      "forms": [
+        "angemeldet"
+      ],
+      "word": "sich anmelden",
+      "level": "A2",
+      "en": "to register, to sign up",
+      "bn": "নিবন্ধন করা, নাম লেখানো"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "immer"
+      ],
+      "word": "immer",
+      "level": "A1",
+      "en": "always",
+      "bn": "সবসময়"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "angerufen"
+      ],
+      "word": "anrufen",
+      "level": "A1",
+      "en": "to call (on the phone)",
+      "bn": "ফোন করা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "gefragt"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "geworden",
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "zehn"
+      ],
+      "word": "zehn",
+      "level": "A1",
+      "en": "ten (10)",
+      "bn": "দশ (১০)"
+    },
+    {
+      "forms": [
+        "Monaten"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "endlich"
+      ],
+      "word": "endlich",
+      "level": "A1",
+      "en": "finally, at last",
+      "bn": "অবশেষে"
+    },
+    {
+      "forms": [
+        "Glück"
+      ],
+      "word": "Glück",
+      "article": "das",
+      "level": "A1",
+      "en": "luck; happiness",
+      "bn": "ভাগ্য; সুখ"
+    },
+    {
+      "forms": [
+        "kleine"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "Fuß"
+      ],
+      "word": "Fuß",
+      "article": "der",
+      "level": "A1",
+      "en": "foot",
+      "bn": "পায়ের পাতা"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "Wochen"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "leicht"
+      ],
+      "word": "leicht",
+      "level": "A1",
+      "en": "easy; light",
+      "bn": "সহজ; হালকা"
+    },
+    {
+      "forms": [
+        "bleiben"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "Eltern"
+      ],
+      "word": "Eltern",
+      "article": "die",
+      "level": "A1",
+      "en": "parents",
+      "bn": "বাবা-মা"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "geht"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "spricht"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Ab wann hat ein Kind Anspruch auf einen Kita-Platz?",
+      "options": [
+        "Ab der Geburt",
+        "Ab dem ersten Geburtstag",
+        "Ab drei Jahren"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"ab dem ersten Geburtstag\"",
+        "bn": "প্রথম জন্মদিন থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bei wie vielen Kitas hat die Familie ihre Tochter angemeldet?",
+      "options": [
+        "Bei einer",
+        "Bei acht",
+        "Bei zehn"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bei acht Kitas angemeldet\"",
+        "bn": "আটটায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange hat die Suche gedauert?",
+      "options": [
+        "Zehn Wochen",
+        "Zehn Monate",
+        "Zwei Jahre"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Nach zehn Monaten hatten wir endlich Glück\"",
+        "bn": "দশ মাস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist die „Eingewöhnung“?",
+      "options": [
+        "Die Eltern bleiben am Anfang mit in der Kita.",
+        "Ein Deutschkurs für Eltern",
+        "Ein Fest in der Kita"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Parents stay at first, and the time without them gets longer each day.",
+        "bn": "শুরুতে বাবা-মা সাথে থাকেন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Tochter spricht zu Hause Deutsch.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sie spricht jetzt Bengali mit uns und Deutsch mit den Erzieherinnen.\"",
+        "bn": "বাসায় বাংলা বলে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

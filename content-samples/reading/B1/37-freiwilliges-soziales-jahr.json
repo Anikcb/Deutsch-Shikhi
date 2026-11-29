@@ -1,0 +1,795 @@
+{
+  "slug": "freiwilliges-soziales-jahr",
+  "level": "B1",
+  "title": {
+    "en": "A voluntary social year",
+    "bn": "স্বেচ্ছাসেবী সামাজিক বছর"
+  },
+  "summary": {
+    "en": "A young woman talks about her year working in a care home.",
+    "bn": "একজন তরুণী বৃদ্ধাশ্রমে কাজ করার বছরের কথা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Nach dem Abitur wusste ich nicht genau, was ich studieren will. Deshalb habe ich ein Freiwilliges Soziales Jahr gemacht, kurz FSJ. Ein Jahr lang habe ich in einem Seniorenheim gearbeitet. Dafür bekommt man kein normales Gehalt, sondern ein Taschengeld von etwa 400 Euro im Monat.",
+      "en": "After finishing school I didn't know exactly what I wanted to study. That's why I did a voluntary social year, FSJ for short. For one year I worked in a care home for the elderly. You don't get a normal salary for it, but pocket money of about 400 euros a month.",
+      "bn": "উচ্চমাধ্যমিকের পর আমি ঠিক জানতাম না কী নিয়ে পড়ব। তাই একটা স্বেচ্ছাসেবী সামাজিক বছর করেছিলাম, সংক্ষেপে FSJ। এক বছর একটা বৃদ্ধাশ্রমে কাজ করেছি। এর জন্য সাধারণ বেতন নয়, মাসে প্রায় ৪০০ ইউরো হাতখরচ পাওয়া যায়।"
+    },
+    {
+      "de": "Meine Aufgaben waren vielfältig: Ich habe mit den Bewohnern Spiele gespielt, sie zum Arzt begleitet, beim Essen geholfen und ihnen aus der Zeitung vorgelesen. Am Anfang fand ich es schwer, wenn jemand krank wurde oder starb. Die Pflegekräfte haben aber viel mit mir gesprochen.",
+      "en": "My tasks were varied: I played games with the residents, accompanied them to the doctor, helped with meals and read the newspaper to them. At first I found it hard when someone became ill or died. But the nursing staff talked to me a lot.",
+      "bn": "আমার কাজ ছিল নানা রকম: বাসিন্দাদের সাথে খেলা, তাঁদের ডাক্তারের কাছে নিয়ে যাওয়া, খাওয়ায় সাহায্য করা আর পত্রিকা পড়ে শোনানো। শুরুতে কেউ অসুস্থ হলে বা মারা গেলে খুব কষ্ট লাগত। তবে নার্সরা আমার সাথে অনেক কথা বলতেন।"
+    },
+    {
+      "de": "Das FSJ hat mein Leben verändert. Ich habe gemerkt, dass ich gern mit Menschen arbeite und Verantwortung übernehme. Jetzt mache ich eine Ausbildung zur Pflegefachfrau. Eine alte Dame aus dem Heim schreibt mir immer noch Postkarten.",
+      "en": "The FSJ changed my life. I realised that I like working with people and taking on responsibility. Now I'm training as a nurse. An old lady from the home still writes me postcards.",
+      "bn": "FSJ আমার জীবন বদলে দিয়েছে। বুঝতে পেরেছি যে মানুষের সাথে কাজ করতে আর দায়িত্ব নিতে আমার ভালো লাগে। এখন আমি নার্সিংয়ের প্রশিক্ষণ নিচ্ছি। আশ্রমের এক বয়স্ক মহিলা এখনো আমাকে পোস্টকার্ড লেখেন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Abitur"
+      ],
+      "word": "Abitur",
+      "article": "das",
+      "level": "A2",
+      "en": "Abitur (German school-leaving exam)",
+      "bn": "জার্মানির উচ্চমাধ্যমিক পরীক্ষা (আবিটুর)"
+    },
+    {
+      "forms": [
+        "wusste"
+      ],
+      "word": "wissen",
+      "level": "A1",
+      "en": "to know (a fact)",
+      "bn": "জানা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "genau"
+      ],
+      "word": "genau",
+      "level": "A2",
+      "en": "exactly",
+      "bn": "ঠিক তাই"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "studieren"
+      ],
+      "word": "studieren",
+      "level": "A1",
+      "en": "to study (at university)",
+      "bn": "বিশ্ববিদ্যালয়ে পড়াশোনা করা"
+    },
+    {
+      "forms": [
+        "will"
+      ],
+      "word": "wollen",
+      "level": "A1",
+      "en": "to want",
+      "bn": "চাওয়া"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "gemacht",
+        "mache"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "kurz"
+      ],
+      "word": "kurz",
+      "level": "A1",
+      "en": "short",
+      "bn": "ছোট, খাটো"
+    },
+    {
+      "forms": [
+        "lang"
+      ],
+      "word": "lang",
+      "level": "A1",
+      "en": "long",
+      "bn": "লম্বা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "gearbeitet",
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Dafür"
+      ],
+      "word": "dafür",
+      "level": "A1",
+      "en": "for it, in favour",
+      "bn": "এর জন্য, পক্ষে"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "normales"
+      ],
+      "word": "normal",
+      "level": "A1",
+      "en": "normal",
+      "bn": "স্বাভাবিক"
+    },
+    {
+      "forms": [
+        "Gehalt"
+      ],
+      "word": "Gehalt",
+      "article": "das",
+      "level": "A2",
+      "en": "salary",
+      "bn": "বেতন"
+    },
+    {
+      "forms": [
+        "sondern"
+      ],
+      "word": "sondern",
+      "level": "A2",
+      "en": "but (rather)",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "Taschengeld"
+      ],
+      "word": "Taschengeld",
+      "article": "das",
+      "level": "A2",
+      "en": "pocket money",
+      "bn": "হাতখরচ"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Aufgaben"
+      ],
+      "word": "Aufgabe",
+      "article": "die",
+      "level": "A2",
+      "en": "task; exercise",
+      "bn": "দায়িত্ব; অনুশীলনী"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Bewohnern"
+      ],
+      "word": "Bewohner",
+      "article": "der",
+      "level": "A2",
+      "en": "resident (male)",
+      "bn": "বাসিন্দা"
+    },
+    {
+      "forms": [
+        "Spiele"
+      ],
+      "word": "Spiel",
+      "article": "das",
+      "level": "A1",
+      "en": "game, match",
+      "bn": "খেলা, ম্যাচ"
+    },
+    {
+      "forms": [
+        "gespielt"
+      ],
+      "word": "spielen",
+      "level": "A1",
+      "en": "to play",
+      "bn": "খেলা, বাজানো"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "word": "Arzt",
+      "article": "der",
+      "level": "A1",
+      "en": "doctor (male)",
+      "bn": "ডাক্তার (পুরুষ)"
+    },
+    {
+      "forms": [
+        "begleitet"
+      ],
+      "word": "begleiten",
+      "level": "A2",
+      "en": "to accompany",
+      "bn": "সঙ্গে যাওয়া"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "geholfen"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Zeitung"
+      ],
+      "word": "Zeitung",
+      "article": "die",
+      "level": "A1",
+      "en": "newspaper",
+      "bn": "খবরের কাগজ, পত্রিকা"
+    },
+    {
+      "forms": [
+        "vorgelesen"
+      ],
+      "word": "vorlesen",
+      "level": "A1",
+      "en": "to read aloud",
+      "bn": "জোরে পড়ে শোনানো"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "fand"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "schwer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "jemand"
+      ],
+      "word": "jemand",
+      "level": "A1",
+      "en": "someone",
+      "bn": "কেউ"
+    },
+    {
+      "forms": [
+        "krank"
+      ],
+      "word": "krank",
+      "level": "A1",
+      "en": "sick, ill",
+      "bn": "অসুস্থ"
+    },
+    {
+      "forms": [
+        "wurde"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "starb"
+      ],
+      "word": "sterben",
+      "level": "A2",
+      "en": "to die",
+      "bn": "মারা যাওয়া"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "gesprochen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Leben"
+      ],
+      "word": "Leben",
+      "article": "das",
+      "level": "A1",
+      "en": "life",
+      "bn": "জীবন"
+    },
+    {
+      "forms": [
+        "verändert"
+      ],
+      "word": "sich verändern",
+      "level": "A2",
+      "en": "to change",
+      "bn": "পরিবর্তিত হওয়া"
+    },
+    {
+      "forms": [
+        "gemerkt"
+      ],
+      "word": "merken",
+      "level": "B1",
+      "en": "to notice, to remember",
+      "bn": "খেয়াল করা, মনে রাখা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "Verantwortung"
+      ],
+      "word": "Verantwortung",
+      "article": "die",
+      "level": "B1",
+      "en": "responsibility",
+      "bn": "দায়িত্ব"
+    },
+    {
+      "forms": [
+        "übernehme"
+      ],
+      "word": "übernehmen",
+      "level": "A2",
+      "en": "to take over; to take on",
+      "bn": "দায়িত্ব নেওয়া"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "Ausbildung"
+      ],
+      "word": "Ausbildung",
+      "article": "die",
+      "level": "A1",
+      "en": "vocational training (Ausbildung)",
+      "bn": "পেশাগত প্রশিক্ষণ"
+    },
+    {
+      "forms": [
+        "alte"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "Dame"
+      ],
+      "word": "Dame",
+      "article": "die",
+      "level": "A1",
+      "en": "lady",
+      "bn": "ভদ্রমহিলা"
+    },
+    {
+      "forms": [
+        "schreibt"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "immer"
+      ],
+      "word": "immer",
+      "level": "A1",
+      "en": "always",
+      "bn": "সবসময়"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "Postkarten"
+      ],
+      "word": "Postkarte",
+      "article": "die",
+      "level": "A2",
+      "en": "postcard",
+      "bn": "পোস্টকার্ড"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum hat die Autorin ein FSJ gemacht?",
+      "options": [
+        "Sie wusste nicht, was sie studieren will.",
+        "Sie brauchte Geld.",
+        "Es war Pflicht."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"wusste ich nicht genau, was ich studieren will\"",
+        "bn": "কী পড়বে জানত না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo hat sie gearbeitet?",
+      "options": [
+        "In einer Schule",
+        "In einem Seniorenheim",
+        "In einem Krankenhaus"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in einem Seniorenheim\"",
+        "bn": "বৃদ্ধাশ্রমে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Im FSJ bekommt man ein normales Gehalt.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Only pocket money of about 400 euros.",
+        "bn": "শুধু হাতখরচ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was war am Anfang schwer für sie?",
+      "options": [
+        "Früh aufstehen",
+        "Wenn jemand krank wurde oder starb",
+        "Das Essen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"wenn jemand krank wurde oder starb\"",
+        "bn": "কেউ অসুস্থ হলে বা মারা গেলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht sie jetzt?",
+      "options": [
+        "Sie studiert Medizin.",
+        "Eine Ausbildung zur Pflegefachfrau",
+        "Sie arbeitet in einem Büro."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Jetzt mache ich eine Ausbildung zur Pflegefachfrau.\"",
+        "bn": "নার্সিং প্রশিক্ষণ।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

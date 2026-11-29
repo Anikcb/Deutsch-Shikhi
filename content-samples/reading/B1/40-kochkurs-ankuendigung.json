@@ -1,0 +1,568 @@
+{
+  "slug": "kochkurs-ankuendigung",
+  "level": "B1",
+  "title": {
+    "en": "A cooking course",
+    "bn": "রান্নার কোর্স"
+  },
+  "summary": {
+    "en": "The adult education centre advertises an international cooking class.",
+    "bn": "বয়স্ক শিক্ষা কেন্দ্র একটি আন্তর্জাতিক রান্নার ক্লাসের বিজ্ঞাপন দেয়।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Volkshochschule – Kochen ohne Grenzen: Bengalische Küche",
+      "en": "Adult education centre – Cooking without borders: Bengali cuisine",
+      "bn": "ফোক্সহখশুলে – সীমানাহীন রান্না: বাঙালি রান্না"
+    },
+    {
+      "de": "An vier Abenden lernen Sie mit unserer Kursleiterin Shapla Das typische Gerichte aus Bangladesch kennen: Linsensuppe, Fischcurry mit Senf, Gemüse-Bhaji und zum Nachtisch Milchreis mit Kardamom. Sie erfahren auch viel über Gewürze und darüber, wie man in Bangladesch zusammen isst.",
+      "en": "On four evenings you will get to know typical dishes from Bangladesh with our course leader Shapla Das: lentil soup, fish curry with mustard, vegetable bhaji and rice pudding with cardamom for dessert. You will also learn a lot about spices and about how people eat together in Bangladesh.",
+      "bn": "চার সন্ধ্যায় আমাদের প্রশিক্ষক শাপলা দাসের সাথে বাংলাদেশের সাধারণ খাবারগুলোর সাথে পরিচিত হবেন: ডাল, সরিষা দিয়ে মাছের ঝোল, সবজি ভাজি আর মিষ্টি হিসেবে এলাচ দেওয়া পায়েস। মসলা সম্পর্কে আর বাংলাদেশে মানুষ কীভাবে একসাথে খায় সে সম্পর্কেও অনেক কিছু জানবেন।"
+    },
+    {
+      "de": "Termine: dienstags, 18:30 bis 21:30 Uhr, ab dem 5. März. Ort: Lehrküche im Raum 104. Gebühr: 68 Euro plus 20 Euro für die Lebensmittel. Bitte bringen Sie eine Schürze, ein Geschirrtuch und Behälter für die Reste mit.",
+      "en": "Dates: Tuesdays, 6:30 to 9:30 pm, starting 5 March. Place: teaching kitchen in room 104. Fee: 68 euros plus 20 euros for the food. Please bring an apron, a tea towel and containers for leftovers.",
+      "bn": "তারিখ: মঙ্গলবার, সন্ধ্যা ৬:৩০ থেকে রাত ৯:৩০, ৫ মার্চ থেকে। স্থান: ১০৪ নম্বর রুমের প্রশিক্ষণ রান্নাঘর। ফি: ৬৮ ইউরো, সাথে খাবারের জন্য ২০ ইউরো। একটা অ্যাপ্রন, একটা থালা মোছার কাপড় আর বেঁচে যাওয়া খাবারের জন্য বাক্স সঙ্গে আনুন।"
+    },
+    {
+      "de": "Der Kurs ist auch für Anfänger geeignet. Alle Gerichte gibt es auch in einer milden Version. Maximal 12 Teilnehmende – melden Sie sich bald an!",
+      "en": "The course is also suitable for beginners. All dishes are also available in a mild version. Maximum 12 participants – register soon!",
+      "bn": "কোর্সটি নতুনদের জন্যও উপযুক্ত। সব খাবার কম ঝালেও বানানো যায়। সর্বোচ্চ ১২ জন অংশগ্রহণকারী – তাড়াতাড়ি নিবন্ধন করুন!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Kochen"
+      ],
+      "word": "kochen",
+      "level": "A1",
+      "en": "to cook; to boil",
+      "bn": "রান্না করা; ফোটানো"
+    },
+    {
+      "forms": [
+        "ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "Grenzen"
+      ],
+      "word": "Grenze",
+      "article": "die",
+      "level": "A2",
+      "en": "border, borderline, boundary",
+      "bn": "সীমান্ত"
+    },
+    {
+      "forms": [
+        "Küche"
+      ],
+      "word": "Küche",
+      "article": "die",
+      "level": "A1",
+      "en": "kitchen",
+      "bn": "রান্নাঘর"
+    },
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Abenden"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "typische"
+      ],
+      "word": "typisch",
+      "level": "B1",
+      "en": "typical",
+      "bn": "সাধারণ, বৈশিষ্ট্যপূর্ণ"
+    },
+    {
+      "forms": [
+        "Gerichte"
+      ],
+      "word": "Gericht",
+      "article": "das",
+      "level": "A1",
+      "en": "dish, meal; court",
+      "bn": "খাবারের পদ; আদালত"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "kennen"
+      ],
+      "word": "kennen",
+      "level": "A1",
+      "en": "to know (a person, a place)",
+      "bn": "চেনা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Nachtisch"
+      ],
+      "word": "Nachtisch",
+      "article": "der",
+      "level": "A2",
+      "en": "dessert",
+      "bn": "মিষ্টান্ন, ডেজার্ট"
+    },
+    {
+      "forms": [
+        "erfahren"
+      ],
+      "word": "erfahren",
+      "level": "B1",
+      "en": "to find out, to experience",
+      "bn": "জানতে পারা, অভিজ্ঞতা লাভ করা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Gewürze"
+      ],
+      "word": "Gewürz",
+      "article": "das",
+      "level": "A1",
+      "en": "spice",
+      "bn": "মসলা"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "isst"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "März"
+      ],
+      "word": "März",
+      "article": "der",
+      "level": "A1",
+      "en": "March",
+      "bn": "মার্চ"
+    },
+    {
+      "forms": [
+        "Ort"
+      ],
+      "word": "Ort",
+      "article": "der",
+      "level": "A2",
+      "en": "place",
+      "bn": "স্থান"
+    },
+    {
+      "forms": [
+        "Raum"
+      ],
+      "word": "Raum",
+      "article": "der",
+      "level": "A1",
+      "en": "room, space",
+      "bn": "কক্ষ, জায়গা"
+    },
+    {
+      "forms": [
+        "Gebühr"
+      ],
+      "word": "Gebühr",
+      "article": "die",
+      "level": "A2",
+      "en": "fee",
+      "bn": "ফি, মাশুল"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Lebensmittel"
+      ],
+      "word": "Lebensmittel",
+      "article": "das",
+      "level": "A1",
+      "en": "food, groceries",
+      "bn": "খাদ্যদ্রব্য, মুদি সামগ্রী"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Reste"
+      ],
+      "word": "Rest",
+      "article": "der",
+      "level": "A1",
+      "en": "rest, remainder",
+      "bn": "বাকি অংশ"
+    },
+    {
+      "forms": [
+        "Kurs"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "Anfänger"
+      ],
+      "word": "Anfänger",
+      "article": "der",
+      "level": "A2",
+      "en": "beginner (male)",
+      "bn": "নতুন শিক্ষার্থী"
+    },
+    {
+      "forms": [
+        "geeignet"
+      ],
+      "word": "geeignet",
+      "level": "B1",
+      "en": "suitable",
+      "bn": "উপযুক্ত"
+    },
+    {
+      "forms": [
+        "Alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "milden"
+      ],
+      "word": "mild",
+      "level": "B1",
+      "en": "mild",
+      "bn": "মৃদু, নরম"
+    },
+    {
+      "forms": [
+        "Maximal"
+      ],
+      "word": "maximal",
+      "level": "B1",
+      "en": "maximum",
+      "bn": "সর্বোচ্চ"
+    },
+    {
+      "forms": [
+        "melden"
+      ],
+      "word": "sich melden",
+      "level": "A2",
+      "en": "to get in touch",
+      "bn": "যোগাযোগ করা"
+    },
+    {
+      "forms": [
+        "bald"
+      ],
+      "word": "bald",
+      "level": "A1",
+      "en": "soon",
+      "bn": "শীঘ্রই"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie oft trifft sich der Kurs?",
+      "options": [
+        "An einem Abend",
+        "An vier Abenden",
+        "Jeden Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"An vier Abenden\"",
+        "bn": "চার সন্ধ্যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welches Gericht gibt es als Nachtisch?",
+      "options": [
+        "Linsensuppe",
+        "Milchreis mit Kardamom",
+        "Gemüse-Bhaji"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"zum Nachtisch Milchreis mit Kardamom\"",
+        "bn": "এলাচ দেওয়া পায়েস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet der Kurs insgesamt?",
+      "options": [
+        "68 Euro",
+        "88 Euro",
+        "20 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "68 euros + 20 euros for food = 88 euros.",
+        "bn": "৬৮ + ২০ = ৮৮ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Der Kurs ist nur für erfahrene Köche.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Der Kurs ist auch für Anfänger geeignet.\"",
+        "bn": "নতুনদের জন্যও উপযুক্ত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sollen die Teilnehmer nicht mitbringen?",
+      "options": [
+        "Eine Schürze",
+        "Gewürze",
+        "Behälter für Reste"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "They should bring an apron, a tea towel and containers – not spices.",
+        "bn": "মসলা আনতে হবে না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

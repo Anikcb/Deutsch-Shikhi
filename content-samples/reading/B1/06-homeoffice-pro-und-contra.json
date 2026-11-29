@@ -1,0 +1,635 @@
+{
+  "slug": "homeoffice-pro-und-contra",
+  "level": "B1",
+  "title": {
+    "en": "Working from home: pros and cons",
+    "bn": "বাসা থেকে কাজ: পক্ষে ও বিপক্ষে"
+  },
+  "summary": {
+    "en": "Two employees give their opinions in a company newsletter.",
+    "bn": "কোম্পানির নিউজলেটারে দুজন কর্মী তাদের মত দেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Seit zwei Jahren dürfen unsere Mitarbeiter bis zu drei Tage pro Woche im Homeoffice arbeiten. Wir haben zwei Kollegen gefragt, was sie davon halten.",
+      "en": "For two years our employees have been allowed to work from home up to three days a week. We asked two colleagues what they think about it.",
+      "bn": "দুই বছর ধরে আমাদের কর্মীরা সপ্তাহে তিন দিন পর্যন্ত বাসা থেকে কাজ করতে পারে। আমরা দুজন সহকর্মীকে জিজ্ঞেস করেছি তারা এ বিষয়ে কী ভাবেন।"
+    },
+    {
+      "de": "Rahim, Softwareentwickler: „Für mich ist Homeoffice ideal. Ich spare jeden Tag über eine Stunde Fahrzeit und kann mich zu Hause besser konzentrieren, weil es ruhiger ist. Außerdem kann ich meine Tochter vom Kindergarten abholen. Wichtig ist nur, dass man sich einen festen Arbeitsplatz einrichtet und Pausen macht.“",
+      "en": "Rahim, software developer: \"For me, working from home is ideal. I save over an hour of travel time every day and can concentrate better at home because it's quieter. Besides, I can pick up my daughter from kindergarten. The only important thing is to set up a fixed workplace and take breaks.\"",
+      "bn": "রহিম, সফটওয়্যার ডেভেলপার: „আমার জন্য বাসা থেকে কাজ আদর্শ। প্রতিদিন যাতায়াতের এক ঘণ্টার বেশি সময় বাঁচে, আর বাসায় বেশি শান্ত বলে ভালো মনোযোগ দিতে পারি। তাছাড়া মেয়েকে কিন্ডারগার্টেন থেকে আনতে পারি। শুধু জরুরি হলো একটা নির্দিষ্ট কাজের জায়গা ঠিক করা আর বিরতি নেওয়া।“"
+    },
+    {
+      "de": "Petra, Buchhaltung: „Ich arbeite lieber im Büro. Zu Hause fehlt mir der Kontakt zu den Kollegen, und manchmal arbeite ich abends noch, weil ich nicht abschalten kann. Im Büro kann ich Fragen schnell klären. Ein oder zwei Tage Homeoffice pro Woche finde ich aber in Ordnung.“",
+      "en": "Petra, accounts: \"I prefer working in the office. At home I miss contact with my colleagues, and sometimes I still work in the evening because I can't switch off. In the office I can clear up questions quickly. But I think one or two days a week at home are fine.\"",
+      "bn": "পেট্রা, হিসাব বিভাগ: „আমি অফিসে কাজ করতেই পছন্দ করি। বাসায় সহকর্মীদের সাথে যোগাযোগের অভাব বোধ করি, আর মাঝে মাঝে সন্ধ্যায়ও কাজ করি কারণ মন থেকে কাজ সরাতে পারি না। অফিসে দ্রুত প্রশ্নের সমাধান করা যায়। তবে সপ্তাহে এক-দুই দিন বাসা থেকে কাজ ঠিক আছে বলে মনে করি।“"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "dürfen"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "Mitarbeiter"
+      ],
+      "word": "Mitarbeiter",
+      "article": "der",
+      "level": "A1",
+      "en": "employee, staff member (male)",
+      "bn": "কর্মী, কর্মচারী"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Tage",
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "arbeiten",
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "gefragt"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "halten"
+      ],
+      "word": "halten",
+      "level": "A2",
+      "en": "to hold; to stop",
+      "bn": "ধরে রাখা; থামা"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "ideal"
+      ],
+      "word": "ideal",
+      "level": "A2",
+      "en": "ideal",
+      "bn": "আদর্শ"
+    },
+    {
+      "forms": [
+        "spare"
+      ],
+      "word": "sparen",
+      "level": "A2",
+      "en": "save, put aside",
+      "bn": "সঞ্চয় করা"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "konzentrieren"
+      ],
+      "word": "sich konzentrieren",
+      "level": "B1",
+      "en": "to concentrate on something",
+      "bn": "কোনো কিছুতে মনোযোগ দেওয়া"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "ruhiger"
+      ],
+      "word": "ruhig",
+      "level": "A1",
+      "en": "quiet, calm",
+      "bn": "শান্ত, নীরব"
+    },
+    {
+      "forms": [
+        "Außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Tochter"
+      ],
+      "word": "Tochter",
+      "article": "die",
+      "level": "A1",
+      "en": "daughter",
+      "bn": "মেয়ে, কন্যা"
+    },
+    {
+      "forms": [
+        "Kindergarten"
+      ],
+      "word": "Kindergarten",
+      "article": "der",
+      "level": "A1",
+      "en": "kindergarten",
+      "bn": "কিন্ডারগার্টেন"
+    },
+    {
+      "forms": [
+        "abholen"
+      ],
+      "word": "abholen",
+      "level": "A2",
+      "en": "to pick up, to collect",
+      "bn": "নিয়ে আসা, তুলে নেওয়া"
+    },
+    {
+      "forms": [
+        "Wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Arbeitsplatz"
+      ],
+      "word": "Arbeitsplatz",
+      "article": "der",
+      "level": "A2",
+      "en": "workplace; job",
+      "bn": "কর্মস্থল; চাকরি"
+    },
+    {
+      "forms": [
+        "Pausen"
+      ],
+      "word": "Pause",
+      "article": "die",
+      "level": "A1",
+      "en": "break",
+      "bn": "বিরতি"
+    },
+    {
+      "forms": [
+        "macht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "Büro"
+      ],
+      "word": "Büro",
+      "article": "das",
+      "level": "A1",
+      "en": "office",
+      "bn": "অফিস"
+    },
+    {
+      "forms": [
+        "fehlt"
+      ],
+      "word": "fehlen",
+      "level": "A2",
+      "en": "to be missing, to be absent",
+      "bn": "অনুপস্থিত থাকা, কম পড়া"
+    },
+    {
+      "forms": [
+        "Kontakt"
+      ],
+      "word": "Kontakt",
+      "article": "der",
+      "level": "A1",
+      "en": "contact",
+      "bn": "যোগাযোগ"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "abschalten"
+      ],
+      "word": "abschalten",
+      "level": "B1",
+      "en": "to switch off",
+      "bn": "বন্ধ করা (যন্ত্র)"
+    },
+    {
+      "forms": [
+        "Fragen"
+      ],
+      "word": "Frage",
+      "article": "die",
+      "level": "A1",
+      "en": "question",
+      "bn": "প্রশ্ন"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "klären"
+      ],
+      "word": "klären",
+      "level": "A2",
+      "en": "to clarify, to sort out",
+      "bn": "মীমাংসা করা"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "finde"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Ordnung"
+      ],
+      "word": "Ordnung",
+      "article": "die",
+      "level": "A2",
+      "en": "order, tidiness",
+      "bn": "শৃঙ্খলা, পরিপাটি"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viele Tage dürfen die Mitarbeiter maximal zu Hause arbeiten?",
+      "options": [
+        "Einen Tag",
+        "Drei Tage",
+        "Fünf Tage"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bis zu drei Tage pro Woche\"",
+        "bn": "সপ্তাহে তিন দিন পর্যন্ত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist für Rahim ein Vorteil?",
+      "options": [
+        "Er hat mehr Kontakt zu Kollegen.",
+        "Er spart Fahrzeit.",
+        "Er verdient mehr."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich spare jeden Tag über eine Stunde Fahrzeit\"",
+        "bn": "যাতায়াতের সময় বাঁচে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist laut Rahim wichtig im Homeoffice?",
+      "options": [
+        "Ein fester Arbeitsplatz und Pausen",
+        "Ein großer Bildschirm",
+        "Viel Kaffee"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"dass man sich einen festen Arbeitsplatz einrichtet und Pausen macht\"",
+        "bn": "নির্দিষ্ট জায়গা আর বিরতি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Petra ist ganz gegen Homeoffice.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ein oder zwei Tage Homeoffice pro Woche finde ich aber in Ordnung.\"",
+        "bn": "এক-দুই দিন ঠিক আছে বলে মনে করে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welches Problem hat Petra zu Hause?",
+      "options": [
+        "Ihr Internet ist langsam.",
+        "Sie kann nicht abschalten und arbeitet abends.",
+        "Ihre Kinder sind laut."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"manchmal arbeite ich abends noch, weil ich nicht abschalten kann\"",
+        "bn": "মন থেকে কাজ সরাতে পারে না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

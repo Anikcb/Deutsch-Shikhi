@@ -55,6 +55,20 @@ describe('LevelPage', () => {
     expect(c1Tile?.textContent).toContain('Coming soon');
   });
 
+  it('shows B1 reading as available before B1 has grammar and listening', async () => {
+    const harness = await RouterTestingHarness.create();
+
+    await harness.navigateByUrl('/levels/B1', LevelPage);
+    const tiles = Array.from(
+      (harness.routeNativeElement as HTMLElement).querySelectorAll('.section-tile'),
+    );
+    const tile = (path: string) =>
+      tiles.find((t) => t.getAttribute('href') === path)?.textContent ?? '';
+
+    expect(tile('/levels/B1/reading')).toContain('Available now');
+    expect(tile('/levels/B1/grammar')).toContain('Coming soon');
+  });
+
   it('shows a not-found message for an unknown level', async () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/levels/X9', LevelPage);

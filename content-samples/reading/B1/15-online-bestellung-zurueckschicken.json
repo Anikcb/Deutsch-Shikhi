@@ -1,0 +1,556 @@
+{
+  "slug": "online-bestellung-zurueckschicken",
+  "level": "B1",
+  "title": {
+    "en": "Returning an online order",
+    "bn": "অনলাইন অর্ডার ফেরত দেওয়া"
+  },
+  "summary": {
+    "en": "A customer complains about a wrong delivery.",
+    "bn": "একজন গ্রাহক ভুল ডেলিভারি নিয়ে অভিযোগ করেন।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Sehr geehrtes Kundenservice-Team,",
+      "en": "Dear customer service team,",
+      "bn": "সম্মানিত গ্রাহকসেবা দল,"
+    },
+    {
+      "de": "am 4. November habe ich bei Ihnen eine Winterjacke in Größe M und in der Farbe Dunkelblau bestellt (Bestellnummer 48213). Heute ist das Paket angekommen, aber leider haben Sie mir die Jacke in Größe XL und in Grau geschickt.",
+      "en": "On 4 November I ordered a winter jacket from you in size M and in dark blue (order number 48213). The parcel arrived today, but unfortunately you sent me the jacket in size XL and in grey.",
+      "bn": "৪ নভেম্বর আমি আপনাদের কাছ থেকে M সাইজের গাঢ় নীল রঙের একটা শীতের জ্যাকেট অর্ডার করেছিলাম (অর্ডার নম্বর ৪৮২১৩)। আজ পার্সেল এসেছে, কিন্তু দুঃখের বিষয় আপনারা XL সাইজের ধূসর জ্যাকেট পাঠিয়েছেন।"
+    },
+    {
+      "de": "Ich brauche die Jacke dringend, weil ich nächste Woche in die Berge fahre. Bitte schicken Sie mir so schnell wie möglich die richtige Jacke. Falls sie nicht mehr lieferbar ist, möchte ich mein Geld zurück.",
+      "en": "I need the jacket urgently because I'm going to the mountains next week. Please send me the right jacket as soon as possible. If it is no longer available, I would like my money back.",
+      "bn": "জ্যাকেটটা আমার জরুরি দরকার, কারণ আগামী সপ্তাহে পাহাড়ে যাচ্ছি। যত তাড়াতাড়ি সম্ভব সঠিক জ্যাকেটটা পাঠান। যদি সেটা আর না পাওয়া যায়, আমি টাকা ফেরত চাই।"
+    },
+    {
+      "de": "Die falsche Jacke schicke ich Ihnen zurück. Bitte senden Sie mir dafür ein kostenloses Rücksendeetikett, denn der Fehler liegt nicht bei mir.\nMit freundlichen Grüßen\nAnika Roy",
+      "en": "I will send the wrong jacket back to you. Please send me a free return label for it, because the mistake is not mine.\nKind regards\nAnika Roy",
+      "bn": "ভুল জ্যাকেটটা আমি ফেরত পাঠাব। এর জন্য আমাকে একটা বিনামূল্যের ফেরত লেবেল পাঠান, কারণ ভুলটা আমার নয়।\nশুভেচ্ছান্তে\nঅনিকা রায়"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "geehrtes"
+      ],
+      "word": "geehrt",
+      "level": "A2",
+      "en": "honoured, dear (in letters)",
+      "bn": "সম্মানিত (চিঠিতে)"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "November"
+      ],
+      "word": "November",
+      "article": "der",
+      "level": "A1",
+      "en": "November",
+      "bn": "নভেম্বর"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Größe"
+      ],
+      "word": "Größe",
+      "article": "die",
+      "level": "A1",
+      "en": "size",
+      "bn": "মাপ, সাইজ"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Farbe"
+      ],
+      "word": "Farbe",
+      "article": "die",
+      "level": "A1",
+      "en": "colour",
+      "bn": "রং"
+    },
+    {
+      "forms": [
+        "bestellt"
+      ],
+      "word": "bestellen",
+      "level": "A1",
+      "en": "to order",
+      "bn": "অর্ডার দেওয়া"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "Paket"
+      ],
+      "word": "Paket",
+      "article": "das",
+      "level": "A2",
+      "en": "parcel, package",
+      "bn": "পার্সেল"
+    },
+    {
+      "forms": [
+        "angekommen"
+      ],
+      "word": "ankommen",
+      "level": "A1",
+      "en": "to arrive",
+      "bn": "পৌঁছানো"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "Jacke"
+      ],
+      "word": "Jacke",
+      "article": "die",
+      "level": "A1",
+      "en": "jacket",
+      "bn": "জ্যাকেট"
+    },
+    {
+      "forms": [
+        "geschickt",
+        "schicken",
+        "schicke"
+      ],
+      "word": "schicken",
+      "level": "A2",
+      "en": "send, consign",
+      "bn": "পাঠানো"
+    },
+    {
+      "forms": [
+        "brauche"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "dringend"
+      ],
+      "word": "dringend",
+      "level": "A2",
+      "en": "urgent",
+      "bn": "জরুরি"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "nächste"
+      ],
+      "word": "nächste",
+      "level": "A1",
+      "en": "next (nächster, nächste, nächstes)",
+      "bn": "পরের, আগামী"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "Berge"
+      ],
+      "word": "Berg",
+      "article": "der",
+      "level": "A1",
+      "en": "mountain",
+      "bn": "পাহাড়, পর্বত"
+    },
+    {
+      "forms": [
+        "fahre"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "so"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "möglich"
+      ],
+      "word": "möglich",
+      "level": "A2",
+      "en": "possible",
+      "bn": "সম্ভব"
+    },
+    {
+      "forms": [
+        "richtige"
+      ],
+      "word": "richtig",
+      "level": "A1",
+      "en": "right, correct",
+      "bn": "সঠিক"
+    },
+    {
+      "forms": [
+        "Falls"
+      ],
+      "word": "falls",
+      "level": "A2",
+      "en": "in case, if",
+      "bn": "যদি, যদি এমন হয়"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "falsche"
+      ],
+      "word": "falsch",
+      "level": "A1",
+      "en": "wrong",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "senden"
+      ],
+      "word": "senden",
+      "level": "A2",
+      "en": "to send",
+      "bn": "পাঠানো"
+    },
+    {
+      "forms": [
+        "dafür"
+      ],
+      "word": "dafür",
+      "level": "A1",
+      "en": "for it, in favour",
+      "bn": "এর জন্য, পক্ষে"
+    },
+    {
+      "forms": [
+        "kostenloses"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "Fehler"
+      ],
+      "word": "Fehler",
+      "article": "der",
+      "level": "A1",
+      "en": "mistake",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "liegt"
+      ],
+      "word": "liegen",
+      "level": "A1",
+      "en": "to lie, to be located",
+      "bn": "শুয়ে থাকা, অবস্থিত হওয়া"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "freundlichen"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "Grüßen"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was hat Anika bestellt?",
+      "options": [
+        "Eine graue Jacke in XL",
+        "Eine dunkelblaue Jacke in M",
+        "Schuhe für die Berge"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine Winterjacke in Größe M und in der Farbe Dunkelblau\"",
+        "bn": "M সাইজের গাঢ় নীল জ্যাকেট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was war falsch?",
+      "options": [
+        "Nur die Farbe",
+        "Größe und Farbe",
+        "Der Preis"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She got XL in grey instead of M in dark blue.",
+        "bn": "সাইজ আর রং দুটোই ভুল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum braucht sie die Jacke schnell?",
+      "options": [
+        "Sie fährt nächste Woche in die Berge.",
+        "Sie hat Geburtstag.",
+        "Es ist ein Geschenk."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"weil ich nächste Woche in die Berge fahre\"",
+        "bn": "আগামী সপ্তাহে পাহাড়ে যাবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was möchte sie, wenn die Jacke nicht lieferbar ist?",
+      "options": [
+        "Eine andere Farbe",
+        "Ihr Geld zurück",
+        "Einen Gutschein"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"möchte ich mein Geld zurück\"",
+        "bn": "টাকা ফেরত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Anika möchte die Rücksendung selbst bezahlen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She asks for a free return label.",
+        "bn": "বিনামূল্যের ফেরত লেবেল চায়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "slug": "heimweh",
+  "level": "B1",
+  "title": {
+    "en": "Homesickness",
+    "bn": "বাড়ির জন্য মন খারাপ"
+  },
+  "summary": {
+    "en": "A young man writes about missing home and finding his way.",
+    "bn": "একজন তরুণ বাড়ির কথা মনে পড়া আর নিজের পথ খুঁজে পাওয়ার কথা লেখেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Die ersten Monate in Deutschland waren schwerer, als ich gedacht hatte. Es war Winter, es wurde schon um halb fünf dunkel, und ich kannte niemanden. Ich habe meine Mutter vermisst, das Essen, die vollen Straßen und sogar den Lärm in Dhaka. Abends habe ich oft stundenlang mit meiner Familie telefoniert.",
+      "en": "The first months in Germany were harder than I had thought. It was winter, it got dark at half past four, and I didn't know anyone. I missed my mother, the food, the busy streets and even the noise in Dhaka. In the evenings I often phoned my family for hours.",
+      "bn": "জার্মানিতে প্রথম কয়েক মাস ভেবেছিলাম তার চেয়ে কঠিন ছিল। শীতকাল ছিল, সাড়ে চারটায়ই অন্ধকার হয়ে যেত, আর আমি কাউকে চিনতাম না। মাকে, খাবারকে, ভিড়ের রাস্তাকে, এমনকি ঢাকার শব্দকেও মিস করতাম। সন্ধ্যায় প্রায়ই ঘণ্টার পর ঘণ্টা পরিবারের সাথে ফোনে কথা বলতাম।"
+    },
+    {
+      "de": "Irgendwann hat mir ein Kollege gesagt: „Du musst rausgehen, sonst wird es nicht besser.“ Also habe ich mich bei einem Laufverein angemeldet und angefangen, Badminton zu spielen. Ich habe eine bengalische Gemeinde gefunden, mit der wir manchmal zusammen kochen und Feste feiern. Langsam habe ich Freunde gefunden – deutsche und internationale.",
+      "en": "At some point a colleague said to me: \"You have to get out, otherwise it won't get better.\" So I joined a running club and started playing badminton. I found a Bengali community with whom we sometimes cook together and celebrate festivals. Slowly I found friends – German and international.",
+      "bn": "একসময় এক সহকর্মী আমাকে বলল: „তোমাকে বাইরে বের হতে হবে, নইলে অবস্থা ভালো হবে না।“ তাই আমি একটা দৌড় ক্লাবে নাম লেখালাম আর ব্যাডমিন্টন খেলা শুরু করলাম। একটা বাঙালি সমাজ খুঁজে পেলাম, যাদের সাথে মাঝে মাঝে একসাথে রান্না করি আর উৎসব পালন করি। ধীরে ধীরে বন্ধু পেলাম – জার্মান আর আন্তর্জাতিক।"
+    },
+    {
+      "de": "Heute habe ich immer noch manchmal Heimweh, besonders an Feiertagen. Aber ich habe gelernt, dass man zwei Orte gleichzeitig lieben kann. Wenn ich in Dhaka bin, vermisse ich inzwischen auch Deutschland – die Ruhe, die Fahrradwege und mein Lieblingscafé.",
+      "en": "Today I still sometimes feel homesick, especially on holidays. But I have learned that you can love two places at the same time. When I'm in Dhaka, I now miss Germany too – the peace and quiet, the cycle paths and my favourite café.",
+      "bn": "এখনো মাঝে মাঝে বাড়ির জন্য মন খারাপ হয়, বিশেষ করে উৎসবের দিনে। তবে শিখেছি যে একসাথে দুটো জায়গাকে ভালোবাসা যায়। এখন ঢাকায় গেলে জার্মানিকেও মিস করি – নীরবতা, সাইকেলের পথ আর আমার প্রিয় ক্যাফে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Monate"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "schwerer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "gedacht"
+      ],
+      "word": "denken",
+      "level": "A1",
+      "en": "to think",
+      "bn": "চিন্তা করা, ভাবা"
+    },
+    {
+      "forms": [
+        "hatte",
+        "habe",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "Winter"
+      ],
+      "word": "Winter",
+      "article": "der",
+      "level": "A1",
+      "en": "winter",
+      "bn": "শীতকাল"
+    },
+    {
+      "forms": [
+        "wurde",
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "halb"
+      ],
+      "word": "halb",
+      "level": "A1",
+      "en": "half",
+      "bn": "অর্ধেক, আধা"
+    },
+    {
+      "forms": [
+        "fünf"
+      ],
+      "word": "fünf",
+      "level": "A1",
+      "en": "five (5)",
+      "bn": "পাঁচ (৫)"
+    },
+    {
+      "forms": [
+        "dunkel"
+      ],
+      "word": "dunkel",
+      "level": "A1",
+      "en": "dark",
+      "bn": "অন্ধকার; গাঢ়"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "kannte"
+      ],
+      "word": "kennen",
+      "level": "A1",
+      "en": "to know (a person, a place)",
+      "bn": "চেনা"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Mutter"
+      ],
+      "word": "Mutter",
+      "article": "die",
+      "level": "A1",
+      "en": "mother",
+      "bn": "মা"
+    },
+    {
+      "forms": [
+        "vermisst",
+        "vermisse"
+      ],
+      "word": "vermissen",
+      "level": "A2",
+      "en": "to miss (someone)",
+      "bn": "অভাব বোধ করা, মিস করা"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "vollen"
+      ],
+      "word": "voll",
+      "level": "A1",
+      "en": "full",
+      "bn": "ভর্তি, পূর্ণ"
+    },
+    {
+      "forms": [
+        "Straßen"
+      ],
+      "word": "Straße",
+      "article": "die",
+      "level": "A1",
+      "en": "street, road",
+      "bn": "রাস্তা"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "Lärm"
+      ],
+      "word": "Lärm",
+      "article": "der",
+      "level": "A2",
+      "en": "noise",
+      "bn": "আওয়াজ, শব্দদূষণ"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Familie"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "telefoniert"
+      ],
+      "word": "telefonieren",
+      "level": "A2",
+      "en": "make a phone call",
+      "bn": "ফোনে কথা বলা"
+    },
+    {
+      "forms": [
+        "Irgendwann"
+      ],
+      "word": "irgendwann",
+      "level": "A2",
+      "en": "sometime",
+      "bn": "কোনো এক সময়"
+    },
+    {
+      "forms": [
+        "Kollege"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "gesagt"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "musst"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "rausgehen"
+      ],
+      "word": "rausgehen",
+      "level": "A1",
+      "en": "to go out",
+      "bn": "বাইরে যাওয়া"
+    },
+    {
+      "forms": [
+        "sonst"
+      ],
+      "word": "sonst",
+      "level": "A2",
+      "en": "otherwise, else",
+      "bn": "নইলে, অন্যথায়"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "angemeldet"
+      ],
+      "word": "sich anmelden",
+      "level": "A2",
+      "en": "to register, to sign up",
+      "bn": "নিবন্ধন করা, নাম লেখানো"
+    },
+    {
+      "forms": [
+        "angefangen"
+      ],
+      "word": "anfangen",
+      "level": "A1",
+      "en": "to begin, to start",
+      "bn": "শুরু করা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "spielen"
+      ],
+      "word": "spielen",
+      "level": "A1",
+      "en": "to play",
+      "bn": "খেলা, বাজানো"
+    },
+    {
+      "forms": [
+        "gefunden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "kochen"
+      ],
+      "word": "kochen",
+      "level": "A1",
+      "en": "to cook; to boil",
+      "bn": "রান্না করা; ফোটানো"
+    },
+    {
+      "forms": [
+        "Feste"
+      ],
+      "word": "Fest",
+      "article": "das",
+      "level": "A1",
+      "en": "festival, celebration",
+      "bn": "উৎসব"
+    },
+    {
+      "forms": [
+        "feiern"
+      ],
+      "word": "feiern",
+      "level": "A1",
+      "en": "to celebrate",
+      "bn": "উদযাপন করা"
+    },
+    {
+      "forms": [
+        "Langsam"
+      ],
+      "word": "langsam",
+      "level": "A1",
+      "en": "slow",
+      "bn": "ধীর, আস্তে"
+    },
+    {
+      "forms": [
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "internationale"
+      ],
+      "word": "international",
+      "level": "B1",
+      "en": "international",
+      "bn": "আন্তর্জাতিক"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "immer"
+      ],
+      "word": "immer",
+      "level": "A1",
+      "en": "always",
+      "bn": "সবসময়"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "Heimweh"
+      ],
+      "word": "Heimweh",
+      "article": "das",
+      "level": "A2",
+      "en": "homesickness",
+      "bn": "বাড়ির জন্য মন খারাপ"
+    },
+    {
+      "forms": [
+        "besonders"
+      ],
+      "word": "besonders",
+      "level": "A2",
+      "en": "especially",
+      "bn": "বিশেষ করে"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Feiertagen"
+      ],
+      "word": "Feiertag",
+      "article": "der",
+      "level": "A1",
+      "en": "public holiday",
+      "bn": "সরকারি ছুটির দিন"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "gelernt"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Orte"
+      ],
+      "word": "Ort",
+      "article": "der",
+      "level": "A2",
+      "en": "place",
+      "bn": "স্থান"
+    },
+    {
+      "forms": [
+        "gleichzeitig"
+      ],
+      "word": "gleichzeitig",
+      "level": "B1",
+      "en": "at the same time, simultaneous",
+      "bn": "একই সময়ে"
+    },
+    {
+      "forms": [
+        "lieben"
+      ],
+      "word": "lieben",
+      "level": "A1",
+      "en": "to love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "inzwischen"
+      ],
+      "word": "inzwischen",
+      "level": "A2",
+      "en": "meanwhile, by now",
+      "bn": "ইতিমধ্যে"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Ruhe"
+      ],
+      "word": "Ruhe",
+      "article": "die",
+      "level": "A2",
+      "en": "quiet, peace",
+      "bn": "শান্তি, নীরবতা"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum waren die ersten Monate schwer?",
+      "options": [
+        "Er hatte keine Arbeit.",
+        "Es war dunkel, kalt und er kannte niemanden.",
+        "Er war krank."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Winter, early darkness and no friends.",
+        "bn": "শীত, অন্ধকার আর কাউকে না চেনা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat er in Deutschland nicht vermisst?",
+      "options": [
+        "Seine Mutter",
+        "Den Lärm in Dhaka",
+        "Die Ruhe"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "He missed his mother, the food, the streets and even the noise – the peace is what he misses about Germany.",
+        "bn": "নীরবতা সে জার্মানির জন্য মিস করে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat ihm ein Kollege geraten?",
+      "options": [
+        "Nach Hause fliegen",
+        "Rausgehen",
+        "Mehr arbeiten"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Du musst rausgehen, sonst wird es nicht besser.\"",
+        "bn": "বাইরে বের হতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Er hat heute nie mehr Heimweh.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Heute habe ich immer noch manchmal Heimweh\"",
+        "bn": "এখনো মাঝে মাঝে হয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat er gelernt?",
+      "options": [
+        "Man kann zwei Orte gleichzeitig lieben.",
+        "Deutschland ist besser als Bangladesch.",
+        "Man sollte nicht ins Ausland gehen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"dass man zwei Orte gleichzeitig lieben kann\"",
+        "bn": "দুটো জায়গাকে একসাথে ভালোবাসা যায়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

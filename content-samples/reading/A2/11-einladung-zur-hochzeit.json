@@ -1,0 +1,528 @@
+{
+  "slug": "einladung-zur-hochzeit",
+  "level": "A2",
+  "title": {
+    "en": "A wedding invitation",
+    "bn": "বিয়ের দাওয়াত"
+  },
+  "summary": {
+    "en": "Nusrat invites her colleague to her wedding.",
+    "bn": "নুসরাত তার সহকর্মীকে বিয়ের দাওয়াত দেয়।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Liebe Katrin,",
+      "en": "Dear Katrin,",
+      "bn": "প্রিয় কাত্রিন,"
+    },
+    {
+      "de": "ich habe tolle Neuigkeiten: Jamal und ich heiraten! Die Hochzeit ist am 20. Juli in Köln. Wir feiern ab 17 Uhr im Restaurant „Taj“ in der Ringstraße.",
+      "en": "I have great news: Jamal and I are getting married! The wedding is on 20 July in Cologne. We are celebrating from 5 pm at the restaurant \"Taj\" on Ringstraße.",
+      "bn": "আমার কাছে দারুণ খবর আছে: জামাল আর আমি বিয়ে করছি! বিয়ে ২০ জুলাই কোলনে। আমরা বিকেল ৫টা থেকে রিংস্ট্রাসের „তাজ“ রেস্তোরাঁয় অনুষ্ঠান করব।"
+    },
+    {
+      "de": "Bei einer bengalischen Hochzeit gibt es viel Essen, Musik und Tanz. Die Gäste tragen gern bunte Kleidung. Du kannst ein Kleid oder einen Saree tragen – ich leihe dir gern einen!",
+      "en": "At a Bengali wedding there is lots of food, music and dancing. Guests like to wear colourful clothes. You can wear a dress or a saree – I'd be happy to lend you one!",
+      "bn": "বাঙালি বিয়েতে অনেক খাবার, গান আর নাচ থাকে। অতিথিরা রঙিন পোশাক পরতে ভালোবাসে। তুমি জামা বা শাড়ি পরতে পারো – আমি খুশি হয়ে তোমাকে একটা শাড়ি ধার দেব!"
+    },
+    {
+      "de": "Bitte sag mir bis Ende Mai, ob du kommst. Du darfst natürlich auch deinen Mann mitbringen. Ich freue mich sehr auf dich!",
+      "en": "Please tell me by the end of May whether you're coming. Of course you can bring your husband too. I'm really looking forward to seeing you!",
+      "bn": "মে মাসের শেষের মধ্যে আমাকে জানিও তুমি আসবে কি না। অবশ্যই তোমার স্বামীকেও আনতে পারো। তোমার অপেক্ষায় রইলাম!"
+    },
+    {
+      "de": "Liebe Grüße\nNusrat",
+      "en": "Love\nNusrat",
+      "bn": "ভালোবাসা সহ\nনুসরাত"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "tolle"
+      ],
+      "word": "toll",
+      "level": "A1",
+      "en": "great",
+      "bn": "দারুণ"
+    },
+    {
+      "forms": [
+        "Neuigkeiten"
+      ],
+      "word": "Neuigkeit",
+      "article": "die",
+      "level": "B1",
+      "en": "piece of news",
+      "bn": "নতুন খবর"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "heiraten"
+      ],
+      "word": "heiraten",
+      "level": "A2",
+      "en": "to marry",
+      "bn": "বিয়ে করা"
+    },
+    {
+      "forms": [
+        "Hochzeit"
+      ],
+      "word": "Hochzeit",
+      "article": "die",
+      "level": "A1",
+      "en": "wedding",
+      "bn": "বিয়ে"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Juli"
+      ],
+      "word": "Juli",
+      "article": "der",
+      "level": "A1",
+      "en": "July",
+      "bn": "জুলাই"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "feiern"
+      ],
+      "word": "feiern",
+      "level": "A1",
+      "en": "to celebrate",
+      "bn": "উদযাপন করা"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Restaurant"
+      ],
+      "word": "Restaurant",
+      "article": "das",
+      "level": "A1",
+      "en": "restaurant",
+      "bn": "রেস্তোরাঁ"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "Tanz"
+      ],
+      "word": "Tanz",
+      "article": "der",
+      "level": "A2",
+      "en": "dance",
+      "bn": "নাচ"
+    },
+    {
+      "forms": [
+        "Gäste"
+      ],
+      "word": "Gast",
+      "article": "der",
+      "level": "A1",
+      "en": "guest",
+      "bn": "অতিথি"
+    },
+    {
+      "forms": [
+        "tragen"
+      ],
+      "word": "tragen",
+      "level": "A1",
+      "en": "to wear; to carry",
+      "bn": "পরা; বহন করা"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "bunte"
+      ],
+      "word": "bunt",
+      "level": "A1",
+      "en": "colourful",
+      "bn": "রঙিন"
+    },
+    {
+      "forms": [
+        "Kleidung"
+      ],
+      "word": "Kleidung",
+      "article": "die",
+      "level": "A1",
+      "en": "clothing, clothes",
+      "bn": "পোশাক, জামাকাপড়"
+    },
+    {
+      "forms": [
+        "kannst"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Kleid"
+      ],
+      "word": "Kleid",
+      "article": "das",
+      "level": "A1",
+      "en": "dress",
+      "bn": "জামা, ফ্রক"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "leihe"
+      ],
+      "word": "leihen",
+      "level": "A2",
+      "en": "to lend; to borrow",
+      "bn": "ধার দেওয়া; ধার নেওয়া"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "Mai"
+      ],
+      "word": "Mai",
+      "article": "der",
+      "level": "A1",
+      "en": "May",
+      "bn": "মে"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "kommst"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "darfst"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "natürlich"
+      ],
+      "word": "natürlich",
+      "level": "A1",
+      "en": "of course; naturally",
+      "bn": "অবশ্যই; স্বাভাবিকভাবে"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "mitbringen"
+      ],
+      "word": "mitbringen",
+      "level": "A1",
+      "en": "to bring along",
+      "bn": "সাথে করে আনা"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Grüße"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann ist die Hochzeit?",
+      "options": [
+        "Am 20. Mai",
+        "Am 20. Juli",
+        "Am 17. Juli"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Hochzeit ist am 20. Juli in Köln.\"",
+        "bn": "২০ জুলাই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo feiern sie?",
+      "options": [
+        "In einer Moschee",
+        "In einem Restaurant",
+        "Zu Hause"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"im Restaurant „Taj“\"",
+        "bn": "রেস্তোরাঁয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bei einer bengalischen Hochzeit tragen die Gäste oft Schwarz.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Gäste tragen gern bunte Kleidung.\"",
+        "bn": "অতিথিরা রঙিন পোশাক পরে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bietet Nusrat Katrin an?",
+      "options": [
+        "Ein Hotelzimmer",
+        "Einen Saree",
+        "Eine Fahrkarte"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"ich leihe dir gern einen\" (Saree)",
+        "bn": "একটা শাড়ি ধার দেবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bis wann soll Katrin antworten?",
+      "options": [
+        "Bis Ende Mai",
+        "Bis 17 Uhr",
+        "Bis zur Hochzeit"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Bitte sag mir bis Ende Mai, ob du kommst.\"",
+        "bn": "মে মাসের শেষের মধ্যে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

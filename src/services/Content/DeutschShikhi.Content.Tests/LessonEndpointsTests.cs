@@ -23,6 +23,8 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
     [InlineData("grammar", "A2")]
     [InlineData("listening", "A1")]
     [InlineData("reading", "A1")]
+    [InlineData("reading", "A2")]
+    [InlineData("reading", "B1")]
     public async Task A_level_lists_its_lessons_in_file_order(string kind, string level)
     {
         var files = Files(kind, level);

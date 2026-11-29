@@ -1,0 +1,692 @@
+{
+  "slug": "pfand-auf-flaschen",
+  "level": "B1",
+  "title": {
+    "en": "The bottle deposit",
+    "bn": "বোতলের জামানত"
+  },
+  "summary": {
+    "en": "How the deposit system for bottles and cans works.",
+    "bn": "বোতল আর ক্যানের জামানত ব্যবস্থা কীভাবে কাজ করে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Als ich nach Deutschland kam, war ich überrascht: Auf vielen Flaschen und Dosen steht das Wort „Pfand“. Das bedeutet, dass man beim Kauf ein bisschen mehr bezahlt. Für eine Plastikflasche oder Dose sind es 25 Cent, für eine Glasflasche oft 8 oder 15 Cent.",
+      "en": "When I came to Germany I was surprised: the word \"Pfand\" is written on many bottles and cans. It means that you pay a bit more when you buy them. For a plastic bottle or can it is 25 cents, for a glass bottle often 8 or 15 cents.",
+      "bn": "জার্মানিতে এসে আমি অবাক হয়েছিলাম: অনেক বোতল আর ক্যানে „Pfand“ শব্দটা লেখা থাকে। মানে কেনার সময় একটু বেশি টাকা দিতে হয়। প্লাস্টিকের বোতল বা ক্যানের জন্য ২৫ সেন্ট, কাচের বোতলের জন্য প্রায়ই ৮ বা ১৫ সেন্ট।"
+    },
+    {
+      "de": "Wenn die Flasche leer ist, bringt man sie zurück in den Supermarkt. Dort gibt es einen Automaten. Man steckt die Flaschen hinein und bekommt einen Bon. An der Kasse bekommt man dann das Geld zurück oder bezahlt damit seinen Einkauf.",
+      "en": "When the bottle is empty, you take it back to the supermarket. There is a machine there. You put the bottles in and get a receipt. At the till you then get the money back or use it to pay for your shopping.",
+      "bn": "বোতল খালি হলে সুপারমার্কেটে ফেরত নিয়ে যেতে হয়। সেখানে একটা মেশিন আছে। বোতলগুলো ঢোকালে একটা রসিদ পাওয়া যায়। তারপর ক্যাশে টাকা ফেরত পাওয়া যায় বা কেনাকাটার দাম দেওয়া যায়।"
+    },
+    {
+      "de": "Das System ist gut für die Umwelt, denn die Flaschen werden wieder benutzt oder recycelt. In den Parks sieht man kaum Dosen auf dem Boden. Manche Menschen sammeln sogar leere Flaschen, um ein bisschen Geld zu verdienen. Deshalb stellen viele Leute ihre Flaschen neben den Mülleimer und nicht hinein.",
+      "en": "The system is good for the environment, because the bottles are reused or recycled. In the parks you hardly see any cans on the ground. Some people even collect empty bottles to earn a little money. That's why many people put their bottles next to the bin and not in it.",
+      "bn": "এই ব্যবস্থা পরিবেশের জন্য ভালো, কারণ বোতলগুলো আবার ব্যবহার বা রিসাইকেল করা হয়। পার্কে মাটিতে ক্যান প্রায় দেখাই যায় না। কিছু মানুষ এমনকি সামান্য টাকা আয়ের জন্য খালি বোতল কুড়ায়। তাই অনেকে বোতল ময়লার বিনের ভেতরে না রেখে পাশে রাখে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "kam"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "überrascht"
+      ],
+      "word": "überrascht",
+      "level": "A2",
+      "en": "surprised",
+      "bn": "অবাক"
+    },
+    {
+      "forms": [
+        "Auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Flaschen",
+        "Flasche"
+      ],
+      "word": "Flasche",
+      "article": "die",
+      "level": "A1",
+      "en": "bottle",
+      "bn": "বোতল"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Dosen",
+        "Dose"
+      ],
+      "word": "Dose",
+      "article": "die",
+      "level": "A1",
+      "en": "tin, can",
+      "bn": "কৌটা, টিন"
+    },
+    {
+      "forms": [
+        "steht"
+      ],
+      "word": "stehen",
+      "level": "A1",
+      "en": "to stand; to suit (someone); to be written",
+      "bn": "দাঁড়ানো; মানানো; লেখা থাকা"
+    },
+    {
+      "forms": [
+        "Wort"
+      ],
+      "word": "Wort",
+      "article": "das",
+      "level": "A1",
+      "en": "word",
+      "bn": "শব্দ"
+    },
+    {
+      "forms": [
+        "bedeutet"
+      ],
+      "word": "bedeuten",
+      "level": "B1",
+      "en": "to mean",
+      "bn": "অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Kauf"
+      ],
+      "word": "Kauf",
+      "article": "der",
+      "level": "A2",
+      "en": "purchase",
+      "bn": "ক্রয়"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "leer",
+        "leere"
+      ],
+      "word": "leer",
+      "level": "A2",
+      "en": "empty",
+      "bn": "খালি"
+    },
+    {
+      "forms": [
+        "bringt"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Supermarkt"
+      ],
+      "word": "Supermarkt",
+      "article": "der",
+      "level": "A1",
+      "en": "supermarket",
+      "bn": "সুপারমার্কেট"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Automaten"
+      ],
+      "word": "Automat",
+      "article": "der",
+      "level": "A2",
+      "en": "machine (vending, ticket)",
+      "bn": "স্বয়ংক্রিয় যন্ত্র"
+    },
+    {
+      "forms": [
+        "steckt"
+      ],
+      "word": "stecken",
+      "level": "A2",
+      "en": "to put (in), to insert; to be stuck",
+      "bn": "ঢোকানো; আটকে থাকা"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Kasse"
+      ],
+      "word": "Kasse",
+      "article": "die",
+      "level": "A2",
+      "en": "till, checkout",
+      "bn": "ক্যাশ কাউন্টার"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "damit"
+      ],
+      "word": "damit",
+      "level": "A2",
+      "en": "so that",
+      "bn": "যাতে"
+    },
+    {
+      "forms": [
+        "Einkauf"
+      ],
+      "word": "Einkauf",
+      "article": "der",
+      "level": "A2",
+      "en": "purchase, shopping",
+      "bn": "কেনাকাটা"
+    },
+    {
+      "forms": [
+        "System"
+      ],
+      "word": "System",
+      "article": "das",
+      "level": "B1",
+      "en": "system",
+      "bn": "ব্যবস্থা, সিস্টেম"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Umwelt"
+      ],
+      "word": "Umwelt",
+      "article": "die",
+      "level": "A2",
+      "en": "environment",
+      "bn": "পরিবেশ"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "benutzt"
+      ],
+      "word": "benutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "recycelt"
+      ],
+      "word": "recyceln",
+      "level": "B1",
+      "en": "to recycle",
+      "bn": "রিসাইকেল করা"
+    },
+    {
+      "forms": [
+        "Parks"
+      ],
+      "word": "Park",
+      "article": "der",
+      "level": "A1",
+      "en": "park",
+      "bn": "পার্ক, উদ্যান"
+    },
+    {
+      "forms": [
+        "sieht"
+      ],
+      "word": "sehen",
+      "level": "A1",
+      "en": "to see",
+      "bn": "দেখা"
+    },
+    {
+      "forms": [
+        "kaum"
+      ],
+      "word": "kaum",
+      "level": "A2",
+      "en": "hardly",
+      "bn": "খুব কমই"
+    },
+    {
+      "forms": [
+        "Boden"
+      ],
+      "word": "Boden",
+      "article": "der",
+      "level": "A1",
+      "en": "floor; ground",
+      "bn": "মেঝে; মাটি"
+    },
+    {
+      "forms": [
+        "Manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "sammeln"
+      ],
+      "word": "sammeln",
+      "level": "A2",
+      "en": "to collect",
+      "bn": "সংগ্রহ করা"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "verdienen"
+      ],
+      "word": "verdienen",
+      "level": "A2",
+      "en": "earn",
+      "bn": "উপার্জন করা"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "stellen"
+      ],
+      "word": "stellen",
+      "level": "A2",
+      "en": "to put (upright)",
+      "bn": "দাঁড় করিয়ে রাখা"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Leute"
+      ],
+      "word": "Leute",
+      "article": "die",
+      "level": "A1",
+      "en": "people",
+      "bn": "লোকজন"
+    },
+    {
+      "forms": [
+        "neben"
+      ],
+      "word": "neben",
+      "level": "A1",
+      "en": "next to",
+      "bn": "পাশে"
+    },
+    {
+      "forms": [
+        "Mülleimer"
+      ],
+      "word": "Mülleimer",
+      "article": "der",
+      "level": "A1",
+      "en": "bin",
+      "bn": "ময়লার ঝুড়ি"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was bedeutet „Pfand“?",
+      "options": [
+        "Man bezahlt beim Kauf etwas mehr und bekommt es zurück.",
+        "Die Flasche ist kostenlos.",
+        "Man darf die Flasche nicht wegwerfen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "You pay a bit more and get it back when you return the bottle.",
+        "bn": "কেনার সময় বেশি দিয়ে ফেরত দিলে টাকা পাওয়া যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viel Pfand hat eine Dose?",
+      "options": [
+        "8 Cent",
+        "15 Cent",
+        "25 Cent"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Für eine Plastikflasche oder Dose sind es 25 Cent\"",
+        "bn": "২৫ সেন্ট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bekommt man vom Automaten?",
+      "options": [
+        "Sofort Geld",
+        "Einen Bon",
+        "Eine neue Flasche"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bekommt einen Bon\"",
+        "bn": "একটা রসিদ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum stellen manche Leute Flaschen neben den Mülleimer?",
+      "options": [
+        "Der Mülleimer ist voll.",
+        "Andere Menschen können sie sammeln.",
+        "Es ist eine Regel im Park."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Some people collect bottles to earn money.",
+        "bn": "কেউ কেউ বোতল কুড়িয়ে টাকা আয় করে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "In Parks liegen viele Dosen auf dem Boden.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"In den Parks sieht man kaum Dosen auf dem Boden.\"",
+        "bn": "প্রায় দেখাই যায় না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

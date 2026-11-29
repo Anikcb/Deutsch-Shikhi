@@ -1,0 +1,598 @@
+{
+  "slug": "beschwerde-heizung",
+  "level": "A2",
+  "title": {
+    "en": "The heating is broken",
+    "bn": "হিটার নষ্ট"
+  },
+  "summary": {
+    "en": "A tenant complains to the property management.",
+    "bn": "একজন ভাড়াটে বাড়ি ব্যবস্থাপনা অফিসে অভিযোগ করেন।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Sehr geehrte Damen und Herren,",
+      "en": "Dear Sir or Madam,",
+      "bn": "সম্মানিত মহোদয়/মহোদয়া,"
+    },
+    {
+      "de": "ich wohne in der Goethestraße 8, zweiter Stock links. Seit Montag funktioniert die Heizung in meiner Wohnung nicht mehr. Es ist sehr kalt, im Wohnzimmer sind es nur 15 Grad.",
+      "en": "I live at Goethestraße 8, second floor left. Since Monday the heating in my flat has not been working. It is very cold – only 15 degrees in the living room.",
+      "bn": "আমি গ্যোটেস্ট্রাসে ৮-এ, তিনতলার বাম দিকে থাকি। সোমবার থেকে আমার বাসার হিটার কাজ করছে না। খুব ঠান্ডা, বসার ঘরে মাত্র ১৫ ডিগ্রি।"
+    },
+    {
+      "de": "Ich habe schon zweimal angerufen, aber niemand ist gekommen. Meine Tochter ist erst drei Jahre alt und jetzt erkältet.",
+      "en": "I have already phoned twice, but nobody has come. My daughter is only three years old and now has a cold.",
+      "bn": "আমি দুবার ফোন করেছি, কিন্তু কেউ আসেনি। আমার মেয়ের বয়স মাত্র তিন বছর, আর এখন তার সর্দি লেগেছে।"
+    },
+    {
+      "de": "Bitte schicken Sie so schnell wie möglich einen Handwerker. Ich bin jeden Tag ab 15 Uhr zu Hause. Sie erreichen mich unter 0157 382 44 10.",
+      "en": "Please send a tradesman as soon as possible. I am at home every day from 3 pm. You can reach me on 0157 382 44 10.",
+      "bn": "অনুগ্রহ করে যত তাড়াতাড়ি সম্ভব একজন মিস্ত্রি পাঠান। আমি প্রতিদিন বিকেল ৩টার পর বাসায় থাকি। আমাকে 0157 382 44 10 নম্বরে পাবেন।"
+    },
+    {
+      "de": "Mit freundlichen Grüßen\nMd. Habib Hossain",
+      "en": "Kind regards\nMd. Habib Hossain",
+      "bn": "শুভেচ্ছান্তে\nমো. হাবিব হোসেন"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "geehrte"
+      ],
+      "word": "geehrt",
+      "level": "A2",
+      "en": "honoured, dear (in letters)",
+      "bn": "সম্মানিত (চিঠিতে)"
+    },
+    {
+      "forms": [
+        "Damen"
+      ],
+      "word": "Dame",
+      "article": "die",
+      "level": "A1",
+      "en": "lady",
+      "bn": "ভদ্রমহিলা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Herren"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "wohne"
+      ],
+      "word": "wohnen",
+      "level": "A1",
+      "en": "to live (reside)",
+      "bn": "বাস করা, থাকা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Stock"
+      ],
+      "word": "Stock",
+      "article": "der",
+      "level": "A1",
+      "en": "floor, storey",
+      "bn": "তলা"
+    },
+    {
+      "forms": [
+        "links"
+      ],
+      "word": "links",
+      "level": "A1",
+      "en": "left, on the left",
+      "bn": "বামে"
+    },
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "Montag"
+      ],
+      "word": "Montag",
+      "article": "der",
+      "level": "A1",
+      "en": "Monday",
+      "bn": "সোমবার"
+    },
+    {
+      "forms": [
+        "funktioniert"
+      ],
+      "word": "funktionieren",
+      "level": "A1",
+      "en": "to work, to function",
+      "bn": "কাজ করা, চলা"
+    },
+    {
+      "forms": [
+        "Heizung"
+      ],
+      "word": "Heizung",
+      "article": "die",
+      "level": "A1",
+      "en": "heating, heater",
+      "bn": "হিটার, ঘর গরম রাখার ব্যবস্থা"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "kalt"
+      ],
+      "word": "kalt",
+      "level": "A1",
+      "en": "cold",
+      "bn": "ঠান্ডা"
+    },
+    {
+      "forms": [
+        "Wohnzimmer"
+      ],
+      "word": "Wohnzimmer",
+      "article": "das",
+      "level": "A1",
+      "en": "living room",
+      "bn": "বসার ঘর"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Grad"
+      ],
+      "word": "Grad",
+      "article": "der",
+      "level": "A1",
+      "en": "degree (temperature)",
+      "bn": "ডিগ্রি (তাপমাত্রা)"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "zweimal"
+      ],
+      "word": "zweimal",
+      "level": "A1",
+      "en": "twice",
+      "bn": "দুবার"
+    },
+    {
+      "forms": [
+        "angerufen"
+      ],
+      "word": "anrufen",
+      "level": "A1",
+      "en": "to call (on the phone)",
+      "bn": "ফোন করা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "niemand"
+      ],
+      "word": "niemand",
+      "level": "A2",
+      "en": "nobody",
+      "bn": "কেউ না"
+    },
+    {
+      "forms": [
+        "gekommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Tochter"
+      ],
+      "word": "Tochter",
+      "article": "die",
+      "level": "A1",
+      "en": "daughter",
+      "bn": "মেয়ে, কন্যা"
+    },
+    {
+      "forms": [
+        "erst"
+      ],
+      "word": "erst",
+      "level": "A1",
+      "en": "only; not until; first",
+      "bn": "মাত্র; তার আগে নয়; প্রথমে"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "alt"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "erkältet"
+      ],
+      "word": "erkältet",
+      "level": "A2",
+      "en": "having a cold",
+      "bn": "সর্দি লেগেছে এমন"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "schicken"
+      ],
+      "word": "schicken",
+      "level": "A2",
+      "en": "send, consign",
+      "bn": "পাঠানো"
+    },
+    {
+      "forms": [
+        "so"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "möglich"
+      ],
+      "word": "möglich",
+      "level": "A2",
+      "en": "possible",
+      "bn": "সম্ভব"
+    },
+    {
+      "forms": [
+        "Handwerker"
+      ],
+      "word": "Handwerker",
+      "article": "der",
+      "level": "A2",
+      "en": "craftsman, tradesperson (f. Handwerkerin)",
+      "bn": "কারিগর, মিস্ত্রি"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "erreichen"
+      ],
+      "word": "erreichen",
+      "level": "A1",
+      "en": "to reach; to achieve",
+      "bn": "পৌঁছানো; অর্জন করা"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "freundlichen"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "Grüßen"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Seit wann ist die Heizung kaputt?",
+      "options": [
+        "Seit Sonntag",
+        "Seit Montag",
+        "Seit einem Monat"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Seit Montag funktioniert die Heizung … nicht mehr.\"",
+        "bn": "সোমবার থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie warm ist es im Wohnzimmer?",
+      "options": [
+        "15 Grad",
+        "20 Grad",
+        "8 Grad"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"im Wohnzimmer sind es nur 15 Grad\"",
+        "bn": "১৫ ডিগ্রি। ৮ হলো বাড়ির নম্বর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Herr Hossain hat noch nicht angerufen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich habe schon zweimal angerufen\"",
+        "bn": "সে দুবার ফোন করেছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum ist es besonders dringend?",
+      "options": [
+        "Er bekommt Besuch.",
+        "Seine kleine Tochter ist erkältet.",
+        "Er zieht bald aus."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Tochter … ist jetzt erkältet.\"",
+        "bn": "ছোট মেয়ের সর্দি লেগেছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann kann der Handwerker kommen?",
+      "options": [
+        "Jeden Tag ab 15 Uhr",
+        "Nur am Wochenende",
+        "Morgens um 8 Uhr"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Ich bin jeden Tag ab 15 Uhr zu Hause.\"",
+        "bn": "প্রতিদিন ৩টার পর।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "slug": "verbraucherzentrale",
+  "level": "B1",
+  "title": {
+    "en": "Help with a bad contract",
+    "bn": "খারাপ চুক্তি নিয়ে সাহায্য"
+  },
+  "summary": {
+    "en": "How the consumer advice centre helped a customer.",
+    "bn": "ভোক্তা পরামর্শ কেন্দ্র কীভাবে একজন গ্রাহককে সাহায্য করল।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Vor ein paar Monaten klingelte ein Mann an meiner Tür. Er sagte, er sei von den Stadtwerken, und bot mir einen günstigeren Stromvertrag an. Ich habe unterschrieben, ohne alles genau zu lesen. Später habe ich gemerkt, dass der neue Vertrag sogar teurer war und zwei Jahre lief.",
+      "en": "A few months ago a man rang at my door. He said he was from the municipal utilities and offered me a cheaper electricity contract. I signed without reading everything carefully. Later I realised that the new contract was even more expensive and ran for two years.",
+      "bn": "কয়েক মাস আগে একজন লোক আমার দরজায় বেল বাজাল। বলল সে পৌর বিদ্যুৎ সংস্থা থেকে এসেছে, আর আমাকে একটা সস্তা বিদ্যুৎ চুক্তির প্রস্তাব দিল। সব ভালো করে না পড়েই আমি সই করে দিলাম। পরে বুঝলাম নতুন চুক্তিটা আসলে আরও দামি আর দুই বছরের।"
+    },
+    {
+      "de": "Eine Freundin hat mir die Verbraucherzentrale empfohlen. Dort beraten Experten Menschen bei Problemen mit Verträgen, Rechnungen oder Online-Käufen. Die Beratung kostet nur eine kleine Gebühr. Die Beraterin hat mir erklärt, dass man Verträge, die an der Haustür geschlossen werden, innerhalb von 14 Tagen widerrufen kann.",
+      "en": "A friend recommended the consumer advice centre to me. There experts advise people with problems with contracts, bills or online purchases. The advice only costs a small fee. The adviser explained to me that contracts concluded at the front door can be cancelled within 14 days.",
+      "bn": "এক বান্ধবী আমাকে ভোক্তা পরামর্শ কেন্দ্রের কথা বলল। সেখানে বিশেষজ্ঞরা চুক্তি, বিল বা অনলাইন কেনাকাটার সমস্যায় মানুষকে পরামর্শ দেন। পরামর্শের জন্য সামান্য ফি লাগে। পরামর্শদাতা আমাকে বোঝালেন যে দরজায় করা চুক্তি ১৪ দিনের মধ্যে বাতিল করা যায়।"
+    },
+    {
+      "de": "Leider waren bei mir die 14 Tage schon vorbei. Aber die Beraterin hat herausgefunden, dass der Mann mir keine Informationen über das Widerrufsrecht gegeben hatte. Deshalb war der Widerruf noch möglich. Sie hat mir einen Musterbrief gegeben, und nach drei Wochen war der Vertrag aufgehoben.",
+      "en": "Unfortunately my 14 days were already over. But the adviser found out that the man had not given me any information about the right of withdrawal. That's why withdrawal was still possible. She gave me a sample letter, and after three weeks the contract was cancelled.",
+      "bn": "দুঃখের বিষয় আমার ১৪ দিন ইতিমধ্যে পার হয়ে গিয়েছিল। কিন্তু পরামর্শদাতা খুঁজে পেলেন যে লোকটা আমাকে বাতিলের অধিকার সম্পর্কে কোনো তথ্য দেয়নি। তাই তখনো বাতিল করা সম্ভব ছিল। তিনি আমাকে একটা নমুনা চিঠি দিলেন, আর তিন সপ্তাহ পর চুক্তিটা বাতিল হয়ে গেল।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Monaten"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "klingelte"
+      ],
+      "word": "klingeln",
+      "level": "A2",
+      "en": "to ring",
+      "bn": "বেল বাজানো"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Tür"
+      ],
+      "word": "Tür",
+      "article": "die",
+      "level": "A1",
+      "en": "door",
+      "bn": "দরজা"
+    },
+    {
+      "forms": [
+        "sagte"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "bot"
+      ],
+      "word": "bieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "দেওয়া, প্রস্তাব করা"
+    },
+    {
+      "forms": [
+        "habe",
+        "hat",
+        "hatte"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "unterschrieben"
+      ],
+      "word": "unterschreiben",
+      "level": "A1",
+      "en": "to sign",
+      "bn": "সই করা, স্বাক্ষর করা"
+    },
+    {
+      "forms": [
+        "ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "genau"
+      ],
+      "word": "genau",
+      "level": "A2",
+      "en": "exactly",
+      "bn": "ঠিক তাই"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "lesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "Später"
+      ],
+      "word": "später",
+      "level": "A1",
+      "en": "later",
+      "bn": "পরে"
+    },
+    {
+      "forms": [
+        "gemerkt"
+      ],
+      "word": "merken",
+      "level": "B1",
+      "en": "to notice, to remember",
+      "bn": "খেয়াল করা, মনে রাখা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "neue"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Vertrag",
+        "Verträgen",
+        "Verträge"
+      ],
+      "word": "Vertrag",
+      "article": "der",
+      "level": "A1",
+      "en": "contract",
+      "bn": "চুক্তি"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "lief"
+      ],
+      "word": "laufen",
+      "level": "A1",
+      "en": "to run; to walk",
+      "bn": "দৌড়ানো; হাঁটা"
+    },
+    {
+      "forms": [
+        "Freundin"
+      ],
+      "word": "Freundin",
+      "article": "die",
+      "level": "A1",
+      "en": "friend (female); girlfriend",
+      "bn": "বান্ধবী; প্রেমিকা"
+    },
+    {
+      "forms": [
+        "empfohlen"
+      ],
+      "word": "empfehlen",
+      "level": "A2",
+      "en": "to recommend",
+      "bn": "সুপারিশ করা"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "beraten"
+      ],
+      "word": "beraten",
+      "level": "B1",
+      "en": "to advise",
+      "bn": "পরামর্শ দেওয়া"
+    },
+    {
+      "forms": [
+        "Experten"
+      ],
+      "word": "Experte",
+      "article": "der",
+      "level": "B1",
+      "en": "expert (f. Expertin)",
+      "bn": "বিশেষজ্ঞ"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Problemen"
+      ],
+      "word": "Problem",
+      "article": "das",
+      "level": "A1",
+      "en": "problem",
+      "bn": "সমস্যা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Rechnungen"
+      ],
+      "word": "Rechnung",
+      "article": "die",
+      "level": "A1",
+      "en": "bill",
+      "bn": "বিল"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Beratung"
+      ],
+      "word": "Beratung",
+      "article": "die",
+      "level": "B1",
+      "en": "advice, consultation",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "kleine"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Gebühr"
+      ],
+      "word": "Gebühr",
+      "article": "die",
+      "level": "A2",
+      "en": "fee",
+      "bn": "ফি, মাশুল"
+    },
+    {
+      "forms": [
+        "erklärt"
+      ],
+      "word": "erklären",
+      "level": "A2",
+      "en": "explain",
+      "bn": "ব্যাখ্যা করা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "geschlossen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "innerhalb"
+      ],
+      "word": "innerhalb",
+      "level": "A2",
+      "en": "within",
+      "bn": "এর মধ্যে"
+    },
+    {
+      "forms": [
+        "Tagen",
+        "Tage"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "vorbei"
+      ],
+      "word": "vorbei",
+      "level": "A2",
+      "en": "past, over",
+      "bn": "পার হয়ে, শেষ"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "herausgefunden"
+      ],
+      "word": "herausfinden",
+      "level": "A2",
+      "en": "to find out",
+      "bn": "খুঁজে বের করা"
+    },
+    {
+      "forms": [
+        "Informationen"
+      ],
+      "word": "Information",
+      "article": "die",
+      "level": "A1",
+      "en": "information",
+      "bn": "তথ্য"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "gegeben"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "möglich"
+      ],
+      "word": "möglich",
+      "level": "A2",
+      "en": "possible",
+      "bn": "সম্ভব"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Wochen"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "aufgehoben"
+      ],
+      "word": "aufheben",
+      "level": "B1",
+      "en": "to keep, to pick up",
+      "bn": "রেখে দেওয়া, তুলে নেওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was hat der Mann an der Tür angeboten?",
+      "options": [
+        "Einen Handyvertrag",
+        "Einen Stromvertrag",
+        "Eine Versicherung"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bot mir einen günstigeren Stromvertrag an\"",
+        "bn": "বিদ্যুৎ চুক্তি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was war das Problem mit dem neuen Vertrag?",
+      "options": [
+        "Er war teurer und lief zwei Jahre.",
+        "Er war auf Englisch.",
+        "Er hatte keine Unterschrift."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"sogar teurer war und zwei Jahre lief\"",
+        "bn": "বেশি দামি আর দুই বছরের।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Beratung bei der Verbraucherzentrale ist immer kostenlos.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Beratung kostet nur eine kleine Gebühr.\"",
+        "bn": "সামান্য ফি লাগে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange kann man einen Haustürvertrag normalerweise widerrufen?",
+      "options": [
+        "7 Tage",
+        "14 Tage",
+        "Ein Jahr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"innerhalb von 14 Tagen widerrufen\"",
+        "bn": "১৪ দিন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum war der Widerruf trotzdem möglich?",
+      "options": [
+        "Der Mann hatte nicht über das Widerrufsrecht informiert.",
+        "Die Frau war krank.",
+        "Die Stadtwerke haben einen Fehler gemacht."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"der Mann [hatte] mir keine Informationen über das Widerrufsrecht gegeben\"",
+        "bn": "বাতিলের অধিকারের তথ্য দেয়নি।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

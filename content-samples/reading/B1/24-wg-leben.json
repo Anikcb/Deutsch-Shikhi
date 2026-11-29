@@ -1,0 +1,854 @@
+{
+  "slug": "wg-leben",
+  "level": "B1",
+  "title": {
+    "en": "Living in a shared flat",
+    "bn": "শেয়ার করা ফ্ল্যাটে থাকা"
+  },
+  "summary": {
+    "en": "A student describes life in a flat share.",
+    "bn": "একজন ছাত্র শেয়ার করা ফ্ল্যাটের জীবনের কথা বলে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ich wohne mit drei anderen Studenten in einer WG, also einer Wohngemeinschaft, in Leipzig. Jeder hat sein eigenes Zimmer, aber Küche, Bad und Wohnzimmer teilen wir. So ist die Miete viel günstiger als für eine eigene Wohnung – ich bezahle 380 Euro warm.",
+      "en": "I live with three other students in a WG, that is a shared flat, in Leipzig. Everyone has their own room, but we share the kitchen, bathroom and living room. That way the rent is much cheaper than for a flat of your own – I pay 380 euros including heating.",
+      "bn": "আমি লাইপৎসিগে আরও তিনজন ছাত্রের সাথে একটা WG-তে, মানে শেয়ার করা ফ্ল্যাটে থাকি। প্রত্যেকের নিজের রুম আছে, তবে রান্নাঘর, বাথরুম আর বসার ঘর আমরা ভাগ করে ব্যবহার করি। এতে নিজের ফ্ল্যাটের চেয়ে ভাড়া অনেক কম – আমি হিটিংসহ ৩৮০ ইউরো দিই।"
+    },
+    {
+      "de": "Meine Mitbewohner kommen aus Deutschland, Spanien und Ghana. Am Anfang gab es oft Streit wegen des Putzens. Jetzt haben wir einen Putzplan an der Küchentür: Jede Woche ist jemand anderes für das Bad, die Küche und den Müll zuständig. Lebensmittel wie Milch, Öl und Toilettenpapier kaufen wir zusammen aus einer gemeinsamen Kasse.",
+      "en": "My flatmates come from Germany, Spain and Ghana. At first there were often arguments about cleaning. Now we have a cleaning rota on the kitchen door: every week someone else is responsible for the bathroom, the kitchen and the rubbish. We buy things like milk, oil and toilet paper together from a shared kitty.",
+      "bn": "আমার রুমমেটরা জার্মানি, স্পেন আর ঘানা থেকে এসেছে। শুরুতে পরিষ্কার নিয়ে প্রায়ই ঝগড়া হতো। এখন রান্নাঘরের দরজায় একটা পরিষ্কারের তালিকা আছে: প্রতি সপ্তাহে আলাদা কেউ বাথরুম, রান্নাঘর আর ময়লার দায়িত্বে থাকে। দুধ, তেল আর টয়লেট পেপারের মতো জিনিস আমরা একটা যৌথ তহবিল থেকে একসাথে কিনি।"
+    },
+    {
+      "de": "Was mir am besten gefällt: Ich bin nie allein. Am Sonntag kochen wir oft zusammen – jeder etwas aus seinem Land. Mein Deutsch ist durch die WG viel besser geworden. Nur wenn ich für Prüfungen lernen muss, gehe ich lieber in die Bibliothek, weil es in der Wohnung manchmal laut ist.",
+      "en": "What I like best: I'm never alone. On Sundays we often cook together – everyone something from their country. My German has got much better thanks to the flat share. Only when I have to study for exams do I prefer to go to the library, because it's sometimes noisy in the flat.",
+      "bn": "আমার সবচেয়ে ভালো লাগে: আমি কখনো একা নই। রবিবার আমরা প্রায়ই একসাথে রান্না করি – প্রত্যেকে নিজের দেশের কিছু। WG-র কারণে আমার জার্মান অনেক ভালো হয়েছে। শুধু পরীক্ষার পড়ার সময় আমি লাইব্রেরিতে যাই, কারণ ফ্ল্যাটে মাঝে মাঝে শব্দ হয়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "wohne"
+      ],
+      "word": "wohnen",
+      "level": "A1",
+      "en": "to live (reside)",
+      "bn": "বাস করা, থাকা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Studenten"
+      ],
+      "word": "Student",
+      "article": "der",
+      "level": "A1",
+      "en": "student (male)",
+      "bn": "ছাত্র (বিশ্ববিদ্যালয়ের)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "WG"
+      ],
+      "word": "WG",
+      "article": "die",
+      "level": "A1",
+      "en": "flat share",
+      "bn": "একসাথে ভাড়া নেওয়া ফ্ল্যাট, মেস"
+    },
+    {
+      "forms": [
+        "also"
+      ],
+      "word": "also",
+      "level": "A1",
+      "en": "so, therefore",
+      "bn": "তাহলে, সুতরাং"
+    },
+    {
+      "forms": [
+        "Wohngemeinschaft"
+      ],
+      "word": "Wohngemeinschaft",
+      "article": "die",
+      "level": "A1",
+      "en": "flat share, shared flat",
+      "bn": "একসাথে ভাড়া নেওয়া ফ্ল্যাট, মেস"
+    },
+    {
+      "forms": [
+        "Jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "hat",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "eigenes",
+        "eigene"
+      ],
+      "word": "eigen",
+      "level": "B1",
+      "en": "own",
+      "bn": "নিজস্ব"
+    },
+    {
+      "forms": [
+        "Zimmer"
+      ],
+      "word": "Zimmer",
+      "article": "das",
+      "level": "A1",
+      "en": "room",
+      "bn": "ঘর, কামরা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Küche"
+      ],
+      "word": "Küche",
+      "article": "die",
+      "level": "A1",
+      "en": "kitchen",
+      "bn": "রান্নাঘর"
+    },
+    {
+      "forms": [
+        "Bad"
+      ],
+      "word": "Bad",
+      "article": "das",
+      "level": "A1",
+      "en": "bathroom; bath",
+      "bn": "বাথরুম, গোসলখানা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Wohnzimmer"
+      ],
+      "word": "Wohnzimmer",
+      "article": "das",
+      "level": "A1",
+      "en": "living room",
+      "bn": "বসার ঘর"
+    },
+    {
+      "forms": [
+        "teilen"
+      ],
+      "word": "teilen",
+      "level": "A1",
+      "en": "to share; to divide",
+      "bn": "ভাগ করা, শেয়ার করা"
+    },
+    {
+      "forms": [
+        "So"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "Miete"
+      ],
+      "word": "Miete",
+      "article": "die",
+      "level": "A1",
+      "en": "rent",
+      "bn": "ভাড়া"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "günstiger"
+      ],
+      "word": "günstig",
+      "level": "A1",
+      "en": "inexpensive, good value",
+      "bn": "সস্তা, সাশ্রয়ী"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "bezahle"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "warm"
+      ],
+      "word": "warm",
+      "level": "A1",
+      "en": "warm (wärmer, am wärmsten)",
+      "bn": "গরম, উষ্ণ"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Mitbewohner"
+      ],
+      "word": "Mitbewohner",
+      "article": "der",
+      "level": "A1",
+      "en": "flatmate, roommate (male)",
+      "bn": "রুমমেট"
+    },
+    {
+      "forms": [
+        "kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "gab"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "Streit"
+      ],
+      "word": "Streit",
+      "article": "der",
+      "level": "A1",
+      "en": "argument, quarrel",
+      "bn": "ঝগড়া"
+    },
+    {
+      "forms": [
+        "wegen"
+      ],
+      "word": "wegen",
+      "level": "A2",
+      "en": "because of",
+      "bn": "কারণে"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "Putzplan"
+      ],
+      "word": "Putzplan",
+      "article": "der",
+      "level": "B1",
+      "en": "cleaning rota",
+      "bn": "পরিষ্কারের রুটিন"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "jemand"
+      ],
+      "word": "jemand",
+      "level": "A1",
+      "en": "someone",
+      "bn": "কেউ"
+    },
+    {
+      "forms": [
+        "Müll"
+      ],
+      "word": "Müll",
+      "article": "der",
+      "level": "A1",
+      "en": "rubbish, garbage",
+      "bn": "ময়লা, আবর্জনা"
+    },
+    {
+      "forms": [
+        "zuständig"
+      ],
+      "word": "zuständig",
+      "level": "B1",
+      "en": "responsible, in charge",
+      "bn": "দায়িত্বপ্রাপ্ত"
+    },
+    {
+      "forms": [
+        "Lebensmittel"
+      ],
+      "word": "Lebensmittel",
+      "article": "das",
+      "level": "A1",
+      "en": "food, groceries",
+      "bn": "খাদ্যদ্রব্য, মুদি সামগ্রী"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "Milch"
+      ],
+      "word": "Milch",
+      "article": "die",
+      "level": "A1",
+      "en": "milk",
+      "bn": "দুধ"
+    },
+    {
+      "forms": [
+        "Öl"
+      ],
+      "word": "Öl",
+      "article": "das",
+      "level": "A1",
+      "en": "oil",
+      "bn": "তেল"
+    },
+    {
+      "forms": [
+        "Toilettenpapier"
+      ],
+      "word": "Toilettenpapier",
+      "article": "das",
+      "level": "B1",
+      "en": "toilet paper",
+      "bn": "টয়লেট পেপার"
+    },
+    {
+      "forms": [
+        "kaufen"
+      ],
+      "word": "kaufen",
+      "level": "A1",
+      "en": "to buy (oneself something)",
+      "bn": "কেনা"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "gemeinsamen"
+      ],
+      "word": "gemeinsam",
+      "level": "A2",
+      "en": "together, joint",
+      "bn": "একসাথে, যৌথ"
+    },
+    {
+      "forms": [
+        "Kasse"
+      ],
+      "word": "Kasse",
+      "article": "die",
+      "level": "A2",
+      "en": "till, checkout",
+      "bn": "ক্যাশ কাউন্টার"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "gefällt"
+      ],
+      "word": "gefallen",
+      "level": "A1",
+      "en": "to please (someone likes something)",
+      "bn": "ভালো লাগা"
+    },
+    {
+      "forms": [
+        "nie"
+      ],
+      "word": "nie",
+      "level": "A1",
+      "en": "never",
+      "bn": "কখনো না"
+    },
+    {
+      "forms": [
+        "allein"
+      ],
+      "word": "allein",
+      "level": "A1",
+      "en": "alone",
+      "bn": "একা"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "kochen"
+      ],
+      "word": "kochen",
+      "level": "A1",
+      "en": "to cook; to boil",
+      "bn": "রান্না করা; ফোটানো"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "Land"
+      ],
+      "word": "Land",
+      "article": "das",
+      "level": "A1",
+      "en": "country; countryside",
+      "bn": "দেশ; গ্রামাঞ্চল"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "durch"
+      ],
+      "word": "durch",
+      "level": "A1",
+      "en": "through",
+      "bn": "ভেতর দিয়ে"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "geworden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "Prüfungen"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "gehe"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "Bibliothek"
+      ],
+      "word": "Bibliothek",
+      "article": "die",
+      "level": "A1",
+      "en": "library",
+      "bn": "লাইব্রেরি, গ্রন্থাগার"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "laut"
+      ],
+      "word": "laut",
+      "level": "A1",
+      "en": "loud",
+      "bn": "জোরে, উচ্চ শব্দের"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was teilen die Mitbewohner nicht?",
+      "options": [
+        "Die Küche",
+        "Das Bad",
+        "Ihre Zimmer"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Jeder hat sein eigenes Zimmer\"",
+        "bn": "প্রত্যেকের নিজের রুম আছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum wohnt der Autor in einer WG?",
+      "options": [
+        "Sie ist billiger.",
+        "Seine Eltern wollen es.",
+        "Es gibt keine anderen Wohnungen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"So ist die Miete viel günstiger\"",
+        "bn": "ভাড়া কম।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Womit haben sie das Problem mit dem Putzen gelöst?",
+      "options": [
+        "Mit einer Putzfrau",
+        "Mit einem Putzplan",
+        "Mit Regeln vom Vermieter"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Jetzt haben wir einen Putzplan an der Küchentür\"",
+        "bn": "পরিষ্কারের তালিকা দিয়ে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Am Sonntag kocht jeder für sich allein.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Sonntag kochen wir oft zusammen\"",
+        "bn": "একসাথে রান্না করে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo lernt der Autor für Prüfungen?",
+      "options": [
+        "In der Küche",
+        "In der Bibliothek",
+        "Im Wohnzimmer"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"gehe ich lieber in die Bibliothek\"",
+        "bn": "লাইব্রেরিতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

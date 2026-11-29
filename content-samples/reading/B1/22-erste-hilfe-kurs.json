@@ -1,0 +1,702 @@
+{
+  "slug": "erste-hilfe-kurs",
+  "level": "B1",
+  "title": {
+    "en": "First aid course",
+    "bn": "প্রাথমিক চিকিৎসা কোর্স"
+  },
+  "summary": {
+    "en": "An advert for a first aid course needed for the driving licence.",
+    "bn": "ড্রাইভিং লাইসেন্সের জন্য প্রয়োজনীয় প্রাথমিক চিকিৎসা কোর্সের বিজ্ঞাপন।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Erste-Hilfe-Kurs – für den Führerschein, den Beruf und das Leben",
+      "en": "First aid course – for the driving licence, your job and life",
+      "bn": "প্রাথমিক চিকিৎসা কোর্স – ড্রাইভিং লাইসেন্স, পেশা আর জীবনের জন্য"
+    },
+    {
+      "de": "Wer in Deutschland den Führerschein machen möchte, muss einen Erste-Hilfe-Kurs besuchen. Auch viele Arbeitgeber suchen Mitarbeiter, die im Notfall helfen können. In unserem Kurs lernen Sie an nur einem Tag, was bei einem Unfall zu tun ist.",
+      "en": "Anyone who wants to get a driving licence in Germany has to attend a first aid course. Many employers are also looking for staff who can help in an emergency. In our course you learn in just one day what to do in an accident.",
+      "bn": "জার্মানিতে যে ড্রাইভিং লাইসেন্স করতে চায়, তাকে প্রাথমিক চিকিৎসা কোর্স করতে হয়। অনেক নিয়োগকর্তাও এমন কর্মী খোঁজেন যারা জরুরি অবস্থায় সাহায্য করতে পারে। আমাদের কোর্সে মাত্র এক দিনে শিখবেন দুর্ঘটনায় কী করতে হয়।"
+    },
+    {
+      "de": "Themen: die Unfallstelle sichern, einen Notruf machen, Verletzte richtig lagern, Wiederbelebung und Wunden versorgen. Wir üben viel praktisch an Puppen – Sie müssen keine Angst haben, etwas falsch zu machen.",
+      "en": "Topics: securing the accident site, making an emergency call, positioning injured people correctly, resuscitation and dressing wounds. We practise a lot on dummies – you don't need to be afraid of doing something wrong.",
+      "bn": "বিষয়: দুর্ঘটনাস্থল নিরাপদ করা, জরুরি ফোন করা, আহতদের সঠিকভাবে শোয়ানো, কৃত্রিম শ্বাস দেওয়া আর ক্ষতের চিকিৎসা। আমরা পুতুলে অনেক হাতে-কলমে অনুশীলন করি – ভুল করার ভয় পাবেন না।"
+    },
+    {
+      "de": "Kurszeiten: jeden Samstag von 9 bis 17 Uhr. Preis: 50 Euro inklusive Bescheinigung. Für Teilnehmer, die wenig Deutsch sprechen, bieten wir einmal im Monat einen Kurs mit einfacher Sprache an. Anmeldung online oder telefonisch.",
+      "en": "Course times: every Saturday from 9 am to 5 pm. Price: 50 euros including certificate. For participants who speak little German, we offer a course in simple language once a month. Register online or by phone.",
+      "bn": "কোর্সের সময়: প্রতি শনিবার সকাল ৯টা থেকে বিকেল ৫টা। দাম: সনদসহ ৫০ ইউরো। যারা কম জার্মান বলেন, তাদের জন্য মাসে একবার সহজ ভাষায় কোর্স হয়। অনলাইনে বা ফোনে নিবন্ধন করুন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Führerschein"
+      ],
+      "word": "Führerschein",
+      "article": "der",
+      "level": "A2",
+      "en": "driving licence",
+      "bn": "ড্রাইভিং লাইসেন্স"
+    },
+    {
+      "forms": [
+        "Beruf"
+      ],
+      "word": "Beruf",
+      "article": "der",
+      "level": "A1",
+      "en": "occupation, profession",
+      "bn": "পেশা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Leben"
+      ],
+      "word": "Leben",
+      "article": "das",
+      "level": "A1",
+      "en": "life",
+      "bn": "জীবন"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "muss",
+        "müssen"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "besuchen"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "Auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "suchen"
+      ],
+      "word": "suchen",
+      "level": "A1",
+      "en": "to look for, to search",
+      "bn": "খোঁজা"
+    },
+    {
+      "forms": [
+        "Mitarbeiter"
+      ],
+      "word": "Mitarbeiter",
+      "article": "der",
+      "level": "A1",
+      "en": "employee, staff member (male)",
+      "bn": "কর্মী, কর্মচারী"
+    },
+    {
+      "forms": [
+        "Notfall"
+      ],
+      "word": "Notfall",
+      "article": "der",
+      "level": "A1",
+      "en": "emergency",
+      "bn": "জরুরি অবস্থা"
+    },
+    {
+      "forms": [
+        "helfen"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Kurs"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Unfall"
+      ],
+      "word": "Unfall",
+      "article": "der",
+      "level": "A1",
+      "en": "accident",
+      "bn": "দুর্ঘটনা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "tun"
+      ],
+      "word": "tun",
+      "level": "A1",
+      "en": "to do",
+      "bn": "করা"
+    },
+    {
+      "forms": [
+        "sichern"
+      ],
+      "word": "sichern",
+      "level": "B1",
+      "en": "to secure, to save (data)",
+      "bn": "সুরক্ষিত করা, সেভ করা"
+    },
+    {
+      "forms": [
+        "Notruf"
+      ],
+      "word": "Notruf",
+      "article": "der",
+      "level": "B1",
+      "en": "emergency call",
+      "bn": "জরুরি ফোন"
+    },
+    {
+      "forms": [
+        "richtig"
+      ],
+      "word": "richtig",
+      "level": "A1",
+      "en": "right, correct",
+      "bn": "সঠিক"
+    },
+    {
+      "forms": [
+        "Wunden"
+      ],
+      "word": "Wunde",
+      "article": "die",
+      "level": "B1",
+      "en": "wound",
+      "bn": "ক্ষত"
+    },
+    {
+      "forms": [
+        "versorgen"
+      ],
+      "word": "versorgen",
+      "level": "B1",
+      "en": "to supply someone with something",
+      "bn": "সরবরাহ করা"
+    },
+    {
+      "forms": [
+        "üben"
+      ],
+      "word": "üben",
+      "level": "A1",
+      "en": "to practise",
+      "bn": "অনুশীলন করা"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "praktisch"
+      ],
+      "word": "praktisch",
+      "level": "A2",
+      "en": "practical, handy",
+      "bn": "কাজের, সুবিধাজনক"
+    },
+    {
+      "forms": [
+        "Puppen"
+      ],
+      "word": "Puppe",
+      "article": "die",
+      "level": "B1",
+      "en": "doll",
+      "bn": "পুতুল"
+    },
+    {
+      "forms": [
+        "Angst"
+      ],
+      "word": "Angst",
+      "article": "die",
+      "level": "A1",
+      "en": "fear",
+      "bn": "ভয়"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "falsch"
+      ],
+      "word": "falsch",
+      "level": "A1",
+      "en": "wrong",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Preis"
+      ],
+      "word": "Preis",
+      "article": "der",
+      "level": "A1",
+      "en": "price",
+      "bn": "দাম"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "inklusive"
+      ],
+      "word": "inklusive",
+      "level": "A2",
+      "en": "including",
+      "bn": "সহ"
+    },
+    {
+      "forms": [
+        "Bescheinigung"
+      ],
+      "word": "Bescheinigung",
+      "article": "die",
+      "level": "A2",
+      "en": "certificate (official confirmation)",
+      "bn": "প্রত্যয়নপত্র"
+    },
+    {
+      "forms": [
+        "Teilnehmer"
+      ],
+      "word": "Teilnehmer",
+      "article": "der",
+      "level": "B1",
+      "en": "participant",
+      "bn": "অংশগ্রহণকারী"
+    },
+    {
+      "forms": [
+        "wenig"
+      ],
+      "word": "wenig",
+      "level": "A1",
+      "en": "little, not much",
+      "bn": "কম, অল্প"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "bieten"
+      ],
+      "word": "bieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "দেওয়া, প্রস্তাব করা"
+    },
+    {
+      "forms": [
+        "einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "einfacher"
+      ],
+      "word": "einfach",
+      "level": "A2",
+      "en": "easy, simple",
+      "bn": "সহজ"
+    },
+    {
+      "forms": [
+        "Sprache"
+      ],
+      "word": "Sprache",
+      "article": "die",
+      "level": "A1",
+      "en": "language",
+      "bn": "ভাষা"
+    },
+    {
+      "forms": [
+        "Anmeldung"
+      ],
+      "word": "Anmeldung",
+      "article": "die",
+      "level": "A2",
+      "en": "registration",
+      "bn": "নিবন্ধন"
+    },
+    {
+      "forms": [
+        "online"
+      ],
+      "word": "online",
+      "level": "A2",
+      "en": "online",
+      "bn": "অনলাইন"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wer muss einen Erste-Hilfe-Kurs machen?",
+      "options": [
+        "Alle Arbeitnehmer",
+        "Wer den Führerschein machen möchte",
+        "Nur Ärzte"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wer … den Führerschein machen möchte, muss einen Erste-Hilfe-Kurs besuchen.\"",
+        "bn": "ড্রাইভিং লাইসেন্স করতে চাইলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange dauert der Kurs?",
+      "options": [
+        "Einen Tag",
+        "Eine Woche",
+        "Einen Monat"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"an nur einem Tag\"",
+        "bn": "এক দিন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Woran üben die Teilnehmer?",
+      "options": [
+        "An Puppen",
+        "An echten Patienten",
+        "Nur am Computer"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Wir üben viel praktisch an Puppen\"",
+        "bn": "পুতুলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Bescheinigung kostet extra.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"50 Euro inklusive Bescheinigung\"",
+        "bn": "সনদ দামের মধ্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was gibt es für Menschen mit wenig Deutsch?",
+      "options": [
+        "Einen Kurs auf Englisch",
+        "Einmal im Monat einen Kurs in einfacher Sprache",
+        "Einen Online-Kurs"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einmal im Monat einen Kurs mit einfacher Sprache\"",
+        "bn": "মাসে একবার সহজ ভাষায়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

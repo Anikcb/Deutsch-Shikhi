@@ -1,0 +1,741 @@
+{
+  "slug": "mein-erster-arbeitstag",
+  "level": "B1",
+  "title": {
+    "en": "My first day at work",
+    "bn": "চাকরির প্রথম দিন"
+  },
+  "summary": {
+    "en": "A software developer describes her first day at a German company.",
+    "bn": "একজন সফটওয়্যার ডেভেলপার জার্মান কোম্পানিতে প্রথম দিনের অভিজ্ঞতা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "An meinem ersten Arbeitstag in Stuttgart war ich sehr nervös. Ich bin schon um halb acht angekommen, obwohl ich erst um neun anfangen sollte. Meine Teamleiterin Frau Bauer hat mich am Empfang abgeholt und mir das ganze Büro gezeigt: die Küche, die Besprechungsräume und den Ruheraum.",
+      "en": "On my first day at work in Stuttgart I was very nervous. I arrived at half past seven, although I wasn't supposed to start until nine. My team leader Ms Bauer collected me at reception and showed me the whole office: the kitchen, the meeting rooms and the quiet room.",
+      "bn": "স্টুটগার্টে কাজের প্রথম দিন আমি খুব নার্ভাস ছিলাম। ন'টায় শুরু করার কথা থাকলেও আমি সাড়ে সাতটায় পৌঁছে গিয়েছিলাম। আমার টিম লিডার ফ্রাউ বাউয়ার রিসেপশন থেকে আমাকে নিয়ে পুরো অফিস দেখালেন: রান্নাঘর, মিটিং রুম আর বিশ্রামের ঘর।"
+    },
+    {
+      "de": "Was mich überrascht hat: Fast alle haben sich mit Vornamen vorgestellt und mir das „Du“ angeboten, sogar der Abteilungsleiter. In meiner alten Firma in Dhaka war das unvorstellbar. Mittags sind wir zusammen in die Kantine gegangen. Ein Kollege hat mich gefragt, ob ich Cricket mag – wir haben eine halbe Stunde nur darüber gesprochen.",
+      "en": "What surprised me: almost everyone introduced themselves by their first name and offered me \"du\", even the head of department. In my old company in Dhaka that was unthinkable. At lunchtime we went to the canteen together. A colleague asked me whether I like cricket – we talked about nothing else for half an hour.",
+      "bn": "যা আমাকে অবাক করেছে: প্রায় সবাই নিজের নাম ধরে পরিচয় দিলেন আর „du“ বলে সম্বোধনের প্রস্তাব দিলেন, এমনকি বিভাগীয় প্রধানও। ঢাকায় আমার পুরোনো কোম্পানিতে এটা কল্পনাও করা যেত না। দুপুরে আমরা একসাথে ক্যান্টিনে গেলাম। এক সহকর্মী জিজ্ঞেস করল আমি ক্রিকেট পছন্দ করি কি না – আধা ঘণ্টা শুধু ওটা নিয়েই কথা হলো।"
+    },
+    {
+      "de": "Am Nachmittag habe ich meinen Laptop eingerichtet und die ersten Dokumente gelesen. Frau Bauer hat mir einen „Paten“ gegeben: Herr Lang hilft mir in den ersten Wochen bei allen Fragen. Um 17 Uhr war ich müde, aber glücklich. Ich glaube, ich habe die richtige Stelle gefunden.",
+      "en": "In the afternoon I set up my laptop and read the first documents. Ms Bauer gave me a \"buddy\": Mr Lang helps me with all questions in the first weeks. At 5 pm I was tired but happy. I think I've found the right job.",
+      "bn": "বিকেলে আমি ল্যাপটপ সেটআপ করলাম আর প্রথম কিছু নথি পড়লাম। ফ্রাউ বাউয়ার আমাকে একজন „অভিভাবক সহকর্মী“ দিলেন: প্রথম কয়েক সপ্তাহ হের লাং সব প্রশ্নে আমাকে সাহায্য করবেন। বিকেল ৫টায় আমি ক্লান্ত কিন্তু খুশি ছিলাম। মনে হয় আমি সঠিক চাকরিটাই পেয়েছি।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "nervös"
+      ],
+      "word": "nervös",
+      "level": "A2",
+      "en": "nervous",
+      "bn": "নার্ভাস, উদ্বিগ্ন"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "halb",
+        "halbe"
+      ],
+      "word": "halb",
+      "level": "A1",
+      "en": "half",
+      "bn": "অর্ধেক, আধা"
+    },
+    {
+      "forms": [
+        "acht"
+      ],
+      "word": "acht",
+      "level": "A1",
+      "en": "eight (8)",
+      "bn": "আট (৮)"
+    },
+    {
+      "forms": [
+        "angekommen"
+      ],
+      "word": "ankommen",
+      "level": "A1",
+      "en": "to arrive",
+      "bn": "পৌঁছানো"
+    },
+    {
+      "forms": [
+        "obwohl"
+      ],
+      "word": "obwohl",
+      "level": "A2",
+      "en": "although",
+      "bn": "যদিও"
+    },
+    {
+      "forms": [
+        "erst"
+      ],
+      "word": "erst",
+      "level": "A1",
+      "en": "only; not until; first",
+      "bn": "মাত্র; তার আগে নয়; প্রথমে"
+    },
+    {
+      "forms": [
+        "neun"
+      ],
+      "word": "neun",
+      "level": "A1",
+      "en": "nine (9)",
+      "bn": "নয় (৯)"
+    },
+    {
+      "forms": [
+        "anfangen"
+      ],
+      "word": "anfangen",
+      "level": "A1",
+      "en": "to begin, to start",
+      "bn": "শুরু করা"
+    },
+    {
+      "forms": [
+        "sollte"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "Meine",
+        "meinen"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "Bauer"
+      ],
+      "word": "Bauer",
+      "article": "der",
+      "level": "A1",
+      "en": "farmer (male)",
+      "bn": "কৃষক"
+    },
+    {
+      "forms": [
+        "hat",
+        "haben",
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Empfang"
+      ],
+      "word": "Empfang",
+      "article": "der",
+      "level": "A1",
+      "en": "reception",
+      "bn": "অভ্যর্থনা, রিসেপশন"
+    },
+    {
+      "forms": [
+        "abgeholt"
+      ],
+      "word": "abholen",
+      "level": "A2",
+      "en": "to pick up, to collect",
+      "bn": "নিয়ে আসা, তুলে নেওয়া"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "ganze"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Büro"
+      ],
+      "word": "Büro",
+      "article": "das",
+      "level": "A1",
+      "en": "office",
+      "bn": "অফিস"
+    },
+    {
+      "forms": [
+        "gezeigt"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "Küche"
+      ],
+      "word": "Küche",
+      "article": "die",
+      "level": "A1",
+      "en": "kitchen",
+      "bn": "রান্নাঘর"
+    },
+    {
+      "forms": [
+        "Besprechungsräume"
+      ],
+      "word": "Besprechungsraum",
+      "article": "der",
+      "level": "A1",
+      "en": "meeting room",
+      "bn": "মিটিং রুম"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "überrascht"
+      ],
+      "word": "überrascht",
+      "level": "A2",
+      "en": "surprised",
+      "bn": "অবাক"
+    },
+    {
+      "forms": [
+        "Fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Vornamen"
+      ],
+      "word": "Vorname",
+      "article": "der",
+      "level": "A1",
+      "en": "first name",
+      "bn": "নামের প্রথম অংশ"
+    },
+    {
+      "forms": [
+        "vorgestellt"
+      ],
+      "word": "sich vorstellen",
+      "level": "A2",
+      "en": "to introduce oneself",
+      "bn": "নিজের পরিচয় দেওয়া"
+    },
+    {
+      "forms": [
+        "angeboten"
+      ],
+      "word": "anbieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "প্রস্তাব দেওয়া"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "alten"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "Firma"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "Mittags"
+      ],
+      "word": "mittags",
+      "level": "A1",
+      "en": "at noon",
+      "bn": "দুপুরে"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "Kantine"
+      ],
+      "word": "Kantine",
+      "article": "die",
+      "level": "A1",
+      "en": "canteen",
+      "bn": "ক্যান্টিন"
+    },
+    {
+      "forms": [
+        "gegangen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Kollege"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "gefragt"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "mag"
+      ],
+      "word": "mögen",
+      "level": "A1",
+      "en": "to like",
+      "bn": "পছন্দ করা"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "gesprochen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "Nachmittag"
+      ],
+      "word": "Nachmittag",
+      "article": "der",
+      "level": "A1",
+      "en": "afternoon",
+      "bn": "বিকেল"
+    },
+    {
+      "forms": [
+        "Laptop"
+      ],
+      "word": "Laptop",
+      "article": "der",
+      "level": "A2",
+      "en": "laptop",
+      "bn": "ল্যাপটপ"
+    },
+    {
+      "forms": [
+        "eingerichtet"
+      ],
+      "word": "einrichten",
+      "level": "B1",
+      "en": "to furnish, to set up",
+      "bn": "সাজানো, স্থাপন করা"
+    },
+    {
+      "forms": [
+        "Dokumente"
+      ],
+      "word": "Dokument",
+      "article": "das",
+      "level": "B1",
+      "en": "document",
+      "bn": "নথি, দলিল"
+    },
+    {
+      "forms": [
+        "gelesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "gegeben"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "Wochen"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Fragen"
+      ],
+      "word": "Frage",
+      "article": "die",
+      "level": "A1",
+      "en": "question",
+      "bn": "প্রশ্ন"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "müde"
+      ],
+      "word": "müde",
+      "level": "A1",
+      "en": "tired",
+      "bn": "ক্লান্ত"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "glücklich"
+      ],
+      "word": "glücklich",
+      "level": "A2",
+      "en": "happy",
+      "bn": "সুখী"
+    },
+    {
+      "forms": [
+        "glaube"
+      ],
+      "word": "glauben",
+      "level": "A1",
+      "en": "to believe, to think",
+      "bn": "বিশ্বাস করা, মনে করা"
+    },
+    {
+      "forms": [
+        "richtige"
+      ],
+      "word": "richtig",
+      "level": "A1",
+      "en": "right, correct",
+      "bn": "সঠিক"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "gefunden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann ist die Autorin im Büro angekommen?",
+      "options": [
+        "Um neun",
+        "Um halb acht",
+        "Um 17 Uhr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich bin schon um halb acht angekommen\"",
+        "bn": "সাড়ে সাতটায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer hat ihr das Büro gezeigt?",
+      "options": [
+        "Herr Lang",
+        "Frau Bauer",
+        "Der Abteilungsleiter"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Teamleiterin Frau Bauer … hat mir das ganze Büro gezeigt\"",
+        "bn": "ফ্রাউ বাউয়ার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat sie überrascht?",
+      "options": [
+        "Alle haben ihr das „Du“ angeboten.",
+        "Es gab keine Kantine.",
+        "Niemand hat mit ihr gesprochen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Fast alle … haben mir das „Du“ angeboten\"",
+        "bn": "সবাই „du“ বলার প্রস্তাব দিয়েছেন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "In ihrer alten Firma in Dhaka war das „Du“ normal.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"In meiner alten Firma in Dhaka war das unvorstellbar.\"",
+        "bn": "কল্পনাও করা যেত না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welche Aufgabe hat Herr Lang?",
+      "options": [
+        "Er ist ihr Chef.",
+        "Er hilft ihr in den ersten Wochen.",
+        "Er repariert den Laptop."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Herr Lang hilft mir in den ersten Wochen bei allen Fragen.\"",
+        "bn": "প্রথম কয়েক সপ্তাহ সাহায্য করবেন।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

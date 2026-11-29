@@ -1,0 +1,745 @@
+{
+  "slug": "stress-im-studium",
+  "level": "B1",
+  "title": {
+    "en": "Stress at university",
+    "bn": "বিশ্ববিদ্যালয়ে মানসিক চাপ"
+  },
+  "summary": {
+    "en": "A student counsellor gives advice on exam stress.",
+    "bn": "একজন ছাত্র পরামর্শদাতা পরীক্ষার চাপ নিয়ে পরামর্শ দেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Vor den Prüfungen kommen besonders viele Studierende in unsere Beratungsstelle. Sie schlafen schlecht, haben Kopfschmerzen oder das Gefühl, dass sie es nie schaffen werden. Internationale Studierende haben oft zusätzlichen Druck: Sie lernen in einer Fremdsprache, arbeiten nebenbei und ihre Familie erwartet viel von ihnen.",
+      "en": "Before the exams especially many students come to our counselling centre. They sleep badly, have headaches or feel that they will never manage. International students often have additional pressure: they study in a foreign language, work on the side and their family expects a lot of them.",
+      "bn": "পরীক্ষার আগে বিশেষ করে অনেক শিক্ষার্থী আমাদের পরামর্শ কেন্দ্রে আসে। তারা ঠিকমতো ঘুমায় না, মাথাব্যথা হয়, বা মনে হয় কখনো পারবে না। আন্তর্জাতিক শিক্ষার্থীদের প্রায়ই বাড়তি চাপ থাকে: তারা বিদেশি ভাষায় পড়ে, পাশাপাশি কাজ করে, আর পরিবার তাদের কাছ থেকে অনেক আশা করে।"
+    },
+    {
+      "de": "Unser wichtigster Rat: Machen Sie einen realistischen Lernplan und fangen Sie früh an. Lernen Sie in Blöcken von etwa 50 Minuten und machen Sie dann eine kurze Pause. Bewegung hilft gegen Stress – schon ein Spaziergang von 20 Minuten macht den Kopf frei. Und vergleichen Sie sich nicht ständig mit anderen.",
+      "en": "Our most important advice: make a realistic study plan and start early. Study in blocks of about 50 minutes and then take a short break. Exercise helps against stress – even a 20-minute walk clears your head. And don't constantly compare yourself with others.",
+      "bn": "আমাদের সবচেয়ে গুরুত্বপূর্ণ পরামর্শ: একটা বাস্তবসম্মত পড়ার পরিকল্পনা করুন আর আগে থেকে শুরু করুন। প্রায় ৫০ মিনিটের ভাগে পড়ুন, তারপর অল্প বিরতি নিন। নড়াচড়া চাপ কমায় – ২০ মিনিট হাঁটলেই মাথা হালকা হয়। আর সবসময় অন্যদের সাথে নিজেকে তুলনা করবেন না।"
+    },
+    {
+      "de": "Wenn der Stress zu groß wird, sprechen Sie mit jemandem. Die psychologische Beratung an der Universität ist kostenlos und vertraulich – niemand erfährt davon, auch nicht Ihre Professoren. Viele Studierende sagen uns hinterher: „Ich hätte früher kommen sollen.“",
+      "en": "If the stress becomes too much, talk to someone. The psychological counselling at the university is free and confidential – nobody finds out, not even your professors. Many students tell us afterwards: \"I should have come earlier.\"",
+      "bn": "চাপ বেশি হয়ে গেলে কারো সাথে কথা বলুন। বিশ্ববিদ্যালয়ের মনস্তাত্ত্বিক পরামর্শ বিনামূল্যে আর গোপনীয় – কেউ জানতে পারবে না, আপনার অধ্যাপকেরাও না। অনেক শিক্ষার্থী পরে আমাদের বলে: „আমার আরও আগে আসা উচিত ছিল।“"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Prüfungen"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "besonders"
+      ],
+      "word": "besonders",
+      "level": "A2",
+      "en": "especially",
+      "bn": "বিশেষ করে"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Studierende"
+      ],
+      "word": "Studierende",
+      "article": "der",
+      "level": "B1",
+      "en": "student",
+      "bn": "শিক্ষার্থী"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "schlafen"
+      ],
+      "word": "schlafen",
+      "level": "A1",
+      "en": "to sleep",
+      "bn": "ঘুমানো"
+    },
+    {
+      "forms": [
+        "schlecht"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Gefühl"
+      ],
+      "word": "Gefühl",
+      "article": "das",
+      "level": "A2",
+      "en": "feeling",
+      "bn": "অনুভূতি"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "nie"
+      ],
+      "word": "nie",
+      "level": "A1",
+      "en": "never",
+      "bn": "কখনো না"
+    },
+    {
+      "forms": [
+        "schaffen"
+      ],
+      "word": "schaffen",
+      "level": "A2",
+      "en": "to manage, to make it",
+      "bn": "পেরে ওঠা, সফল হওয়া"
+    },
+    {
+      "forms": [
+        "werden",
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Internationale"
+      ],
+      "word": "international",
+      "level": "B1",
+      "en": "international",
+      "bn": "আন্তর্জাতিক"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "zusätzlichen"
+      ],
+      "word": "zusätzlich",
+      "level": "A2",
+      "en": "additional",
+      "bn": "অতিরিক্ত"
+    },
+    {
+      "forms": [
+        "Druck"
+      ],
+      "word": "Druck",
+      "article": "der",
+      "level": "B1",
+      "en": "pressure, print",
+      "bn": "চাপ, ছাপা"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "Fremdsprache"
+      ],
+      "word": "Fremdsprache",
+      "article": "die",
+      "level": "A2",
+      "en": "foreign language",
+      "bn": "বিদেশি ভাষা"
+    },
+    {
+      "forms": [
+        "arbeiten"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "nebenbei"
+      ],
+      "word": "nebenbei",
+      "level": "B1",
+      "en": "on the side, incidentally",
+      "bn": "পাশাপাশি, প্রসঙ্গত"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Familie"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "erwartet"
+      ],
+      "word": "erwarten",
+      "level": "A2",
+      "en": "to expect",
+      "bn": "প্রত্যাশা করা"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Unser"
+      ],
+      "word": "unser",
+      "level": "A1",
+      "en": "our",
+      "bn": "আমাদের"
+    },
+    {
+      "forms": [
+        "Rat"
+      ],
+      "word": "Rat",
+      "article": "der",
+      "level": "A2",
+      "en": "advice, council",
+      "bn": "পরামর্শ, পরিষদ"
+    },
+    {
+      "forms": [
+        "Machen",
+        "macht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "realistischen"
+      ],
+      "word": "realistisch",
+      "level": "B1",
+      "en": "realistic",
+      "bn": "বাস্তবসম্মত"
+    },
+    {
+      "forms": [
+        "fangen"
+      ],
+      "word": "fangen",
+      "level": "A2",
+      "en": "to catch",
+      "bn": "ধরা"
+    },
+    {
+      "forms": [
+        "früh"
+      ],
+      "word": "früh",
+      "level": "A1",
+      "en": "early",
+      "bn": "সকাল সকাল, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "kurze"
+      ],
+      "word": "kurz",
+      "level": "A1",
+      "en": "short",
+      "bn": "ছোট, খাটো"
+    },
+    {
+      "forms": [
+        "Pause"
+      ],
+      "word": "Pause",
+      "article": "die",
+      "level": "A1",
+      "en": "break",
+      "bn": "বিরতি"
+    },
+    {
+      "forms": [
+        "Bewegung"
+      ],
+      "word": "Bewegung",
+      "article": "die",
+      "level": "A2",
+      "en": "movement, exercise",
+      "bn": "নড়াচড়া, ব্যায়াম"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "gegen"
+      ],
+      "word": "gegen",
+      "level": "A2",
+      "en": "against; around (time)",
+      "bn": "বিরুদ্ধে; প্রায় (সময়)"
+    },
+    {
+      "forms": [
+        "Stress"
+      ],
+      "word": "Stress",
+      "article": "der",
+      "level": "A1",
+      "en": "stress",
+      "bn": "মানসিক চাপ"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "Spaziergang"
+      ],
+      "word": "Spaziergang",
+      "article": "der",
+      "level": "A1",
+      "en": "walk, stroll",
+      "bn": "হাঁটাহাঁটি"
+    },
+    {
+      "forms": [
+        "Kopf"
+      ],
+      "word": "Kopf",
+      "article": "der",
+      "level": "A1",
+      "en": "head",
+      "bn": "মাথা"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "vergleichen"
+      ],
+      "word": "vergleichen",
+      "level": "A2",
+      "en": "to compare",
+      "bn": "তুলনা করা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "ständig"
+      ],
+      "word": "ständig",
+      "level": "A1",
+      "en": "constantly",
+      "bn": "সারাক্ষণ"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "groß"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "Beratung"
+      ],
+      "word": "Beratung",
+      "article": "die",
+      "level": "B1",
+      "en": "advice, consultation",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "Universität"
+      ],
+      "word": "Universität",
+      "article": "die",
+      "level": "A1",
+      "en": "university",
+      "bn": "বিশ্ববিদ্যালয়"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "niemand"
+      ],
+      "word": "niemand",
+      "level": "A2",
+      "en": "nobody",
+      "bn": "কেউ না"
+    },
+    {
+      "forms": [
+        "erfährt"
+      ],
+      "word": "erfahren",
+      "level": "B1",
+      "en": "to find out, to experience",
+      "bn": "জানতে পারা, অভিজ্ঞতা লাভ করা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Professoren"
+      ],
+      "word": "Professor",
+      "article": "der",
+      "level": "A2",
+      "en": "professor",
+      "bn": "অধ্যাপক"
+    },
+    {
+      "forms": [
+        "sagen"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "hinterher"
+      ],
+      "word": "hinterher",
+      "level": "B1",
+      "en": "afterwards, behind",
+      "bn": "পরে, পেছনে"
+    },
+    {
+      "forms": [
+        "früher"
+      ],
+      "word": "früher",
+      "level": "A2",
+      "en": "earlier, in the past",
+      "bn": "আগে, অতীতে"
+    },
+    {
+      "forms": [
+        "sollen"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann kommen besonders viele Studierende zur Beratung?",
+      "options": [
+        "Am Semesteranfang",
+        "Vor den Prüfungen",
+        "In den Ferien"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Vor den Prüfungen kommen besonders viele Studierende\"",
+        "bn": "পরীক্ষার আগে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum haben internationale Studierende oft mehr Druck?",
+      "options": [
+        "Sie haben weniger Prüfungen.",
+        "Sie lernen in einer Fremdsprache und arbeiten nebenbei.",
+        "Sie wohnen allein."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Foreign language, side jobs and family expectations.",
+        "bn": "বিদেশি ভাষা আর পাশাপাশি কাজ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange sollte ein Lernblock etwa dauern?",
+      "options": [
+        "20 Minuten",
+        "50 Minuten",
+        "3 Stunden"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in Blöcken von etwa 50 Minuten\"",
+        "bn": "প্রায় ৫০ মিনিট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Professoren erfahren, wer zur Beratung geht.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"vertraulich – niemand erfährt davon, auch nicht Ihre Professoren\"",
+        "bn": "অধ্যাপকেরা জানবেন না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sagen viele Studierende hinterher?",
+      "options": [
+        "Die Beratung war zu teuer.",
+        "Sie hätten früher kommen sollen.",
+        "Sie brauchen keine Hilfe."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich hätte früher kommen sollen.\"",
+        "bn": "আরও আগে আসা উচিত ছিল।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

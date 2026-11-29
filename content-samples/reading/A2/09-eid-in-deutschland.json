@@ -1,0 +1,490 @@
+{
+  "slug": "eid-in-deutschland",
+  "level": "A2",
+  "title": {
+    "en": "Eid in Germany",
+    "bn": "জার্মানিতে ঈদ"
+  },
+  "summary": {
+    "en": "Farhan describes his first Eid far from home.",
+    "bn": "ফারহান বাড়ি থেকে দূরে তার প্রথম ঈদের কথা বলে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Letztes Jahr habe ich zum ersten Mal Eid in Deutschland gefeiert. Ich war ein bisschen traurig, denn meine Familie war in Bangladesch. In Dhaka besuchen wir an Eid viele Verwandte und essen den ganzen Tag.",
+      "en": "Last year I celebrated Eid in Germany for the first time. I was a bit sad, because my family was in Bangladesh. In Dhaka we visit many relatives on Eid and eat all day long.",
+      "bn": "গত বছর আমি প্রথমবার জার্মানিতে ঈদ পালন করেছি। একটু মন খারাপ ছিল, কারণ আমার পরিবার বাংলাদেশে ছিল। ঢাকায় ঈদে আমরা অনেক আত্মীয়ের বাসায় যাই আর সারাদিন খাই।"
+    },
+    {
+      "de": "Am Morgen bin ich mit einem Freund zur Moschee gegangen. Danach haben wir bei einer bengalischen Familie Biryani und Shemai gegessen. Am Nachmittag habe ich meine Eltern per Video angerufen.",
+      "en": "In the morning I went to the mosque with a friend. Afterwards we ate biryani and shemai with a Bengali family. In the afternoon I called my parents by video.",
+      "bn": "সকালে এক বন্ধুর সাথে মসজিদে গিয়েছিলাম। তারপর এক বাঙালি পরিবারের বাসায় বিরিয়ানি আর সেমাই খেয়েছি। বিকেলে বাবা-মাকে ভিডিও কল করেছি।"
+    },
+    {
+      "de": "Ich musste an diesem Tag nicht arbeiten, denn ich hatte vorher Urlaub genommen. Mein Chef hat mir sogar „Eid Mubarak“ geschrieben. Das hat mich sehr gefreut.",
+      "en": "I didn't have to work that day, because I had taken leave beforehand. My boss even wrote \"Eid Mubarak\" to me. That made me very happy.",
+      "bn": "সেদিন আমার কাজ ছিল না, কারণ আগেই ছুটি নিয়েছিলাম। আমার বস এমনকি আমাকে „ঈদ মোবারক“ লিখেছিলেন। এতে আমি খুব খুশি হয়েছি।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben",
+        "hatte",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "gefeiert"
+      ],
+      "word": "feiern",
+      "level": "A1",
+      "en": "to celebrate",
+      "bn": "উদযাপন করা"
+    },
+    {
+      "forms": [
+        "traurig"
+      ],
+      "word": "traurig",
+      "level": "A2",
+      "en": "sad, unhappy",
+      "bn": "দুঃখিত"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Familie"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "besuchen"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Verwandte"
+      ],
+      "word": "Verwandte",
+      "article": "der",
+      "level": "A1",
+      "en": "relative (der/die Verwandte)",
+      "bn": "আত্মীয়"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "essen",
+        "gegessen"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "ganzen"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Morgen"
+      ],
+      "word": "Morgen",
+      "article": "der",
+      "level": "A1",
+      "en": "morning",
+      "bn": "সকাল"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Freund"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "gegangen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Danach"
+      ],
+      "word": "danach",
+      "level": "A1",
+      "en": "after that",
+      "bn": "এরপর"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Nachmittag"
+      ],
+      "word": "Nachmittag",
+      "article": "der",
+      "level": "A1",
+      "en": "afternoon",
+      "bn": "বিকেল"
+    },
+    {
+      "forms": [
+        "Eltern"
+      ],
+      "word": "Eltern",
+      "article": "die",
+      "level": "A1",
+      "en": "parents",
+      "bn": "বাবা-মা"
+    },
+    {
+      "forms": [
+        "per"
+      ],
+      "word": "per",
+      "level": "A2",
+      "en": "by, via",
+      "bn": "মাধ্যমে"
+    },
+    {
+      "forms": [
+        "Video"
+      ],
+      "word": "Video",
+      "article": "das",
+      "level": "A2",
+      "en": "video",
+      "bn": "ভিডিও"
+    },
+    {
+      "forms": [
+        "angerufen"
+      ],
+      "word": "anrufen",
+      "level": "A1",
+      "en": "to call (on the phone)",
+      "bn": "ফোন করা"
+    },
+    {
+      "forms": [
+        "musste"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "arbeiten"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "Urlaub"
+      ],
+      "word": "Urlaub",
+      "article": "der",
+      "level": "A1",
+      "en": "holiday, vacation",
+      "bn": "ছুটি"
+    },
+    {
+      "forms": [
+        "genommen"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Chef"
+      ],
+      "word": "Chef",
+      "article": "der",
+      "level": "A1",
+      "en": "boss (male)",
+      "bn": "বস (পুরুষ)"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "geschrieben"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "gefreut"
+      ],
+      "word": "sich freuen",
+      "level": "A2",
+      "en": "be happy, be pleased, rejoice",
+      "bn": "খুশি হওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum war Farhan ein bisschen traurig?",
+      "options": [
+        "Er musste arbeiten.",
+        "Seine Familie war nicht da.",
+        "Er war krank."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"meine Familie war in Bangladesch\"",
+        "bn": "তার পরিবার বাংলাদেশে ছিল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wohin ist er am Morgen gegangen?",
+      "options": [
+        "Zur Arbeit",
+        "Zur Moschee",
+        "Zum Bahnhof"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Morgen bin ich mit einem Freund zur Moschee gegangen.\"",
+        "bn": "মসজিদে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo hat er gegessen?",
+      "options": [
+        "Im Restaurant",
+        "Bei einer bengalischen Familie",
+        "Zu Hause allein"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bei einer bengalischen Familie\"",
+        "bn": "এক বাঙালি পরিবারের বাসায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Farhan hat an Eid gearbeitet.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich musste an diesem Tag nicht arbeiten\"",
+        "bn": "সেদিন কাজ ছিল না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat der Chef gemacht?",
+      "options": [
+        "Er hat Farhan eingeladen.",
+        "Er hat „Eid Mubarak“ geschrieben.",
+        "Er hat Biryani gekocht."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mein Chef hat mir sogar „Eid Mubarak“ geschrieben.\"",
+        "bn": "বস „ঈদ মোবারক“ লিখেছেন।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

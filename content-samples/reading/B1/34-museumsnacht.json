@@ -1,0 +1,566 @@
+{
+  "slug": "museumsnacht",
+  "level": "B1",
+  "title": {
+    "en": "The long night of museums",
+    "bn": "জাদুঘরের দীর্ঘ রাত"
+  },
+  "summary": {
+    "en": "An advert for a night when museums stay open until late.",
+    "bn": "একটি রাতের বিজ্ঞাপন যখন জাদুঘর অনেক রাত পর্যন্ত খোলা থাকে।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Lange Nacht der Museen – Samstag, 24. August, 18 bis 2 Uhr",
+      "en": "Long Night of Museums – Saturday 24 August, 6 pm to 2 am",
+      "bn": "জাদুঘরের দীর্ঘ রাত – শনিবার, ২৪ আগস্ট, সন্ধ্যা ৬টা থেকে রাত ২টা"
+    },
+    {
+      "de": "Mit nur einem Ticket besuchen Sie über 40 Museen, Galerien und Ausstellungen in der ganzen Stadt. Neben den normalen Ausstellungen gibt es Führungen, Konzerte, Lesungen und Workshops für Kinder. Im Naturkundemuseum können Sie zum Beispiel mit einer Taschenlampe durch die Dinosaurier-Halle gehen.",
+      "en": "With just one ticket you can visit over 40 museums, galleries and exhibitions throughout the city. In addition to the normal exhibitions there are guided tours, concerts, readings and workshops for children. In the natural history museum, for example, you can walk through the dinosaur hall with a torch.",
+      "bn": "মাত্র একটা টিকিটে সারা শহরের ৪০টির বেশি জাদুঘর, গ্যালারি আর প্রদর্শনী দেখতে পারবেন। সাধারণ প্রদর্শনীর পাশাপাশি থাকবে গাইডেড ট্যুর, কনসার্ট, পাঠ আর শিশুদের কর্মশালা। যেমন প্রাকৃতিক ইতিহাস জাদুঘরে টর্চ হাতে ডাইনোসর হল দিয়ে হাঁটতে পারবেন।"
+    },
+    {
+      "de": "Das Ticket kostet 18 Euro im Vorverkauf und 22 Euro an der Abendkasse. Kinder unter 12 Jahren sind frei. Mit dem Ticket fahren Sonderbusse kostenlos zwischen den Museen, alle 10 Minuten. Tipp: Planen Sie Ihre Route vorher – an einem Abend schafft niemand alle Museen!",
+      "en": "The ticket costs 18 euros in advance and 22 euros at the box office on the night. Children under 12 go free. With the ticket, special buses run free of charge between the museums every 10 minutes. Tip: plan your route in advance – nobody can manage all the museums in one evening!",
+      "bn": "টিকিটের দাম অগ্রিম ১৮ ইউরো আর অনুষ্ঠানের রাতে কাউন্টারে ২২ ইউরো। ১২ বছরের কম বয়সী শিশুদের জন্য বিনামূল্যে। টিকিট দিয়ে জাদুঘরগুলোর মধ্যে বিশেষ বাসে বিনামূল্যে যাওয়া যাবে, প্রতি ১০ মিনিটে। পরামর্শ: আগে থেকে পথ পরিকল্পনা করুন – এক সন্ধ্যায় কেউ সব জাদুঘর দেখে শেষ করতে পারে না!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "Nacht"
+      ],
+      "word": "Nacht",
+      "article": "die",
+      "level": "A1",
+      "en": "night",
+      "bn": "রাত"
+    },
+    {
+      "forms": [
+        "Museen"
+      ],
+      "word": "Museum",
+      "article": "das",
+      "level": "A1",
+      "en": "museum",
+      "bn": "জাদুঘর"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "August"
+      ],
+      "word": "August",
+      "article": "der",
+      "level": "A1",
+      "en": "August",
+      "bn": "আগস্ট"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Ticket"
+      ],
+      "word": "Ticket",
+      "article": "das",
+      "level": "A2",
+      "en": "ticket",
+      "bn": "টিকিট"
+    },
+    {
+      "forms": [
+        "besuchen"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Galerien"
+      ],
+      "word": "Galerie",
+      "article": "die",
+      "level": "A2",
+      "en": "gallery",
+      "bn": "গ্যালারি"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Ausstellungen"
+      ],
+      "word": "Ausstellung",
+      "article": "die",
+      "level": "A2",
+      "en": "exhibition, exposition",
+      "bn": "প্রদর্শনী"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "ganzen"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "Neben"
+      ],
+      "word": "neben",
+      "level": "A1",
+      "en": "next to",
+      "bn": "পাশে"
+    },
+    {
+      "forms": [
+        "normalen"
+      ],
+      "word": "normal",
+      "level": "A1",
+      "en": "normal",
+      "bn": "স্বাভাবিক"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "Führungen"
+      ],
+      "word": "Führung",
+      "article": "die",
+      "level": "A2",
+      "en": "guided tour; leadership",
+      "bn": "গাইডসহ ভ্রমণ; নেতৃত্ব"
+    },
+    {
+      "forms": [
+        "Konzerte"
+      ],
+      "word": "Konzert",
+      "article": "das",
+      "level": "A1",
+      "en": "concert",
+      "bn": "কনসার্ট"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Kinder"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "durch"
+      ],
+      "word": "durch",
+      "level": "A1",
+      "en": "through",
+      "bn": "ভেতর দিয়ে"
+    },
+    {
+      "forms": [
+        "gehen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Vorverkauf"
+      ],
+      "word": "Vorverkauf",
+      "article": "der",
+      "level": "A2",
+      "en": "advance booking",
+      "bn": "অগ্রিম টিকিট বিক্রি"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "zwischen"
+      ],
+      "word": "zwischen",
+      "level": "A1",
+      "en": "between",
+      "bn": "মাঝে, মধ্যে"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "Tipp"
+      ],
+      "word": "Tipp",
+      "article": "der",
+      "level": "A1",
+      "en": "tip, hint",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "Planen"
+      ],
+      "word": "planen",
+      "level": "A1",
+      "en": "to plan",
+      "bn": "পরিকল্পনা করা"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "schafft"
+      ],
+      "word": "schaffen",
+      "level": "A2",
+      "en": "to manage, to make it",
+      "bn": "পেরে ওঠা, সফল হওয়া"
+    },
+    {
+      "forms": [
+        "niemand"
+      ],
+      "word": "niemand",
+      "level": "A2",
+      "en": "nobody",
+      "bn": "কেউ না"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie lange sind die Museen geöffnet?",
+      "options": [
+        "Bis Mitternacht",
+        "Von 18 bis 2 Uhr",
+        "Den ganzen Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"18 bis 2 Uhr\"",
+        "bn": "সন্ধ্যা ৬টা থেকে রাত ২টা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kann man im Naturkundemuseum machen?",
+      "options": [
+        "Mit einer Taschenlampe durch die Dinosaurier-Halle gehen",
+        "Ein Konzert geben",
+        "Tiere füttern"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"mit einer Taschenlampe durch die Dinosaurier-Halle gehen\"",
+        "bn": "টর্চ হাতে ডাইনোসর হলে হাঁটা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet ein Ticket im Vorverkauf?",
+      "options": [
+        "12 Euro",
+        "18 Euro",
+        "22 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"18 Euro im Vorverkauf\"",
+        "bn": "১৮ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Für die Busse zwischen den Museen braucht man ein extra Ticket.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mit dem Ticket fahren Sonderbusse kostenlos\"",
+        "bn": "আলাদা টিকিট লাগবে না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist der Tipp?",
+      "options": [
+        "Früh nach Hause gehen",
+        "Die Route vorher planen",
+        "Alle Museen besuchen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Planen Sie Ihre Route vorher\"",
+        "bn": "আগে থেকে পথ পরিকল্পনা।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

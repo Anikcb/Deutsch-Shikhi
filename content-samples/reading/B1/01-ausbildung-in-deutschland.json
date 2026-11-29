@@ -1,0 +1,739 @@
+{
+  "slug": "ausbildung-in-deutschland",
+  "level": "B1",
+  "title": {
+    "en": "Vocational training in Germany",
+    "bn": "জার্মানিতে বৃত্তিমূলক প্রশিক্ষণ"
+  },
+  "summary": {
+    "en": "How the dual training system works, explained by a trainee.",
+    "bn": "একজন প্রশিক্ষণার্থী ব্যাখ্যা করে দ্বৈত প্রশিক্ষণ ব্যবস্থা কীভাবে কাজ করে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ich heiße Sakib und mache seit einem Jahr eine Ausbildung als Elektroniker in Hannover. In Bangladesch habe ich Abitur gemacht, aber ich wollte lieber einen praktischen Beruf lernen.",
+      "en": "My name is Sakib and for a year I have been training as an electronics technician in Hanover. In Bangladesh I finished school, but I preferred to learn a practical profession.",
+      "bn": "আমার নাম সাকিব, এক বছর ধরে হানোফারে ইলেকট্রনিক্স টেকনিশিয়ান হিসেবে প্রশিক্ষণ নিচ্ছি। বাংলাদেশে আমি উচ্চমাধ্যমিক শেষ করেছি, কিন্তু আমি একটা ব্যবহারিক পেশা শিখতে চেয়েছিলাম।"
+    },
+    {
+      "de": "Die Ausbildung in Deutschland ist „dual“. Das bedeutet: Drei Tage pro Woche arbeite ich in einem Betrieb, zwei Tage gehe ich in die Berufsschule. Im Betrieb lerne ich die Praxis, in der Schule die Theorie, zum Beispiel Mathematik und Elektrotechnik.",
+      "en": "Training in Germany is \"dual\". That means: three days a week I work in a company, two days I go to vocational school. In the company I learn the practice, at school the theory, for example maths and electrical engineering.",
+      "bn": "জার্মানিতে প্রশিক্ষণ „দ্বৈত“। মানে: সপ্তাহে তিন দিন আমি একটা প্রতিষ্ঠানে কাজ করি, দুই দিন বৃত্তিমূলক স্কুলে যাই। প্রতিষ্ঠানে হাতে-কলমে শিখি, স্কুলে তত্ত্ব, যেমন গণিত আর ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং।"
+    },
+    {
+      "de": "Ich bekomme schon während der Ausbildung Geld, im ersten Jahr etwa 1.000 Euro im Monat. Das reicht nicht für viel, aber ich kann mein Zimmer selbst bezahlen. Die Ausbildung dauert dreieinhalb Jahre.",
+      "en": "I already receive money during training, about 1,000 euros a month in the first year. That's not enough for much, but I can pay for my room myself. The training lasts three and a half years.",
+      "bn": "প্রশিক্ষণের সময়ই আমি টাকা পাই, প্রথম বছরে মাসে প্রায় ১,০০০ ইউরো। এতে বেশি কিছু হয় না, তবে নিজের রুমের ভাড়া নিজেই দিতে পারি। প্রশিক্ষণ সাড়ে তিন বছরের।"
+    },
+    {
+      "de": "Am Anfang war die Fachsprache sehr schwer für mich. Mein Ausbilder hat mir aber viel geholfen, und meine Kollegen sind geduldig. Nach der Prüfung möchte ich im Betrieb bleiben. Die Chancen sind gut, denn Fachkräfte werden überall gesucht.",
+      "en": "At the beginning the technical language was very hard for me. But my trainer helped me a lot, and my colleagues are patient. After the exam I want to stay in the company. The chances are good, because skilled workers are needed everywhere.",
+      "bn": "শুরুতে কারিগরি ভাষা আমার জন্য খুব কঠিন ছিল। তবে আমার প্রশিক্ষক অনেক সাহায্য করেছেন, আর সহকর্মীরা ধৈর্যশীল। পরীক্ষার পর আমি প্রতিষ্ঠানেই থাকতে চাই। সুযোগ ভালো, কারণ সব জায়গায় দক্ষ কর্মী খোঁজা হচ্ছে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "heiße"
+      ],
+      "word": "heißen",
+      "level": "A1",
+      "en": "to be called, to mean",
+      "bn": "নাম হওয়া, অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "mache",
+        "gemacht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "Jahr",
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "Ausbildung"
+      ],
+      "word": "Ausbildung",
+      "article": "die",
+      "level": "A1",
+      "en": "vocational training (Ausbildung)",
+      "bn": "পেশাগত প্রশিক্ষণ"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "habe",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Abitur"
+      ],
+      "word": "Abitur",
+      "article": "das",
+      "level": "A2",
+      "en": "Abitur (German school-leaving exam)",
+      "bn": "জার্মানির উচ্চমাধ্যমিক পরীক্ষা (আবিটুর)"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "wollte"
+      ],
+      "word": "wollen",
+      "level": "A1",
+      "en": "to want",
+      "bn": "চাওয়া"
+    },
+    {
+      "forms": [
+        "lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "praktischen"
+      ],
+      "word": "praktisch",
+      "level": "A2",
+      "en": "practical, handy",
+      "bn": "কাজের, সুবিধাজনক"
+    },
+    {
+      "forms": [
+        "Beruf"
+      ],
+      "word": "Beruf",
+      "article": "der",
+      "level": "A1",
+      "en": "occupation, profession",
+      "bn": "পেশা"
+    },
+    {
+      "forms": [
+        "lernen",
+        "lerne"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "bedeutet"
+      ],
+      "word": "bedeuten",
+      "level": "B1",
+      "en": "to mean",
+      "bn": "অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "Drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Tage"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Betrieb"
+      ],
+      "word": "Betrieb",
+      "article": "der",
+      "level": "A2",
+      "en": "business, company",
+      "bn": "প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "gehe"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Berufsschule"
+      ],
+      "word": "Berufsschule",
+      "article": "die",
+      "level": "B1",
+      "en": "vocational school",
+      "bn": "বৃত্তিমূলক স্কুল"
+    },
+    {
+      "forms": [
+        "Praxis"
+      ],
+      "word": "Praxis",
+      "article": "die",
+      "level": "A2",
+      "en": "practice (doctor's), practice",
+      "bn": "চেম্বার, অনুশীলন"
+    },
+    {
+      "forms": [
+        "Schule"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "Theorie"
+      ],
+      "word": "Theorie",
+      "article": "die",
+      "level": "A2",
+      "en": "theory",
+      "bn": "তত্ত্ব"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Mathematik"
+      ],
+      "word": "Mathematik",
+      "article": "die",
+      "level": "A2",
+      "en": "mathematics",
+      "bn": "গণিত"
+    },
+    {
+      "forms": [
+        "bekomme"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "während"
+      ],
+      "word": "während",
+      "level": "B1",
+      "en": "while, during",
+      "bn": "যখন, চলাকালীন"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "reicht"
+      ],
+      "word": "reichen",
+      "level": "A2",
+      "en": "to be enough; to pass",
+      "bn": "যথেষ্ট হওয়া; এগিয়ে দেওয়া"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Zimmer"
+      ],
+      "word": "Zimmer",
+      "article": "das",
+      "level": "A1",
+      "en": "room",
+      "bn": "ঘর, কামরা"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "dauert"
+      ],
+      "word": "dauern",
+      "level": "A1",
+      "en": "to last, to take (time)",
+      "bn": "সময় লাগা"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "schwer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "geholfen"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "geduldig"
+      ],
+      "word": "geduldig",
+      "level": "B1",
+      "en": "patient",
+      "bn": "ধৈর্যশীল"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Prüfung"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "bleiben"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "Chancen"
+      ],
+      "word": "Chance",
+      "article": "die",
+      "level": "A2",
+      "en": "chance, opportunity",
+      "bn": "সুযোগ"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "überall"
+      ],
+      "word": "überall",
+      "level": "A2",
+      "en": "everywhere",
+      "bn": "সব জায়গায়"
+    },
+    {
+      "forms": [
+        "gesucht"
+      ],
+      "word": "suchen",
+      "level": "A1",
+      "en": "to look for, to search",
+      "bn": "খোঁজা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was bedeutet „duale Ausbildung“?",
+      "options": [
+        "Man lernt nur in der Schule.",
+        "Man arbeitet im Betrieb und geht in die Berufsschule.",
+        "Man macht zwei Ausbildungen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Three days in the company, two days at vocational school.",
+        "bn": "তিন দিন প্রতিষ্ঠানে, দুই দিন স্কুলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viele Tage pro Woche ist Sakib in der Berufsschule?",
+      "options": [
+        "Einen",
+        "Zwei",
+        "Drei"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"zwei Tage gehe ich in die Berufsschule\"",
+        "bn": "দুই দিন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Sakib bekommt während der Ausbildung kein Geld.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "He gets about 1,000 euros a month in the first year.",
+        "bn": "প্রথম বছরে মাসে প্রায় ১,০০০ ইউরো পায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was war am Anfang schwierig?",
+      "options": [
+        "Die Fachsprache",
+        "Die Kollegen",
+        "Der Weg zur Arbeit"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Am Anfang war die Fachsprache sehr schwer für mich.\"",
+        "bn": "কারিগরি ভাষা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum sind Sakibs Chancen gut?",
+      "options": [
+        "Er hat ein Studium.",
+        "Fachkräfte werden überall gesucht.",
+        "Sein Onkel hat einen Betrieb."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"denn Fachkräfte werden überall gesucht\"",
+        "bn": "সব জায়গায় দক্ষ কর্মী দরকার।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

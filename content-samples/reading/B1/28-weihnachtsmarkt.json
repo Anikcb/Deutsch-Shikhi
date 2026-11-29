@@ -1,0 +1,678 @@
+{
+  "slug": "weihnachtsmarkt",
+  "level": "B1",
+  "title": {
+    "en": "The Christmas market",
+    "bn": "বড়দিনের মেলা"
+  },
+  "summary": {
+    "en": "A first visit to a German Christmas market.",
+    "bn": "জার্মান বড়দিনের মেলায় প্রথমবার যাওয়ার অভিজ্ঞতা।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ende November war ich zum ersten Mal auf einem Weihnachtsmarkt, in Nürnberg. Schon von Weitem habe ich die vielen Lichter gesehen und Musik gehört. Es war bitterkalt, aber der Platz war voller Menschen.",
+      "en": "At the end of November I went to a Christmas market for the first time, in Nuremberg. From far away I could already see the many lights and hear music. It was bitterly cold, but the square was full of people.",
+      "bn": "নভেম্বরের শেষে আমি প্রথমবার একটা বড়দিনের মেলায় গিয়েছিলাম, নুরেমবার্গে। দূর থেকেই অনেক আলো দেখতে পাচ্ছিলাম আর গান শুনছিলাম। প্রচণ্ড ঠান্ডা ছিল, কিন্তু চত্বরটা মানুষে ভরা ছিল।"
+    },
+    {
+      "de": "An kleinen Holzhäusern verkaufen Händler Weihnachtsschmuck, Kerzen und Spielzeug. Es riecht überall nach gebrannten Mandeln, Lebkuchen und Bratwurst. Die meisten Erwachsenen trinken Glühwein, einen heißen Wein mit Gewürzen. Da ich keinen Alkohol trinke, habe ich Kinderpunsch probiert – das ist ein warmer Saft und schmeckt fast genauso.",
+      "en": "At small wooden huts traders sell Christmas decorations, candles and toys. Everywhere smells of roasted almonds, gingerbread and sausages. Most adults drink mulled wine, a hot wine with spices. Since I don't drink alcohol, I tried children's punch – that's a warm juice and tastes almost the same.",
+      "bn": "ছোট ছোট কাঠের ঘরে ব্যবসায়ীরা বড়দিনের সাজসজ্জা, মোমবাতি আর খেলনা বিক্রি করে। সব জায়গায় ভাজা বাদাম, জিঞ্জারব্রেড আর সসেজের গন্ধ। বেশিরভাগ প্রাপ্তবয়স্ক গ্লুভাইন খায়, মসলা দেওয়া গরম ওয়াইন। আমি মদ খাই না, তাই কিন্ডারপুনশ খেয়ে দেখলাম – এটা গরম ফলের রস আর স্বাদ প্রায় একই রকম।"
+    },
+    {
+      "de": "Die Getränke bekommt man in einer Tasse, für die man Pfand bezahlt. Viele Leute nehmen die Tasse als Souvenir mit nach Hause. Ich auch! Weihnachten ist bei uns kein Fest, aber die Atmosphäre auf dem Markt hat mir trotzdem sehr gefallen.",
+      "en": "You get the drinks in a mug, for which you pay a deposit. Many people take the mug home as a souvenir. Me too! Christmas isn't a festival for us, but I liked the atmosphere at the market very much anyway.",
+      "bn": "পানীয় দেওয়া হয় একটা মগে, যার জন্য জামানত দিতে হয়। অনেকে মগটা স্মৃতি হিসেবে বাসায় নিয়ে যায়। আমিও নিয়েছি! বড়দিন আমাদের উৎসব নয়, তবুও মেলার পরিবেশ আমার খুব ভালো লেগেছে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "November"
+      ],
+      "word": "November",
+      "article": "der",
+      "level": "A1",
+      "en": "November",
+      "bn": "নভেম্বর"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "habe",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Lichter"
+      ],
+      "word": "Licht",
+      "article": "das",
+      "level": "A1",
+      "en": "light",
+      "bn": "আলো"
+    },
+    {
+      "forms": [
+        "gesehen"
+      ],
+      "word": "sehen",
+      "level": "A1",
+      "en": "to see",
+      "bn": "দেখা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "gehört"
+      ],
+      "word": "hören",
+      "level": "A1",
+      "en": "to hear; to listen",
+      "bn": "শোনা"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Platz"
+      ],
+      "word": "Platz",
+      "article": "der",
+      "level": "A1",
+      "en": "space, room; seat; square",
+      "bn": "জায়গা; আসন; চত্বর"
+    },
+    {
+      "forms": [
+        "voller"
+      ],
+      "word": "voll",
+      "level": "A1",
+      "en": "full",
+      "bn": "ভর্তি, পূর্ণ"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "verkaufen"
+      ],
+      "word": "verkaufen",
+      "level": "A1",
+      "en": "to sell",
+      "bn": "বিক্রি করা"
+    },
+    {
+      "forms": [
+        "Händler"
+      ],
+      "word": "Händler",
+      "article": "der",
+      "level": "B1",
+      "en": "dealer, trader",
+      "bn": "ব্যবসায়ী"
+    },
+    {
+      "forms": [
+        "Kerzen"
+      ],
+      "word": "Kerze",
+      "article": "die",
+      "level": "A2",
+      "en": "candle",
+      "bn": "মোমবাতি"
+    },
+    {
+      "forms": [
+        "Spielzeug"
+      ],
+      "word": "Spielzeug",
+      "article": "das",
+      "level": "A2",
+      "en": "toy",
+      "bn": "খেলনা"
+    },
+    {
+      "forms": [
+        "riecht"
+      ],
+      "word": "riechen",
+      "level": "A2",
+      "en": "to smell",
+      "bn": "গন্ধ পাওয়া, গন্ধ ছড়ানো"
+    },
+    {
+      "forms": [
+        "überall"
+      ],
+      "word": "überall",
+      "level": "A2",
+      "en": "everywhere",
+      "bn": "সব জায়গায়"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Erwachsenen"
+      ],
+      "word": "Erwachsene",
+      "article": "der",
+      "level": "A2",
+      "en": "adult (der/die Erwachsene)",
+      "bn": "প্রাপ্তবয়স্ক ব্যক্তি"
+    },
+    {
+      "forms": [
+        "trinken",
+        "trinke"
+      ],
+      "word": "trinken",
+      "level": "A1",
+      "en": "to drink",
+      "bn": "পান করা"
+    },
+    {
+      "forms": [
+        "heißen"
+      ],
+      "word": "heißen",
+      "level": "A1",
+      "en": "to be called, to mean",
+      "bn": "নাম হওয়া, অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "Wein"
+      ],
+      "word": "Wein",
+      "article": "der",
+      "level": "A1",
+      "en": "wine",
+      "bn": "ওয়াইন, মদ"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Gewürzen"
+      ],
+      "word": "Gewürz",
+      "article": "das",
+      "level": "A1",
+      "en": "spice",
+      "bn": "মসলা"
+    },
+    {
+      "forms": [
+        "Da"
+      ],
+      "word": "da",
+      "level": "A1",
+      "en": "there, because",
+      "bn": "সেখানে, কারণ"
+    },
+    {
+      "forms": [
+        "Alkohol"
+      ],
+      "word": "Alkohol",
+      "article": "der",
+      "level": "A1",
+      "en": "alcohol",
+      "bn": "অ্যালকোহল, মদ"
+    },
+    {
+      "forms": [
+        "probiert"
+      ],
+      "word": "probieren",
+      "level": "A2",
+      "en": "try, taste",
+      "bn": "চেখে দেখা, চেষ্টা করা"
+    },
+    {
+      "forms": [
+        "warmer"
+      ],
+      "word": "warm",
+      "level": "A1",
+      "en": "warm (wärmer, am wärmsten)",
+      "bn": "গরম, উষ্ণ"
+    },
+    {
+      "forms": [
+        "Saft"
+      ],
+      "word": "Saft",
+      "article": "der",
+      "level": "A1",
+      "en": "juice",
+      "bn": "জুস, রস"
+    },
+    {
+      "forms": [
+        "schmeckt"
+      ],
+      "word": "schmecken",
+      "level": "A1",
+      "en": "to taste",
+      "bn": "স্বাদ লাগা"
+    },
+    {
+      "forms": [
+        "fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "genauso"
+      ],
+      "word": "genauso",
+      "level": "A1",
+      "en": "just as, exactly as",
+      "bn": "ঠিক একইভাবে"
+    },
+    {
+      "forms": [
+        "Getränke"
+      ],
+      "word": "Getränk",
+      "article": "das",
+      "level": "A1",
+      "en": "drink, beverage",
+      "bn": "পানীয়"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Tasse"
+      ],
+      "word": "Tasse",
+      "article": "die",
+      "level": "A1",
+      "en": "cup",
+      "bn": "কাপ"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Leute"
+      ],
+      "word": "Leute",
+      "article": "die",
+      "level": "A1",
+      "en": "people",
+      "bn": "লোকজন"
+    },
+    {
+      "forms": [
+        "nehmen"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "Souvenir"
+      ],
+      "word": "Souvenir",
+      "article": "das",
+      "level": "A2",
+      "en": "souvenir",
+      "bn": "স্মারক উপহার"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Weihnachten"
+      ],
+      "word": "Weihnachten",
+      "article": "das",
+      "level": "A2",
+      "en": "Christmas",
+      "bn": "বড়দিন"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Fest"
+      ],
+      "word": "Fest",
+      "article": "das",
+      "level": "A1",
+      "en": "festival, celebration",
+      "bn": "উৎসব"
+    },
+    {
+      "forms": [
+        "Markt"
+      ],
+      "word": "Markt",
+      "article": "der",
+      "level": "A1",
+      "en": "market",
+      "bn": "বাজার"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "gefallen"
+      ],
+      "word": "gefallen",
+      "level": "A1",
+      "en": "to please (someone likes something)",
+      "bn": "ভালো লাগা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo war die Autorin auf dem Weihnachtsmarkt?",
+      "options": [
+        "In Berlin",
+        "In Nürnberg",
+        "In Hamburg"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in Nürnberg\"",
+        "bn": "নুরেমবার্গে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was verkaufen die Händler nicht?",
+      "options": [
+        "Kerzen",
+        "Spielzeug",
+        "Kleidung"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "Decorations, candles and toys are mentioned, not clothes.",
+        "bn": "জামাকাপড়ের কথা নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist Glühwein?",
+      "options": [
+        "Ein kalter Saft",
+        "Ein heißer Wein mit Gewürzen",
+        "Ein Tee"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einen heißen Wein mit Gewürzen\"",
+        "bn": "মসলা দেওয়া গরম ওয়াইন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Autorin hat Glühwein getrunken.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She doesn't drink alcohol and tried Kinderpunsch.",
+        "bn": "সে কিন্ডারপুনশ খেয়েছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat sie mit der Tasse gemacht?",
+      "options": [
+        "Sie hat sie zurückgegeben.",
+        "Sie hat sie als Souvenir mitgenommen.",
+        "Sie hat sie verloren."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Viele Leute nehmen die Tasse als Souvenir mit … Ich auch!\"",
+        "bn": "স্মৃতি হিসেবে নিয়ে গেছে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

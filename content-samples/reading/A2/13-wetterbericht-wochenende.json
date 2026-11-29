@@ -1,0 +1,494 @@
+{
+  "slug": "wetterbericht-wochenende",
+  "level": "A2",
+  "title": {
+    "en": "Weekend weather",
+    "bn": "সপ্তাহান্তের আবহাওয়া"
+  },
+  "summary": {
+    "en": "A short weather forecast for the weekend.",
+    "bn": "সপ্তাহান্তের একটি ছোট আবহাওয়ার পূর্বাভাস।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Das Wetter am Wochenende",
+      "en": "The weather at the weekend",
+      "bn": "সপ্তাহান্তের আবহাওয়া"
+    },
+    {
+      "de": "Am Freitag ist es im ganzen Land noch sonnig und warm, bis 26 Grad. Am Abend kommen im Westen die ersten Gewitter.",
+      "en": "On Friday it is still sunny and warm all over the country, up to 26 degrees. In the evening the first thunderstorms arrive in the west.",
+      "bn": "শুক্রবার সারা দেশে এখনো রোদ আর গরম থাকবে, ২৬ ডিগ্রি পর্যন্ত। সন্ধ্যায় পশ্চিমে প্রথম বজ্রঝড় আসবে।"
+    },
+    {
+      "de": "Am Samstag regnet es fast überall. Es wird deutlich kühler, nur noch 17 Grad. An der Küste gibt es starken Wind.",
+      "en": "On Saturday it rains almost everywhere. It gets clearly cooler, only 17 degrees. On the coast there is strong wind.",
+      "bn": "শনিবার প্রায় সব জায়গায় বৃষ্টি হবে। বেশ ঠান্ডা হয়ে যাবে, মাত্র ১৭ ডিগ্রি। উপকূলে জোরালো বাতাস থাকবে।"
+    },
+    {
+      "de": "Am Sonntag scheint im Süden wieder die Sonne. Im Norden bleibt es bewölkt, aber trocken. Nachts kann es in den Bergen schon Frost geben.",
+      "en": "On Sunday the sun shines again in the south. In the north it stays cloudy but dry. At night there may already be frost in the mountains.",
+      "bn": "রবিবার দক্ষিণে আবার রোদ উঠবে। উত্তরে মেঘলা থাকবে, তবে শুকনো। রাতে পাহাড়ে তুষারপাতের মতো ঠান্ডা (ফ্রস্ট) পড়তে পারে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Wetter"
+      ],
+      "word": "Wetter",
+      "article": "das",
+      "level": "A1",
+      "en": "weather",
+      "bn": "আবহাওয়া"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "Freitag"
+      ],
+      "word": "Freitag",
+      "article": "der",
+      "level": "A1",
+      "en": "Friday",
+      "bn": "শুক্রবার"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "ganzen"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Land"
+      ],
+      "word": "Land",
+      "article": "das",
+      "level": "A1",
+      "en": "country; countryside",
+      "bn": "দেশ; গ্রামাঞ্চল"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "sonnig"
+      ],
+      "word": "sonnig",
+      "level": "A1",
+      "en": "sunny",
+      "bn": "রৌদ্রোজ্জ্বল"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "warm"
+      ],
+      "word": "warm",
+      "level": "A1",
+      "en": "warm (wärmer, am wärmsten)",
+      "bn": "গরম, উষ্ণ"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Grad"
+      ],
+      "word": "Grad",
+      "article": "der",
+      "level": "A1",
+      "en": "degree (temperature)",
+      "bn": "ডিগ্রি (তাপমাত্রা)"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "Gewitter"
+      ],
+      "word": "Gewitter",
+      "article": "das",
+      "level": "A2",
+      "en": "thunderstorm",
+      "bn": "বজ্রঝড়"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "regnet"
+      ],
+      "word": "regnen",
+      "level": "A1",
+      "en": "to rain",
+      "bn": "বৃষ্টি হওয়া"
+    },
+    {
+      "forms": [
+        "fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "überall"
+      ],
+      "word": "überall",
+      "level": "A2",
+      "en": "everywhere",
+      "bn": "সব জায়গায়"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "deutlich"
+      ],
+      "word": "deutlich",
+      "level": "A2",
+      "en": "clear",
+      "bn": "স্পষ্ট"
+    },
+    {
+      "forms": [
+        "kühler"
+      ],
+      "word": "kühl",
+      "level": "A1",
+      "en": "cool",
+      "bn": "শীতল, ঠান্ডা ঠান্ডা"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Küste"
+      ],
+      "word": "Küste",
+      "article": "die",
+      "level": "A2",
+      "en": "coast",
+      "bn": "উপকূল"
+    },
+    {
+      "forms": [
+        "gibt",
+        "geben"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "starken"
+      ],
+      "word": "stark",
+      "level": "A2",
+      "en": "powerful, strong",
+      "bn": "শক্তিশালী"
+    },
+    {
+      "forms": [
+        "Wind"
+      ],
+      "word": "Wind",
+      "article": "der",
+      "level": "A1",
+      "en": "wind",
+      "bn": "বাতাস"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "scheint"
+      ],
+      "word": "scheinen",
+      "level": "A1",
+      "en": "to shine; to seem",
+      "bn": "(সূর্য) আলো দেওয়া; মনে হওয়া"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "Sonne"
+      ],
+      "word": "Sonne",
+      "article": "die",
+      "level": "A1",
+      "en": "sun",
+      "bn": "সূর্য, রোদ"
+    },
+    {
+      "forms": [
+        "bleibt"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "bewölkt"
+      ],
+      "word": "bewölkt",
+      "level": "A1",
+      "en": "cloudy",
+      "bn": "মেঘলা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "trocken"
+      ],
+      "word": "trocken",
+      "level": "A1",
+      "en": "dry",
+      "bn": "শুকনো"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Bergen"
+      ],
+      "word": "Berg",
+      "article": "der",
+      "level": "A1",
+      "en": "mountain",
+      "bn": "পাহাড়, পর্বত"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie ist das Wetter am Freitag?",
+      "options": [
+        "Sonnig und warm",
+        "Regnerisch",
+        "Kalt und windig"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Am Freitag ist es … sonnig und warm\"",
+        "bn": "রোদ আর গরম।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Am Samstag wird es wärmer.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Es wird deutlich kühler, nur noch 17 Grad.\"",
+        "bn": "বেশ ঠান্ডা হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo gibt es am Samstag starken Wind?",
+      "options": [
+        "In den Bergen",
+        "An der Küste",
+        "Im Süden"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"An der Küste gibt es starken Wind.\"",
+        "bn": "উপকূলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo scheint am Sonntag die Sonne?",
+      "options": [
+        "Im Norden",
+        "Im Süden",
+        "Im Westen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Sonntag scheint im Süden wieder die Sonne.\"",
+        "bn": "দক্ষিণে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie ist es im Norden am Sonntag?",
+      "options": [
+        "Bewölkt, aber trocken",
+        "Sonnig",
+        "Es regnet stark."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Im Norden bleibt es bewölkt, aber trocken.\"",
+        "bn": "মেঘলা কিন্তু শুকনো।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

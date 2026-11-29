@@ -1,0 +1,414 @@
+{
+  "slug": "beim-buergeramt",
+  "level": "A2",
+  "title": {
+    "en": "At the citizens' office",
+    "bn": "নাগরিক অফিসে"
+  },
+  "summary": {
+    "en": "How to register your address after moving.",
+    "bn": "বাসা বদলের পর ঠিকানা নিবন্ধনের নিয়ম।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Bürgeramt Mitte – Anmeldung einer Wohnung",
+      "en": "Citizens' Office Mitte – registering a flat",
+      "bn": "বুর্গারআমট মিটে – বাসার নিবন্ধন"
+    },
+    {
+      "de": "Wenn Sie in eine neue Wohnung ziehen, müssen Sie sich innerhalb von zwei Wochen anmelden.",
+      "en": "When you move into a new flat, you must register within two weeks.",
+      "bn": "নতুন বাসায় উঠলে দুই সপ্তাহের মধ্যে নিবন্ধন করতে হবে।"
+    },
+    {
+      "de": "Bitte bringen Sie mit:\n– Ihren Pass oder Personalausweis\n– die Wohnungsgeberbestätigung von Ihrem Vermieter\n– das ausgefüllte Formular",
+      "en": "Please bring:\n– your passport or ID card\n– the landlord's confirmation from your landlord\n– the completed form",
+      "bn": "অনুগ্রহ করে সঙ্গে আনুন:\n– আপনার পাসপোর্ট বা পরিচয়পত্র\n– বাড়িওয়ালার দেওয়া বাসায় ওঠার সনদ\n– পূরণ করা ফর্ম"
+    },
+    {
+      "de": "Termine bekommen Sie online oder unter der Telefonnummer 115. Ohne Termin müssen Sie oft lange warten.",
+      "en": "You can get appointments online or by calling 115. Without an appointment you often have to wait a long time.",
+      "bn": "অ্যাপয়েন্টমেন্ট অনলাইনে বা ১১৫ নম্বরে ফোন করে নিতে পারেন। অ্যাপয়েন্টমেন্ট ছাড়া প্রায়ই অনেকক্ষণ অপেক্ষা করতে হয়।"
+    },
+    {
+      "de": "Die Anmeldung ist kostenlos. Sie bekommen sofort eine Meldebescheinigung.",
+      "en": "Registration is free. You get a registration certificate straight away.",
+      "bn": "নিবন্ধন বিনামূল্যে। আপনি সঙ্গে সঙ্গে নিবন্ধনের সনদ পাবেন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Mitte"
+      ],
+      "word": "Mitte",
+      "article": "die",
+      "level": "A1",
+      "en": "middle",
+      "bn": "মাঝখান"
+    },
+    {
+      "forms": [
+        "Anmeldung"
+      ],
+      "word": "Anmeldung",
+      "article": "die",
+      "level": "A2",
+      "en": "registration",
+      "bn": "নিবন্ধন"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "neue"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "ziehen"
+      ],
+      "word": "ziehen",
+      "level": "A2",
+      "en": "to pull; to move",
+      "bn": "টানা; সরে যাওয়া"
+    },
+    {
+      "forms": [
+        "müssen"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "innerhalb"
+      ],
+      "word": "innerhalb",
+      "level": "A2",
+      "en": "within",
+      "bn": "এর মধ্যে"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Wochen"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "anmelden"
+      ],
+      "word": "sich anmelden",
+      "level": "A2",
+      "en": "to register, to sign up",
+      "bn": "নিবন্ধন করা, নাম লেখানো"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Pass"
+      ],
+      "word": "Pass",
+      "article": "der",
+      "level": "A1",
+      "en": "passport",
+      "bn": "পাসপোর্ট"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Personalausweis"
+      ],
+      "word": "Personalausweis",
+      "article": "der",
+      "level": "A1",
+      "en": "identity card",
+      "bn": "জাতীয় পরিচয়পত্র"
+    },
+    {
+      "forms": [
+        "Vermieter"
+      ],
+      "word": "Vermieter",
+      "article": "der",
+      "level": "A1",
+      "en": "landlord",
+      "bn": "বাড়িওয়ালা"
+    },
+    {
+      "forms": [
+        "Formular"
+      ],
+      "word": "Formular",
+      "article": "das",
+      "level": "A2",
+      "en": "form",
+      "bn": "ফরম"
+    },
+    {
+      "forms": [
+        "bekommen"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "online"
+      ],
+      "word": "online",
+      "level": "A2",
+      "en": "online",
+      "bn": "অনলাইন"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "Termin"
+      ],
+      "word": "Termin",
+      "article": "der",
+      "level": "A1",
+      "en": "appointment",
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "warten"
+      ],
+      "word": "warten",
+      "level": "A1",
+      "en": "to wait",
+      "bn": "অপেক্ষা করা"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "sofort"
+      ],
+      "word": "sofort",
+      "level": "A2",
+      "en": "immediately",
+      "bn": "এখনই, সঙ্গে সঙ্গে"
+    },
+    {
+      "forms": [
+        "Meldebescheinigung"
+      ],
+      "word": "Meldebescheinigung",
+      "article": "die",
+      "level": "A2",
+      "en": "certificate of registration (address)",
+      "bn": "ঠিকানা নিবন্ধনের সনদ"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Bis wann muss man sich anmelden?",
+      "options": [
+        "In zwei Tagen",
+        "In zwei Wochen",
+        "In zwei Monaten"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"innerhalb von zwei Wochen\"",
+        "bn": "দুই সপ্তাহের মধ্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was gibt Ihnen der Vermieter?",
+      "options": [
+        "Den Pass",
+        "Die Wohnungsgeberbestätigung",
+        "Das Formular"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"die Wohnungsgeberbestätigung von Ihrem Vermieter\"",
+        "bn": "বাড়িওয়ালা বাসায় ওঠার সনদ দেন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man kann ohne Termin nicht kommen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "You can come, but \"ohne Termin müssen Sie oft lange warten.\"",
+        "bn": "আসা যায়, তবে অনেকক্ষণ অপেক্ষা করতে হয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet die Anmeldung?",
+      "options": [
+        "15 Euro",
+        "Nichts",
+        "115 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Anmeldung ist kostenlos.\"",
+        "bn": "নিবন্ধন বিনামূল্যে। ১১৫ হলো ফোন নম্বর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann bekommt man die Meldebescheinigung?",
+      "options": [
+        "Sofort",
+        "Nach einer Woche",
+        "Per Post"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Sie bekommen sofort eine Meldebescheinigung.\"",
+        "bn": "সঙ্গে সঙ্গে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

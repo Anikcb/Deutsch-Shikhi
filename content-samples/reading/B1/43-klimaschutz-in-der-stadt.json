@@ -1,0 +1,672 @@
+{
+  "slug": "klimaschutz-in-der-stadt",
+  "level": "B1",
+  "title": {
+    "en": "Climate protection in the city",
+    "bn": "শহরে জলবায়ু সুরক্ষা"
+  },
+  "summary": {
+    "en": "What one city does to become climate-neutral.",
+    "bn": "একটি শহর কার্বন-নিরপেক্ষ হতে কী করছে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Unsere Stadt will bis 2035 klimaneutral werden. Das bedeutet, dass sie nicht mehr Treibhausgase ausstößt, als sie ausgleichen kann. Das ist ein großes Ziel, und viele Bürger fragen sich, was sich dadurch in ihrem Alltag ändert.",
+      "en": "Our city wants to become climate-neutral by 2035. That means it no longer emits more greenhouse gases than it can offset. That's a big goal, and many citizens are wondering what will change in their everyday lives as a result.",
+      "bn": "আমাদের শহর ২০৩৫ সালের মধ্যে কার্বন-নিরপেক্ষ হতে চায়। এর মানে শহর যতটা গ্রিনহাউস গ্যাস পুষিয়ে নিতে পারে তার বেশি নির্গত করবে না। এটা বড় লক্ষ্য, আর অনেক নাগরিক ভাবছেন এতে তাদের দৈনন্দিন জীবনে কী বদলাবে।"
+    },
+    {
+      "de": "Einiges ist schon sichtbar: In der Innenstadt gibt es neue Radwege, und viele Parkplätze sind verschwunden. Die Busse fahren häufiger, und bis 2030 sollen alle elektrisch sein. Auf den Dächern von Schulen und Rathäusern liegen Solaranlagen. Wer sein Haus besser dämmt oder eine Wärmepumpe einbaut, bekommt Geld von der Stadt.",
+      "en": "Some things are already visible: in the city centre there are new cycle paths and many parking spaces have disappeared. Buses run more often, and by 2030 they are all supposed to be electric. There are solar panels on the roofs of schools and town halls. Anyone who insulates their house better or installs a heat pump gets money from the city.",
+      "bn": "কিছু পরিবর্তন ইতিমধ্যে চোখে পড়ছে: শহরের কেন্দ্রে নতুন সাইকেলের পথ হয়েছে, আর অনেক পার্কিংয়ের জায়গা উঠে গেছে। বাস আরও ঘনঘন চলে, আর ২০৩০ সালের মধ্যে সব বাস বৈদ্যুতিক হওয়ার কথা। স্কুল আর পৌরভবনের ছাদে সোলার প্যানেল বসানো হয়েছে। যে বাড়ির তাপ নিরোধক উন্নত করে বা হিট পাম্প বসায়, সে শহর থেকে টাকা পায়।"
+    },
+    {
+      "de": "Nicht alle sind zufrieden. Geschäftsleute in der Innenstadt befürchten, dass weniger Kunden kommen, wenn es weniger Parkplätze gibt. Andere finden, dass die Stadt zu langsam ist. Die Bürgermeisterin hat deshalb Bürgerforen organisiert, in denen alle ihre Meinung sagen können. Das nächste findet im März statt.",
+      "en": "Not everyone is satisfied. Business people in the city centre fear that fewer customers will come if there are fewer parking spaces. Others think the city is too slow. The mayor has therefore organised citizens' forums where everyone can give their opinion. The next one takes place in March.",
+      "bn": "সবাই সন্তুষ্ট নয়। শহরের কেন্দ্রের ব্যবসায়ীরা আশঙ্কা করছেন পার্কিং কমলে ক্রেতা কম আসবে। অন্যরা মনে করেন শহর খুব ধীরে চলছে। তাই মেয়র নাগরিক সভার আয়োজন করেছেন, যেখানে সবাই মত দিতে পারেন। পরেরটা হবে মার্চে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "will"
+      ],
+      "word": "wollen",
+      "level": "A1",
+      "en": "to want",
+      "bn": "চাওয়া"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "bedeutet"
+      ],
+      "word": "bedeuten",
+      "level": "B1",
+      "en": "to mean",
+      "bn": "অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "kann",
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "großes"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Ziel"
+      ],
+      "word": "Ziel",
+      "article": "das",
+      "level": "A2",
+      "en": "goal, aim; destination",
+      "bn": "লক্ষ্য; গন্তব্য"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Bürger"
+      ],
+      "word": "Bürger",
+      "article": "der",
+      "level": "B1",
+      "en": "citizen (f. Bürgerin)",
+      "bn": "নাগরিক"
+    },
+    {
+      "forms": [
+        "fragen"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Alltag"
+      ],
+      "word": "Alltag",
+      "article": "der",
+      "level": "A2",
+      "en": "everyday life",
+      "bn": "দৈনন্দিন জীবন"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "sichtbar"
+      ],
+      "word": "sichtbar",
+      "level": "B1",
+      "en": "visible",
+      "bn": "দৃশ্যমান"
+    },
+    {
+      "forms": [
+        "Innenstadt"
+      ],
+      "word": "Innenstadt",
+      "article": "die",
+      "level": "B1",
+      "en": "city centre",
+      "bn": "শহরের কেন্দ্র"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "neue"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Parkplätze"
+      ],
+      "word": "Parkplatz",
+      "article": "der",
+      "level": "A1",
+      "en": "parking space; car park",
+      "bn": "পার্কিংয়ের জায়গা"
+    },
+    {
+      "forms": [
+        "verschwunden"
+      ],
+      "word": "verschwinden",
+      "level": "B1",
+      "en": "to disappear",
+      "bn": "অদৃশ্য হয়ে যাওয়া"
+    },
+    {
+      "forms": [
+        "Busse"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "sollen"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "elektrisch"
+      ],
+      "word": "elektrisch",
+      "level": "A2",
+      "en": "electric",
+      "bn": "বৈদ্যুতিক"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "Auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Dächern"
+      ],
+      "word": "Dach",
+      "article": "das",
+      "level": "A2",
+      "en": "roof",
+      "bn": "ছাদ"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Schulen"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "Rathäusern"
+      ],
+      "word": "Rathaus",
+      "article": "das",
+      "level": "A1",
+      "en": "town hall",
+      "bn": "পৌরভবন, সিটি হল"
+    },
+    {
+      "forms": [
+        "liegen"
+      ],
+      "word": "liegen",
+      "level": "A1",
+      "en": "to lie, to be located",
+      "bn": "শুয়ে থাকা, অবস্থিত হওয়া"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "Haus"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "zufrieden"
+      ],
+      "word": "zufrieden",
+      "level": "A2",
+      "en": "satisfied, content",
+      "bn": "সন্তুষ্ট"
+    },
+    {
+      "forms": [
+        "Kunden"
+      ],
+      "word": "Kunde",
+      "article": "der",
+      "level": "A1",
+      "en": "customer (male)",
+      "bn": "ক্রেতা, গ্রাহক (পুরুষ)"
+    },
+    {
+      "forms": [
+        "kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "Andere"
+      ],
+      "word": "andere",
+      "level": "A1",
+      "en": "other (anderer, andere, anderes)",
+      "bn": "অন্য"
+    },
+    {
+      "forms": [
+        "finden",
+        "findet"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "langsam"
+      ],
+      "word": "langsam",
+      "level": "A1",
+      "en": "slow",
+      "bn": "ধীর, আস্তে"
+    },
+    {
+      "forms": [
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "organisiert"
+      ],
+      "word": "organisieren",
+      "level": "A1",
+      "en": "to organise",
+      "bn": "আয়োজন করা"
+    },
+    {
+      "forms": [
+        "Meinung"
+      ],
+      "word": "Meinung",
+      "article": "die",
+      "level": "A2",
+      "en": "opinion",
+      "bn": "মতামত"
+    },
+    {
+      "forms": [
+        "sagen"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "nächste"
+      ],
+      "word": "nächste",
+      "level": "A1",
+      "en": "next (nächster, nächste, nächstes)",
+      "bn": "পরের, আগামী"
+    },
+    {
+      "forms": [
+        "März"
+      ],
+      "word": "März",
+      "article": "der",
+      "level": "A1",
+      "en": "March",
+      "bn": "মার্চ"
+    },
+    {
+      "forms": [
+        "statt"
+      ],
+      "word": "statt",
+      "level": "A2",
+      "en": "instead of",
+      "bn": "-এর বদলে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Bis wann will die Stadt klimaneutral sein?",
+      "options": [
+        "2030",
+        "2035",
+        "2050"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bis 2035 klimaneutral\"",
+        "bn": "২০৩৫।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist in der Innenstadt schon passiert?",
+      "options": [
+        "Es gibt mehr Parkplätze.",
+        "Es gibt neue Radwege.",
+        "Busse fahren seltener."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"In der Innenstadt gibt es neue Radwege\"",
+        "bn": "নতুন সাইকেলের পথ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer bekommt Geld von der Stadt?",
+      "options": [
+        "Wer eine Wärmepumpe einbaut",
+        "Wer ein Auto kauft",
+        "Alle Geschäftsleute"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Wer … eine Wärmepumpe einbaut, bekommt Geld von der Stadt.\"",
+        "bn": "যে হিট পাম্প বসায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Alle Bürger sind mit den Plänen zufrieden.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Nicht alle sind zufrieden.\"",
+        "bn": "সবাই সন্তুষ্ট নয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was befürchten die Geschäftsleute?",
+      "options": [
+        "Höhere Steuern",
+        "Weniger Kunden",
+        "Mehr Lärm"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"dass weniger Kunden kommen, wenn es weniger Parkplätze gibt\"",
+        "bn": "ক্রেতা কমবে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

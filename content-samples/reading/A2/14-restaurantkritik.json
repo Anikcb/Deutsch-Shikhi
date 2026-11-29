@@ -1,0 +1,489 @@
+{
+  "slug": "restaurantkritik",
+  "level": "A2",
+  "title": {
+    "en": "A restaurant review",
+    "bn": "একটি রেস্তোরাঁর রিভিউ"
+  },
+  "summary": {
+    "en": "A guest writes an online review of an Indian restaurant.",
+    "bn": "একজন অতিথি একটি ভারতীয় রেস্তোরাঁর অনলাইন রিভিউ লেখেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "★★★★☆ Leckeres Essen, aber lange Wartezeit",
+      "en": "★★★★☆ Tasty food, but a long wait",
+      "bn": "★★★★☆ মজার খাবার, কিন্তু অনেকক্ষণ অপেক্ষা"
+    },
+    {
+      "de": "Gestern war ich mit zwei Freunden im „Masala“. Das Restaurant ist klein und gemütlich, die Kellner sind sehr freundlich. Wir hatten aber keinen Tisch reserviert und mussten 30 Minuten warten.",
+      "en": "Yesterday I went to \"Masala\" with two friends. The restaurant is small and cosy, the waiters are very friendly. But we had not reserved a table and had to wait 30 minutes.",
+      "bn": "গতকাল আমি দুই বন্ধুর সাথে „মাসালা“-তে গিয়েছিলাম। রেস্তোরাঁটা ছোট আর আরামদায়ক, ওয়েটাররা খুব বন্ধুসুলভ। তবে আমরা টেবিল বুক করিনি, তাই ৩০ মিনিট অপেক্ষা করতে হয়েছে।"
+    },
+    {
+      "de": "Das Essen war super: Ich hatte Hähnchen-Curry mit Reis, meine Freunde haben Gemüse-Biryani und Fisch bestellt. Die Portionen sind groß und die Preise fair – etwa 14 Euro pro Gericht.",
+      "en": "The food was great: I had chicken curry with rice, my friends ordered vegetable biryani and fish. The portions are big and the prices fair – about 14 euros per dish.",
+      "bn": "খাবার দারুণ ছিল: আমি ভাতের সাথে মুরগির তরকারি খেয়েছি, বন্ধুরা সবজি বিরিয়ানি আর মাছ অর্ডার করেছে। পরিমাণে অনেক আর দাম ন্যায্য – প্রতি পদ প্রায় ১৪ ইউরো।"
+    },
+    {
+      "de": "Mein Tipp: Am Wochenende unbedingt vorher anrufen und einen Tisch reservieren!",
+      "en": "My tip: at the weekend, be sure to call ahead and reserve a table!",
+      "bn": "আমার পরামর্শ: সপ্তাহান্তে অবশ্যই আগে ফোন করে টেবিল বুক করবেন!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "Gestern"
+      ],
+      "word": "gestern",
+      "level": "A1",
+      "en": "yesterday",
+      "bn": "গতকাল"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Freunden",
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "Restaurant"
+      ],
+      "word": "Restaurant",
+      "article": "das",
+      "level": "A1",
+      "en": "restaurant",
+      "bn": "রেস্তোরাঁ"
+    },
+    {
+      "forms": [
+        "klein"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "gemütlich"
+      ],
+      "word": "gemütlich",
+      "level": "A1",
+      "en": "cosy, comfortable",
+      "bn": "আরামদায়ক, ঘরোয়া"
+    },
+    {
+      "forms": [
+        "Kellner"
+      ],
+      "word": "Kellner",
+      "article": "der",
+      "level": "A1",
+      "en": "waiter",
+      "bn": "ওয়েটার"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "freundlich"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "hatten",
+        "hatte",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Tisch"
+      ],
+      "word": "Tisch",
+      "article": "der",
+      "level": "A1",
+      "en": "table",
+      "bn": "টেবিল"
+    },
+    {
+      "forms": [
+        "reserviert",
+        "reservieren"
+      ],
+      "word": "reservieren",
+      "level": "A1",
+      "en": "to reserve, to book",
+      "bn": "সংরক্ষণ করা, বুক করা"
+    },
+    {
+      "forms": [
+        "mussten"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "warten"
+      ],
+      "word": "warten",
+      "level": "A1",
+      "en": "to wait",
+      "bn": "অপেক্ষা করা"
+    },
+    {
+      "forms": [
+        "super"
+      ],
+      "word": "super",
+      "level": "A1",
+      "en": "super, great",
+      "bn": "দারুণ"
+    },
+    {
+      "forms": [
+        "Reis"
+      ],
+      "word": "Reis",
+      "article": "der",
+      "level": "A1",
+      "en": "rice",
+      "bn": "চাল, ভাত"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Fisch"
+      ],
+      "word": "Fisch",
+      "article": "der",
+      "level": "A1",
+      "en": "fish",
+      "bn": "মাছ"
+    },
+    {
+      "forms": [
+        "bestellt"
+      ],
+      "word": "bestellen",
+      "level": "A1",
+      "en": "to order",
+      "bn": "অর্ডার দেওয়া"
+    },
+    {
+      "forms": [
+        "Portionen"
+      ],
+      "word": "Portion",
+      "article": "die",
+      "level": "A2",
+      "en": "portion",
+      "bn": "পরিবেশনের পরিমাণ"
+    },
+    {
+      "forms": [
+        "groß"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Preise"
+      ],
+      "word": "Preis",
+      "article": "der",
+      "level": "A1",
+      "en": "price",
+      "bn": "দাম"
+    },
+    {
+      "forms": [
+        "fair"
+      ],
+      "word": "fair",
+      "level": "B1",
+      "en": "fair",
+      "bn": "ন্যায্য"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Gericht"
+      ],
+      "word": "Gericht",
+      "article": "das",
+      "level": "A1",
+      "en": "dish, meal; court",
+      "bn": "খাবারের পদ; আদালত"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Tipp"
+      ],
+      "word": "Tipp",
+      "article": "der",
+      "level": "A1",
+      "en": "tip, hint",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "unbedingt"
+      ],
+      "word": "unbedingt",
+      "level": "A2",
+      "en": "absolutely, definitely",
+      "bn": "অবশ্যই"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "anrufen"
+      ],
+      "word": "anrufen",
+      "level": "A1",
+      "en": "to call (on the phone)",
+      "bn": "ফোন করা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Mit wem war der Gast im Restaurant?",
+      "options": [
+        "Mit seiner Familie",
+        "Mit zwei Freunden",
+        "Allein"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"mit zwei Freunden\"",
+        "bn": "দুই বন্ধুর সাথে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum mussten sie warten?",
+      "options": [
+        "Das Restaurant war geschlossen.",
+        "Sie hatten keinen Tisch reserviert.",
+        "Der Koch war krank."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wir hatten aber keinen Tisch reserviert\"",
+        "bn": "তারা টেবিল বুক করেনি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Kellner waren unfreundlich.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"die Kellner sind sehr freundlich\"",
+        "bn": "ওয়েটাররা খুব বন্ধুসুলভ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat der Gast gegessen?",
+      "options": [
+        "Fisch",
+        "Gemüse-Biryani",
+        "Hähnchen-Curry mit Reis"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Ich hatte Hähnchen-Curry mit Reis\"",
+        "bn": "মুরগির তরকারি আর ভাত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was empfiehlt der Gast?",
+      "options": [
+        "Am Wochenende vorher reservieren",
+        "Nur mittags kommen",
+        "Das Essen mitnehmen"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Am Wochenende unbedingt vorher anrufen und einen Tisch reservieren!\"",
+        "bn": "সপ্তাহান্তে আগে বুক করতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "slug": "blutspende",
+  "level": "B1",
+  "title": {
+    "en": "Give blood!",
+    "bn": "রক্ত দিন!"
+  },
+  "summary": {
+    "en": "A poster from the Red Cross calling for blood donors.",
+    "bn": "রক্তদাতাদের আহ্বান জানিয়ে রেড ক্রসের পোস্টার।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Blut spenden – Leben retten!",
+      "en": "Donate blood – save lives!",
+      "bn": "রক্ত দিন – জীবন বাঁচান!"
+    },
+    {
+      "de": "Jeden Tag werden in Deutschland etwa 15.000 Blutspenden gebraucht, zum Beispiel für Unfallopfer, Krebspatienten oder bei schweren Operationen. Blut kann man nicht künstlich herstellen. Deshalb brauchen wir Sie!",
+      "en": "Every day around 15,000 blood donations are needed in Germany, for example for accident victims, cancer patients or in serious operations. Blood cannot be produced artificially. That's why we need you!",
+      "bn": "জার্মানিতে প্রতিদিন প্রায় ১৫,০০০ ব্যাগ রক্ত দরকার হয়, যেমন দুর্ঘটনার শিকার, ক্যান্সার রোগী বা বড় অস্ত্রোপচারের জন্য। রক্ত কৃত্রিমভাবে তৈরি করা যায় না। তাই আমাদের আপনাকে দরকার!"
+    },
+    {
+      "de": "Spenden können alle gesunden Menschen ab 18 Jahren, die mindestens 50 Kilo wiegen. Bitte essen und trinken Sie vorher gut und bringen Sie Ihren Ausweis mit. Zuerst sprechen Sie kurz mit einem Arzt, dann dauert die Spende etwa zehn Minuten.",
+      "en": "All healthy people aged 18 and over who weigh at least 50 kilos can donate. Please eat and drink well beforehand and bring your ID. First you have a short talk with a doctor, then the donation takes about ten minutes.",
+      "bn": "১৮ বছর বা তার বেশি বয়সের সব সুস্থ মানুষ, যাদের ওজন অন্তত ৫০ কেজি, রক্ত দিতে পারেন। অনুগ্রহ করে আগে ভালো করে খাবেন ও পানি পান করবেন, আর পরিচয়পত্র সঙ্গে আনবেন। প্রথমে একজন ডাক্তারের সাথে অল্প কথা হবে, তারপর রক্তদানে প্রায় দশ মিনিট লাগে।"
+    },
+    {
+      "de": "Nächster Termin: Mittwoch, 15 bis 19 Uhr, in der Stadthalle. Nach der Spende gibt es einen kleinen Imbiss. Wer zum ersten Mal kommt, sollte etwa eine Stunde Zeit einplanen.",
+      "en": "Next date: Wednesday, 3 to 7 pm, in the town hall. After donating there is a small snack. First-time donors should allow about an hour.",
+      "bn": "পরবর্তী তারিখ: বুধবার, বিকেল ৩টা থেকে সন্ধ্যা ৭টা, সিটি হলে। রক্তদানের পর হালকা নাস্তা দেওয়া হবে। প্রথমবার যারা আসবেন, তারা প্রায় এক ঘণ্টা সময় হাতে রাখবেন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Blut"
+      ],
+      "word": "Blut",
+      "article": "das",
+      "level": "A1",
+      "en": "blood",
+      "bn": "রক্ত"
+    },
+    {
+      "forms": [
+        "Leben"
+      ],
+      "word": "Leben",
+      "article": "das",
+      "level": "A1",
+      "en": "life",
+      "bn": "জীবন"
+    },
+    {
+      "forms": [
+        "retten"
+      ],
+      "word": "retten",
+      "level": "B1",
+      "en": "to rescue, to save",
+      "bn": "উদ্ধার করা, বাঁচানো"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "gebraucht"
+      ],
+      "word": "gebraucht",
+      "level": "A2",
+      "en": "used, second-hand",
+      "bn": "ব্যবহৃত, পুরনো"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "schweren"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "Operationen"
+      ],
+      "word": "Operation",
+      "article": "die",
+      "level": "A2",
+      "en": "operation",
+      "bn": "অস্ত্রোপচার"
+    },
+    {
+      "forms": [
+        "kann",
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "künstlich"
+      ],
+      "word": "künstlich",
+      "level": "B1",
+      "en": "artificial",
+      "bn": "কৃত্রিম"
+    },
+    {
+      "forms": [
+        "herstellen"
+      ],
+      "word": "herstellen",
+      "level": "A2",
+      "en": "to produce, to make",
+      "bn": "তৈরি করা"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "brauchen"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "gesunden"
+      ],
+      "word": "gesund",
+      "level": "A1",
+      "en": "healthy",
+      "bn": "স্বাস্থ্যকর, সুস্থ"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "mindestens"
+      ],
+      "word": "mindestens",
+      "level": "A2",
+      "en": "at least",
+      "bn": "অন্তত"
+    },
+    {
+      "forms": [
+        "Kilo"
+      ],
+      "word": "Kilo",
+      "article": "das",
+      "level": "A1",
+      "en": "kilo",
+      "bn": "কেজি"
+    },
+    {
+      "forms": [
+        "wiegen"
+      ],
+      "word": "wiegen",
+      "level": "A2",
+      "en": "to weigh",
+      "bn": "ওজন করা; ওজন হওয়া"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "essen"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "trinken"
+      ],
+      "word": "trinken",
+      "level": "A1",
+      "en": "to drink",
+      "bn": "পান করা"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Ausweis"
+      ],
+      "word": "Ausweis",
+      "article": "der",
+      "level": "A2",
+      "en": "ID card",
+      "bn": "পরিচয়পত্র"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Zuerst"
+      ],
+      "word": "zuerst",
+      "level": "A1",
+      "en": "first, at first",
+      "bn": "প্রথমে"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "kurz"
+      ],
+      "word": "kurz",
+      "level": "A1",
+      "en": "short",
+      "bn": "ছোট, খাটো"
+    },
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "word": "Arzt",
+      "article": "der",
+      "level": "A1",
+      "en": "doctor (male)",
+      "bn": "ডাক্তার (পুরুষ)"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "dauert"
+      ],
+      "word": "dauern",
+      "level": "A1",
+      "en": "to last, to take (time)",
+      "bn": "সময় লাগা"
+    },
+    {
+      "forms": [
+        "zehn"
+      ],
+      "word": "zehn",
+      "level": "A1",
+      "en": "ten (10)",
+      "bn": "দশ (১০)"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "Termin"
+      ],
+      "word": "Termin",
+      "article": "der",
+      "level": "A1",
+      "en": "appointment",
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়"
+    },
+    {
+      "forms": [
+        "Mittwoch"
+      ],
+      "word": "Mittwoch",
+      "article": "der",
+      "level": "A1",
+      "en": "Wednesday",
+      "bn": "বুধবার"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Imbiss"
+      ],
+      "word": "Imbiss",
+      "article": "der",
+      "level": "A2",
+      "en": "snack bar",
+      "bn": "খাবারের ছোট দোকান"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "kommt"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "sollte"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum braucht man Blutspenden?",
+      "options": [
+        "Man kann Blut nicht künstlich herstellen.",
+        "Für Forschung im Labor",
+        "Für Tiere"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Blut kann man nicht künstlich herstellen.\"",
+        "bn": "রক্ত কৃত্রিমভাবে তৈরি করা যায় না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer darf Blut spenden?",
+      "options": [
+        "Alle ab 16 Jahren",
+        "Gesunde Menschen ab 18 mit mindestens 50 Kilo",
+        "Nur Männer"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"alle gesunden Menschen ab 18 Jahren, die mindestens 50 Kilo wiegen\"",
+        "bn": "১৮+ সুস্থ, অন্তত ৫০ কেজি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man soll vor der Spende nichts essen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Bitte essen und trinken Sie vorher gut\"",
+        "bn": "আগে ভালো করে খেতে হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange dauert die Spende selbst?",
+      "options": [
+        "Etwa zehn Minuten",
+        "Eine Stunde",
+        "Vier Stunden"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"dauert die Spende etwa zehn Minuten\"",
+        "bn": "প্রায় দশ মিনিট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sollen Erstspender beachten?",
+      "options": [
+        "Sie müssen einen Termin online buchen.",
+        "Sie sollten etwa eine Stunde Zeit einplanen.",
+        "Sie müssen nüchtern kommen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"sollte etwa eine Stunde Zeit einplanen\"",
+        "bn": "এক ঘণ্টা সময় হাতে রাখতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

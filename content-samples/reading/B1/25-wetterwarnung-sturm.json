@@ -1,0 +1,658 @@
+{
+  "slug": "wetterwarnung-sturm",
+  "level": "B1",
+  "title": {
+    "en": "Storm warning",
+    "bn": "ঝড়ের সতর্কবার্তা"
+  },
+  "summary": {
+    "en": "A city warns its residents about a strong storm.",
+    "bn": "একটি শহর বাসিন্দাদের প্রবল ঝড় সম্পর্কে সতর্ক করে।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Unwetterwarnung der Stadt Kiel",
+      "en": "Severe weather warning from the city of Kiel",
+      "bn": "কিল শহরের দুর্যোগপূর্ণ আবহাওয়ার সতর্কবার্তা"
+    },
+    {
+      "de": "Der Deutsche Wetterdienst warnt für Donnerstag ab 14 Uhr vor einem schweren Sturm mit Windgeschwindigkeiten bis zu 110 Kilometern pro Stunde. An der Küste ist mit Hochwasser zu rechnen.",
+      "en": "The German Weather Service warns of a severe storm from 2 pm on Thursday with wind speeds of up to 110 kilometres per hour. Flooding is expected on the coast.",
+      "bn": "জার্মান আবহাওয়া সংস্থা বৃহস্পতিবার দুপুর ২টা থেকে ঘণ্টায় ১১০ কিলোমিটার পর্যন্ত বাতাসের গতিসহ প্রবল ঝড়ের সতর্কতা দিয়েছে। উপকূলে বন্যার আশঙ্কা আছে।"
+    },
+    {
+      "de": "Bitte beachten Sie: Bleiben Sie möglichst im Haus und meiden Sie Wälder und Parks, denn Äste und Bäume können umstürzen. Schließen Sie Fenster und Türen und holen Sie Gegenstände vom Balkon herein, zum Beispiel Blumentöpfe und Stühle. Parken Sie Ihr Auto nicht unter Bäumen.",
+      "en": "Please note: stay indoors if possible and avoid woods and parks, because branches and trees may fall. Close windows and doors and bring things in from the balcony, for example flower pots and chairs. Don't park your car under trees.",
+      "bn": "অনুগ্রহ করে খেয়াল রাখুন: যতটা সম্ভব ঘরের ভেতরে থাকুন আর বন ও পার্ক এড়িয়ে চলুন, কারণ ডালপালা আর গাছ ভেঙে পড়তে পারে। জানালা আর দরজা বন্ধ রাখুন, আর বারান্দা থেকে জিনিসপত্র ভেতরে আনুন, যেমন ফুলের টব আর চেয়ার। গাছের নিচে গাড়ি পার্ক করবেন না।"
+    },
+    {
+      "de": "Alle Schulen und Kitas schließen am Donnerstag um 12 Uhr. Der Fährverkehr wird ab Mittag eingestellt. Aktuelle Informationen finden Sie in der Warn-App und im Radio. In einem Notfall rufen Sie bitte die 112 an.",
+      "en": "All schools and nurseries close at 12 noon on Thursday. Ferry services will be suspended from midday. You can find current information in the warning app and on the radio. In an emergency please call 112.",
+      "bn": "বৃহস্পতিবার দুপুর ১২টায় সব স্কুল আর ডে-কেয়ার বন্ধ হবে। দুপুর থেকে ফেরি চলাচল বন্ধ থাকবে। সর্বশেষ তথ্য সতর্কতা অ্যাপে আর রেডিওতে পাবেন। জরুরি অবস্থায় ১১২-তে ফোন করুন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "warnt"
+      ],
+      "word": "warnen",
+      "level": "B1",
+      "en": "to warn someone",
+      "bn": "সতর্ক করা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Donnerstag"
+      ],
+      "word": "Donnerstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Thursday",
+      "bn": "বৃহস্পতিবার"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "schweren"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "Sturm"
+      ],
+      "word": "Sturm",
+      "article": "der",
+      "level": "B1",
+      "en": "storm",
+      "bn": "ঝড়"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "Kilometern"
+      ],
+      "word": "Kilometer",
+      "article": "der",
+      "level": "A1",
+      "en": "kilometre",
+      "bn": "কিলোমিটার"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "An"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Küste"
+      ],
+      "word": "Küste",
+      "article": "die",
+      "level": "A2",
+      "en": "coast",
+      "bn": "উপকূল"
+    },
+    {
+      "forms": [
+        "rechnen"
+      ],
+      "word": "rechnen",
+      "level": "A2",
+      "en": "to calculate",
+      "bn": "হিসাব করা"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "beachten"
+      ],
+      "word": "beachten",
+      "level": "B1",
+      "en": "to pay attention to, to observe",
+      "bn": "খেয়াল রাখা, মেনে চলা"
+    },
+    {
+      "forms": [
+        "Bleiben"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "möglichst"
+      ],
+      "word": "möglichst",
+      "level": "B1",
+      "en": "as ... as possible",
+      "bn": "যতটা সম্ভব"
+    },
+    {
+      "forms": [
+        "Haus"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Wälder"
+      ],
+      "word": "Wald",
+      "article": "der",
+      "level": "A2",
+      "en": "forest, wood",
+      "bn": "বন"
+    },
+    {
+      "forms": [
+        "Parks"
+      ],
+      "word": "Park",
+      "article": "der",
+      "level": "A1",
+      "en": "park",
+      "bn": "পার্ক, উদ্যান"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "Bäume",
+        "Bäumen"
+      ],
+      "word": "Baum",
+      "article": "der",
+      "level": "A1",
+      "en": "tree",
+      "bn": "গাছ"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "umstürzen"
+      ],
+      "word": "umstürzen",
+      "level": "B1",
+      "en": "to fall over, to collapse",
+      "bn": "উল্টে পড়া, ভেঙে পড়া"
+    },
+    {
+      "forms": [
+        "Schließen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "Fenster"
+      ],
+      "word": "Fenster",
+      "article": "das",
+      "level": "A1",
+      "en": "window",
+      "bn": "জানালা"
+    },
+    {
+      "forms": [
+        "Türen"
+      ],
+      "word": "Tür",
+      "article": "die",
+      "level": "A1",
+      "en": "door",
+      "bn": "দরজা"
+    },
+    {
+      "forms": [
+        "holen"
+      ],
+      "word": "holen",
+      "level": "A1",
+      "en": "to fetch",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Gegenstände"
+      ],
+      "word": "Gegenstand",
+      "article": "der",
+      "level": "A2",
+      "en": "object",
+      "bn": "বস্তু"
+    },
+    {
+      "forms": [
+        "Balkon"
+      ],
+      "word": "Balkon",
+      "article": "der",
+      "level": "A1",
+      "en": "balcony",
+      "bn": "বারান্দা, ব্যালকনি"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Stühle"
+      ],
+      "word": "Stuhl",
+      "article": "der",
+      "level": "A1",
+      "en": "chair",
+      "bn": "চেয়ার"
+    },
+    {
+      "forms": [
+        "Parken"
+      ],
+      "word": "parken",
+      "level": "A1",
+      "en": "to park",
+      "bn": "গাড়ি পার্ক করা"
+    },
+    {
+      "forms": [
+        "Auto"
+      ],
+      "word": "Auto",
+      "article": "das",
+      "level": "A1",
+      "en": "car",
+      "bn": "গাড়ি"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Schulen"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "Kitas"
+      ],
+      "word": "Kita",
+      "article": "die",
+      "level": "B1",
+      "en": "daycare centre",
+      "bn": "ডে-কেয়ার সেন্টার"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Mittag"
+      ],
+      "word": "Mittag",
+      "article": "der",
+      "level": "A1",
+      "en": "midday, noon",
+      "bn": "দুপুর"
+    },
+    {
+      "forms": [
+        "eingestellt"
+      ],
+      "word": "einstellen",
+      "level": "A2",
+      "en": "to employ, to hire",
+      "bn": "নিয়োগ দেওয়া"
+    },
+    {
+      "forms": [
+        "Aktuelle"
+      ],
+      "word": "aktuell",
+      "level": "A2",
+      "en": "current",
+      "bn": "বর্তমান, হালনাগাদ"
+    },
+    {
+      "forms": [
+        "Informationen"
+      ],
+      "word": "Information",
+      "article": "die",
+      "level": "A1",
+      "en": "information",
+      "bn": "তথ্য"
+    },
+    {
+      "forms": [
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Radio"
+      ],
+      "word": "Radio",
+      "article": "das",
+      "level": "A1",
+      "en": "radio",
+      "bn": "রেডিও"
+    },
+    {
+      "forms": [
+        "Notfall"
+      ],
+      "word": "Notfall",
+      "article": "der",
+      "level": "A1",
+      "en": "emergency",
+      "bn": "জরুরি অবস্থা"
+    },
+    {
+      "forms": [
+        "rufen"
+      ],
+      "word": "rufen",
+      "level": "A2",
+      "en": "to call, to shout",
+      "bn": "ডাকা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann beginnt der Sturm?",
+      "options": [
+        "Donnerstag ab 14 Uhr",
+        "Donnerstag um 12 Uhr",
+        "Freitag früh"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"für Donnerstag ab 14 Uhr\"",
+        "bn": "বৃহস্পতিবার দুপুর ২টা থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum soll man Parks meiden?",
+      "options": [
+        "Sie sind geschlossen.",
+        "Äste und Bäume können umstürzen.",
+        "Es gibt Hochwasser."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"denn Äste und Bäume können umstürzen\"",
+        "bn": "ডালপালা ভেঙে পড়তে পারে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was soll man vom Balkon hereinholen?",
+      "options": [
+        "Blumentöpfe und Stühle",
+        "Die Wäsche nur",
+        "Nichts"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"zum Beispiel Blumentöpfe und Stühle\"",
+        "bn": "ফুলের টব আর চেয়ার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Schulen sind am Donnerstag den ganzen Tag offen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Alle Schulen und Kitas schließen am Donnerstag um 12 Uhr.\"",
+        "bn": "দুপুর ১২টায় বন্ধ হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo bekommt man aktuelle Informationen?",
+      "options": [
+        "In der Zeitung von morgen",
+        "In der Warn-App und im Radio",
+        "Beim Bürgeramt"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"in der Warn-App und im Radio\"",
+        "bn": "অ্যাপ আর রেডিওতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

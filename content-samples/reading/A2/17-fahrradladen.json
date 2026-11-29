@@ -1,0 +1,497 @@
+{
+  "slug": "fahrradladen",
+  "level": "A2",
+  "title": {
+    "en": "Bike shop",
+    "bn": "সাইকেলের দোকান"
+  },
+  "summary": {
+    "en": "A bike shop advertises second-hand bikes and repairs.",
+    "bn": "একটি সাইকেলের দোকান পুরোনো সাইকেল আর মেরামতের বিজ্ঞাপন দেয়।"
+  },
+  "textType": "ad",
+  "paragraphs": [
+    {
+      "de": "Radhaus Becker – gebrauchte Fahrräder und Reparaturen",
+      "en": "Radhaus Becker – used bikes and repairs",
+      "bn": "রাডহাউস বেকার – পুরোনো সাইকেল আর মেরামত"
+    },
+    {
+      "de": "Sie brauchen ein günstiges Fahrrad für die Stadt? Bei uns finden Sie gebrauchte Räder ab 120 Euro. Alle Räder sind geprüft und haben sechs Monate Garantie.",
+      "en": "Do you need a cheap bike for the city? With us you'll find used bikes from 120 euros. All bikes are checked and have a six-month guarantee.",
+      "bn": "শহরে চালানোর জন্য সস্তা সাইকেল দরকার? আমাদের কাছে ১২০ ইউরো থেকে পুরোনো সাইকেল পাবেন। সব সাইকেল পরীক্ষা করা আর ছয় মাসের গ্যারান্টি আছে।"
+    },
+    {
+      "de": "Ihr Rad ist kaputt? Wir reparieren alle Marken, meistens noch am selben Tag. Ein neuer Reifen kostet mit Montage 25 Euro.",
+      "en": "Is your bike broken? We repair all brands, usually on the same day. A new tyre costs 25 euros including fitting.",
+      "bn": "আপনার সাইকেল নষ্ট? আমরা সব ব্র্যান্ড মেরামত করি, সাধারণত সেদিনই। নতুন টায়ার লাগানো সহ ২৫ ইউরো।"
+    },
+    {
+      "de": "Neu: Jeden ersten Samstag im Monat bieten wir einen kostenlosen Kurs „Fahrrad selbst reparieren“ an. Bitte vorher anmelden!",
+      "en": "New: every first Saturday of the month we offer a free course \"Repair your bike yourself\". Please register in advance!",
+      "bn": "নতুন: প্রতি মাসের প্রথম শনিবার আমরা বিনামূল্যে „নিজে সাইকেল মেরামত করুন“ কোর্স করাই। অনুগ্রহ করে আগে নিবন্ধন করুন!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "gebrauchte"
+      ],
+      "word": "gebrauchen",
+      "level": "B1",
+      "en": "to use",
+      "bn": "ব্যবহার করা, দরকার হওয়া"
+    },
+    {
+      "forms": [
+        "Fahrräder",
+        "Fahrrad"
+      ],
+      "word": "Fahrrad",
+      "article": "das",
+      "level": "A1",
+      "en": "bicycle",
+      "bn": "সাইকেল"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Reparaturen"
+      ],
+      "word": "Reparatur",
+      "article": "die",
+      "level": "A2",
+      "en": "repair",
+      "bn": "মেরামত"
+    },
+    {
+      "forms": [
+        "brauchen"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "günstiges"
+      ],
+      "word": "günstig",
+      "level": "A1",
+      "en": "inexpensive, good value",
+      "bn": "সস্তা, সাশ্রয়ী"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "Räder",
+        "Rad"
+      ],
+      "word": "Rad",
+      "article": "das",
+      "level": "A1",
+      "en": "wheel, bicycle",
+      "bn": "চাকা, সাইকেল"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "geprüft"
+      ],
+      "word": "prüfen",
+      "level": "B1",
+      "en": "to check, to examine",
+      "bn": "পরীক্ষা করা, যাচাই করা"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "sechs"
+      ],
+      "word": "sechs",
+      "level": "A1",
+      "en": "six (6)",
+      "bn": "ছয় (৬)"
+    },
+    {
+      "forms": [
+        "Monate",
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "Garantie"
+      ],
+      "word": "Garantie",
+      "article": "die",
+      "level": "A2",
+      "en": "guarantee",
+      "bn": "গ্যারান্টি"
+    },
+    {
+      "forms": [
+        "Ihr"
+      ],
+      "word": "ihr",
+      "level": "A1",
+      "en": "her; their; your (informal plural)",
+      "bn": "তার (মেয়ের); তাদের; তোমাদের"
+    },
+    {
+      "forms": [
+        "kaputt"
+      ],
+      "word": "kaputt",
+      "level": "A1",
+      "en": "broken",
+      "bn": "নষ্ট, ভাঙা"
+    },
+    {
+      "forms": [
+        "reparieren"
+      ],
+      "word": "reparieren",
+      "level": "A1",
+      "en": "to repair",
+      "bn": "মেরামত করা"
+    },
+    {
+      "forms": [
+        "Marken"
+      ],
+      "word": "Marke",
+      "article": "die",
+      "level": "A1",
+      "en": "brand",
+      "bn": "ব্র্যান্ড"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "neuer",
+        "Neu"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Reifen"
+      ],
+      "word": "Reifen",
+      "article": "der",
+      "level": "A2",
+      "en": "tyre",
+      "bn": "টায়ার"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Montage"
+      ],
+      "word": "Montag",
+      "article": "der",
+      "level": "A1",
+      "en": "Monday",
+      "bn": "সোমবার"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "bieten"
+      ],
+      "word": "bieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "দেওয়া, প্রস্তাব করা"
+    },
+    {
+      "forms": [
+        "kostenlosen"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "Kurs"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "anmelden"
+      ],
+      "word": "sich anmelden",
+      "level": "A2",
+      "en": "to register, to sign up",
+      "bn": "নিবন্ধন করা, নাম লেখানো"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was kostet das billigste gebrauchte Fahrrad?",
+      "options": [
+        "25 Euro",
+        "120 Euro",
+        "600 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"gebrauchte Räder ab 120 Euro\"",
+        "bn": "১২০ ইউরো থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange ist die Garantie?",
+      "options": [
+        "Sechs Monate",
+        "Ein Jahr",
+        "Es gibt keine Garantie."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"sechs Monate Garantie\"",
+        "bn": "ছয় মাস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Reparaturen dauern immer eine Woche.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"meistens noch am selben Tag\"",
+        "bn": "সাধারণত সেদিনই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet ein neuer Reifen mit Montage?",
+      "options": [
+        "25 Euro",
+        "120 Euro",
+        "Nichts"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Ein neuer Reifen kostet mit Montage 25 Euro.\"",
+        "bn": "২৫ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was muss man für den Reparaturkurs tun?",
+      "options": [
+        "Nichts, einfach kommen",
+        "Sich vorher anmelden",
+        "25 Euro bezahlen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Bitte vorher anmelden!\"",
+        "bn": "আগে নিবন্ধন করতে হবে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

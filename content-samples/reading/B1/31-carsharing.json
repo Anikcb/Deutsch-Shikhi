@@ -1,0 +1,791 @@
+{
+  "slug": "carsharing",
+  "level": "B1",
+  "title": {
+    "en": "Car sharing in the city",
+    "bn": "শহরে কারশেয়ারিং"
+  },
+  "summary": {
+    "en": "Why a family sold their car and uses car sharing instead.",
+    "bn": "কেন একটি পরিবার তাদের গাড়ি বিক্রি করে কারশেয়ারিং ব্যবহার করে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Letztes Jahr haben wir unser Auto verkauft. Es stand die meiste Zeit nur auf der Straße, und trotzdem mussten wir jeden Monat für Versicherung, Steuern und Reparaturen bezahlen. Einen Parkplatz in unserer Straße zu finden war außerdem jeden Abend ein Problem.",
+      "en": "Last year we sold our car. Most of the time it just stood on the street, and yet we had to pay for insurance, taxes and repairs every month. Finding a parking space in our street was also a problem every evening.",
+      "bn": "গত বছর আমরা আমাদের গাড়ি বিক্রি করে দিয়েছি। বেশিরভাগ সময় এটা রাস্তায় দাঁড়িয়েই থাকত, তবুও প্রতি মাসে বীমা, কর আর মেরামতের খরচ দিতে হতো। তাছাড়া প্রতি সন্ধ্যায় আমাদের রাস্তায় পার্কিংয়ের জায়গা খোঁজা ছিল একটা সমস্যা।"
+    },
+    {
+      "de": "Jetzt nutzen wir Carsharing. Das funktioniert so: Man meldet sich einmal bei einem Anbieter an und kann dann per App ein Auto in der Nähe reservieren. Man bezahlt nur für die Zeit und die Kilometer, die man wirklich fährt. Benzin und Versicherung sind schon im Preis enthalten.",
+      "en": "Now we use car sharing. It works like this: you register once with a provider and can then reserve a car nearby using an app. You only pay for the time and the kilometres you actually drive. Petrol and insurance are already included in the price.",
+      "bn": "এখন আমরা কারশেয়ারিং ব্যবহার করি। নিয়মটা এরকম: একবার কোনো প্রতিষ্ঠানে নিবন্ধন করলে অ্যাপ দিয়ে কাছাকাছি একটা গাড়ি রিজার্ভ করা যায়। শুধু যতটা সময় আর যত কিলোমিটার চালান, ততটুকুর টাকা দিতে হয়। পেট্রল আর বীমা দামের মধ্যেই আছে।"
+    },
+    {
+      "de": "Für den Alltag benutzen wir Fahrrad, Bus und Bahn. Ein Carsharing-Auto nehmen wir nur für den großen Einkauf oder einen Ausflug am Wochenende. So sparen wir im Jahr über 2.000 Euro. Ein Nachteil ist, dass an Feiertagen manchmal kein Auto frei ist. Dann muss man früh reservieren.",
+      "en": "For everyday life we use bikes, buses and trains. We only take a car-sharing car for the big weekly shop or a trip at the weekend. That way we save over 2,000 euros a year. One disadvantage is that on public holidays there is sometimes no car available. Then you have to reserve early.",
+      "bn": "দৈনন্দিন কাজে আমরা সাইকেল, বাস আর ট্রেন ব্যবহার করি। কারশেয়ারিং গাড়ি নিই শুধু বড় কেনাকাটা বা সপ্তাহান্তে বেড়াতে যাওয়ার জন্য। এতে বছরে ২,০০০ ইউরোর বেশি বাঁচে। একটা অসুবিধা হলো ছুটির দিনে মাঝে মাঝে কোনো গাড়ি খালি থাকে না। তখন আগে থেকে রিজার্ভ করতে হয়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "unser"
+      ],
+      "word": "unser",
+      "level": "A1",
+      "en": "our",
+      "bn": "আমাদের"
+    },
+    {
+      "forms": [
+        "Auto"
+      ],
+      "word": "Auto",
+      "article": "das",
+      "level": "A1",
+      "en": "car",
+      "bn": "গাড়ি"
+    },
+    {
+      "forms": [
+        "verkauft"
+      ],
+      "word": "verkaufen",
+      "level": "A1",
+      "en": "to sell",
+      "bn": "বিক্রি করা"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "stand"
+      ],
+      "word": "stehen",
+      "level": "A1",
+      "en": "to stand; to suit (someone); to be written",
+      "bn": "দাঁড়ানো; মানানো; লেখা থাকা"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Straße"
+      ],
+      "word": "Straße",
+      "article": "die",
+      "level": "A1",
+      "en": "street, road",
+      "bn": "রাস্তা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "mussten",
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Versicherung"
+      ],
+      "word": "Versicherung",
+      "article": "die",
+      "level": "A1",
+      "en": "insurance",
+      "bn": "বিমা"
+    },
+    {
+      "forms": [
+        "Steuern"
+      ],
+      "word": "Steuer",
+      "article": "die",
+      "level": "A2",
+      "en": "tax",
+      "bn": "কর"
+    },
+    {
+      "forms": [
+        "Reparaturen"
+      ],
+      "word": "Reparatur",
+      "article": "die",
+      "level": "A2",
+      "en": "repair",
+      "bn": "মেরামত"
+    },
+    {
+      "forms": [
+        "bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "Parkplatz"
+      ],
+      "word": "Parkplatz",
+      "article": "der",
+      "level": "A1",
+      "en": "parking space; car park",
+      "bn": "পার্কিংয়ের জায়গা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "Problem"
+      ],
+      "word": "Problem",
+      "article": "das",
+      "level": "A1",
+      "en": "problem",
+      "bn": "সমস্যা"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "nutzen"
+      ],
+      "word": "nutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "funktioniert"
+      ],
+      "word": "funktionieren",
+      "level": "A1",
+      "en": "to work, to function",
+      "bn": "কাজ করা, চলা"
+    },
+    {
+      "forms": [
+        "so"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "meldet"
+      ],
+      "word": "melden",
+      "level": "B1",
+      "en": "to report",
+      "bn": "জানানো, রিপোর্ট করা"
+    },
+    {
+      "forms": [
+        "einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Anbieter"
+      ],
+      "word": "Anbieter",
+      "article": "der",
+      "level": "B1",
+      "en": "provider",
+      "bn": "সেবাদাতা প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "per"
+      ],
+      "word": "per",
+      "level": "A2",
+      "en": "by, via",
+      "bn": "মাধ্যমে"
+    },
+    {
+      "forms": [
+        "App"
+      ],
+      "word": "App",
+      "article": "die",
+      "level": "A2",
+      "en": "app",
+      "bn": "অ্যাপ"
+    },
+    {
+      "forms": [
+        "Nähe"
+      ],
+      "word": "Nähe",
+      "article": "die",
+      "level": "A2",
+      "en": "proximity, nearby",
+      "bn": "কাছাকাছি"
+    },
+    {
+      "forms": [
+        "reservieren"
+      ],
+      "word": "reservieren",
+      "level": "A1",
+      "en": "to reserve, to book",
+      "bn": "সংরক্ষণ করা, বুক করা"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "Kilometer"
+      ],
+      "word": "Kilometer",
+      "article": "der",
+      "level": "A1",
+      "en": "kilometre",
+      "bn": "কিলোমিটার"
+    },
+    {
+      "forms": [
+        "wirklich"
+      ],
+      "word": "wirklich",
+      "level": "A1",
+      "en": "really",
+      "bn": "সত্যিই"
+    },
+    {
+      "forms": [
+        "fährt"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "Benzin"
+      ],
+      "word": "Benzin",
+      "article": "das",
+      "level": "A2",
+      "en": "petrol",
+      "bn": "পেট্রল"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "Preis"
+      ],
+      "word": "Preis",
+      "article": "der",
+      "level": "A1",
+      "en": "price",
+      "bn": "দাম"
+    },
+    {
+      "forms": [
+        "enthalten"
+      ],
+      "word": "enthalten",
+      "level": "B1",
+      "en": "to contain",
+      "bn": "ধারণ করা"
+    },
+    {
+      "forms": [
+        "Alltag"
+      ],
+      "word": "Alltag",
+      "article": "der",
+      "level": "A2",
+      "en": "everyday life",
+      "bn": "দৈনন্দিন জীবন"
+    },
+    {
+      "forms": [
+        "benutzen"
+      ],
+      "word": "benutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "Fahrrad"
+      ],
+      "word": "Fahrrad",
+      "article": "das",
+      "level": "A1",
+      "en": "bicycle",
+      "bn": "সাইকেল"
+    },
+    {
+      "forms": [
+        "Bus"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "Bahn"
+      ],
+      "word": "Bahn",
+      "article": "die",
+      "level": "A1",
+      "en": "train; railway",
+      "bn": "ট্রেন; রেলপথ"
+    },
+    {
+      "forms": [
+        "nehmen"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "großen"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Einkauf"
+      ],
+      "word": "Einkauf",
+      "article": "der",
+      "level": "A2",
+      "en": "purchase, shopping",
+      "bn": "কেনাকাটা"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Ausflug"
+      ],
+      "word": "Ausflug",
+      "article": "der",
+      "level": "A2",
+      "en": "excursion, outing",
+      "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "sparen"
+      ],
+      "word": "sparen",
+      "level": "A2",
+      "en": "save, put aside",
+      "bn": "সঞ্চয় করা"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Nachteil"
+      ],
+      "word": "Nachteil",
+      "article": "der",
+      "level": "A2",
+      "en": "disadvantage",
+      "bn": "অসুবিধা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "Feiertagen"
+      ],
+      "word": "Feiertag",
+      "article": "der",
+      "level": "A1",
+      "en": "public holiday",
+      "bn": "সরকারি ছুটির দিন"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "früh"
+      ],
+      "word": "früh",
+      "level": "A1",
+      "en": "early",
+      "bn": "সকাল সকাল, তাড়াতাড়ি"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum hat die Familie ihr Auto verkauft?",
+      "options": [
+        "Es war kaputt.",
+        "Es hat viel gekostet und stand meistens nur herum.",
+        "Sie sind umgezogen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "It mostly stood on the street but still cost money every month.",
+        "bn": "বেশিরভাগ সময় দাঁড়িয়ে থাকত, তবুও খরচ ছিল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie reserviert man ein Carsharing-Auto?",
+      "options": [
+        "Per App",
+        "Im Büro",
+        "Per Brief"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"per App ein Auto in der Nähe reservieren\"",
+        "bn": "অ্যাপ দিয়ে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Beim Carsharing muss man das Benzin extra bezahlen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Benzin und Versicherung sind schon im Preis enthalten.\"",
+        "bn": "পেট্রল দামের মধ্যেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wofür nutzt die Familie Carsharing?",
+      "options": [
+        "Für den Weg zur Arbeit",
+        "Für den großen Einkauf und Ausflüge",
+        "Jeden Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"nur für den großen Einkauf oder einen Ausflug am Wochenende\"",
+        "bn": "বড় কেনাকাটা আর বেড়ানো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welches Problem gibt es an Feiertagen?",
+      "options": [
+        "Die Autos sind teurer.",
+        "Manchmal ist kein Auto frei.",
+        "Die App funktioniert nicht."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"an Feiertagen [ist] manchmal kein Auto frei\"",
+        "bn": "গাড়ি খালি থাকে না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

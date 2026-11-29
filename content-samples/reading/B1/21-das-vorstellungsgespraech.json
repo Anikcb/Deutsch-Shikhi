@@ -1,0 +1,696 @@
+{
+  "slug": "das-vorstellungsgespraech",
+  "level": "B1",
+  "title": {
+    "en": "The job interview",
+    "bn": "চাকরির সাক্ষাৎকার"
+  },
+  "summary": {
+    "en": "Tips from a career adviser for a successful interview.",
+    "bn": "সফল সাক্ষাৎকারের জন্য একজন ক্যারিয়ার পরামর্শদাতার পরামর্শ।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Sie haben eine Einladung zum Vorstellungsgespräch bekommen? Herzlichen Glückwunsch! Damit haben Sie schon einen wichtigen Schritt geschafft. Jetzt kommt es darauf an, sich gut vorzubereiten.",
+      "en": "You've been invited to a job interview? Congratulations! You've already taken an important step. Now it's important to prepare well.",
+      "bn": "আপনি চাকরির সাক্ষাৎকারের আমন্ত্রণ পেয়েছেন? অভিনন্দন! এর মাধ্যমে আপনি একটা গুরুত্বপূর্ণ ধাপ পার হয়েছেন। এখন ভালোভাবে প্রস্তুতি নেওয়াটাই আসল।"
+    },
+    {
+      "de": "Informieren Sie sich vorher über die Firma: Was stellt sie her? Wie viele Mitarbeiter hat sie? Üben Sie typische Fragen, zum Beispiel: „Warum möchten Sie bei uns arbeiten?“ oder „Was sind Ihre Stärken und Schwächen?“ Am besten üben Sie mit einem Freund laut auf Deutsch.",
+      "en": "Find out about the company beforehand: what does it make? How many employees does it have? Practise typical questions, for example: \"Why do you want to work for us?\" or \"What are your strengths and weaknesses?\" It's best to practise out loud in German with a friend.",
+      "bn": "আগে থেকে কোম্পানি সম্পর্কে জেনে নিন: তারা কী তৈরি করে? কতজন কর্মী আছে? সাধারণ প্রশ্নগুলো অনুশীলন করুন, যেমন: „আপনি কেন আমাদের এখানে কাজ করতে চান?“ বা „আপনার শক্তি আর দুর্বলতা কী?“ সবচেয়ে ভালো হয় একজন বন্ধুর সাথে জোরে জোরে জার্মানে অনুশীলন করলে।"
+    },
+    {
+      "de": "Kommen Sie pünktlich, am besten zehn Minuten vor dem Termin. In Deutschland ist Pünktlichkeit sehr wichtig. Geben Sie zur Begrüßung die Hand und schauen Sie Ihrem Gesprächspartner in die Augen. Am Ende dürfen und sollen Sie auch selbst Fragen stellen, zum Beispiel zur Einarbeitung oder zum Team. Das zeigt Interesse.",
+      "en": "Arrive on time, ideally ten minutes before the appointment. In Germany punctuality is very important. Shake hands when you greet and look the other person in the eye. At the end you may and should ask questions yourself, for example about the induction or the team. That shows interest.",
+      "bn": "সময়মতো আসুন, সবচেয়ে ভালো নির্ধারিত সময়ের দশ মিনিট আগে। জার্মানিতে সময়নিষ্ঠা খুব গুরুত্বপূর্ণ। অভিবাদনের সময় হাত মেলান আর সামনের মানুষের চোখের দিকে তাকান। শেষে আপনিও প্রশ্ন করতে পারেন এবং করা উচিত, যেমন কাজ শেখানো বা দল নিয়ে। এতে আগ্রহ প্রকাশ পায়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "haben",
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Einladung"
+      ],
+      "word": "Einladung",
+      "article": "die",
+      "level": "A1",
+      "en": "invitation",
+      "bn": "দাওয়াত, নিমন্ত্রণ"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Vorstellungsgespräch"
+      ],
+      "word": "Vorstellungsgespräch",
+      "article": "das",
+      "level": "A2",
+      "en": "job interview",
+      "bn": "চাকরির সাক্ষাৎকার"
+    },
+    {
+      "forms": [
+        "bekommen"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Herzlichen"
+      ],
+      "word": "herzlich",
+      "level": "A2",
+      "en": "warm, cordial",
+      "bn": "আন্তরিক"
+    },
+    {
+      "forms": [
+        "Glückwunsch"
+      ],
+      "word": "Glückwunsch",
+      "article": "der",
+      "level": "A2",
+      "en": "congratulations",
+      "bn": "অভিনন্দন"
+    },
+    {
+      "forms": [
+        "Damit"
+      ],
+      "word": "damit",
+      "level": "A2",
+      "en": "so that",
+      "bn": "যাতে"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "wichtigen",
+        "wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "Schritt"
+      ],
+      "word": "Schritt",
+      "article": "der",
+      "level": "B1",
+      "en": "step",
+      "bn": "পদক্ষেপ, ধাপ"
+    },
+    {
+      "forms": [
+        "Jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "kommt",
+        "Kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Informieren"
+      ],
+      "word": "sich informieren",
+      "level": "A2",
+      "en": "to find out, to inform oneself",
+      "bn": "খোঁজখবর নেওয়া"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Firma"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "stellt",
+        "stellen"
+      ],
+      "word": "stellen",
+      "level": "A2",
+      "en": "to put (upright)",
+      "bn": "দাঁড় করিয়ে রাখা"
+    },
+    {
+      "forms": [
+        "her"
+      ],
+      "word": "her",
+      "level": "B1",
+      "en": "here (towards the speaker)",
+      "bn": "এদিকে (বক্তার দিকে)"
+    },
+    {
+      "forms": [
+        "Wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Mitarbeiter"
+      ],
+      "word": "Mitarbeiter",
+      "article": "der",
+      "level": "A1",
+      "en": "employee, staff member (male)",
+      "bn": "কর্মী, কর্মচারী"
+    },
+    {
+      "forms": [
+        "Üben"
+      ],
+      "word": "üben",
+      "level": "A1",
+      "en": "to practise",
+      "bn": "অনুশীলন করা"
+    },
+    {
+      "forms": [
+        "typische"
+      ],
+      "word": "typisch",
+      "level": "B1",
+      "en": "typical",
+      "bn": "সাধারণ, বৈশিষ্ট্যপূর্ণ"
+    },
+    {
+      "forms": [
+        "Fragen"
+      ],
+      "word": "Frage",
+      "article": "die",
+      "level": "A1",
+      "en": "question",
+      "bn": "প্রশ্ন"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Warum"
+      ],
+      "word": "warum",
+      "level": "A1",
+      "en": "why",
+      "bn": "কেন"
+    },
+    {
+      "forms": [
+        "möchten"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "arbeiten"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Stärken"
+      ],
+      "word": "Stärke",
+      "article": "die",
+      "level": "A2",
+      "en": "strength",
+      "bn": "শক্তি, দক্ষতা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Schwächen"
+      ],
+      "word": "Schwäche",
+      "article": "die",
+      "level": "A2",
+      "en": "weakness",
+      "bn": "দুর্বলতা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Freund"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "laut"
+      ],
+      "word": "laut",
+      "level": "A1",
+      "en": "loud",
+      "bn": "জোরে, উচ্চ শব্দের"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "pünktlich"
+      ],
+      "word": "pünktlich",
+      "level": "A2",
+      "en": "punctual",
+      "bn": "সময়মতো"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "zehn"
+      ],
+      "word": "zehn",
+      "level": "A1",
+      "en": "ten (10)",
+      "bn": "দশ (১০)"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Termin"
+      ],
+      "word": "Termin",
+      "article": "der",
+      "level": "A1",
+      "en": "appointment",
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়"
+    },
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "Geben"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Hand"
+      ],
+      "word": "Hand",
+      "article": "die",
+      "level": "A1",
+      "en": "hand",
+      "bn": "হাত"
+    },
+    {
+      "forms": [
+        "schauen"
+      ],
+      "word": "schauen",
+      "level": "A2",
+      "en": "to look",
+      "bn": "তাকানো, দেখা"
+    },
+    {
+      "forms": [
+        "Augen"
+      ],
+      "word": "Auge",
+      "article": "das",
+      "level": "A1",
+      "en": "eye",
+      "bn": "চোখ"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "dürfen"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "sollen"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "Einarbeitung"
+      ],
+      "word": "Einarbeitung",
+      "article": "die",
+      "level": "B1",
+      "en": "induction, training period",
+      "bn": "কাজ শেখানোর সময়"
+    },
+    {
+      "forms": [
+        "zeigt"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "Interesse"
+      ],
+      "word": "Interesse",
+      "article": "das",
+      "level": "A2",
+      "en": "interest",
+      "bn": "আগ্রহ"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was sollte man vor dem Gespräch tun?",
+      "options": [
+        "Sich über die Firma informieren",
+        "Den Chef anrufen",
+        "Nach dem Gehalt fragen"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Informieren Sie sich vorher über die Firma\"",
+        "bn": "কোম্পানি সম্পর্কে জেনে নিতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie soll man üben?",
+      "options": [
+        "Allein im Kopf",
+        "Laut auf Deutsch mit einem Freund",
+        "Nur schriftlich"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"mit einem Freund laut auf Deutsch\"",
+        "bn": "বন্ধুর সাথে জোরে জার্মানে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann sollte man ankommen?",
+      "options": [
+        "Genau pünktlich",
+        "Etwa zehn Minuten früher",
+        "Eine Stunde früher"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"am besten zehn Minuten vor dem Termin\"",
+        "bn": "দশ মিনিট আগে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man sollte am Ende keine eigenen Fragen stellen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Ende dürfen und sollen Sie auch selbst Fragen stellen\"",
+        "bn": "প্রশ্ন করা উচিত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was zeigen eigene Fragen?",
+      "options": [
+        "Unsicherheit",
+        "Interesse",
+        "Ungeduld"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Das zeigt Interesse.\"",
+        "bn": "আগ্রহ।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

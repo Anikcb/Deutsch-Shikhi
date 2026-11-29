@@ -1,0 +1,672 @@
+{
+  "slug": "leserbrief-busverbindung",
+  "level": "B1",
+  "title": {
+    "en": "A letter to the editor about buses",
+    "bn": "বাস নিয়ে সম্পাদকের কাছে চিঠি"
+  },
+  "summary": {
+    "en": "A reader complains about a cut bus route.",
+    "bn": "একজন পাঠক একটি বন্ধ হওয়া বাস রুট নিয়ে অভিযোগ করেন।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Zu Ihrem Artikel „Linie 17 wird eingestellt“ vom 3. Mai:",
+      "en": "Regarding your article \"Line 17 is being discontinued\" of 3 May:",
+      "bn": "৩ মে প্রকাশিত আপনার „১৭ নম্বর লাইন বন্ধ হচ্ছে“ প্রবন্ধ প্রসঙ্গে:"
+    },
+    {
+      "de": "Ich wohne seit acht Jahren in Neudorf und habe kein Auto. Mit der Linie 17 fahre ich jeden Tag zur Arbeit ins Zentrum. Ab Juni soll diese Buslinie nicht mehr fahren, weil sie angeblich zu wenige Fahrgäste hat. Das kann ich nicht verstehen. Morgens ist der Bus immer voll!",
+      "en": "I have lived in Neudorf for eight years and don't have a car. I take line 17 to work in the centre every day. From June this bus line is no longer supposed to run, allegedly because it has too few passengers. I can't understand that. In the mornings the bus is always full!",
+      "bn": "আমি আট বছর ধরে নয়ডর্ফে থাকি আর আমার গাড়ি নেই। প্রতিদিন ১৭ নম্বর লাইনে করে কেন্দ্রে কাজে যাই। জুন থেকে এই বাস লাইন আর চলবে না, কারণ নাকি যাত্রী খুব কম। এটা আমি বুঝতে পারছি না। সকালে বাস সবসময় ভরা থাকে!"
+    },
+    {
+      "de": "Besonders schlimm ist es für ältere Menschen und Schüler. Der nächste Bahnhof ist drei Kilometer entfernt. Die Stadt sagt immer, dass die Menschen weniger Auto fahren sollen. Aber wie soll das funktionieren, wenn es keinen Bus gibt?",
+      "en": "It is especially bad for older people and pupils. The nearest station is three kilometres away. The city always says that people should drive less. But how is that supposed to work if there is no bus?",
+      "bn": "বয়স্ক মানুষ আর স্কুলছাত্রদের জন্য এটা বিশেষভাবে খারাপ। সবচেয়ে কাছের স্টেশন তিন কিলোমিটার দূরে। শহর সবসময় বলে মানুষের কম গাড়ি চালানো উচিত। কিন্তু বাস না থাকলে সেটা কীভাবে সম্ভব?"
+    },
+    {
+      "de": "Ich schlage vor, dass der Bus wenigstens morgens und nachmittags weiterfährt. Viele Nachbarn haben schon eine Unterschriftenliste unterschrieben.\nFatema Begum, Neudorf",
+      "en": "I suggest that the bus at least keeps running in the mornings and afternoons. Many neighbours have already signed a petition.\nFatema Begum, Neudorf",
+      "bn": "আমার প্রস্তাব, অন্তত সকাল আর বিকেলে বাসটা চলুক। অনেক প্রতিবেশী ইতিমধ্যে একটা স্বাক্ষর তালিকায় সই করেছেন।\nফাতেমা বেগম, নয়ডর্ফ"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "Artikel"
+      ],
+      "word": "Artikel",
+      "article": "der",
+      "level": "A2",
+      "en": "article",
+      "bn": "প্রবন্ধ; (ব্যাকরণে) আর্টিকেল"
+    },
+    {
+      "forms": [
+        "Linie"
+      ],
+      "word": "Linie",
+      "article": "die",
+      "level": "A1",
+      "en": "line (bus, tram)",
+      "bn": "লাইন, রুট"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "eingestellt"
+      ],
+      "word": "einstellen",
+      "level": "A2",
+      "en": "to employ, to hire",
+      "bn": "নিয়োগ দেওয়া"
+    },
+    {
+      "forms": [
+        "Mai"
+      ],
+      "word": "Mai",
+      "article": "der",
+      "level": "A1",
+      "en": "May",
+      "bn": "মে"
+    },
+    {
+      "forms": [
+        "wohne"
+      ],
+      "word": "wohnen",
+      "level": "A1",
+      "en": "to live (reside)",
+      "bn": "বাস করা, থাকা"
+    },
+    {
+      "forms": [
+        "seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "acht"
+      ],
+      "word": "acht",
+      "level": "A1",
+      "en": "eight (8)",
+      "bn": "আট (৮)"
+    },
+    {
+      "forms": [
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "habe",
+        "hat",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Auto"
+      ],
+      "word": "Auto",
+      "article": "das",
+      "level": "A1",
+      "en": "car",
+      "bn": "গাড়ি"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "fahre",
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Arbeit"
+      ],
+      "word": "Arbeit",
+      "article": "die",
+      "level": "A1",
+      "en": "work, job",
+      "bn": "কাজ, চাকরি"
+    },
+    {
+      "forms": [
+        "Zentrum"
+      ],
+      "word": "Zentrum",
+      "article": "das",
+      "level": "A1",
+      "en": "centre, city centre",
+      "bn": "কেন্দ্র, শহরের কেন্দ্র"
+    },
+    {
+      "forms": [
+        "Ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Juni"
+      ],
+      "word": "Juni",
+      "article": "der",
+      "level": "A1",
+      "en": "June",
+      "bn": "জুন"
+    },
+    {
+      "forms": [
+        "soll",
+        "sollen"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "Buslinie"
+      ],
+      "word": "Buslinie",
+      "article": "die",
+      "level": "A1",
+      "en": "bus route",
+      "bn": "বাসের রুট"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "wenige"
+      ],
+      "word": "wenige",
+      "level": "A2",
+      "en": "few",
+      "bn": "অল্প কয়েকটি"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "verstehen"
+      ],
+      "word": "verstehen",
+      "level": "A1",
+      "en": "to understand",
+      "bn": "বোঝা"
+    },
+    {
+      "forms": [
+        "Morgens"
+      ],
+      "word": "morgens",
+      "level": "A1",
+      "en": "in the morning",
+      "bn": "সকালে"
+    },
+    {
+      "forms": [
+        "Bus"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "immer"
+      ],
+      "word": "immer",
+      "level": "A1",
+      "en": "always",
+      "bn": "সবসময়"
+    },
+    {
+      "forms": [
+        "voll"
+      ],
+      "word": "voll",
+      "level": "A1",
+      "en": "full",
+      "bn": "ভর্তি, পূর্ণ"
+    },
+    {
+      "forms": [
+        "Besonders"
+      ],
+      "word": "besonders",
+      "level": "A2",
+      "en": "especially",
+      "bn": "বিশেষ করে"
+    },
+    {
+      "forms": [
+        "schlimm"
+      ],
+      "word": "schlimm",
+      "level": "A1",
+      "en": "bad, terrible",
+      "bn": "খারাপ, ভয়ানক"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "Schüler"
+      ],
+      "word": "Schüler",
+      "article": "der",
+      "level": "A1",
+      "en": "pupil (male)",
+      "bn": "ছাত্র (স্কুলের)"
+    },
+    {
+      "forms": [
+        "nächste"
+      ],
+      "word": "nächste",
+      "level": "A1",
+      "en": "next (nächster, nächste, nächstes)",
+      "bn": "পরের, আগামী"
+    },
+    {
+      "forms": [
+        "Bahnhof"
+      ],
+      "word": "Bahnhof",
+      "article": "der",
+      "level": "A1",
+      "en": "train station",
+      "bn": "রেলস্টেশন"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Kilometer"
+      ],
+      "word": "Kilometer",
+      "article": "der",
+      "level": "A1",
+      "en": "kilometre",
+      "bn": "কিলোমিটার"
+    },
+    {
+      "forms": [
+        "entfernt"
+      ],
+      "word": "entfernen",
+      "level": "B1",
+      "en": "to remove",
+      "bn": "সরানো"
+    },
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "sagt"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "funktionieren"
+      ],
+      "word": "funktionieren",
+      "level": "A1",
+      "en": "to work, to function",
+      "bn": "কাজ করা, চলা"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "schlage"
+      ],
+      "word": "schlagen",
+      "level": "B1",
+      "en": "to hit someone, to beat",
+      "bn": "মারা, আঘাত করা, হারানো"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "wenigstens"
+      ],
+      "word": "wenigstens",
+      "level": "A2",
+      "en": "at least",
+      "bn": "অন্তত"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Nachbarn"
+      ],
+      "word": "Nachbar",
+      "article": "der",
+      "level": "A1",
+      "en": "neighbour (male)",
+      "bn": "প্রতিবেশী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "unterschrieben"
+      ],
+      "word": "unterschreiben",
+      "level": "A1",
+      "en": "to sign",
+      "bn": "সই করা, স্বাক্ষর করা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum schreibt Frau Begum an die Zeitung?",
+      "options": [
+        "Der Bus ist zu teuer.",
+        "Ihre Buslinie soll nicht mehr fahren.",
+        "Der Bus ist immer zu spät."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ab Juni soll diese Buslinie nicht mehr fahren\"",
+        "bn": "তার বাস লাইন বন্ধ হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welchen Grund nennt die Stadt?",
+      "options": [
+        "Zu wenige Fahrgäste",
+        "Zu wenige Fahrer",
+        "Bauarbeiten"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"weil sie angeblich zu wenige Fahrgäste hat\"",
+        "bn": "যাত্রী কম।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Frau Begum fährt mit dem Auto zur Arbeit.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"habe kein Auto. Mit der Linie 17 fahre ich jeden Tag zur Arbeit\"",
+        "bn": "তার গাড়ি নেই, সে বাসে যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Für wen ist es besonders schlimm?",
+      "options": [
+        "Für Autofahrer",
+        "Für ältere Menschen und Schüler",
+        "Für Touristen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Besonders schlimm ist es für ältere Menschen und Schüler.\"",
+        "bn": "বয়স্ক আর স্কুলছাত্রদের জন্য।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was schlägt sie vor?",
+      "options": [
+        "Einen neuen Bahnhof",
+        "Der Bus soll morgens und nachmittags fahren.",
+        "Mehr Parkplätze"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"dass der Bus wenigstens morgens und nachmittags weiterfährt\"",
+        "bn": "অন্তত সকাল আর বিকেলে বাস চলুক।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

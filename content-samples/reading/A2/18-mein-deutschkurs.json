@@ -1,0 +1,665 @@
+{
+  "slug": "mein-deutschkurs",
+  "level": "A2",
+  "title": {
+    "en": "My German course",
+    "bn": "আমার জার্মান কোর্স"
+  },
+  "summary": {
+    "en": "Imran writes about his evening German course.",
+    "bn": "ইমরান তার সান্ধ্য জার্মান কোর্সের কথা লেখে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Seit drei Monaten besuche ich einen Deutschkurs an der Volkshochschule. Der Kurs ist zweimal pro Woche am Abend, von 18 bis 21 Uhr. Tagsüber arbeite ich in einem Lager.",
+      "en": "For three months I have been attending a German course at the adult education centre. The course is twice a week in the evening, from 6 to 9 pm. During the day I work in a warehouse.",
+      "bn": "তিন মাস ধরে আমি ফোক্সহখশুলেতে (বয়স্ক শিক্ষা কেন্দ্র) একটা জার্মান কোর্স করছি। কোর্সটা সপ্তাহে দুদিন সন্ধ্যায়, ৬টা থেকে ৯টা। দিনে আমি একটা গুদামে কাজ করি।"
+    },
+    {
+      "de": "In meiner Klasse sind 14 Leute aus neun Ländern. Wir sprechen nur Deutsch miteinander, weil wir keine andere gemeinsame Sprache haben. Das ist manchmal lustig, aber es hilft sehr!",
+      "en": "In my class there are 14 people from nine countries. We only speak German with each other, because we have no other common language. That's sometimes funny, but it helps a lot!",
+      "bn": "আমার ক্লাসে নয়টা দেশের ১৪ জন আছে। আমরা নিজেদের মধ্যে শুধু জার্মান বলি, কারণ আমাদের আর কোনো সাধারণ ভাষা নেই। মাঝে মাঝে এটা মজার, কিন্তু খুব কাজে লাগে!"
+    },
+    {
+      "de": "Unsere Lehrerin heißt Frau Wagner. Sie ist sehr geduldig und erklärt die Grammatik gut. Nach dem Kurs bin ich oft müde, aber ich lerne trotzdem noch zwanzig Minuten mit einer App. Im Sommer möchte ich die A2-Prüfung machen.",
+      "en": "Our teacher is called Ms Wagner. She is very patient and explains grammar well. After the course I'm often tired, but I still study for twenty minutes with an app. In the summer I want to take the A2 exam.",
+      "bn": "আমাদের শিক্ষিকার নাম ফ্রাউ ভাগনার। উনি খুব ধৈর্যশীল আর ব্যাকরণ ভালো বোঝান। কোর্সের পর প্রায়ই ক্লান্ত থাকি, তবুও একটা অ্যাপ দিয়ে আরও বিশ মিনিট পড়ি। গ্রীষ্মে আমি A2 পরীক্ষা দিতে চাই।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Monaten"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "besuche"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "Deutschkurs"
+      ],
+      "word": "Deutschkurs",
+      "article": "der",
+      "level": "A1",
+      "en": "German course",
+      "bn": "জার্মান কোর্স"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Kurs"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "zweimal"
+      ],
+      "word": "zweimal",
+      "level": "A1",
+      "en": "twice",
+      "bn": "দুবার"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Lager"
+      ],
+      "word": "Lager",
+      "article": "das",
+      "level": "A2",
+      "en": "warehouse, camp",
+      "bn": "গুদাম, শিবির"
+    },
+    {
+      "forms": [
+        "Klasse"
+      ],
+      "word": "Klasse",
+      "article": "die",
+      "level": "A2",
+      "en": "class",
+      "bn": "শ্রেণি, ক্লাস"
+    },
+    {
+      "forms": [
+        "Leute"
+      ],
+      "word": "Leute",
+      "article": "die",
+      "level": "A1",
+      "en": "people",
+      "bn": "লোকজন"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "neun"
+      ],
+      "word": "neun",
+      "level": "A1",
+      "en": "nine (9)",
+      "bn": "নয় (৯)"
+    },
+    {
+      "forms": [
+        "Ländern"
+      ],
+      "word": "Land",
+      "article": "das",
+      "level": "A1",
+      "en": "country; countryside",
+      "bn": "দেশ; গ্রামাঞ্চল"
+    },
+    {
+      "forms": [
+        "sprechen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "miteinander"
+      ],
+      "word": "miteinander",
+      "level": "B1",
+      "en": "with each other, together",
+      "bn": "একে অপরের সাথে"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "andere"
+      ],
+      "word": "andere",
+      "level": "A1",
+      "en": "other (anderer, andere, anderes)",
+      "bn": "অন্য"
+    },
+    {
+      "forms": [
+        "gemeinsame"
+      ],
+      "word": "gemeinsam",
+      "level": "A2",
+      "en": "together, joint",
+      "bn": "একসাথে, যৌথ"
+    },
+    {
+      "forms": [
+        "Sprache"
+      ],
+      "word": "Sprache",
+      "article": "die",
+      "level": "A1",
+      "en": "language",
+      "bn": "ভাষা"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "lustig"
+      ],
+      "word": "lustig",
+      "level": "A2",
+      "en": "funny",
+      "bn": "মজার"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "Lehrerin"
+      ],
+      "word": "Lehrerin",
+      "article": "die",
+      "level": "A1",
+      "en": "teacher (female)",
+      "bn": "শিক্ষিকা"
+    },
+    {
+      "forms": [
+        "heißt"
+      ],
+      "word": "heißen",
+      "level": "A1",
+      "en": "to be called, to mean",
+      "bn": "নাম হওয়া, অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "geduldig"
+      ],
+      "word": "geduldig",
+      "level": "B1",
+      "en": "patient",
+      "bn": "ধৈর্যশীল"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "erklärt"
+      ],
+      "word": "erklären",
+      "level": "A2",
+      "en": "explain",
+      "bn": "ব্যাখ্যা করা"
+    },
+    {
+      "forms": [
+        "Grammatik"
+      ],
+      "word": "Grammatik",
+      "article": "die",
+      "level": "A2",
+      "en": "grammar",
+      "bn": "ব্যাকরণ"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "müde"
+      ],
+      "word": "müde",
+      "level": "A1",
+      "en": "tired",
+      "bn": "ক্লান্ত"
+    },
+    {
+      "forms": [
+        "lerne"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "zwanzig"
+      ],
+      "word": "zwanzig",
+      "level": "A1",
+      "en": "twenty (20)",
+      "bn": "বিশ (২০)"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "App"
+      ],
+      "word": "App",
+      "article": "die",
+      "level": "A2",
+      "en": "app",
+      "bn": "অ্যাপ"
+    },
+    {
+      "forms": [
+        "Sommer"
+      ],
+      "word": "Sommer",
+      "article": "der",
+      "level": "A1",
+      "en": "summer",
+      "bn": "গ্রীষ্মকাল"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "Prüfung"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann ist der Kurs?",
+      "options": [
+        "Jeden Morgen",
+        "Zweimal pro Woche am Abend",
+        "Am Wochenende"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"zweimal pro Woche am Abend, von 18 bis 21 Uhr\"",
+        "bn": "সপ্তাহে দুদিন সন্ধ্যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo arbeitet Imran?",
+      "options": [
+        "In einem Lager",
+        "In einer Schule",
+        "In einem Restaurant"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Tagsüber arbeite ich in einem Lager.\"",
+        "bn": "একটা গুদামে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum sprechen die Teilnehmer nur Deutsch?",
+      "options": [
+        "Die Lehrerin will es so.",
+        "Sie haben keine andere gemeinsame Sprache.",
+        "Es ist eine Regel der Schule."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"weil wir keine andere gemeinsame Sprache haben\"",
+        "bn": "তাদের আর কোনো সাধারণ ভাষা নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Frau Wagner ist ungeduldig.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sie ist sehr geduldig\"",
+        "bn": "উনি খুব ধৈর্যশীল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was macht Imran nach dem Kurs?",
+      "options": [
+        "Er geht sofort schlafen.",
+        "Er lernt noch mit einer App.",
+        "Er arbeitet im Lager."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"ich lerne trotzdem noch zwanzig Minuten mit einer App\"",
+        "bn": "অ্যাপ দিয়ে আরও পড়ে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

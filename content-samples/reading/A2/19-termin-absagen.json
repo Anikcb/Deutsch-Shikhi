@@ -1,0 +1,472 @@
+{
+  "slug": "termin-absagen",
+  "level": "A2",
+  "title": {
+    "en": "Cancelling an appointment",
+    "bn": "অ্যাপয়েন্টমেন্ট বাতিল"
+  },
+  "summary": {
+    "en": "A text message to the hairdresser and the answer.",
+    "bn": "নাপিতের দোকানে একটি মেসেজ আর তার উত্তর।"
+  },
+  "textType": "message",
+  "paragraphs": [
+    {
+      "de": "Guten Tag, hier ist Sumaiya Akter. Ich habe morgen um 10 Uhr einen Termin zum Haareschneiden. Leider ist mein Sohn krank und ich muss zu Hause bleiben. Kann ich den Termin verschieben?",
+      "en": "Good day, this is Sumaiya Akter. I have an appointment for a haircut tomorrow at 10. Unfortunately my son is ill and I have to stay at home. Can I move the appointment?",
+      "bn": "শুভ দিন, আমি সুমাইয়া আক্তার। কাল সকাল ১০টায় চুল কাটার অ্যাপয়েন্টমেন্ট আছে। দুঃখের বিষয় আমার ছেলে অসুস্থ, আমাকে বাসায় থাকতে হবে। অ্যাপয়েন্টমেন্টটা কি পিছিয়ে দেওয়া যায়?"
+    },
+    {
+      "de": "Antwort vom Salon Haarmonie: Gute Besserung für Ihren Sohn! Wir haben am Freitag um 9:30 Uhr oder am Samstag um 14 Uhr noch Termine frei. Was passt Ihnen besser?",
+      "en": "Reply from Salon Haarmonie: Get well soon to your son! We still have free appointments on Friday at 9:30 or on Saturday at 2 pm. Which suits you better?",
+      "bn": "সেলুন হারমোনির উত্তর: আপনার ছেলে দ্রুত সুস্থ হোক! শুক্রবার সকাল ৯:৩০-এ বা শনিবার দুপুর ২টায় এখনো ফাঁকা সময় আছে। কোনটা আপনার জন্য ভালো?"
+    },
+    {
+      "de": "Samstag ist super, dann kann mein Mann auf die Kinder aufpassen. Vielen Dank!",
+      "en": "Saturday is great, then my husband can look after the children. Many thanks!",
+      "bn": "শনিবার দারুণ, তখন আমার স্বামী বাচ্চাদের দেখতে পারবে। অনেক ধন্যবাদ!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Guten",
+        "Gute"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "hier"
+      ],
+      "word": "hier",
+      "level": "A1",
+      "en": "here",
+      "bn": "এখানে"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "morgen"
+      ],
+      "word": "morgen",
+      "level": "A1",
+      "en": "tomorrow",
+      "bn": "আগামীকাল"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Termin",
+        "Termine"
+      ],
+      "word": "Termin",
+      "article": "der",
+      "level": "A1",
+      "en": "appointment",
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Sohn"
+      ],
+      "word": "Sohn",
+      "article": "der",
+      "level": "A1",
+      "en": "son",
+      "bn": "ছেলে, পুত্র"
+    },
+    {
+      "forms": [
+        "krank"
+      ],
+      "word": "krank",
+      "level": "A1",
+      "en": "sick, ill",
+      "bn": "অসুস্থ"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "bleiben"
+      ],
+      "word": "bleiben",
+      "level": "A1",
+      "en": "to stay, to remain",
+      "bn": "থাকা"
+    },
+    {
+      "forms": [
+        "Kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "verschieben"
+      ],
+      "word": "verschieben",
+      "level": "A2",
+      "en": "to postpone, to move",
+      "bn": "পিছিয়ে দেওয়া, সরানো"
+    },
+    {
+      "forms": [
+        "Antwort"
+      ],
+      "word": "Antwort",
+      "article": "die",
+      "level": "A1",
+      "en": "answer",
+      "bn": "উত্তর"
+    },
+    {
+      "forms": [
+        "Salon"
+      ],
+      "word": "Salon",
+      "article": "der",
+      "level": "A2",
+      "en": "salon",
+      "bn": "সেলুন, বৈঠকখানা"
+    },
+    {
+      "forms": [
+        "Besserung"
+      ],
+      "word": "Besserung",
+      "article": "die",
+      "level": "A2",
+      "en": "recovery, improvement",
+      "bn": "সুস্থ হয়ে ওঠা, উন্নতি"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Freitag"
+      ],
+      "word": "Freitag",
+      "article": "der",
+      "level": "A1",
+      "en": "Friday",
+      "bn": "শুক্রবার"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "passt"
+      ],
+      "word": "passen",
+      "level": "A1",
+      "en": "to fit; to suit",
+      "bn": "মাপে হওয়া; মানানো"
+    },
+    {
+      "forms": [
+        "besser"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "super"
+      ],
+      "word": "super",
+      "level": "A1",
+      "en": "super, great",
+      "bn": "দারুণ"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Kinder"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "aufpassen"
+      ],
+      "word": "aufpassen",
+      "level": "A2",
+      "en": "to pay attention; to look after",
+      "bn": "খেয়াল রাখা; দেখাশোনা করা"
+    },
+    {
+      "forms": [
+        "Dank"
+      ],
+      "word": "Dank",
+      "article": "der",
+      "level": "A1",
+      "en": "thanks",
+      "bn": "ধন্যবাদ, কৃতজ্ঞতা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum kann Sumaiya morgen nicht kommen?",
+      "options": [
+        "Sie muss arbeiten.",
+        "Ihr Sohn ist krank.",
+        "Sie ist im Urlaub."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Leider ist mein Sohn krank\"",
+        "bn": "তার ছেলে অসুস্থ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was für ein Termin ist es?",
+      "options": [
+        "Beim Arzt",
+        "Beim Friseur",
+        "In der Schule"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einen Termin zum Haareschneiden\"",
+        "bn": "চুল কাটার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Der Salon hat nur am Freitag einen Termin frei.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Friday 9:30 or Saturday 2 pm.",
+        "bn": "শুক্রবার ও শনিবার দুদিনই ফাঁকা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann geht Sumaiya zum Salon?",
+      "options": [
+        "Freitag um 9:30 Uhr",
+        "Samstag um 14 Uhr",
+        "Morgen um 10 Uhr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Samstag ist super\"",
+        "bn": "শনিবার দুপুর ২টায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer passt am Samstag auf die Kinder auf?",
+      "options": [
+        "Die Oma",
+        "Ihr Mann",
+        "Eine Nachbarin"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"dann kann mein Mann auf die Kinder aufpassen\"",
+        "bn": "তার স্বামী।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

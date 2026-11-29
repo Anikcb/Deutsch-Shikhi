@@ -1,0 +1,765 @@
+{
+  "slug": "elternzeit",
+  "level": "B1",
+  "title": {
+    "en": "Parental leave",
+    "bn": "সন্তান লালনের ছুটি"
+  },
+  "summary": {
+    "en": "A father talks about taking time off for his baby.",
+    "bn": "একজন বাবা শিশুর জন্য ছুটি নেওয়ার কথা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Als unser Sohn Ayaan geboren wurde, habe ich sechs Monate Elternzeit genommen. In Deutschland haben Mütter und Väter das Recht, sich bis zu drei Jahre um ihr Kind zu kümmern. In dieser Zeit darf der Arbeitgeber ihnen nicht kündigen.",
+      "en": "When our son Ayaan was born, I took six months of parental leave. In Germany mothers and fathers have the right to look after their child for up to three years. During this time the employer may not dismiss them.",
+      "bn": "আমাদের ছেলে আয়ানের জন্মের পর আমি ছয় মাসের সন্তান লালন ছুটি নিয়েছিলাম। জার্মানিতে মা ও বাবা দুজনেরই সন্তানের দেখাশোনার জন্য তিন বছর পর্যন্ত ছুটির অধিকার আছে। এই সময়ে নিয়োগকর্তা তাদের চাকরি থেকে বরখাস্ত করতে পারেন না।"
+    },
+    {
+      "de": "Während der Elternzeit bekommt man vom Staat Elterngeld. Es ist ein Teil des letzten Gehalts, meistens etwa zwei Drittel. Das ist weniger als normal, deshalb mussten wir in dieser Zeit sparsam leben. Aber das war es wert.",
+      "en": "During parental leave you receive parental allowance from the state. It is part of your last salary, usually about two thirds. That's less than normal, so we had to live economically during that time. But it was worth it.",
+      "bn": "ছুটির সময় সরকার থেকে সন্তান লালন ভাতা পাওয়া যায়। এটা শেষ বেতনের একটা অংশ, সাধারণত প্রায় দুই-তৃতীয়াংশ। এটা স্বাভাবিকের চেয়ে কম, তাই সেই সময়ে আমাদের হিসাব করে চলতে হয়েছে। তবে এটা সার্থক ছিল।"
+    },
+    {
+      "de": "In Bangladesch hätte mein Vater so etwas nie gemacht. Meine Eltern waren am Anfang überrascht. Aber für mich war es eine wunderbare Zeit: Ich habe Ayaan gefüttert, gewickelt und jeden Tag mit ihm im Park spazieren gegangen. Meine Frau konnte in dieser Zeit wieder arbeiten. Inzwischen sind auch bei uns im Büro viele Väter in Elternzeit.",
+      "en": "In Bangladesh my father would never have done something like that. My parents were surprised at first. But for me it was a wonderful time: I fed Ayaan, changed his nappies and went for a walk with him in the park every day. My wife was able to go back to work during that time. Meanwhile, many fathers in our office take parental leave too.",
+      "bn": "বাংলাদেশে আমার বাবা কখনো এমন করতেন না। শুরুতে আমার বাবা-মা অবাক হয়েছিলেন। কিন্তু আমার জন্য এটা ছিল চমৎকার সময়: আমি আয়ানকে খাইয়েছি, ডায়াপার বদলেছি আর প্রতিদিন ওকে নিয়ে পার্কে হেঁটেছি। এই সময়ে আমার স্ত্রী আবার কাজে ফিরতে পেরেছিল। এখন আমাদের অফিসেও অনেক বাবা ছুটি নেন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "unser"
+      ],
+      "word": "unser",
+      "level": "A1",
+      "en": "our",
+      "bn": "আমাদের"
+    },
+    {
+      "forms": [
+        "Sohn"
+      ],
+      "word": "Sohn",
+      "article": "der",
+      "level": "A1",
+      "en": "son",
+      "bn": "ছেলে, পুত্র"
+    },
+    {
+      "forms": [
+        "geboren"
+      ],
+      "word": "geboren",
+      "level": "A1",
+      "en": "born",
+      "bn": "জন্মগ্রহণ করেছে এমন (জন্ম)"
+    },
+    {
+      "forms": [
+        "wurde"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "sechs"
+      ],
+      "word": "sechs",
+      "level": "A1",
+      "en": "six (6)",
+      "bn": "ছয় (৬)"
+    },
+    {
+      "forms": [
+        "Monate"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "genommen"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Mütter"
+      ],
+      "word": "Mutter",
+      "article": "die",
+      "level": "A1",
+      "en": "mother",
+      "bn": "মা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Väter",
+        "Vater"
+      ],
+      "word": "Vater",
+      "article": "der",
+      "level": "A1",
+      "en": "father",
+      "bn": "বাবা"
+    },
+    {
+      "forms": [
+        "Recht"
+      ],
+      "word": "Recht",
+      "article": "das",
+      "level": "A2",
+      "en": "right; law",
+      "bn": "অধিকার; আইন"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "ihr"
+      ],
+      "word": "ihr",
+      "level": "A1",
+      "en": "her; their; your (informal plural)",
+      "bn": "তার (মেয়ের); তাদের; তোমাদের"
+    },
+    {
+      "forms": [
+        "Kind"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "kümmern"
+      ],
+      "word": "sich kümmern",
+      "level": "A2",
+      "en": "to take care (of), to look after",
+      "bn": "দেখাশোনা করা"
+    },
+    {
+      "forms": [
+        "dieser"
+      ],
+      "word": "dieser",
+      "level": "A1",
+      "en": "this (dieser, diese, dieses)",
+      "bn": "এই"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "darf"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "kündigen"
+      ],
+      "word": "kündigen",
+      "level": "A2",
+      "en": "quit (a job), cancel",
+      "bn": "চাকরি ছাড়া, বাতিল করা"
+    },
+    {
+      "forms": [
+        "Während"
+      ],
+      "word": "während",
+      "level": "B1",
+      "en": "while, during",
+      "bn": "যখন, চলাকালীন"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Staat"
+      ],
+      "word": "Staat",
+      "article": "der",
+      "level": "B1",
+      "en": "state",
+      "bn": "রাষ্ট্র"
+    },
+    {
+      "forms": [
+        "Es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "Teil"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "Gehalts"
+      ],
+      "word": "Gehalt",
+      "article": "das",
+      "level": "A2",
+      "en": "salary",
+      "bn": "বেতন"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "normal"
+      ],
+      "word": "normal",
+      "level": "A1",
+      "en": "normal",
+      "bn": "স্বাভাবিক"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "mussten"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "sparsam"
+      ],
+      "word": "sparsam",
+      "level": "B1",
+      "en": "economical, thrifty",
+      "bn": "মিতব্যয়ী"
+    },
+    {
+      "forms": [
+        "leben"
+      ],
+      "word": "leben",
+      "level": "A1",
+      "en": "to live",
+      "bn": "বেঁচে থাকা, বাস করা"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "wert"
+      ],
+      "word": "wert",
+      "level": "B1",
+      "en": "worth",
+      "bn": "মূল্যবান, এর দাম"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "so"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "nie"
+      ],
+      "word": "nie",
+      "level": "A1",
+      "en": "never",
+      "bn": "কখনো না"
+    },
+    {
+      "forms": [
+        "gemacht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Eltern"
+      ],
+      "word": "Eltern",
+      "article": "die",
+      "level": "A1",
+      "en": "parents",
+      "bn": "বাবা-মা"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "überrascht"
+      ],
+      "word": "überrascht",
+      "level": "A2",
+      "en": "surprised",
+      "bn": "অবাক"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "wunderbare"
+      ],
+      "word": "wunderbar",
+      "level": "A2",
+      "en": "wonderful",
+      "bn": "চমৎকার"
+    },
+    {
+      "forms": [
+        "gefüttert"
+      ],
+      "word": "füttern",
+      "level": "A1",
+      "en": "to feed",
+      "bn": "খাওয়ানো"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Park"
+      ],
+      "word": "Park",
+      "article": "der",
+      "level": "A1",
+      "en": "park",
+      "bn": "পার্ক, উদ্যান"
+    },
+    {
+      "forms": [
+        "gegangen"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "konnte"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "arbeiten"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Inzwischen"
+      ],
+      "word": "inzwischen",
+      "level": "A2",
+      "en": "meanwhile, by now",
+      "bn": "ইতিমধ্যে"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Büro"
+      ],
+      "word": "Büro",
+      "article": "das",
+      "level": "A1",
+      "en": "office",
+      "bn": "অফিস"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie lange war der Autor in Elternzeit?",
+      "options": [
+        "Drei Monate",
+        "Sechs Monate",
+        "Drei Jahre"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"habe ich sechs Monate Elternzeit genommen\"",
+        "bn": "ছয় মাস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange darf man in Deutschland maximal Elternzeit nehmen?",
+      "options": [
+        "Ein Jahr",
+        "Bis zu drei Jahre",
+        "Sechs Monate"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bis zu drei Jahre\"",
+        "bn": "তিন বছর পর্যন্ত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Das Elterngeld ist genauso hoch wie das normale Gehalt.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "It is \"meistens etwa zwei Drittel\" of the last salary.",
+        "bn": "সাধারণত দুই-তৃতীয়াংশ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie haben die Eltern des Autors zuerst reagiert?",
+      "options": [
+        "Sie waren überrascht.",
+        "Sie waren wütend.",
+        "Sie haben ihm geholfen."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Meine Eltern waren am Anfang überrascht.\"",
+        "bn": "তারা অবাক হয়েছিলেন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hat seine Frau während seiner Elternzeit gemacht?",
+      "options": [
+        "Sie war auch zu Hause.",
+        "Sie hat wieder gearbeitet.",
+        "Sie hat studiert."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Frau konnte in dieser Zeit wieder arbeiten.\"",
+        "bn": "আবার কাজে ফিরেছিল।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

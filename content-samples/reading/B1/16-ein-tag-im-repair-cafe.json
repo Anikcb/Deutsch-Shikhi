@@ -1,0 +1,669 @@
+{
+  "slug": "ein-tag-im-repair-cafe",
+  "level": "B1",
+  "title": {
+    "en": "A day at the Repair Café",
+    "bn": "রিপেয়ার ক্যাফেতে একদিন"
+  },
+  "summary": {
+    "en": "Volunteers help people repair broken things.",
+    "bn": "স্বেচ্ছাসেবীরা মানুষকে নষ্ট জিনিস মেরামতে সাহায্য করে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Mein Toaster war kaputt, und eigentlich wollte ich einen neuen kaufen. Dann hat mir eine Kollegin vom Repair Café erzählt. Einmal im Monat treffen sich dort im Gemeindezentrum Menschen, die gern Dinge reparieren – Elektriker, Schneiderinnen, Fahrradmechaniker und Computerfans.",
+      "en": "My toaster was broken and I actually wanted to buy a new one. Then a colleague told me about the Repair Café. Once a month, people who like repairing things meet there at the community centre – electricians, tailors, bike mechanics and computer fans.",
+      "bn": "আমার টোস্টার নষ্ট হয়ে গিয়েছিল, আর আসলে একটা নতুন কিনতে চেয়েছিলাম। তখন এক সহকর্মী আমাকে রিপেয়ার ক্যাফের কথা বলল। মাসে একবার সেখানে কমিউনিটি সেন্টারে এমন মানুষেরা মিলিত হয় যারা জিনিস মেরামত করতে ভালোবাসে – ইলেকট্রিশিয়ান, দর্জি, সাইকেল মেকানিক আর কম্পিউটারপ্রেমীরা।"
+    },
+    {
+      "de": "Ich habe meinen Toaster mitgebracht und musste eine halbe Stunde warten. In der Zeit habe ich Kaffee getrunken und mit anderen Besuchern gesprochen. Dann hat mir ein älterer Herr gezeigt, wie man das Gerät öffnet. Das Problem war nur ein loses Kabel. Nach zehn Minuten hat der Toaster wieder funktioniert!",
+      "en": "I brought my toaster and had to wait half an hour. During that time I drank coffee and talked to other visitors. Then an older gentleman showed me how to open the device. The problem was just a loose cable. After ten minutes the toaster worked again!",
+      "bn": "আমি টোস্টারটা নিয়ে গেলাম আর আধা ঘণ্টা অপেক্ষা করতে হলো। এই সময়ে কফি খেয়েছি আর অন্য দর্শনার্থীদের সাথে কথা বলেছি। তারপর একজন বয়স্ক ভদ্রলোক আমাকে দেখালেন যন্ত্রটা কীভাবে খুলতে হয়। সমস্যা ছিল শুধু একটা ঢিলা তার। দশ মিনিটের মধ্যে টোস্টার আবার চলতে লাগল!"
+    },
+    {
+      "de": "Die Reparatur ist kostenlos, aber man kann etwas spenden. Ziel des Repair Cafés ist, weniger Müll zu produzieren und Wissen weiterzugeben. Nächsten Monat bringe ich die Hose meines Sohnes mit – eine Schneiderin will mir zeigen, wie man einen Reißverschluss wechselt.",
+      "en": "The repair is free, but you can donate something. The aim of the Repair Café is to produce less rubbish and to pass on knowledge. Next month I'll bring my son's trousers – a tailor wants to show me how to change a zip.",
+      "bn": "মেরামত বিনামূল্যে, তবে চাইলে কিছু দান করা যায়। রিপেয়ার ক্যাফের লক্ষ্য কম আবর্জনা তৈরি করা আর জ্ঞান ভাগ করে নেওয়া। আগামী মাসে আমি ছেলের প্যান্ট নিয়ে যাব – একজন দর্জি আমাকে চেইন বদলানো শেখাতে চান।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "kaputt"
+      ],
+      "word": "kaputt",
+      "level": "A1",
+      "en": "broken",
+      "bn": "নষ্ট, ভাঙা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "eigentlich"
+      ],
+      "word": "eigentlich",
+      "level": "B1",
+      "en": "actually",
+      "bn": "আসলে"
+    },
+    {
+      "forms": [
+        "wollte",
+        "will"
+      ],
+      "word": "wollen",
+      "level": "A1",
+      "en": "to want",
+      "bn": "চাওয়া"
+    },
+    {
+      "forms": [
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "kaufen"
+      ],
+      "word": "kaufen",
+      "level": "A1",
+      "en": "to buy (oneself something)",
+      "bn": "কেনা"
+    },
+    {
+      "forms": [
+        "Dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "hat",
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Kollegin"
+      ],
+      "word": "Kollegin",
+      "article": "die",
+      "level": "A1",
+      "en": "colleague (female)",
+      "bn": "সহকর্মী (মহিলা)"
+    },
+    {
+      "forms": [
+        "Café",
+        "Cafés"
+      ],
+      "word": "Café",
+      "article": "das",
+      "level": "A1",
+      "en": "café",
+      "bn": "ক্যাফে"
+    },
+    {
+      "forms": [
+        "erzählt"
+      ],
+      "word": "erzählen",
+      "level": "A2",
+      "en": "tell",
+      "bn": "গল্প বলা, বর্ণনা করা"
+    },
+    {
+      "forms": [
+        "Einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "treffen"
+      ],
+      "word": "treffen",
+      "level": "A1",
+      "en": "to meet",
+      "bn": "দেখা করা"
+    },
+    {
+      "forms": [
+        "dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "Dinge"
+      ],
+      "word": "Ding",
+      "article": "das",
+      "level": "A2",
+      "en": "thing",
+      "bn": "জিনিস"
+    },
+    {
+      "forms": [
+        "reparieren"
+      ],
+      "word": "reparieren",
+      "level": "A1",
+      "en": "to repair",
+      "bn": "মেরামত করা"
+    },
+    {
+      "forms": [
+        "Elektriker"
+      ],
+      "word": "Elektriker",
+      "article": "der",
+      "level": "A1",
+      "en": "electrician (male)",
+      "bn": "ইলেকট্রিশিয়ান (পুরুষ)"
+    },
+    {
+      "forms": [
+        "meinen"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "mitgebracht"
+      ],
+      "word": "mitbringen",
+      "level": "A1",
+      "en": "to bring along",
+      "bn": "সাথে করে আনা"
+    },
+    {
+      "forms": [
+        "musste"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "halbe"
+      ],
+      "word": "halb",
+      "level": "A1",
+      "en": "half",
+      "bn": "অর্ধেক, আধা"
+    },
+    {
+      "forms": [
+        "Stunde"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "warten"
+      ],
+      "word": "warten",
+      "level": "A1",
+      "en": "to wait",
+      "bn": "অপেক্ষা করা"
+    },
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "Kaffee"
+      ],
+      "word": "Kaffee",
+      "article": "der",
+      "level": "A1",
+      "en": "coffee",
+      "bn": "কফি"
+    },
+    {
+      "forms": [
+        "getrunken"
+      ],
+      "word": "trinken",
+      "level": "A1",
+      "en": "to drink",
+      "bn": "পান করা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "gesprochen"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "gezeigt",
+        "zeigen"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Gerät"
+      ],
+      "word": "Gerät",
+      "article": "das",
+      "level": "A1",
+      "en": "device, appliance",
+      "bn": "যন্ত্র"
+    },
+    {
+      "forms": [
+        "öffnet"
+      ],
+      "word": "öffnen",
+      "level": "A1",
+      "en": "to open",
+      "bn": "খোলা"
+    },
+    {
+      "forms": [
+        "Problem"
+      ],
+      "word": "Problem",
+      "article": "das",
+      "level": "A1",
+      "en": "problem",
+      "bn": "সমস্যা"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Kabel"
+      ],
+      "word": "Kabel",
+      "article": "das",
+      "level": "A2",
+      "en": "cable",
+      "bn": "তার, কেবল"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "zehn"
+      ],
+      "word": "zehn",
+      "level": "A1",
+      "en": "ten (10)",
+      "bn": "দশ (১০)"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "funktioniert"
+      ],
+      "word": "funktionieren",
+      "level": "A1",
+      "en": "to work, to function",
+      "bn": "কাজ করা, চলা"
+    },
+    {
+      "forms": [
+        "Reparatur"
+      ],
+      "word": "Reparatur",
+      "article": "die",
+      "level": "A2",
+      "en": "repair",
+      "bn": "মেরামত"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "Ziel"
+      ],
+      "word": "Ziel",
+      "article": "das",
+      "level": "A2",
+      "en": "goal, aim; destination",
+      "bn": "লক্ষ্য; গন্তব্য"
+    },
+    {
+      "forms": [
+        "Müll"
+      ],
+      "word": "Müll",
+      "article": "der",
+      "level": "A1",
+      "en": "rubbish, garbage",
+      "bn": "ময়লা, আবর্জনা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "produzieren"
+      ],
+      "word": "produzieren",
+      "level": "A2",
+      "en": "to produce",
+      "bn": "উৎপাদন করা"
+    },
+    {
+      "forms": [
+        "bringe"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "Hose"
+      ],
+      "word": "Hose",
+      "article": "die",
+      "level": "A1",
+      "en": "trousers",
+      "bn": "প্যান্ট"
+    },
+    {
+      "forms": [
+        "Sohnes"
+      ],
+      "word": "Sohn",
+      "article": "der",
+      "level": "A1",
+      "en": "son",
+      "bn": "ছেলে, পুত্র"
+    },
+    {
+      "forms": [
+        "wechselt"
+      ],
+      "word": "wechseln",
+      "level": "B1",
+      "en": "to change, to exchange",
+      "bn": "বদলানো, পরিবর্তন করা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was wollte die Autorin zuerst machen?",
+      "options": [
+        "Den Toaster reparieren lassen",
+        "Einen neuen Toaster kaufen",
+        "Den Toaster verschenken"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eigentlich wollte ich einen neuen kaufen\"",
+        "bn": "নতুন কিনতে চেয়েছিল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie oft gibt es das Repair Café?",
+      "options": [
+        "Jeden Tag",
+        "Einmal im Monat",
+        "Einmal im Jahr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Einmal im Monat treffen sich dort … Menschen\"",
+        "bn": "মাসে একবার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was war das Problem beim Toaster?",
+      "options": [
+        "Ein loses Kabel",
+        "Er war zu alt.",
+        "Ein Teil fehlte."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Das Problem war nur ein loses Kabel.\"",
+        "bn": "ঢিলা তার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Reparatur kostet 20 Euro.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Reparatur ist kostenlos, aber man kann etwas spenden.\"",
+        "bn": "বিনামূল্যে, চাইলে দান করা যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist ein Ziel des Repair Cafés?",
+      "options": [
+        "Geld verdienen",
+        "Weniger Müll produzieren",
+        "Neue Geräte verkaufen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"weniger Müll zu produzieren und Wissen weiterzugeben\"",
+        "bn": "কম আবর্জনা তৈরি করা।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

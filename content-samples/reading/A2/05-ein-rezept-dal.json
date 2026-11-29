@@ -1,0 +1,506 @@
+{
+  "slug": "ein-rezept-dal",
+  "level": "A2",
+  "title": {
+    "en": "A recipe: lentil curry",
+    "bn": "একটি রেসিপি: মসুর ডাল"
+  },
+  "summary": {
+    "en": "Rumana explains how she cooks dal for her German friends.",
+    "bn": "রুমানা তার জার্মান বন্ধুদের জন্য কীভাবে ডাল রান্না করে তা বলে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Meine deutschen Freunde fragen oft: „Was isst man in Bangladesch?“ Dann koche ich Dal, eine Suppe aus roten Linsen. Sie ist billig, gesund und schnell gemacht.",
+      "en": "My German friends often ask: \"What do people eat in Bangladesh?\" Then I cook dal, a soup made of red lentils. It is cheap, healthy and quick to make.",
+      "bn": "আমার জার্মান বন্ধুরা প্রায়ই জিজ্ঞেস করে: „বাংলাদেশে মানুষ কী খায়?“ তখন আমি ডাল রান্না করি, লাল মসুরের এক ধরনের স্যুপ। এটা সস্তা, স্বাস্থ্যকর আর তাড়াতাড়ি হয়ে যায়।"
+    },
+    {
+      "de": "Zuerst wasche ich die Linsen und koche sie mit Wasser, Salz und Kurkuma etwa 20 Minuten. In einer Pfanne brate ich Zwiebeln und Knoblauch in Öl. Dann kommen Kreuzkümmel und eine Chili dazu.",
+      "en": "First I wash the lentils and cook them with water, salt and turmeric for about 20 minutes. In a pan I fry onions and garlic in oil. Then cumin and a chilli go in.",
+      "bn": "প্রথমে ডাল ধুয়ে পানি, লবণ আর হলুদ দিয়ে প্রায় ২০ মিনিট সেদ্ধ করি। একটা প্যানে তেলে পেঁয়াজ আর রসুন ভাজি। তারপর জিরা আর একটা মরিচ দিই।"
+    },
+    {
+      "de": "Zum Schluss gebe ich alles zu den Linsen. Wir essen den Dal mit Reis. Meine Freunde finden ihn lecker, aber manchmal ein bisschen zu scharf!",
+      "en": "Finally I add everything to the lentils. We eat the dal with rice. My friends find it tasty, but sometimes a bit too spicy!",
+      "bn": "শেষে সব ডালের সাথে মিশিয়ে দিই। আমরা ভাতের সাথে ডাল খাই। বন্ধুদের কাছে এটা মজার লাগে, তবে মাঝে মাঝে একটু বেশি ঝাল!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "fragen"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "isst",
+        "essen"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "koche"
+      ],
+      "word": "kochen",
+      "level": "A1",
+      "en": "to cook; to boil",
+      "bn": "রান্না করা; ফোটানো"
+    },
+    {
+      "forms": [
+        "Suppe"
+      ],
+      "word": "Suppe",
+      "article": "die",
+      "level": "A1",
+      "en": "soup",
+      "bn": "স্যুপ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "roten"
+      ],
+      "word": "rot",
+      "level": "A1",
+      "en": "red",
+      "bn": "লাল"
+    },
+    {
+      "forms": [
+        "Linsen"
+      ],
+      "word": "Linse",
+      "article": "die",
+      "level": "A2",
+      "en": "lentil; lens",
+      "bn": "মসুর ডাল; লেন্স"
+    },
+    {
+      "forms": [
+        "billig"
+      ],
+      "word": "billig",
+      "level": "A1",
+      "en": "cheap",
+      "bn": "সস্তা"
+    },
+    {
+      "forms": [
+        "gesund"
+      ],
+      "word": "gesund",
+      "level": "A1",
+      "en": "healthy",
+      "bn": "স্বাস্থ্যকর, সুস্থ"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "gemacht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "Zuerst"
+      ],
+      "word": "zuerst",
+      "level": "A1",
+      "en": "first, at first",
+      "bn": "প্রথমে"
+    },
+    {
+      "forms": [
+        "wasche"
+      ],
+      "word": "waschen",
+      "level": "A1",
+      "en": "to wash",
+      "bn": "ধোয়া"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "word": "Wasser",
+      "article": "das",
+      "level": "A1",
+      "en": "water",
+      "bn": "পানি"
+    },
+    {
+      "forms": [
+        "Salz"
+      ],
+      "word": "Salz",
+      "article": "das",
+      "level": "A1",
+      "en": "salt",
+      "bn": "লবণ"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "Pfanne"
+      ],
+      "word": "Pfanne",
+      "article": "die",
+      "level": "A1",
+      "en": "frying pan",
+      "bn": "ফ্রাইং প্যান, কড়াই"
+    },
+    {
+      "forms": [
+        "brate"
+      ],
+      "word": "braten",
+      "level": "A1",
+      "en": "to fry, to roast",
+      "bn": "ভাজা"
+    },
+    {
+      "forms": [
+        "Zwiebeln"
+      ],
+      "word": "Zwiebel",
+      "article": "die",
+      "level": "A1",
+      "en": "onion",
+      "bn": "পেঁয়াজ"
+    },
+    {
+      "forms": [
+        "Knoblauch"
+      ],
+      "word": "Knoblauch",
+      "article": "der",
+      "level": "A1",
+      "en": "garlic",
+      "bn": "রসুন"
+    },
+    {
+      "forms": [
+        "Öl"
+      ],
+      "word": "Öl",
+      "article": "das",
+      "level": "A1",
+      "en": "oil",
+      "bn": "তেল"
+    },
+    {
+      "forms": [
+        "Dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "kommen"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "dazu"
+      ],
+      "word": "dazu",
+      "level": "A1",
+      "en": "in addition, with it",
+      "bn": "সাথে, এর সাথে"
+    },
+    {
+      "forms": [
+        "Zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Schluss"
+      ],
+      "word": "Schluss",
+      "article": "der",
+      "level": "A1",
+      "en": "end, conclusion",
+      "bn": "শেষ, উপসংহার"
+    },
+    {
+      "forms": [
+        "gebe"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "Reis"
+      ],
+      "word": "Reis",
+      "article": "der",
+      "level": "A1",
+      "en": "rice",
+      "bn": "চাল, ভাত"
+    },
+    {
+      "forms": [
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "lecker"
+      ],
+      "word": "lecker",
+      "level": "A1",
+      "en": "delicious, tasty",
+      "bn": "সুস্বাদু"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "scharf"
+      ],
+      "word": "scharf",
+      "level": "A2",
+      "en": "spicy, hot; sharp",
+      "bn": "ঝাল"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Woraus ist Dal?",
+      "options": [
+        "Aus Reis",
+        "Aus roten Linsen",
+        "Aus Kartoffeln"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine Suppe aus roten Linsen\"",
+        "bn": "লাল মসুর থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Dal ist teuer.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sie ist billig, gesund und schnell gemacht.\"",
+        "bn": "ডাল সস্তা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange kochen die Linsen?",
+      "options": [
+        "Etwa 5 Minuten",
+        "Etwa 20 Minuten",
+        "Eine Stunde"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"etwa 20 Minuten\"",
+        "bn": "প্রায় ২০ মিনিট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was brät Rumana in der Pfanne?",
+      "options": [
+        "Zwiebeln und Knoblauch",
+        "Linsen",
+        "Reis"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"brate ich Zwiebeln und Knoblauch in Öl\"",
+        "bn": "পেঁয়াজ আর রসুন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sagen die Freunde manchmal?",
+      "options": [
+        "Das Essen ist zu salzig.",
+        "Das Essen ist zu scharf.",
+        "Das Essen ist kalt."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"manchmal ein bisschen zu scharf\"",
+        "bn": "মাঝে মাঝে একটু বেশি ঝাল।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

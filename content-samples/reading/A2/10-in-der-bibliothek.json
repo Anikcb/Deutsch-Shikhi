@@ -1,0 +1,506 @@
+{
+  "slug": "in-der-bibliothek",
+  "level": "A2",
+  "title": {
+    "en": "Library rules",
+    "bn": "লাইব্রেরির নিয়ম"
+  },
+  "summary": {
+    "en": "The rules of a city library.",
+    "bn": "একটি শহরের লাইব্রেরির নিয়মকানুন।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Stadtbibliothek – Herzlich willkommen!",
+      "en": "City library – a warm welcome!",
+      "bn": "নগর গ্রন্থাগার – আন্তরিক স্বাগতম!"
+    },
+    {
+      "de": "Mit einem Bibliotheksausweis können Sie Bücher, Filme und Zeitschriften ausleihen. Der Ausweis kostet 10 Euro im Jahr, für Kinder und Jugendliche ist er kostenlos.",
+      "en": "With a library card you can borrow books, films and magazines. The card costs 10 euros a year; for children and young people it is free.",
+      "bn": "লাইব্রেরি কার্ড দিয়ে আপনি বই, সিনেমা আর পত্রিকা ধার নিতে পারবেন। কার্ডের দাম বছরে ১০ ইউরো, শিশু ও কিশোরদের জন্য বিনামূল্যে।"
+    },
+    {
+      "de": "Bücher können Sie vier Wochen behalten, Filme nur eine Woche. Sie können die Ausleihe online verlängern. Wenn Sie zu spät sind, kostet jeder Tag 20 Cent.",
+      "en": "You can keep books for four weeks, films for only one week. You can renew loans online. If you are late, each day costs 20 cents.",
+      "bn": "বই চার সপ্তাহ রাখতে পারবেন, সিনেমা মাত্র এক সপ্তাহ। অনলাইনে সময় বাড়াতে পারবেন। দেরি হলে প্রতিদিন ২০ সেন্ট লাগবে।"
+    },
+    {
+      "de": "Im Lesesaal bitte leise sein und nicht telefonieren. Essen ist verboten, Wasser ist erlaubt. Kostenloses WLAN gibt es im ganzen Haus.",
+      "en": "Please be quiet in the reading room and do not make phone calls. Eating is not allowed; water is allowed. There is free Wi-Fi in the whole building.",
+      "bn": "পাঠকক্ষে অনুগ্রহ করে চুপ থাকুন আর ফোনে কথা বলবেন না। খাওয়া নিষেধ, পানি খাওয়া যাবে। পুরো ভবনে বিনামূল্যে ওয়াইফাই আছে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Herzlich"
+      ],
+      "word": "herzlich",
+      "level": "A2",
+      "en": "warm, cordial",
+      "bn": "আন্তরিক"
+    },
+    {
+      "forms": [
+        "willkommen"
+      ],
+      "word": "willkommen",
+      "level": "A1",
+      "en": "welcome",
+      "bn": "স্বাগতম"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Bücher"
+      ],
+      "word": "Buch",
+      "article": "das",
+      "level": "A1",
+      "en": "book",
+      "bn": "বই"
+    },
+    {
+      "forms": [
+        "Filme"
+      ],
+      "word": "Film",
+      "article": "der",
+      "level": "A1",
+      "en": "film, movie",
+      "bn": "ছবি, সিনেমা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Zeitschriften"
+      ],
+      "word": "Zeitschrift",
+      "article": "die",
+      "level": "A2",
+      "en": "magazine, journal",
+      "bn": "পত্রিকা, ম্যাগাজিন"
+    },
+    {
+      "forms": [
+        "Ausweis"
+      ],
+      "word": "Ausweis",
+      "article": "der",
+      "level": "A2",
+      "en": "ID card",
+      "bn": "পরিচয়পত্র"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Kinder"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "Jugendliche"
+      ],
+      "word": "Jugendliche",
+      "article": "der",
+      "level": "A2",
+      "en": "young person (der/die Jugendliche)",
+      "bn": "কিশোর-কিশোরী"
+    },
+    {
+      "forms": [
+        "kostenlos",
+        "Kostenloses"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Wochen",
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "behalten"
+      ],
+      "word": "behalten",
+      "level": "A1",
+      "en": "to keep",
+      "bn": "রেখে দেওয়া"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "online"
+      ],
+      "word": "online",
+      "level": "A2",
+      "en": "online",
+      "bn": "অনলাইন"
+    },
+    {
+      "forms": [
+        "verlängern"
+      ],
+      "word": "verlängern",
+      "level": "A2",
+      "en": "to extend",
+      "bn": "মেয়াদ বাড়ানো, লম্বা করা"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "spät"
+      ],
+      "word": "spät",
+      "level": "A1",
+      "en": "late",
+      "bn": "দেরি"
+    },
+    {
+      "forms": [
+        "jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Lesesaal"
+      ],
+      "word": "Lesesaal",
+      "article": "der",
+      "level": "A1",
+      "en": "reading room",
+      "bn": "পাঠকক্ষ"
+    },
+    {
+      "forms": [
+        "bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "leise"
+      ],
+      "word": "leise",
+      "level": "A1",
+      "en": "quiet, quietly",
+      "bn": "আস্তে, নিঃশব্দে"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "telefonieren"
+      ],
+      "word": "telefonieren",
+      "level": "A2",
+      "en": "make a phone call",
+      "bn": "ফোনে কথা বলা"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "verboten"
+      ],
+      "word": "verboten",
+      "level": "A2",
+      "en": "forbidden",
+      "bn": "নিষিদ্ধ"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "word": "Wasser",
+      "article": "das",
+      "level": "A1",
+      "en": "water",
+      "bn": "পানি"
+    },
+    {
+      "forms": [
+        "erlaubt"
+      ],
+      "word": "erlauben",
+      "level": "A2",
+      "en": "to allow",
+      "bn": "অনুমতি দেওয়া"
+    },
+    {
+      "forms": [
+        "WLAN"
+      ],
+      "word": "WLAN",
+      "article": "das",
+      "level": "A2",
+      "en": "Wi-Fi",
+      "bn": "ওয়াই-ফাই"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "ganzen"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Haus"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was kostet der Ausweis für ein Kind?",
+      "options": [
+        "10 Euro",
+        "20 Cent",
+        "Nichts"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"für Kinder und Jugendliche ist er kostenlos\"",
+        "bn": "শিশুদের জন্য বিনামূল্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange kann man einen Film behalten?",
+      "options": [
+        "Einen Tag",
+        "Eine Woche",
+        "Vier Wochen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Filme nur eine Woche\"",
+        "bn": "এক সপ্তাহ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man muss in die Bibliothek gehen, wenn man länger ausleihen möchte.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Sie können die Ausleihe online verlängern.\"",
+        "bn": "অনলাইনেই সময় বাড়ানো যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was darf man im Lesesaal?",
+      "options": [
+        "Telefonieren",
+        "Wasser trinken",
+        "Ein Brötchen essen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Essen ist verboten, Wasser ist erlaubt.\"",
+        "bn": "পানি খাওয়া যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ein Buch ist drei Tage zu spät. Was kostet das?",
+      "options": [
+        "20 Cent",
+        "60 Cent",
+        "3 Euro"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "3 days × 20 cents = 60 cents.",
+        "bn": "৩ দিন × ২০ সেন্ট = ৬০ সেন্ট।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

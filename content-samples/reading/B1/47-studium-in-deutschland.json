@@ -1,0 +1,790 @@
+{
+  "slug": "studium-in-deutschland",
+  "level": "B1",
+  "title": {
+    "en": "Studying in Germany",
+    "bn": "জার্মানিতে পড়াশোনা"
+  },
+  "summary": {
+    "en": "A master's student answers common questions.",
+    "bn": "একজন মাস্টার্সের ছাত্রী সাধারণ প্রশ্নের উত্তর দেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Ich studiere im zweiten Jahr Umwelttechnik an der Technischen Universität in Dresden. Viele Freunde in Bangladesch fragen mich, wie das Studium in Deutschland funktioniert. Hier sind meine Antworten auf die häufigsten Fragen.",
+      "en": "I'm in the second year of studying environmental engineering at the Technical University in Dresden. Many friends in Bangladesh ask me how studying in Germany works. Here are my answers to the most common questions.",
+      "bn": "আমি ড্রেসডেনের কারিগরি বিশ্ববিদ্যালয়ে পরিবেশ প্রকৌশলে দ্বিতীয় বর্ষে পড়ছি। বাংলাদেশে অনেক বন্ধু জিজ্ঞেস করে জার্মানিতে পড়াশোনা কীভাবে চলে। এখানে সবচেয়ে সাধারণ প্রশ্নগুলোর উত্তর দিলাম।"
+    },
+    {
+      "de": "„Ist das Studium wirklich kostenlos?“ An den meisten staatlichen Universitäten gibt es keine Studiengebühren. Man bezahlt aber jedes Semester einen Beitrag von etwa 300 Euro. Dafür bekommt man oft ein Semesterticket für Bus und Bahn. „Muss ich Deutsch können?“ Mein Studiengang ist auf Englisch. Trotzdem empfehle ich jedem, Deutsch zu lernen – für Nebenjobs, Behörden und Freundschaften ist es sehr wichtig.",
+      "en": "\"Is studying really free?\" At most state universities there are no tuition fees. But you pay a contribution of about 300 euros every semester. In return you often get a semester ticket for buses and trains. \"Do I need to know German?\" My degree programme is in English. Still, I recommend everyone to learn German – it's very important for side jobs, authorities and friendships.",
+      "bn": "„পড়াশোনা কি সত্যিই বিনামূল্যে?“ বেশিরভাগ সরকারি বিশ্ববিদ্যালয়ে টিউশন ফি নেই। তবে প্রতি সেমিস্টারে প্রায় ৩০০ ইউরো ফি দিতে হয়। এর বদলে প্রায়ই বাস আর ট্রেনের জন্য সেমিস্টার টিকিট পাওয়া যায়। „জার্মান জানা কি জরুরি?“ আমার কোর্স ইংরেজিতে। তবুও সবাইকে জার্মান শিখতে বলি – খণ্ডকালীন চাকরি, সরকারি অফিস আর বন্ধুত্বের জন্য এটা খুব জরুরি।"
+    },
+    {
+      "de": "„Wie ist der Unterricht?“ Ganz anders als zu Hause. Die Professoren kontrollieren nicht, ob man zu den Vorlesungen kommt. Man muss sehr selbstständig lernen und seine Zeit gut planen. Am Ende des Semesters zählt fast nur die Prüfung. Am Anfang war das schwer für mich, aber jetzt mag ich diese Freiheit.",
+      "en": "\"What is teaching like?\" Completely different from home. The professors don't check whether you come to lectures. You have to study very independently and plan your time well. At the end of the semester almost only the exam counts. At first that was hard for me, but now I like this freedom.",
+      "bn": "„ক্লাস কেমন?“ দেশের চেয়ে একদম আলাদা। অধ্যাপকেরা দেখেন না কেউ লেকচারে আসছে কি না। খুব স্বাধীনভাবে পড়তে হয় আর সময় ভালোভাবে পরিকল্পনা করতে হয়। সেমিস্টারের শেষে প্রায় শুধু পরীক্ষাই গুরুত্বপূর্ণ। শুরুতে এটা আমার জন্য কঠিন ছিল, কিন্তু এখন এই স্বাধীনতা ভালো লাগে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "studiere"
+      ],
+      "word": "studieren",
+      "level": "A1",
+      "en": "to study (at university)",
+      "bn": "বিশ্ববিদ্যালয়ে পড়াশোনা করা"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Universität",
+        "Universitäten"
+      ],
+      "word": "Universität",
+      "article": "die",
+      "level": "A1",
+      "en": "university",
+      "bn": "বিশ্ববিদ্যালয়"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "fragen"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "Studium"
+      ],
+      "word": "Studium",
+      "article": "das",
+      "level": "A1",
+      "en": "(university) studies",
+      "bn": "বিশ্ববিদ্যালয়ের পড়াশোনা"
+    },
+    {
+      "forms": [
+        "funktioniert"
+      ],
+      "word": "funktionieren",
+      "level": "A1",
+      "en": "to work, to function",
+      "bn": "কাজ করা, চলা"
+    },
+    {
+      "forms": [
+        "Hier"
+      ],
+      "word": "hier",
+      "level": "A1",
+      "en": "here",
+      "bn": "এখানে"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Antworten"
+      ],
+      "word": "Antwort",
+      "article": "die",
+      "level": "A1",
+      "en": "answer",
+      "bn": "উত্তর"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "wirklich"
+      ],
+      "word": "wirklich",
+      "level": "A1",
+      "en": "really",
+      "bn": "সত্যিই"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "Studiengebühren"
+      ],
+      "word": "Studiengebühr",
+      "article": "die",
+      "level": "B1",
+      "en": "tuition fee",
+      "bn": "টিউশন ফি"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Semester",
+        "Semesters"
+      ],
+      "word": "Semester",
+      "article": "das",
+      "level": "A2",
+      "en": "semester",
+      "bn": "সেমিস্টার"
+    },
+    {
+      "forms": [
+        "Beitrag"
+      ],
+      "word": "Beitrag",
+      "article": "der",
+      "level": "A2",
+      "en": "contribution; fee",
+      "bn": "অবদান; চাঁদা"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Dafür"
+      ],
+      "word": "dafür",
+      "level": "A1",
+      "en": "for it, in favour",
+      "bn": "এর জন্য, পক্ষে"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Bus"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Bahn"
+      ],
+      "word": "Bahn",
+      "article": "die",
+      "level": "A1",
+      "en": "train; railway",
+      "bn": "ট্রেন; রেলপথ"
+    },
+    {
+      "forms": [
+        "Muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Studiengang"
+      ],
+      "word": "Studiengang",
+      "article": "der",
+      "level": "B1",
+      "en": "degree programme, course of study",
+      "bn": "ডিগ্রি প্রোগ্রাম, পাঠক্রম"
+    },
+    {
+      "forms": [
+        "Englisch"
+      ],
+      "word": "Englisch",
+      "article": "das",
+      "level": "A1",
+      "en": "English (language)",
+      "bn": "ইংরেজি ভাষা"
+    },
+    {
+      "forms": [
+        "Trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "empfehle"
+      ],
+      "word": "empfehlen",
+      "level": "A2",
+      "en": "to recommend",
+      "bn": "সুপারিশ করা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "Nebenjobs"
+      ],
+      "word": "Nebenjob",
+      "article": "der",
+      "level": "B1",
+      "en": "side job",
+      "bn": "পার্ট-টাইম চাকরি"
+    },
+    {
+      "forms": [
+        "Behörden"
+      ],
+      "word": "Behörde",
+      "article": "die",
+      "level": "A2",
+      "en": "authority, public office",
+      "bn": "সরকারি দপ্তর"
+    },
+    {
+      "forms": [
+        "Freundschaften"
+      ],
+      "word": "Freundschaft",
+      "article": "die",
+      "level": "A2",
+      "en": "friendship",
+      "bn": "বন্ধুত্ব"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "Unterricht"
+      ],
+      "word": "Unterricht",
+      "article": "der",
+      "level": "A1",
+      "en": "lessons, class",
+      "bn": "ক্লাস, পাঠদান"
+    },
+    {
+      "forms": [
+        "anders"
+      ],
+      "word": "anders",
+      "level": "B1",
+      "en": "different, differently",
+      "bn": "অন্যরকম, ভিন্নভাবে"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "Professoren"
+      ],
+      "word": "Professor",
+      "article": "der",
+      "level": "A2",
+      "en": "professor",
+      "bn": "অধ্যাপক"
+    },
+    {
+      "forms": [
+        "kontrollieren"
+      ],
+      "word": "kontrollieren",
+      "level": "B1",
+      "en": "to check, to control",
+      "bn": "পরীক্ষা করা, নিয়ন্ত্রণ করা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "Vorlesungen"
+      ],
+      "word": "Vorlesung",
+      "article": "die",
+      "level": "B1",
+      "en": "lecture",
+      "bn": "লেকচার, বক্তৃতা"
+    },
+    {
+      "forms": [
+        "kommt"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "selbstständig"
+      ],
+      "word": "selbstständig",
+      "level": "A2",
+      "en": "self-employed, independent",
+      "bn": "স্বনির্ভর, নিজের ব্যবসায় নিয়োজিত"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "planen"
+      ],
+      "word": "planen",
+      "level": "A1",
+      "en": "to plan",
+      "bn": "পরিকল্পনা করা"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "zählt"
+      ],
+      "word": "zählen",
+      "level": "A1",
+      "en": "to count",
+      "bn": "গোনা"
+    },
+    {
+      "forms": [
+        "fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Prüfung"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "schwer"
+      ],
+      "word": "schwer",
+      "level": "A1",
+      "en": "heavy; difficult",
+      "bn": "ভারী; কঠিন"
+    },
+    {
+      "forms": [
+        "jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "mag"
+      ],
+      "word": "mögen",
+      "level": "A1",
+      "en": "to like",
+      "bn": "পছন্দ করা"
+    },
+    {
+      "forms": [
+        "Freiheit"
+      ],
+      "word": "Freiheit",
+      "article": "die",
+      "level": "A2",
+      "en": "freedom",
+      "bn": "স্বাধীনতা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was studiert die Autorin?",
+      "options": [
+        "Medizin",
+        "Umwelttechnik",
+        "Informatik"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Umwelttechnik\"",
+        "bn": "পরিবেশ প্রকৌশল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bezahlt man an staatlichen Universitäten?",
+      "options": [
+        "Hohe Studiengebühren",
+        "Etwa 300 Euro pro Semester",
+        "Gar nichts"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einen Beitrag von etwa 300 Euro\"",
+        "bn": "প্রতি সেমিস্টারে প্রায় ৩০০ ইউরো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ihr Studiengang ist auf Deutsch.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mein Studiengang ist auf Englisch.\"",
+        "bn": "ইংরেজিতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum soll man trotzdem Deutsch lernen?",
+      "options": [
+        "Für Nebenjobs, Behörden und Freundschaften",
+        "Für die Prüfungen",
+        "Weil die Professoren es verlangen"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"für Nebenjobs, Behörden und Freundschaften\"",
+        "bn": "চাকরি, অফিস আর বন্ধুত্বের জন্য।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist anders als in Bangladesch?",
+      "options": [
+        "Die Professoren kontrollieren die Anwesenheit nicht.",
+        "Es gibt keine Prüfungen.",
+        "Die Kurse sind kürzer."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Die Professoren kontrollieren nicht, ob man zu den Vorlesungen kommt.\"",
+        "bn": "উপস্থিতি দেখা হয় না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

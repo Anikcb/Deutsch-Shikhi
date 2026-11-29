@@ -1,0 +1,386 @@
+{
+  "slug": "am-fahrkartenautomaten",
+  "level": "A2",
+  "title": {
+    "en": "At the ticket machine",
+    "bn": "টিকিট মেশিনে"
+  },
+  "summary": {
+    "en": "Instructions on a ticket machine at a tram stop.",
+    "bn": "ট্রাম স্টপে টিকিট মেশিনের নির্দেশনা।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "So kaufen Sie Ihre Fahrkarte:",
+      "en": "How to buy your ticket:",
+      "bn": "যেভাবে টিকিট কিনবেন:"
+    },
+    {
+      "de": "1. Wählen Sie Ihre Sprache: Deutsch, Englisch, Türkisch oder Arabisch.\n2. Wählen Sie das Ziel oder die Tarifzone.\n3. Wählen Sie die Fahrkarte: Einzelfahrt, Tageskarte oder Viererkarte.\n4. Bezahlen Sie mit Münzen, Scheinen oder Karte.",
+      "en": "1. Choose your language: German, English, Turkish or Arabic.\n2. Choose the destination or the fare zone.\n3. Choose the ticket: single journey, day ticket or four-trip ticket.\n4. Pay with coins, notes or card.",
+      "bn": "১. আপনার ভাষা বাছুন: জার্মান, ইংরেজি, তুর্কি বা আরবি।\n২. গন্তব্য বা ভাড়ার জোন বাছুন।\n৩. টিকিট বাছুন: একক যাত্রা, দিনের টিকিট বা চার যাত্রার টিকিট।\n৪. কয়েন, নোট বা কার্ডে টাকা দিন।"
+    },
+    {
+      "de": "Achtung: Der Automat nimmt keine 50-Euro-Scheine. Eine Einzelfahrt gilt 90 Minuten in eine Richtung. Mit der Tageskarte fahren Sie bis 3 Uhr am nächsten Morgen.",
+      "en": "Note: the machine does not take 50-euro notes. A single ticket is valid for 90 minutes in one direction. With the day ticket you can travel until 3 am the next morning.",
+      "bn": "লক্ষ্য করুন: মেশিন ৫০ ইউরোর নোট নেয় না। একক যাত্রার টিকিট এক দিকে ৯০ মিনিট চলে। দিনের টিকিট দিয়ে পরদিন ভোর ৩টা পর্যন্ত চলাফেরা করা যায়।"
+    },
+    {
+      "de": "Ohne gültige Fahrkarte zahlen Sie 60 Euro.",
+      "en": "Without a valid ticket you pay 60 euros.",
+      "bn": "বৈধ টিকিট ছাড়া ৬০ ইউরো জরিমানা দিতে হবে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "So"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "kaufen"
+      ],
+      "word": "kaufen",
+      "level": "A1",
+      "en": "to buy (oneself something)",
+      "bn": "কেনা"
+    },
+    {
+      "forms": [
+        "Fahrkarte"
+      ],
+      "word": "Fahrkarte",
+      "article": "die",
+      "level": "A1",
+      "en": "ticket (for transport)",
+      "bn": "টিকিট"
+    },
+    {
+      "forms": [
+        "Wählen"
+      ],
+      "word": "wählen",
+      "level": "A2",
+      "en": "to choose; to vote; to dial",
+      "bn": "বেছে নেওয়া; ভোট দেওয়া; ডায়াল করা"
+    },
+    {
+      "forms": [
+        "Sprache"
+      ],
+      "word": "Sprache",
+      "article": "die",
+      "level": "A1",
+      "en": "language",
+      "bn": "ভাষা"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "Englisch"
+      ],
+      "word": "Englisch",
+      "article": "das",
+      "level": "A1",
+      "en": "English (language)",
+      "bn": "ইংরেজি ভাষা"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Ziel"
+      ],
+      "word": "Ziel",
+      "article": "das",
+      "level": "A2",
+      "en": "goal, aim; destination",
+      "bn": "লক্ষ্য; গন্তব্য"
+    },
+    {
+      "forms": [
+        "Bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Münzen"
+      ],
+      "word": "Münze",
+      "article": "die",
+      "level": "A2",
+      "en": "coin",
+      "bn": "মুদ্রা, কয়েন"
+    },
+    {
+      "forms": [
+        "Scheinen"
+      ],
+      "word": "Schein",
+      "article": "der",
+      "level": "A2",
+      "en": "banknote, appearance, certificate",
+      "bn": "নোট (টাকা), চেহারা, সনদ"
+    },
+    {
+      "forms": [
+        "Karte"
+      ],
+      "word": "Karte",
+      "article": "die",
+      "level": "A1",
+      "en": "card; ticket; map",
+      "bn": "কার্ড; টিকিট; মানচিত্র"
+    },
+    {
+      "forms": [
+        "Automat"
+      ],
+      "word": "Automat",
+      "article": "der",
+      "level": "A2",
+      "en": "machine (vending, ticket)",
+      "bn": "স্বয়ংক্রিয় যন্ত্র"
+    },
+    {
+      "forms": [
+        "nimmt"
+      ],
+      "word": "nehmen",
+      "level": "A1",
+      "en": "to take",
+      "bn": "নেওয়া"
+    },
+    {
+      "forms": [
+        "gilt"
+      ],
+      "word": "gelten",
+      "level": "B1",
+      "en": "to be valid, to be considered",
+      "bn": "বৈধ হওয়া, গণ্য হওয়া"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Richtung"
+      ],
+      "word": "Richtung",
+      "article": "die",
+      "level": "A1",
+      "en": "direction",
+      "bn": "দিক"
+    },
+    {
+      "forms": [
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Morgen"
+      ],
+      "word": "Morgen",
+      "article": "der",
+      "level": "A1",
+      "en": "morning",
+      "bn": "সকাল"
+    },
+    {
+      "forms": [
+        "Ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "gültige"
+      ],
+      "word": "gültig",
+      "level": "A2",
+      "en": "valid",
+      "bn": "বৈধ"
+    },
+    {
+      "forms": [
+        "zahlen"
+      ],
+      "word": "zahlen",
+      "level": "A2",
+      "en": "pay",
+      "bn": "টাকা দেওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Welche Sprache gibt es am Automaten nicht?",
+      "options": [
+        "Türkisch",
+        "Bengalisch",
+        "Arabisch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "The languages are German, English, Turkish and Arabic.",
+        "bn": "ভাষাগুলো জার্মান, ইংরেজি, তুর্কি আর আরবি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange gilt eine Einzelfahrt?",
+      "options": [
+        "60 Minuten",
+        "90 Minuten",
+        "Einen Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Eine Einzelfahrt gilt 90 Minuten in eine Richtung.\"",
+        "bn": "৯০ মিনিট।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man kann mit einem 50-Euro-Schein bezahlen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Der Automat nimmt keine 50-Euro-Scheine.\"",
+        "bn": "৫০ ইউরোর নোট নেয় না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bis wann gilt die Tageskarte?",
+      "options": [
+        "Bis Mitternacht",
+        "Bis 3 Uhr am nächsten Morgen",
+        "Bis 18 Uhr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bis 3 Uhr am nächsten Morgen\"",
+        "bn": "পরদিন ভোর ৩টা পর্যন্ত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kostet Fahren ohne Fahrkarte?",
+      "options": [
+        "3 Euro",
+        "50 Euro",
+        "60 Euro"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Ohne gültige Fahrkarte zahlen Sie 60 Euro.\"",
+        "bn": "৬০ ইউরো।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

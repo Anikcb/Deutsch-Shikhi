@@ -1,0 +1,448 @@
+{
+  "slug": "ein-tag-am-see",
+  "level": "A2",
+  "title": {
+    "en": "A day at the lake",
+    "bn": "হ্রদের ধারে একদিন"
+  },
+  "summary": {
+    "en": "Mariam writes to her cousin about a trip to a lake.",
+    "bn": "মারিয়াম হ্রদের ধারে বেড়াতে যাওয়ার কথা তার কাজিনকে লেখে।"
+  },
+  "textType": "postcard",
+  "paragraphs": [
+    {
+      "de": "Liebe Ruba,",
+      "en": "Dear Ruba,",
+      "bn": "প্রিয় রুবা,"
+    },
+    {
+      "de": "viele Grüße vom Bodensee! Ich bin mit meinen Kollegen für ein Wochenende hier. Wir haben ein Ferienhaus direkt am See gemietet.",
+      "en": "Greetings from Lake Constance! I'm here with my colleagues for a weekend. We rented a holiday house right on the lake.",
+      "bn": "বোডেনসে থেকে শুভেচ্ছা! আমি সহকর্মীদের সাথে একটা সপ্তাহান্তের জন্য এখানে এসেছি। আমরা হ্রদের ঠিক পাশে একটা ছুটির বাড়ি ভাড়া নিয়েছি।"
+    },
+    {
+      "de": "Gestern sind wir mit dem Schiff nach Lindau gefahren. Die Altstadt ist wunderschön! Am Abend haben wir am Ufer gegrillt. Heute möchte ich zum ersten Mal Fahrrad fahren lernen – ein Kollege hilft mir.",
+      "en": "Yesterday we took the boat to Lindau. The old town is beautiful! In the evening we had a barbecue on the shore. Today I want to learn to ride a bike for the first time – a colleague is helping me.",
+      "bn": "গতকাল জাহাজে করে লিন্ডাউ গিয়েছিলাম। পুরোনো শহরটা অপূর্ব! সন্ধ্যায় আমরা তীরে বারবিকিউ করেছি। আজ প্রথমবার সাইকেল চালানো শিখতে চাই – একজন সহকর্মী সাহায্য করছে।"
+    },
+    {
+      "de": "Das Wasser ist leider noch zu kalt zum Schwimmen. Am Sonntagabend fahre ich zurück nach Stuttgart.\nBis bald, deine Mariam",
+      "en": "Unfortunately the water is still too cold to swim. On Sunday evening I'm going back to Stuttgart.\nSee you soon, your Mariam",
+      "bn": "দুঃখের বিষয়, পানি এখনো সাঁতারের জন্য বেশি ঠান্ডা। রবিবার সন্ধ্যায় আমি স্টুটগার্টে ফিরে যাব।\nশিগগিরই দেখা হবে, তোমার মারিয়াম"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Grüße"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "meinen"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Kollegen",
+        "Kollege"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "hier"
+      ],
+      "word": "hier",
+      "level": "A1",
+      "en": "here",
+      "bn": "এখানে"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "direkt"
+      ],
+      "word": "direkt",
+      "level": "A2",
+      "en": "direct(ly)",
+      "bn": "সরাসরি"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "See"
+      ],
+      "word": "See",
+      "article": "der",
+      "level": "A1",
+      "en": "lake",
+      "bn": "হ্রদ, লেক"
+    },
+    {
+      "forms": [
+        "gemietet"
+      ],
+      "word": "mieten",
+      "level": "A2",
+      "en": "rent",
+      "bn": "ভাড়া নেওয়া"
+    },
+    {
+      "forms": [
+        "Gestern"
+      ],
+      "word": "gestern",
+      "level": "A1",
+      "en": "yesterday",
+      "bn": "গতকাল"
+    },
+    {
+      "forms": [
+        "Schiff"
+      ],
+      "word": "Schiff",
+      "article": "das",
+      "level": "A2",
+      "en": "ship",
+      "bn": "জাহাজ"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "gefahren",
+        "fahren",
+        "fahre"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "wunderschön"
+      ],
+      "word": "wunderschön",
+      "level": "A2",
+      "en": "beautiful, wonderful",
+      "bn": "অপূর্ব সুন্দর"
+    },
+    {
+      "forms": [
+        "Abend"
+      ],
+      "word": "Abend",
+      "article": "der",
+      "level": "A1",
+      "en": "evening",
+      "bn": "সন্ধ্যা"
+    },
+    {
+      "forms": [
+        "Ufer"
+      ],
+      "word": "Ufer",
+      "article": "das",
+      "level": "A2",
+      "en": "bank, shore",
+      "bn": "তীর, কূল"
+    },
+    {
+      "forms": [
+        "gegrillt"
+      ],
+      "word": "grillen",
+      "level": "A1",
+      "en": "to grill, to barbecue",
+      "bn": "গ্রিল করা, বারবিকিউ করা"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Fahrrad"
+      ],
+      "word": "Fahrrad",
+      "article": "das",
+      "level": "A1",
+      "en": "bicycle",
+      "bn": "সাইকেল"
+    },
+    {
+      "forms": [
+        "lernen"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "hilft"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "Wasser"
+      ],
+      "word": "Wasser",
+      "article": "das",
+      "level": "A1",
+      "en": "water",
+      "bn": "পানি"
+    },
+    {
+      "forms": [
+        "leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "kalt"
+      ],
+      "word": "kalt",
+      "level": "A1",
+      "en": "cold",
+      "bn": "ঠান্ডা"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "Bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "bald"
+      ],
+      "word": "bald",
+      "level": "A1",
+      "en": "soon",
+      "bn": "শীঘ্রই"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Mit wem ist Mariam am Bodensee?",
+      "options": [
+        "Mit ihrer Familie",
+        "Mit Kollegen",
+        "Mit Ruba"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich bin mit meinen Kollegen … hier.\"",
+        "bn": "সহকর্মীদের সাথে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo wohnen sie?",
+      "options": [
+        "In einem Hotel",
+        "In einem Ferienhaus am See",
+        "Auf einem Campingplatz"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"ein Ferienhaus direkt am See\"",
+        "bn": "হ্রদের পাশে ছুটির বাড়িতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was haben sie gestern Abend gemacht?",
+      "options": [
+        "Gegrillt",
+        "Geschwommen",
+        "Ein Museum besucht"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Am Abend haben wir am Ufer gegrillt.\"",
+        "bn": "বারবিকিউ করেছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Mariam kann schon gut Fahrrad fahren.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She wants to learn \"zum ersten Mal\".",
+        "bn": "সে প্রথমবার শিখতে চায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum schwimmt sie nicht?",
+      "options": [
+        "Sie hat keine Zeit.",
+        "Das Wasser ist zu kalt.",
+        "Schwimmen ist verboten."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Das Wasser ist leider noch zu kalt zum Schwimmen.\"",
+        "bn": "পানি বেশি ঠান্ডা।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

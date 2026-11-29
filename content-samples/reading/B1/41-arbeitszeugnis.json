@@ -1,0 +1,696 @@
+{
+  "slug": "arbeitszeugnis",
+  "level": "B1",
+  "title": {
+    "en": "The employer's reference",
+    "bn": "চাকরির প্রত্যয়নপত্র"
+  },
+  "summary": {
+    "en": "What a German job reference says – and what it really means.",
+    "bn": "জার্মান চাকরির প্রত্যয়নপত্রে কী লেখা থাকে – আর আসলে কী বোঝায়।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Wenn man in Deutschland eine Stelle verlässt, hat man das Recht auf ein Arbeitszeugnis. Darin beschreibt der Arbeitgeber, welche Aufgaben man hatte und wie man gearbeitet hat. Bei einer neuen Bewerbung ist das Zeugnis sehr wichtig, denn viele Firmen lesen es genau.",
+      "en": "When you leave a job in Germany, you have the right to a job reference. In it the employer describes what tasks you had and how you worked. For a new application the reference is very important, because many companies read it carefully.",
+      "bn": "জার্মানিতে কোনো চাকরি ছাড়লে একটা প্রত্যয়নপত্র পাওয়ার অধিকার আছে। এতে নিয়োগকর্তা লেখেন আপনার কী কী দায়িত্ব ছিল আর আপনি কেমন কাজ করেছেন। নতুন আবেদনে প্রত্যয়নপত্র খুব গুরুত্বপূর্ণ, কারণ অনেক কোম্পানি এটা মনোযোগ দিয়ে পড়ে।"
+    },
+    {
+      "de": "Ein Zeugnis darf nicht negativ formuliert sein. Deshalb gibt es eine eigene „Zeugnissprache“. Der Satz „Sie erledigte ihre Aufgaben stets zu unserer vollsten Zufriedenheit“ bedeutet „sehr gut“. Steht dort nur „zu unserer Zufriedenheit“, ist das eher eine schlechte Note. Auch was fehlt, ist wichtig: Wenn nichts über das Verhalten gegenüber Kollegen steht, kann das ein Warnsignal sein.",
+      "en": "A reference must not be worded negatively. That's why there is a special \"reference language\". The sentence \"She always completed her tasks to our fullest satisfaction\" means \"very good\". If it only says \"to our satisfaction\", that's rather a bad mark. What's missing is also important: if there's nothing about behaviour towards colleagues, that can be a warning sign.",
+      "bn": "প্রত্যয়নপত্রে নেতিবাচক ভাষা ব্যবহার করা যায় না। তাই একটা আলাদা „প্রত্যয়নপত্রের ভাষা“ আছে। „তিনি সবসময় আমাদের পরিপূর্ণ সন্তুষ্টি অনুযায়ী দায়িত্ব পালন করেছেন“ বাক্যটির মানে „খুব ভালো“। যদি শুধু „আমাদের সন্তুষ্টি অনুযায়ী“ লেখা থাকে, তা বরং খারাপ নম্বর। কী নেই সেটাও জরুরি: সহকর্মীদের সাথে আচরণ নিয়ে কিছু না থাকলে সেটা সতর্কসংকেত হতে পারে।"
+    },
+    {
+      "de": "Wer sein Zeugnis nicht versteht, kann es von einer Beratungsstelle oder der Gewerkschaft prüfen lassen. Wenn es Fehler enthält, kann man den Arbeitgeber bitten, es zu korrigieren.",
+      "en": "If you don't understand your reference, you can have it checked by an advice centre or the trade union. If it contains mistakes, you can ask the employer to correct it.",
+      "bn": "প্রত্যয়নপত্র বুঝতে না পারলে কোনো পরামর্শ কেন্দ্র বা শ্রমিক ইউনিয়ন দিয়ে যাচাই করিয়ে নেওয়া যায়। এতে ভুল থাকলে নিয়োগকর্তাকে সংশোধন করতে বলা যায়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "verlässt"
+      ],
+      "word": "verlassen",
+      "level": "A2",
+      "en": "to leave",
+      "bn": "ছেড়ে যাওয়া"
+    },
+    {
+      "forms": [
+        "hat",
+        "hatte"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Recht"
+      ],
+      "word": "Recht",
+      "article": "das",
+      "level": "A2",
+      "en": "right; law",
+      "bn": "অধিকার; আইন"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "beschreibt"
+      ],
+      "word": "beschreiben",
+      "level": "A2",
+      "en": "to describe",
+      "bn": "বর্ণনা করা"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "Aufgaben"
+      ],
+      "word": "Aufgabe",
+      "article": "die",
+      "level": "A2",
+      "en": "task; exercise",
+      "bn": "দায়িত্ব; অনুশীলনী"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "gearbeitet"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Bewerbung"
+      ],
+      "word": "Bewerbung",
+      "article": "die",
+      "level": "A2",
+      "en": "job application",
+      "bn": "চাকরির আবেদন"
+    },
+    {
+      "forms": [
+        "Zeugnis"
+      ],
+      "word": "Zeugnis",
+      "article": "das",
+      "level": "A2",
+      "en": "school report",
+      "bn": "রিপোর্ট কার্ড"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Firmen"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "lesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "genau"
+      ],
+      "word": "genau",
+      "level": "A2",
+      "en": "exactly",
+      "bn": "ঠিক তাই"
+    },
+    {
+      "forms": [
+        "darf"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "negativ"
+      ],
+      "word": "negativ",
+      "level": "A2",
+      "en": "negative",
+      "bn": "নেতিবাচক"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "eigene"
+      ],
+      "word": "eigen",
+      "level": "B1",
+      "en": "own",
+      "bn": "নিজস্ব"
+    },
+    {
+      "forms": [
+        "Satz"
+      ],
+      "word": "Satz",
+      "article": "der",
+      "level": "A1",
+      "en": "sentence",
+      "bn": "বাক্য"
+    },
+    {
+      "forms": [
+        "erledigte"
+      ],
+      "word": "erledigen",
+      "level": "A2",
+      "en": "get done, finish",
+      "bn": "সেরে ফেলা"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "bedeutet"
+      ],
+      "word": "bedeuten",
+      "level": "B1",
+      "en": "to mean",
+      "bn": "অর্থ হওয়া"
+    },
+    {
+      "forms": [
+        "gut"
+      ],
+      "word": "gut",
+      "level": "A1",
+      "en": "good",
+      "bn": "ভালো"
+    },
+    {
+      "forms": [
+        "Steht"
+      ],
+      "word": "stehen",
+      "level": "A1",
+      "en": "to stand; to suit (someone); to be written",
+      "bn": "দাঁড়ানো; মানানো; লেখা থাকা"
+    },
+    {
+      "forms": [
+        "dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "eher"
+      ],
+      "word": "eher",
+      "level": "A2",
+      "en": "rather, sooner",
+      "bn": "বরং, আগে"
+    },
+    {
+      "forms": [
+        "schlechte"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "Note"
+      ],
+      "word": "Note",
+      "article": "die",
+      "level": "A1",
+      "en": "grade, mark",
+      "bn": "নম্বর, গ্রেড"
+    },
+    {
+      "forms": [
+        "Auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "fehlt"
+      ],
+      "word": "fehlen",
+      "level": "A2",
+      "en": "to be missing, to be absent",
+      "bn": "অনুপস্থিত থাকা, কম পড়া"
+    },
+    {
+      "forms": [
+        "nichts"
+      ],
+      "word": "nichts",
+      "level": "A1",
+      "en": "nothing",
+      "bn": "কিছুই না"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Verhalten"
+      ],
+      "word": "Verhalten",
+      "article": "das",
+      "level": "A2",
+      "en": "behaviour",
+      "bn": "আচরণ"
+    },
+    {
+      "forms": [
+        "gegenüber"
+      ],
+      "word": "gegenüber",
+      "level": "A2",
+      "en": "opposite",
+      "bn": "বিপরীতে, উল্টো দিকে"
+    },
+    {
+      "forms": [
+        "Kollegen"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "versteht"
+      ],
+      "word": "verstehen",
+      "level": "A1",
+      "en": "to understand",
+      "bn": "বোঝা"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Gewerkschaft"
+      ],
+      "word": "Gewerkschaft",
+      "article": "die",
+      "level": "B1",
+      "en": "trade union",
+      "bn": "শ্রমিক ইউনিয়ন"
+    },
+    {
+      "forms": [
+        "prüfen"
+      ],
+      "word": "prüfen",
+      "level": "B1",
+      "en": "to check, to examine",
+      "bn": "পরীক্ষা করা, যাচাই করা"
+    },
+    {
+      "forms": [
+        "lassen"
+      ],
+      "word": "lassen",
+      "level": "B1",
+      "en": "to let, to have something done",
+      "bn": "দেওয়া, করানো"
+    },
+    {
+      "forms": [
+        "Fehler"
+      ],
+      "word": "Fehler",
+      "article": "der",
+      "level": "A1",
+      "en": "mistake",
+      "bn": "ভুল"
+    },
+    {
+      "forms": [
+        "enthält"
+      ],
+      "word": "enthalten",
+      "level": "B1",
+      "en": "to contain",
+      "bn": "ধারণ করা"
+    },
+    {
+      "forms": [
+        "bitten"
+      ],
+      "word": "bitten",
+      "level": "A2",
+      "en": "to ask (for), to request",
+      "bn": "অনুরোধ করা"
+    },
+    {
+      "forms": [
+        "korrigieren"
+      ],
+      "word": "korrigieren",
+      "level": "A1",
+      "en": "to correct",
+      "bn": "সংশোধন করা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wann hat man das Recht auf ein Arbeitszeugnis?",
+      "options": [
+        "Wenn man eine Stelle verlässt",
+        "Nur nach zehn Jahren",
+        "Nur bei einer Kündigung"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Wenn man … eine Stelle verlässt, hat man das Recht auf ein Arbeitszeugnis.\"",
+        "bn": "চাকরি ছাড়লে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ein Zeugnis darf negative Sätze enthalten.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ein Zeugnis darf nicht negativ formuliert sein.\"",
+        "bn": "নেতিবাচক ভাষা নিষেধ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was bedeutet „stets zu unserer vollsten Zufriedenheit“?",
+      "options": [
+        "Sehr gut",
+        "Befriedigend",
+        "Schlecht"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "It means \"sehr gut\".",
+        "bn": "খুব ভালো।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kann ein Warnsignal sein?",
+      "options": [
+        "Ein sehr langes Zeugnis",
+        "Wenn nichts über das Verhalten zu Kollegen steht",
+        "Eine Unterschrift vom Chef"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wenn nichts über das Verhalten gegenüber Kollegen steht\"",
+        "bn": "সহকর্মীদের সাথে আচরণ নিয়ে কিছু না থাকলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer kann ein Zeugnis prüfen?",
+      "options": [
+        "Eine Beratungsstelle oder die Gewerkschaft",
+        "Nur ein Anwalt",
+        "Die Polizei"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"von einer Beratungsstelle oder der Gewerkschaft prüfen lassen\"",
+        "bn": "পরামর্শ কেন্দ্র বা ইউনিয়ন।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "slug": "handyvertrag-oder-prepaid",
+  "level": "B1",
+  "title": {
+    "en": "Phone contract or prepaid?",
+    "bn": "মোবাইল চুক্তি নাকি প্রিপেইড?"
+  },
+  "summary": {
+    "en": "Advice on choosing a mobile phone plan.",
+    "bn": "মোবাইল প্ল্যান বাছাই নিয়ে পরামর্শ।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Wer neu in Deutschland ist, braucht schnell eine Handynummer. Dafür gibt es zwei Möglichkeiten: eine Prepaid-Karte oder einen Vertrag. Bei Prepaid lädt man vorher Guthaben auf und kann nicht mehr ausgeben, als man hat. So hat man die Kosten immer unter Kontrolle.",
+      "en": "Anyone new to Germany quickly needs a mobile number. There are two options: a prepaid card or a contract. With prepaid you top up credit in advance and can't spend more than you have. That way you always have the costs under control.",
+      "bn": "জার্মানিতে নতুন এলে দ্রুত একটা মোবাইল নম্বর লাগে। এর দুটি উপায়: প্রিপেইড কার্ড বা চুক্তি। প্রিপেইডে আগে থেকে টাকা রিচার্জ করতে হয়, আর যা আছে তার বেশি খরচ করা যায় না। এতে খরচ সবসময় নিয়ন্ত্রণে থাকে।"
+    },
+    {
+      "de": "Ein Vertrag ist oft günstiger, wenn man viel Internet braucht. Aber Vorsicht: Viele Verträge laufen 24 Monate, und man muss rechtzeitig kündigen, sonst verlängern sie sich. Außerdem fragen manche Anbieter nach der Schufa, also danach, ob man seine Rechnungen bisher bezahlt hat. Wer gerade erst angekommen ist, hat oft noch keine Daten bei der Schufa.",
+      "en": "A contract is often cheaper if you need a lot of internet. But be careful: many contracts run for 24 months, and you have to cancel in time, otherwise they are extended. In addition, some providers check with the Schufa, i.e. whether you have paid your bills so far. People who have just arrived often have no data with the Schufa yet.",
+      "bn": "বেশি ইন্টারনেট লাগলে চুক্তি প্রায়ই সস্তা পড়ে। তবে সাবধান: অনেক চুক্তি ২৪ মাসের, আর সময়মতো বাতিল করতে হয়, নইলে নিজে থেকেই মেয়াদ বেড়ে যায়। এছাড়া কিছু প্রতিষ্ঠান শুফা (ঋণ তথ্য সংস্থা) যাচাই করে, মানে আপনি এতদিন বিল দিয়েছেন কি না। যারা সবে এসেছে, তাদের প্রায়ই শুফায় কোনো তথ্য থাকে না।"
+    },
+    {
+      "de": "Mein Tipp: Am Anfang eine Prepaid-Karte kaufen. Für die Aktivierung muss man seinen Ausweis zeigen, zum Beispiel per Video. Nach einigen Monaten kann man dann in Ruhe Angebote vergleichen und seine Nummer zu einem neuen Anbieter mitnehmen.",
+      "en": "My tip: buy a prepaid card at the beginning. To activate it you have to show your ID, for example by video. After a few months you can then compare offers calmly and take your number with you to a new provider.",
+      "bn": "আমার পরামর্শ: শুরুতে একটা প্রিপেইড কার্ড কিনুন। চালু করতে পরিচয়পত্র দেখাতে হয়, যেমন ভিডিওতে। কয়েক মাস পর শান্তভাবে অফারগুলো তুলনা করে নম্বরটা নিয়ে নতুন প্রতিষ্ঠানে যেতে পারেন।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "neu",
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "braucht"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "Handynummer"
+      ],
+      "word": "Handynummer",
+      "article": "die",
+      "level": "A1",
+      "en": "mobile number",
+      "bn": "মোবাইল নম্বর"
+    },
+    {
+      "forms": [
+        "Dafür"
+      ],
+      "word": "dafür",
+      "level": "A1",
+      "en": "for it, in favour",
+      "bn": "এর জন্য, পক্ষে"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Möglichkeiten"
+      ],
+      "word": "Möglichkeit",
+      "article": "die",
+      "level": "A2",
+      "en": "possibility",
+      "bn": "সম্ভাবনা, সুযোগ"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Vertrag",
+        "Verträge"
+      ],
+      "word": "Vertrag",
+      "article": "der",
+      "level": "A1",
+      "en": "contract",
+      "bn": "চুক্তি"
+    },
+    {
+      "forms": [
+        "Bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "ausgeben"
+      ],
+      "word": "ausgeben",
+      "level": "A2",
+      "en": "spend",
+      "bn": "খরচ করা"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "So"
+      ],
+      "word": "so",
+      "level": "A1",
+      "en": "so, like this",
+      "bn": "এভাবে, এত"
+    },
+    {
+      "forms": [
+        "Kosten"
+      ],
+      "word": "Kosten",
+      "article": "die",
+      "level": "A2",
+      "en": "costs",
+      "bn": "খরচ"
+    },
+    {
+      "forms": [
+        "immer"
+      ],
+      "word": "immer",
+      "level": "A1",
+      "en": "always",
+      "bn": "সবসময়"
+    },
+    {
+      "forms": [
+        "unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Kontrolle"
+      ],
+      "word": "Kontrolle",
+      "article": "die",
+      "level": "A2",
+      "en": "check, control",
+      "bn": "পরীক্ষা, নিয়ন্ত্রণ"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "günstiger"
+      ],
+      "word": "günstig",
+      "level": "A1",
+      "en": "inexpensive, good value",
+      "bn": "সস্তা, সাশ্রয়ী"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Internet"
+      ],
+      "word": "Internet",
+      "article": "das",
+      "level": "A1",
+      "en": "internet",
+      "bn": "ইন্টারনেট"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Vorsicht"
+      ],
+      "word": "Vorsicht",
+      "article": "die",
+      "level": "A2",
+      "en": "caution, care",
+      "bn": "সতর্কতা"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "laufen"
+      ],
+      "word": "laufen",
+      "level": "A1",
+      "en": "to run; to walk",
+      "bn": "দৌড়ানো; হাঁটা"
+    },
+    {
+      "forms": [
+        "Monate",
+        "Monaten"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "rechtzeitig"
+      ],
+      "word": "rechtzeitig",
+      "level": "A2",
+      "en": "in time",
+      "bn": "সময়মতো"
+    },
+    {
+      "forms": [
+        "kündigen"
+      ],
+      "word": "kündigen",
+      "level": "A2",
+      "en": "quit (a job), cancel",
+      "bn": "চাকরি ছাড়া, বাতিল করা"
+    },
+    {
+      "forms": [
+        "sonst"
+      ],
+      "word": "sonst",
+      "level": "A2",
+      "en": "otherwise, else",
+      "bn": "নইলে, অন্যথায়"
+    },
+    {
+      "forms": [
+        "verlängern"
+      ],
+      "word": "verlängern",
+      "level": "A2",
+      "en": "to extend",
+      "bn": "মেয়াদ বাড়ানো, লম্বা করা"
+    },
+    {
+      "forms": [
+        "Außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "fragen"
+      ],
+      "word": "fragen",
+      "level": "A1",
+      "en": "to ask",
+      "bn": "জিজ্ঞাসা করা"
+    },
+    {
+      "forms": [
+        "manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "Anbieter"
+      ],
+      "word": "Anbieter",
+      "article": "der",
+      "level": "B1",
+      "en": "provider",
+      "bn": "সেবাদাতা প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "also"
+      ],
+      "word": "also",
+      "level": "A1",
+      "en": "so, therefore",
+      "bn": "তাহলে, সুতরাং"
+    },
+    {
+      "forms": [
+        "danach"
+      ],
+      "word": "danach",
+      "level": "A1",
+      "en": "after that",
+      "bn": "এরপর"
+    },
+    {
+      "forms": [
+        "ob"
+      ],
+      "word": "ob",
+      "level": "A2",
+      "en": "if, whether",
+      "bn": "কিনা"
+    },
+    {
+      "forms": [
+        "Rechnungen"
+      ],
+      "word": "Rechnung",
+      "article": "die",
+      "level": "A1",
+      "en": "bill",
+      "bn": "বিল"
+    },
+    {
+      "forms": [
+        "bisher"
+      ],
+      "word": "bisher",
+      "level": "A2",
+      "en": "until now, so far",
+      "bn": "এখন পর্যন্ত"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "gerade"
+      ],
+      "word": "gerade",
+      "level": "A1",
+      "en": "just now; straight",
+      "bn": "এইমাত্র; সোজা"
+    },
+    {
+      "forms": [
+        "erst"
+      ],
+      "word": "erst",
+      "level": "A1",
+      "en": "only; not until; first",
+      "bn": "মাত্র; তার আগে নয়; প্রথমে"
+    },
+    {
+      "forms": [
+        "angekommen"
+      ],
+      "word": "ankommen",
+      "level": "A1",
+      "en": "to arrive",
+      "bn": "পৌঁছানো"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "Daten"
+      ],
+      "word": "Daten",
+      "article": "die",
+      "level": "A2",
+      "en": "data",
+      "bn": "তথ্য, ডেটা"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Tipp"
+      ],
+      "word": "Tipp",
+      "article": "der",
+      "level": "A1",
+      "en": "tip, hint",
+      "bn": "পরামর্শ"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "kaufen"
+      ],
+      "word": "kaufen",
+      "level": "A1",
+      "en": "to buy (oneself something)",
+      "bn": "কেনা"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Ausweis"
+      ],
+      "word": "Ausweis",
+      "article": "der",
+      "level": "A2",
+      "en": "ID card",
+      "bn": "পরিচয়পত্র"
+    },
+    {
+      "forms": [
+        "zeigen"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "per"
+      ],
+      "word": "per",
+      "level": "A2",
+      "en": "by, via",
+      "bn": "মাধ্যমে"
+    },
+    {
+      "forms": [
+        "Video"
+      ],
+      "word": "Video",
+      "article": "das",
+      "level": "A2",
+      "en": "video",
+      "bn": "ভিডিও"
+    },
+    {
+      "forms": [
+        "einigen"
+      ],
+      "word": "sich einigen",
+      "level": "B1",
+      "en": "to agree",
+      "bn": "একমত হওয়া"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "Ruhe"
+      ],
+      "word": "Ruhe",
+      "article": "die",
+      "level": "A2",
+      "en": "quiet, peace",
+      "bn": "শান্তি, নীরবতা"
+    },
+    {
+      "forms": [
+        "Angebote"
+      ],
+      "word": "Angebot",
+      "article": "das",
+      "level": "A2",
+      "en": "offer, offering",
+      "bn": "অফার, প্রস্তাব"
+    },
+    {
+      "forms": [
+        "vergleichen"
+      ],
+      "word": "vergleichen",
+      "level": "A2",
+      "en": "to compare",
+      "bn": "তুলনা করা"
+    },
+    {
+      "forms": [
+        "Nummer"
+      ],
+      "word": "Nummer",
+      "article": "die",
+      "level": "A1",
+      "en": "number",
+      "bn": "নম্বর"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "mitnehmen"
+      ],
+      "word": "mitnehmen",
+      "level": "A1",
+      "en": "to take along",
+      "bn": "সাথে নেওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was ist ein Vorteil von Prepaid?",
+      "options": [
+        "Man hat die Kosten unter Kontrolle.",
+        "Es ist immer billiger.",
+        "Man braucht keinen Ausweis."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"So hat man die Kosten immer unter Kontrolle.\"",
+        "bn": "খরচ নিয়ন্ত্রণে থাকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange laufen viele Verträge?",
+      "options": [
+        "6 Monate",
+        "12 Monate",
+        "24 Monate"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "\"Viele Verträge laufen 24 Monate\"",
+        "bn": "২৪ মাস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was passiert, wenn man nicht rechtzeitig kündigt?",
+      "options": [
+        "Der Vertrag verlängert sich.",
+        "Die Nummer wird gelöscht.",
+        "Man bekommt Geld zurück."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"sonst verlängern sie sich\"",
+        "bn": "মেয়াদ বেড়ে যায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Für eine Prepaid-Karte braucht man keinen Ausweis.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Für die Aktivierung muss man seinen Ausweis zeigen\"",
+        "bn": "পরিচয়পত্র দেখাতে হয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was empfiehlt der Autor am Anfang?",
+      "options": [
+        "Einen langen Vertrag",
+        "Eine Prepaid-Karte",
+        "Kein Handy"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Anfang eine Prepaid-Karte kaufen.\"",
+        "bn": "প্রিপেইড কার্ড।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

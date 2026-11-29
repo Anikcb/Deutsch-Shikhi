@@ -1,0 +1,508 @@
+{
+  "slug": "wohnungsbesichtigung",
+  "level": "A2",
+  "title": {
+    "en": "Viewing a flat",
+    "bn": "ফ্ল্যাট দেখতে যাওয়া"
+  },
+  "summary": {
+    "en": "Tania writes to a landlord to arrange a viewing.",
+    "bn": "তানিয়া একজন বাড়িওয়ালাকে ফ্ল্যাট দেখার সময় ঠিক করতে লেখে।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Sehr geehrter Herr Krüger,",
+      "en": "Dear Mr Krüger,",
+      "bn": "সম্মানিত হের ক্রুগার,"
+    },
+    {
+      "de": "ich habe Ihre Anzeige im Internet gelesen. Die Zweizimmerwohnung in der Lindenstraße gefällt mir sehr. Ist sie noch frei?",
+      "en": "I read your advert on the internet. I like the two-room flat on Lindenstraße very much. Is it still available?",
+      "bn": "আমি ইন্টারনেটে আপনার বিজ্ঞাপনটা পড়েছি। লিন্ডেনস্ট্রাসের দুই রুমের ফ্ল্যাটটা আমার খুব পছন্দ হয়েছে। এটা কি এখনো খালি আছে?"
+    },
+    {
+      "de": "Ich bin 27 Jahre alt und arbeite seit einem Jahr als Pflegerin im Krankenhaus. Ich wohne allein, rauche nicht und habe keine Haustiere.",
+      "en": "I am 27 years old and have been working as a carer at the hospital for a year. I live alone, don't smoke and have no pets.",
+      "bn": "আমার বয়স ২৭, এক বছর ধরে হাসপাতালে সেবিকা হিসেবে কাজ করছি। আমি একা থাকি, ধূমপান করি না, আর কোনো পোষা প্রাণী নেই।"
+    },
+    {
+      "de": "Könnte ich die Wohnung am Samstagvormittag besichtigen? Unter der Woche arbeite ich leider bis 18 Uhr. Ich kann Ihnen auch gern eine Kopie von meinem Arbeitsvertrag schicken.",
+      "en": "Could I view the flat on Saturday morning? During the week I unfortunately work until 6 pm. I can also send you a copy of my employment contract.",
+      "bn": "আমি কি শনিবার সকালে ফ্ল্যাটটা দেখতে পারি? সপ্তাহের দিনগুলোতে দুঃখজনকভাবে সন্ধ্যা ৬টা পর্যন্ত কাজ করি। চাইলে আমার চাকরির চুক্তির একটা কপিও পাঠাতে পারি।"
+    },
+    {
+      "de": "Mit freundlichen Grüßen\nTania Rahman",
+      "en": "Kind regards\nTania Rahman",
+      "bn": "শুভেচ্ছান্তে\nতানিয়া রহমান"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "geehrter"
+      ],
+      "word": "geehrt",
+      "level": "A2",
+      "en": "honoured, dear (in letters)",
+      "bn": "সম্মানিত (চিঠিতে)"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Anzeige"
+      ],
+      "word": "Anzeige",
+      "article": "die",
+      "level": "A1",
+      "en": "advertisement",
+      "bn": "বিজ্ঞাপন"
+    },
+    {
+      "forms": [
+        "Internet"
+      ],
+      "word": "Internet",
+      "article": "das",
+      "level": "A1",
+      "en": "internet",
+      "bn": "ইন্টারনেট"
+    },
+    {
+      "forms": [
+        "gelesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "gefällt"
+      ],
+      "word": "gefallen",
+      "level": "A1",
+      "en": "to please (someone likes something)",
+      "bn": "ভালো লাগা"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "frei"
+      ],
+      "word": "frei",
+      "level": "A1",
+      "en": "free, available",
+      "bn": "খালি, মুক্ত; বিনা পয়সায়"
+    },
+    {
+      "forms": [
+        "Jahre",
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "alt"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "Pflegerin"
+      ],
+      "word": "Pflegerin",
+      "article": "die",
+      "level": "A2",
+      "en": "carer, nurse (female)",
+      "bn": "সেবিকা, নার্স (মহিলা)"
+    },
+    {
+      "forms": [
+        "Krankenhaus"
+      ],
+      "word": "Krankenhaus",
+      "article": "das",
+      "level": "A1",
+      "en": "hospital",
+      "bn": "হাসপাতাল"
+    },
+    {
+      "forms": [
+        "wohne"
+      ],
+      "word": "wohnen",
+      "level": "A1",
+      "en": "to live (reside)",
+      "bn": "বাস করা, থাকা"
+    },
+    {
+      "forms": [
+        "allein"
+      ],
+      "word": "allein",
+      "level": "A1",
+      "en": "alone",
+      "bn": "একা"
+    },
+    {
+      "forms": [
+        "rauche"
+      ],
+      "word": "rauchen",
+      "level": "A1",
+      "en": "to smoke",
+      "bn": "ধূমপান করা"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "Haustiere"
+      ],
+      "word": "Haustier",
+      "article": "das",
+      "level": "A2",
+      "en": "pet",
+      "bn": "পোষা প্রাণী"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "besichtigen"
+      ],
+      "word": "besichtigen",
+      "level": "A2",
+      "en": "to view, to visit (sights)",
+      "bn": "ঘুরে দেখা"
+    },
+    {
+      "forms": [
+        "Unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "Kopie"
+      ],
+      "word": "Kopie",
+      "article": "die",
+      "level": "A2",
+      "en": "copy",
+      "bn": "কপি"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Arbeitsvertrag"
+      ],
+      "word": "Arbeitsvertrag",
+      "article": "der",
+      "level": "A2",
+      "en": "employment contract",
+      "bn": "চাকরির চুক্তি"
+    },
+    {
+      "forms": [
+        "schicken"
+      ],
+      "word": "schicken",
+      "level": "A2",
+      "en": "send, consign",
+      "bn": "পাঠানো"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "freundlichen"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "Grüßen"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wo hat Tania die Anzeige gefunden?",
+      "options": [
+        "In der Zeitung",
+        "Im Internet",
+        "Im Supermarkt"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich habe Ihre Anzeige im Internet gelesen.\"",
+        "bn": "\"im Internet\" – ইন্টারনেটে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Tania hat einen Hund.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich … habe keine Haustiere.\"",
+        "bn": "\"keine Haustiere\" – কোনো পোষা প্রাণী নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist Tania von Beruf?",
+      "options": [
+        "Ärztin",
+        "Pflegerin",
+        "Verkäuferin"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich arbeite … als Pflegerin im Krankenhaus.\"",
+        "bn": "সে হাসপাতালে সেবিকা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum möchte sie am Samstag kommen?",
+      "options": [
+        "Sie arbeitet unter der Woche bis 18 Uhr.",
+        "Sie hat am Samstag Geburtstag.",
+        "Die Wohnung ist nur am Samstag frei."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Unter der Woche arbeite ich leider bis 18 Uhr.\"",
+        "bn": "সপ্তাহের দিনে সে ৬টা পর্যন্ত কাজ করে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kann Tania schicken?",
+      "options": [
+        "Ein Foto",
+        "Eine Kopie vom Arbeitsvertrag",
+        "Ihren Pass"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich kann Ihnen … eine Kopie von meinem Arbeitsvertrag schicken.\"",
+        "bn": "চাকরির চুক্তির কপি।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

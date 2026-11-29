@@ -1,0 +1,637 @@
+{
+  "slug": "wahlen-in-deutschland",
+  "level": "B1",
+  "title": {
+    "en": "Elections in Germany",
+    "bn": "জার্মানির নির্বাচন"
+  },
+  "summary": {
+    "en": "How the federal election works, explained simply.",
+    "bn": "ফেডারেল নির্বাচন কীভাবে হয়, সহজভাবে ব্যাখ্যা।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Alle vier Jahre wählen die Deutschen einen neuen Bundestag, das Parlament in Berlin. Wählen dürfen alle deutschen Staatsbürger ab 18 Jahren. Wer in Deutschland lebt, aber keinen deutschen Pass hat, darf an dieser Wahl nicht teilnehmen. Bürger aus der EU dürfen aber bei Kommunalwahlen in ihrer Stadt wählen.",
+      "en": "Every four years the Germans elect a new Bundestag, the parliament in Berlin. All German citizens aged 18 and over may vote. Anyone who lives in Germany but doesn't have a German passport may not take part in this election. EU citizens may, however, vote in local elections in their town.",
+      "bn": "প্রতি চার বছর পর জার্মানরা নতুন বুন্ডেসটাগ, অর্থাৎ বার্লিনের সংসদ নির্বাচন করে। ১৮ বছর বা তার বেশি বয়সের সব জার্মান নাগরিক ভোট দিতে পারেন। যারা জার্মানিতে থাকেন কিন্তু জার্মান পাসপোর্ট নেই, তারা এই নির্বাচনে অংশ নিতে পারেন না। তবে ইইউ নাগরিকরা নিজের শহরের স্থানীয় নির্বাচনে ভোট দিতে পারেন।"
+    },
+    {
+      "de": "Jeder Wähler hat zwei Stimmen. Mit der Erststimme wählt man eine Person aus seinem Wahlkreis. Mit der Zweitstimme wählt man eine Partei. Die Zweitstimme ist wichtiger, denn sie bestimmt, wie viele Sitze jede Partei im Bundestag bekommt. Eine Partei braucht in der Regel mindestens fünf Prozent der Zweitstimmen.",
+      "en": "Every voter has two votes. With the first vote you choose a person from your constituency. With the second vote you choose a party. The second vote is more important, because it determines how many seats each party gets in the Bundestag. A party usually needs at least five percent of the second votes.",
+      "bn": "প্রত্যেক ভোটারের দুটি ভোট। প্রথম ভোটে নিজের নির্বাচনী এলাকার একজন ব্যক্তিকে বেছে নেওয়া হয়। দ্বিতীয় ভোটে একটা দল বেছে নেওয়া হয়। দ্বিতীয় ভোট বেশি গুরুত্বপূর্ণ, কারণ এটাই ঠিক করে বুন্ডেসটাগে প্রতিটি দল কয়টা আসন পাবে। সাধারণত একটা দলের অন্তত পাঁচ শতাংশ দ্বিতীয় ভোট দরকার।"
+    },
+    {
+      "de": "Die Wahl ist geheim, und niemand darf kontrollieren, wen man wählt. Man kann im Wahllokal wählen, meistens in einer Schule, oder vorher per Briefwahl von zu Hause. Nach der Wahl wählt der Bundestag den Bundeskanzler oder die Bundeskanzlerin.",
+      "en": "The vote is secret, and nobody may check whom you vote for. You can vote at the polling station, usually in a school, or beforehand by postal vote from home. After the election, the Bundestag elects the Federal Chancellor.",
+      "bn": "ভোট গোপন, আর কেউ যাচাই করতে পারে না কে কাকে ভোট দিল। ভোটকেন্দ্রে, সাধারণত কোনো স্কুলে, বা আগে থেকে বাসা থেকে ডাকযোগে ভোট দেওয়া যায়। নির্বাচনের পর বুন্ডেসটাগ চ্যান্সেলর নির্বাচন করে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Jahre",
+        "Jahren"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "wählen",
+        "wählt"
+      ],
+      "word": "wählen",
+      "level": "A2",
+      "en": "to choose; to vote; to dial",
+      "bn": "বেছে নেওয়া; ভোট দেওয়া; ডায়াল করা"
+    },
+    {
+      "forms": [
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Bundestag"
+      ],
+      "word": "Bundestag",
+      "article": "der",
+      "level": "B1",
+      "en": "German Federal Parliament",
+      "bn": "জার্মান সংসদ (বুন্ডেসটাগ)"
+    },
+    {
+      "forms": [
+        "Parlament"
+      ],
+      "word": "Parlament",
+      "article": "das",
+      "level": "B1",
+      "en": "parliament",
+      "bn": "সংসদ"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "dürfen",
+        "darf"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "lebt"
+      ],
+      "word": "leben",
+      "level": "A1",
+      "en": "to live",
+      "bn": "বেঁচে থাকা, বাস করা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Pass"
+      ],
+      "word": "Pass",
+      "article": "der",
+      "level": "A1",
+      "en": "passport",
+      "bn": "পাসপোর্ট"
+    },
+    {
+      "forms": [
+        "hat"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "dieser"
+      ],
+      "word": "dieser",
+      "level": "A1",
+      "en": "this (dieser, diese, dieses)",
+      "bn": "এই"
+    },
+    {
+      "forms": [
+        "Wahl"
+      ],
+      "word": "Wahl",
+      "article": "die",
+      "level": "B1",
+      "en": "election, choice",
+      "bn": "নির্বাচন, পছন্দ"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "teilnehmen"
+      ],
+      "word": "teilnehmen",
+      "level": "A2",
+      "en": "to take part",
+      "bn": "অংশগ্রহণ করা"
+    },
+    {
+      "forms": [
+        "Bürger"
+      ],
+      "word": "Bürger",
+      "article": "der",
+      "level": "B1",
+      "en": "citizen (f. Bürgerin)",
+      "bn": "নাগরিক"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "Jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Stimmen"
+      ],
+      "word": "Stimme",
+      "article": "die",
+      "level": "A2",
+      "en": "voice; vote",
+      "bn": "কণ্ঠস্বর; ভোট"
+    },
+    {
+      "forms": [
+        "Mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Person"
+      ],
+      "word": "Person",
+      "article": "die",
+      "level": "A1",
+      "en": "person",
+      "bn": "ব্যক্তি"
+    },
+    {
+      "forms": [
+        "Partei"
+      ],
+      "word": "Partei",
+      "article": "die",
+      "level": "B1",
+      "en": "political party",
+      "bn": "রাজনৈতিক দল"
+    },
+    {
+      "forms": [
+        "wichtiger"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "bestimmt"
+      ],
+      "word": "bestimmt",
+      "level": "A2",
+      "en": "certainly, surely",
+      "bn": "নিশ্চয়ই"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Sitze"
+      ],
+      "word": "Sitz",
+      "article": "der",
+      "level": "A2",
+      "en": "seat",
+      "bn": "আসন"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "braucht"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "Regel"
+      ],
+      "word": "Regel",
+      "article": "die",
+      "level": "A2",
+      "en": "rule",
+      "bn": "নিয়ম"
+    },
+    {
+      "forms": [
+        "mindestens"
+      ],
+      "word": "mindestens",
+      "level": "A2",
+      "en": "at least",
+      "bn": "অন্তত"
+    },
+    {
+      "forms": [
+        "fünf"
+      ],
+      "word": "fünf",
+      "level": "A1",
+      "en": "five (5)",
+      "bn": "পাঁচ (৫)"
+    },
+    {
+      "forms": [
+        "Prozent"
+      ],
+      "word": "Prozent",
+      "article": "das",
+      "level": "A2",
+      "en": "per cent",
+      "bn": "শতাংশ"
+    },
+    {
+      "forms": [
+        "geheim"
+      ],
+      "word": "geheim",
+      "level": "B1",
+      "en": "secret",
+      "bn": "গোপন"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "niemand"
+      ],
+      "word": "niemand",
+      "level": "A2",
+      "en": "nobody",
+      "bn": "কেউ না"
+    },
+    {
+      "forms": [
+        "kontrollieren"
+      ],
+      "word": "kontrollieren",
+      "level": "B1",
+      "en": "to check, to control",
+      "bn": "পরীক্ষা করা, নিয়ন্ত্রণ করা"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "Schule"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "per"
+      ],
+      "word": "per",
+      "level": "A2",
+      "en": "by, via",
+      "bn": "মাধ্যমে"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "Nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Bundeskanzler"
+      ],
+      "word": "Bundeskanzler",
+      "article": "der",
+      "level": "B1",
+      "en": "chancellor (f. Bundeskanzlerin)",
+      "bn": "চ্যান্সেলর"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie oft wird der Bundestag gewählt?",
+      "options": [
+        "Jedes Jahr",
+        "Alle vier Jahre",
+        "Alle fünf Jahre"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Alle vier Jahre\"",
+        "bn": "প্রতি চার বছর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer darf den Bundestag wählen?",
+      "options": [
+        "Alle Menschen in Deutschland",
+        "Deutsche Staatsbürger ab 18",
+        "Alle EU-Bürger"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"alle deutschen Staatsbürger ab 18 Jahren\"",
+        "bn": "১৮+ জার্মান নাগরিক।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was wählt man mit der Zweitstimme?",
+      "options": [
+        "Eine Person",
+        "Eine Partei",
+        "Den Bürgermeister"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mit der Zweitstimme wählt man eine Partei.\"",
+        "bn": "একটা দল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Erststimme ist wichtiger als die Zweitstimme.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Zweitstimme ist wichtiger\"",
+        "bn": "দ্বিতীয় ভোট বেশি গুরুত্বপূর্ণ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie kann man wählen, wenn man am Wahltag nicht da ist?",
+      "options": [
+        "Per Telefon",
+        "Per Briefwahl",
+        "Gar nicht"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"per Briefwahl von zu Hause\"",
+        "bn": "ডাকযোগে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

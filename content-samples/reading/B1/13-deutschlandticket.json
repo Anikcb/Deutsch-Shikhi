@@ -1,0 +1,634 @@
+{
+  "slug": "deutschlandticket",
+  "level": "B1",
+  "title": {
+    "en": "One ticket for the whole country",
+    "bn": "সারা দেশের জন্য একটি টিকিট"
+  },
+  "summary": {
+    "en": "A commuter talks about using a monthly nationwide ticket.",
+    "bn": "একজন নিত্যযাত্রী দেশজুড়ে চলা মাসিক টিকিট ব্যবহারের কথা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Seit es das Deutschlandticket gibt, fahre ich fast nur noch mit Bus und Bahn. Mit diesem Abo kann ich für einen festen Preis im Monat alle Nahverkehrszüge, Busse, U-Bahnen und Straßenbahnen in ganz Deutschland benutzen.",
+      "en": "Since the Deutschlandticket has existed, I almost only travel by bus and train. With this subscription I can use all local trains, buses, underground trains and trams throughout Germany for a fixed price per month.",
+      "bn": "ডয়েচল্যান্ড টিকিট চালু হওয়ার পর থেকে আমি প্রায় শুধু বাস আর ট্রেনেই চলাফেরা করি। এই সাবস্ক্রিপশনে মাসে একটা নির্দিষ্ট দামে সারা জার্মানির সব লোকাল ট্রেন, বাস, পাতাল রেল আর ট্রাম ব্যবহার করা যায়।"
+    },
+    {
+      "de": "Fernzüge wie der ICE oder der IC sind aber nicht inklusive. Wenn ich am Wochenende meine Schwester in Hamburg besuche, fahre ich deshalb mit Regionalzügen. Das dauert zwar länger und ich muss zweimal umsteigen, aber es kostet nichts extra.",
+      "en": "But long-distance trains like the ICE or IC are not included. When I visit my sister in Hamburg at the weekend, I therefore travel by regional trains. It takes longer and I have to change twice, but it costs nothing extra.",
+      "bn": "তবে ICE বা IC-এর মতো দূরপাল্লার ট্রেন এর মধ্যে নেই। তাই সপ্তাহান্তে হামবুর্গে বোনের কাছে গেলে আমি আঞ্চলিক ট্রেনে যাই। যদিও বেশি সময় লাগে আর দুবার ট্রেন বদলাতে হয়, কিন্তু বাড়তি কোনো খরচ নেই।"
+    },
+    {
+      "de": "Das Ticket gibt es nur digital, zum Beispiel in einer App. Man kann es jeden Monat kündigen. Mein Arbeitgeber bezahlt sogar einen Teil davon. Ein Nachteil: Am Freitagabend sind die Regionalzüge oft sehr voll.",
+      "en": "The ticket is only available digitally, for example in an app. You can cancel it every month. My employer even pays part of it. One disadvantage: on Friday evenings the regional trains are often very full.",
+      "bn": "টিকিটটা শুধু ডিজিটাল, যেমন একটা অ্যাপে। প্রতি মাসে এটা বাতিল করা যায়। আমার নিয়োগকর্তা এমনকি এর একটা অংশের টাকা দেন। একটা অসুবিধা: শুক্রবার সন্ধ্যায় আঞ্চলিক ট্রেনগুলো প্রায়ই খুব ভিড় থাকে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "fahre"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "fast"
+      ],
+      "word": "fast",
+      "level": "A1",
+      "en": "almost",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Bus",
+        "Busse"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Bahn"
+      ],
+      "word": "Bahn",
+      "article": "die",
+      "level": "A1",
+      "en": "train; railway",
+      "bn": "ট্রেন; রেলপথ"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Preis"
+      ],
+      "word": "Preis",
+      "article": "der",
+      "level": "A1",
+      "en": "price",
+      "bn": "দাম"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "U-Bahnen"
+      ],
+      "word": "U-Bahn",
+      "article": "die",
+      "level": "A1",
+      "en": "underground, subway",
+      "bn": "পাতাল রেল, মেট্রো"
+    },
+    {
+      "forms": [
+        "Straßenbahnen"
+      ],
+      "word": "Straßenbahn",
+      "article": "die",
+      "level": "A1",
+      "en": "tram",
+      "bn": "ট্রাম"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "ganz"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "benutzen"
+      ],
+      "word": "benutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "inklusive"
+      ],
+      "word": "inklusive",
+      "level": "A2",
+      "en": "including",
+      "bn": "সহ"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Schwester"
+      ],
+      "word": "Schwester",
+      "article": "die",
+      "level": "A1",
+      "en": "sister",
+      "bn": "বোন"
+    },
+    {
+      "forms": [
+        "besuche"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "dauert"
+      ],
+      "word": "dauern",
+      "level": "A1",
+      "en": "to last, to take (time)",
+      "bn": "সময় লাগা"
+    },
+    {
+      "forms": [
+        "zwar"
+      ],
+      "word": "zwar",
+      "level": "B1",
+      "en": "admittedly, namely",
+      "bn": "অবশ্য, যদিও"
+    },
+    {
+      "forms": [
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "zweimal"
+      ],
+      "word": "zweimal",
+      "level": "A1",
+      "en": "twice",
+      "bn": "দুবার"
+    },
+    {
+      "forms": [
+        "umsteigen"
+      ],
+      "word": "umsteigen",
+      "level": "A1",
+      "en": "to change (trains, buses)",
+      "bn": "যানবাহন বদলানো"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "nichts"
+      ],
+      "word": "nichts",
+      "level": "A1",
+      "en": "nothing",
+      "bn": "কিছুই না"
+    },
+    {
+      "forms": [
+        "extra"
+      ],
+      "word": "extra",
+      "level": "B1",
+      "en": "extra, separately, on purpose",
+      "bn": "অতিরিক্ত, আলাদাভাবে, ইচ্ছে করে"
+    },
+    {
+      "forms": [
+        "Ticket"
+      ],
+      "word": "Ticket",
+      "article": "das",
+      "level": "A2",
+      "en": "ticket",
+      "bn": "টিকিট"
+    },
+    {
+      "forms": [
+        "digital"
+      ],
+      "word": "digital",
+      "level": "A2",
+      "en": "digital",
+      "bn": "ডিজিটাল"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "App"
+      ],
+      "word": "App",
+      "article": "die",
+      "level": "A2",
+      "en": "app",
+      "bn": "অ্যাপ"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "kündigen"
+      ],
+      "word": "kündigen",
+      "level": "A2",
+      "en": "quit (a job), cancel",
+      "bn": "চাকরি ছাড়া, বাতিল করা"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "sogar"
+      ],
+      "word": "sogar",
+      "level": "A2",
+      "en": "even",
+      "bn": "এমনকি"
+    },
+    {
+      "forms": [
+        "Teil"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "Nachteil"
+      ],
+      "word": "Nachteil",
+      "article": "der",
+      "level": "A2",
+      "en": "disadvantage",
+      "bn": "অসুবিধা"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "voll"
+      ],
+      "word": "voll",
+      "level": "A1",
+      "en": "full",
+      "bn": "ভর্তি, পূর্ণ"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was kann man mit dem Deutschlandticket benutzen?",
+      "options": [
+        "Nur Busse in einer Stadt",
+        "Den Nahverkehr in ganz Deutschland",
+        "Alle Züge, auch den ICE"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Local trains, buses, underground and trams throughout Germany.",
+        "bn": "সারা দেশের লোকাল পরিবহন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Der ICE ist im Ticket inklusive.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Fernzüge wie der ICE oder der IC sind aber nicht inklusive.\"",
+        "bn": "ICE অন্তর্ভুক্ত নয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie fährt der Autor nach Hamburg?",
+      "options": [
+        "Mit dem ICE",
+        "Mit Regionalzügen",
+        "Mit dem Auto"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"fahre ich deshalb mit Regionalzügen\"",
+        "bn": "আঞ্চলিক ট্রেনে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie bekommt man das Ticket?",
+      "options": [
+        "Am Schalter auf Papier",
+        "Nur digital, zum Beispiel in einer App",
+        "Beim Arbeitgeber"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Das Ticket gibt es nur digital\"",
+        "bn": "শুধু ডিজিটাল।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welchen Nachteil nennt der Autor?",
+      "options": [
+        "Das Ticket ist zu teuer.",
+        "Freitagabends sind die Züge sehr voll.",
+        "Man kann es nicht kündigen."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Freitagabend sind die Regionalzüge oft sehr voll.\"",
+        "bn": "শুক্রবার সন্ধ্যায় ভিড়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

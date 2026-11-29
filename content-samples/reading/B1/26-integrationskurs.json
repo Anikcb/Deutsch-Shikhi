@@ -1,0 +1,766 @@
+{
+  "slug": "integrationskurs",
+  "level": "B1",
+  "title": {
+    "en": "The integration course",
+    "bn": "ইন্টিগ্রেশন কোর্স"
+  },
+  "summary": {
+    "en": "A participant describes the course and the final test.",
+    "bn": "একজন অংশগ্রহণকারী কোর্স আর শেষ পরীক্ষার কথা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Als ich mit meinem Mann nach Deutschland kam, habe ich einen Integrationskurs besucht. Der Kurs besteht aus zwei Teilen: einem Sprachkurs mit 600 Stunden und einem Orientierungskurs mit 100 Stunden. Die Kosten waren für mich niedrig, weil der Staat den größten Teil bezahlt.",
+      "en": "When I came to Germany with my husband, I attended an integration course. The course has two parts: a language course of 600 hours and an orientation course of 100 hours. The costs were low for me because the state pays most of it.",
+      "bn": "স্বামীর সাথে জার্মানিতে আসার পর আমি একটা ইন্টিগ্রেশন কোর্স করেছিলাম। কোর্সের দুটি অংশ: ৬০০ ঘণ্টার ভাষা কোর্স আর ১০০ ঘণ্টার পরিচিতি কোর্স। আমার খরচ কম ছিল, কারণ বেশিরভাগ টাকা সরকার দেয়।"
+    },
+    {
+      "de": "Im Sprachkurs haben wir nicht nur Grammatik gelernt, sondern auch praktische Dinge: Wie schreibe ich eine E-Mail an die Schule? Was sage ich beim Arzt? Wie lese ich einen Mietvertrag? Im Orientierungskurs ging es um die deutsche Geschichte, die Demokratie und die Rechte, die alle Menschen in Deutschland haben – zum Beispiel die Gleichberechtigung von Mann und Frau.",
+      "en": "In the language course we learned not only grammar but also practical things: how do I write an email to the school? What do I say at the doctor's? How do I read a tenancy agreement? The orientation course was about German history, democracy and the rights that all people in Germany have – for example equal rights for men and women.",
+      "bn": "ভাষা কোর্সে আমরা শুধু ব্যাকরণ নয়, ব্যবহারিক বিষয়ও শিখেছি: স্কুলে কীভাবে ইমেইল লিখব? ডাক্তারের কাছে কী বলব? ভাড়ার চুক্তি কীভাবে পড়ব? পরিচিতি কোর্সে ছিল জার্মান ইতিহাস, গণতন্ত্র আর জার্মানিতে সবার যে অধিকার আছে তা – যেমন নারী-পুরুষের সমান অধিকার।"
+    },
+    {
+      "de": "Am Ende gab es zwei Prüfungen: den Deutschtest für Zuwanderer und den Test „Leben in Deutschland“. Ich habe das Niveau B1 erreicht. Das war wichtig für mich, denn mit B1 habe ich bessere Chancen auf dem Arbeitsmarkt. Heute arbeite ich in einer Apotheke.",
+      "en": "At the end there were two exams: the German test for immigrants and the \"Life in Germany\" test. I reached level B1. That was important for me, because with B1 I have better chances on the job market. Today I work in a pharmacy.",
+      "bn": "শেষে দুটি পরীক্ষা ছিল: অভিবাসীদের জন্য জার্মান পরীক্ষা আর „জার্মানিতে জীবন“ পরীক্ষা। আমি B1 স্তরে পৌঁছেছি। এটা আমার জন্য জরুরি ছিল, কারণ B1 থাকলে চাকরির বাজারে সুযোগ বেশি। এখন আমি একটা ফার্মেসিতে কাজ করি।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "kam"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "habe",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Integrationskurs"
+      ],
+      "word": "Integrationskurs",
+      "article": "der",
+      "level": "B1",
+      "en": "integration course",
+      "bn": "ইন্টিগ্রেশন কোর্স"
+    },
+    {
+      "forms": [
+        "besucht"
+      ],
+      "word": "besuchen",
+      "level": "A1",
+      "en": "to visit",
+      "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "Kurs"
+      ],
+      "word": "Kurs",
+      "article": "der",
+      "level": "A1",
+      "en": "course, class",
+      "bn": "কোর্স"
+    },
+    {
+      "forms": [
+        "besteht"
+      ],
+      "word": "bestehen",
+      "level": "A2",
+      "en": "pass (an exam)",
+      "bn": "পাস করা"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Teilen",
+        "Teil"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "Sprachkurs"
+      ],
+      "word": "Sprachkurs",
+      "article": "der",
+      "level": "A1",
+      "en": "language course",
+      "bn": "ভাষা কোর্স"
+    },
+    {
+      "forms": [
+        "Stunden"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Kosten"
+      ],
+      "word": "Kosten",
+      "article": "die",
+      "level": "A2",
+      "en": "costs",
+      "bn": "খরচ"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "niedrig"
+      ],
+      "word": "niedrig",
+      "level": "A2",
+      "en": "low",
+      "bn": "নিচু, কম"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "Staat"
+      ],
+      "word": "Staat",
+      "article": "der",
+      "level": "B1",
+      "en": "state",
+      "bn": "রাষ্ট্র"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Grammatik"
+      ],
+      "word": "Grammatik",
+      "article": "die",
+      "level": "A2",
+      "en": "grammar",
+      "bn": "ব্যাকরণ"
+    },
+    {
+      "forms": [
+        "gelernt"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "sondern"
+      ],
+      "word": "sondern",
+      "level": "A2",
+      "en": "but (rather)",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "praktische"
+      ],
+      "word": "praktisch",
+      "level": "A2",
+      "en": "practical, handy",
+      "bn": "কাজের, সুবিধাজনক"
+    },
+    {
+      "forms": [
+        "Dinge"
+      ],
+      "word": "Ding",
+      "article": "das",
+      "level": "A2",
+      "en": "thing",
+      "bn": "জিনিস"
+    },
+    {
+      "forms": [
+        "Wie"
+      ],
+      "word": "wie",
+      "level": "A1",
+      "en": "how; as, like",
+      "bn": "কীভাবে, কেমন; মতো"
+    },
+    {
+      "forms": [
+        "schreibe"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "E-Mail"
+      ],
+      "word": "E-Mail",
+      "article": "die",
+      "level": "A1",
+      "en": "e-mail",
+      "bn": "ই-মেইল"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Schule"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "Was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "sage"
+      ],
+      "word": "sagen",
+      "level": "A1",
+      "en": "to say",
+      "bn": "বলা"
+    },
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "word": "Arzt",
+      "article": "der",
+      "level": "A1",
+      "en": "doctor (male)",
+      "bn": "ডাক্তার (পুরুষ)"
+    },
+    {
+      "forms": [
+        "lese"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "ging"
+      ],
+      "word": "gehen",
+      "level": "A1",
+      "en": "to go",
+      "bn": "যাওয়া, হাঁটা"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Geschichte"
+      ],
+      "word": "Geschichte",
+      "article": "die",
+      "level": "A2",
+      "en": "history; story",
+      "bn": "ইতিহাস; গল্প"
+    },
+    {
+      "forms": [
+        "Demokratie"
+      ],
+      "word": "Demokratie",
+      "article": "die",
+      "level": "B1",
+      "en": "democracy",
+      "bn": "গণতন্ত্র"
+    },
+    {
+      "forms": [
+        "Rechte"
+      ],
+      "word": "Recht",
+      "article": "das",
+      "level": "A2",
+      "en": "right; law",
+      "bn": "অধিকার; আইন"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Gleichberechtigung"
+      ],
+      "word": "Gleichberechtigung",
+      "article": "die",
+      "level": "A2",
+      "en": "equal rights",
+      "bn": "সমান অধিকার"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "gab"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Prüfungen"
+      ],
+      "word": "Prüfung",
+      "article": "die",
+      "level": "A1",
+      "en": "exam",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "Test"
+      ],
+      "word": "Test",
+      "article": "der",
+      "level": "A2",
+      "en": "test",
+      "bn": "পরীক্ষা"
+    },
+    {
+      "forms": [
+        "Leben"
+      ],
+      "word": "Leben",
+      "article": "das",
+      "level": "A1",
+      "en": "life",
+      "bn": "জীবন"
+    },
+    {
+      "forms": [
+        "Niveau"
+      ],
+      "word": "Niveau",
+      "article": "das",
+      "level": "A2",
+      "en": "level",
+      "bn": "স্তর, মান"
+    },
+    {
+      "forms": [
+        "erreicht"
+      ],
+      "word": "erreichen",
+      "level": "A1",
+      "en": "to reach; to achieve",
+      "bn": "পৌঁছানো; অর্জন করা"
+    },
+    {
+      "forms": [
+        "wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "denn"
+      ],
+      "word": "denn",
+      "level": "A2",
+      "en": "because, for",
+      "bn": "কেননা"
+    },
+    {
+      "forms": [
+        "bessere"
+      ],
+      "word": "besser",
+      "level": "A1",
+      "en": "better",
+      "bn": "আরও ভালো"
+    },
+    {
+      "forms": [
+        "Chancen"
+      ],
+      "word": "Chance",
+      "article": "die",
+      "level": "A2",
+      "en": "chance, opportunity",
+      "bn": "সুযোগ"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "Arbeitsmarkt"
+      ],
+      "word": "Arbeitsmarkt",
+      "article": "der",
+      "level": "B1",
+      "en": "job market, labour market",
+      "bn": "চাকরির বাজার, শ্রমবাজার"
+    },
+    {
+      "forms": [
+        "Heute"
+      ],
+      "word": "heute",
+      "level": "A1",
+      "en": "today",
+      "bn": "আজ"
+    },
+    {
+      "forms": [
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Apotheke"
+      ],
+      "word": "Apotheke",
+      "article": "die",
+      "level": "A1",
+      "en": "pharmacy",
+      "bn": "ওষুধের দোকান, ফার্মেসি"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie viele Stunden hat der Sprachkurs?",
+      "options": [
+        "100",
+        "600",
+        "700"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"einem Sprachkurs mit 600 Stunden\"",
+        "bn": "৬০০ ঘণ্টা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer bezahlt den größten Teil des Kurses?",
+      "options": [
+        "Die Teilnehmerin",
+        "Der Staat",
+        "Der Arbeitgeber"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"weil der Staat den größten Teil bezahlt\"",
+        "bn": "সরকার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Worum ging es im Orientierungskurs?",
+      "options": [
+        "Um Grammatik",
+        "Um Geschichte, Demokratie und Rechte",
+        "Um Kochen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"um die deutsche Geschichte, die Demokratie und die Rechte\"",
+        "bn": "ইতিহাস, গণতন্ত্র আর অধিকার।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Autorin hat das Niveau A2 erreicht.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich habe das Niveau B1 erreicht.\"",
+        "bn": "B1 স্তরে পৌঁছেছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo arbeitet sie heute?",
+      "options": [
+        "In einer Schule",
+        "In einer Apotheke",
+        "In einem Krankenhaus"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Heute arbeite ich in einer Apotheke.\"",
+        "bn": "ফার্মেসিতে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "slug": "nachbarschaftshilfe",
+  "level": "B1",
+  "title": {
+    "en": "Neighbourhood help",
+    "bn": "প্রতিবেশীদের সহায়তা"
+  },
+  "summary": {
+    "en": "A notice in a stairwell offering and asking for help.",
+    "bn": "সিঁড়িঘরে সাহায্যের প্রস্তাব আর অনুরোধ নিয়ে একটি নোটিস।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Liebe Nachbarinnen und Nachbarn,",
+      "en": "Dear neighbours,",
+      "bn": "প্রিয় প্রতিবেশীগণ,"
+    },
+    {
+      "de": "in unserem Haus wohnen 24 Parteien, aber viele kennen sich kaum. Das möchten wir ändern! Ab sofort hängt hier im Eingang eine Tafel. Dort können Sie schreiben, wobei Sie Hilfe brauchen oder was Sie anbieten können.",
+      "en": "24 households live in our building, but many hardly know each other. We'd like to change that! From now on there is a board here in the entrance. There you can write what you need help with or what you can offer.",
+      "bn": "আমাদের বাড়িতে ২৪টি পরিবার থাকে, কিন্তু অনেকে একে অপরকে প্রায় চেনেই না। আমরা এটা বদলাতে চাই! এখন থেকে প্রবেশপথে একটা বোর্ড ঝোলানো থাকবে। সেখানে লিখতে পারেন কোন কাজে সাহায্য দরকার বা আপনি কী দিতে পারেন।"
+    },
+    {
+      "de": "Ein paar Beispiele: Frau Lehmann (2. Stock) ist 84 Jahre alt und sucht jemanden, der einmal pro Woche für sie einkauft. Familie Chowdhury (EG) bietet Nachhilfe in Mathe und Englisch an. Herr Yilmaz (4. Stock) leiht gern seine Bohrmaschine und seine Leiter aus.",
+      "en": "A few examples: Mrs Lehmann (2nd floor) is 84 years old and is looking for someone to do her shopping once a week. The Chowdhury family (ground floor) offers tutoring in maths and English. Mr Yilmaz (4th floor) is happy to lend his drill and his ladder.",
+      "bn": "কিছু উদাহরণ: ফ্রাউ লেমান (তিনতলা) ৮৪ বছর বয়সী, সপ্তাহে একবার তাঁর জন্য বাজার করে দেবে এমন কাউকে খুঁজছেন। চৌধুরী পরিবার (নিচতলা) গণিত আর ইংরেজির প্রাইভেট পড়ান। হের ইলমাজ (পাঁচতলা) খুশি মনে তাঁর ড্রিল মেশিন আর মই ধার দেন।"
+    },
+    {
+      "de": "Außerdem laden wir alle herzlich zu einem Hoffest am Samstag, dem 6. Juni, ab 15 Uhr ein. Jeder bringt etwas zu essen mit. Wir freuen uns auf Sie!\nIhre Hausgemeinschaft",
+      "en": "We also warmly invite everyone to a courtyard party on Saturday 6 June from 3 pm. Everyone brings something to eat. We look forward to seeing you!\nYour house community",
+      "bn": "এছাড়া শনিবার, ৬ জুন, বিকেল ৩টা থেকে উঠোনে একটা উৎসবে সবাইকে আন্তরিক আমন্ত্রণ। প্রত্যেকে কিছু খাবার নিয়ে আসবেন। আপনাদের অপেক্ষায় রইলাম!\nআপনাদের বাড়ির সমাজ"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "Nachbarinnen"
+      ],
+      "word": "Nachbarin",
+      "article": "die",
+      "level": "A1",
+      "en": "neighbour (female)",
+      "bn": "প্রতিবেশী (নারী)"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Nachbarn"
+      ],
+      "word": "Nachbar",
+      "article": "der",
+      "level": "A1",
+      "en": "neighbour (male)",
+      "bn": "প্রতিবেশী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Haus"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    },
+    {
+      "forms": [
+        "wohnen"
+      ],
+      "word": "wohnen",
+      "level": "A1",
+      "en": "to live (reside)",
+      "bn": "বাস করা, থাকা"
+    },
+    {
+      "forms": [
+        "Parteien"
+      ],
+      "word": "Partei",
+      "article": "die",
+      "level": "B1",
+      "en": "political party",
+      "bn": "রাজনৈতিক দল"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "kennen"
+      ],
+      "word": "kennen",
+      "level": "A1",
+      "en": "to know (a person, a place)",
+      "bn": "চেনা"
+    },
+    {
+      "forms": [
+        "kaum"
+      ],
+      "word": "kaum",
+      "level": "A2",
+      "en": "hardly",
+      "bn": "খুব কমই"
+    },
+    {
+      "forms": [
+        "möchten"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "ändern"
+      ],
+      "word": "sich ändern",
+      "level": "A2",
+      "en": "to change",
+      "bn": "বদলে যাওয়া"
+    },
+    {
+      "forms": [
+        "Ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "sofort"
+      ],
+      "word": "sofort",
+      "level": "A2",
+      "en": "immediately",
+      "bn": "এখনই, সঙ্গে সঙ্গে"
+    },
+    {
+      "forms": [
+        "hängt"
+      ],
+      "word": "hängen",
+      "level": "A1",
+      "en": "to hang",
+      "bn": "ঝোলানো, ঝুলে থাকা"
+    },
+    {
+      "forms": [
+        "hier"
+      ],
+      "word": "hier",
+      "level": "A1",
+      "en": "here",
+      "bn": "এখানে"
+    },
+    {
+      "forms": [
+        "Eingang"
+      ],
+      "word": "Eingang",
+      "article": "der",
+      "level": "A2",
+      "en": "entrance",
+      "bn": "প্রবেশপথ"
+    },
+    {
+      "forms": [
+        "Tafel"
+      ],
+      "word": "Tafel",
+      "article": "die",
+      "level": "A1",
+      "en": "board, blackboard; bar (of chocolate)",
+      "bn": "ব্ল্যাকবোর্ড; (চকলেটের) বার"
+    },
+    {
+      "forms": [
+        "Dort"
+      ],
+      "word": "dort",
+      "level": "A1",
+      "en": "there",
+      "bn": "সেখানে"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "schreiben"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "Hilfe"
+      ],
+      "word": "Hilfe",
+      "article": "die",
+      "level": "A1",
+      "en": "help",
+      "bn": "সাহায্য"
+    },
+    {
+      "forms": [
+        "brauchen"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "anbieten"
+      ],
+      "word": "anbieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "প্রস্তাব দেওয়া"
+    },
+    {
+      "forms": [
+        "Beispiele"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "Stock"
+      ],
+      "word": "Stock",
+      "article": "der",
+      "level": "A1",
+      "en": "floor, storey",
+      "bn": "তলা"
+    },
+    {
+      "forms": [
+        "Jahre"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "alt"
+      ],
+      "word": "alt",
+      "level": "A1",
+      "en": "old",
+      "bn": "পুরোনো, বয়স্ক"
+    },
+    {
+      "forms": [
+        "sucht"
+      ],
+      "word": "suchen",
+      "level": "A1",
+      "en": "to look for, to search",
+      "bn": "খোঁজা"
+    },
+    {
+      "forms": [
+        "einmal"
+      ],
+      "word": "einmal",
+      "level": "A1",
+      "en": "once",
+      "bn": "একবার"
+    },
+    {
+      "forms": [
+        "pro"
+      ],
+      "word": "pro",
+      "level": "A1",
+      "en": "per",
+      "bn": "প্রতি"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Familie"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "bietet"
+      ],
+      "word": "bieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "দেওয়া, প্রস্তাব করা"
+    },
+    {
+      "forms": [
+        "Nachhilfe"
+      ],
+      "word": "Nachhilfe",
+      "article": "die",
+      "level": "B1",
+      "en": "tutoring",
+      "bn": "প্রাইভেট পড়া, টিউশন"
+    },
+    {
+      "forms": [
+        "Englisch"
+      ],
+      "word": "Englisch",
+      "article": "das",
+      "level": "A1",
+      "en": "English (language)",
+      "bn": "ইংরেজি ভাষা"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "leiht"
+      ],
+      "word": "leihen",
+      "level": "A2",
+      "en": "to lend; to borrow",
+      "bn": "ধার দেওয়া; ধার নেওয়া"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "Leiter"
+      ],
+      "word": "Leiter",
+      "article": "die",
+      "level": "A2",
+      "en": "ladder",
+      "bn": "মই"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "herzlich"
+      ],
+      "word": "herzlich",
+      "level": "A2",
+      "en": "warm, cordial",
+      "bn": "আন্তরিক"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Samstag"
+      ],
+      "word": "Samstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Saturday",
+      "bn": "শনিবার"
+    },
+    {
+      "forms": [
+        "Juni"
+      ],
+      "word": "Juni",
+      "article": "der",
+      "level": "A1",
+      "en": "June",
+      "bn": "জুন"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "Jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "bringt"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "essen"
+      ],
+      "word": "essen",
+      "level": "A1",
+      "en": "to eat",
+      "bn": "খাওয়া"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "freuen"
+      ],
+      "word": "sich freuen",
+      "level": "A2",
+      "en": "be happy, be pleased, rejoice",
+      "bn": "খুশি হওয়া"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was ist das Problem im Haus?",
+      "options": [
+        "Es ist zu laut.",
+        "Viele Nachbarn kennen sich kaum.",
+        "Es gibt keinen Aufzug."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"viele kennen sich kaum\"",
+        "bn": "অনেকে একে অপরকে চেনে না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was hängt jetzt im Eingang?",
+      "options": [
+        "Ein Putzplan",
+        "Eine Tafel für Hilfe und Angebote",
+        "Ein Briefkasten"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine Tafel … wobei Sie Hilfe brauchen oder was Sie anbieten können\"",
+        "bn": "সাহায্য আর প্রস্তাবের বোর্ড।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was braucht Frau Lehmann?",
+      "options": [
+        "Nachhilfe",
+        "Jemanden, der für sie einkauft",
+        "Eine Leiter"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"sucht jemanden, der einmal pro Woche für sie einkauft\"",
+        "bn": "বাজার করে দেওয়ার লোক।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Familie Chowdhury sucht Nachhilfe für ihre Kinder.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "They offer tutoring (\"bietet Nachhilfe … an\").",
+        "bn": "তারা প্রাইভেট পড়ান।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was soll man zum Hoffest mitbringen?",
+      "options": [
+        "Geld",
+        "Etwas zu essen",
+        "Eine Bohrmaschine"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Jeder bringt etwas zu essen mit.\"",
+        "bn": "কিছু খাবার।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

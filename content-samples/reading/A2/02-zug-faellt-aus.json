@@ -1,0 +1,422 @@
+{
+  "slug": "zug-faellt-aus",
+  "level": "A2",
+  "title": {
+    "en": "Train cancelled",
+    "bn": "ট্রেন বাতিল"
+  },
+  "summary": {
+    "en": "A notice on the platform about a cancelled train and the replacement bus.",
+    "bn": "ট্রেন বাতিল আর বিকল্প বাসের বিষয়ে প্ল্যাটফর্মের একটি নোটিস।"
+  },
+  "textType": "notice",
+  "paragraphs": [
+    {
+      "de": "Information für unsere Fahrgäste",
+      "en": "Information for our passengers",
+      "bn": "আমাদের যাত্রীদের জন্য তথ্য"
+    },
+    {
+      "de": "Wegen Bauarbeiten fällt der Regionalexpress RE 4 zwischen Bielefeld und Herford vom 3. bis 7. März aus.",
+      "en": "Because of construction work, the RE 4 regional express between Bielefeld and Herford is cancelled from 3 to 7 March.",
+      "bn": "নির্মাণকাজের কারণে ৩ থেকে ৭ মার্চ পর্যন্ত বিলেফেল্ড আর হেরফোর্ডের মধ্যে RE 4 আঞ্চলিক এক্সপ্রেস চলবে না।"
+    },
+    {
+      "de": "Bitte benutzen Sie den Ersatzbus. Er fährt alle 30 Minuten vor dem Bahnhof ab, Haltestelle B. Die Fahrt dauert etwa 20 Minuten länger.",
+      "en": "Please use the replacement bus. It leaves every 30 minutes in front of the station, stop B. The journey takes about 20 minutes longer.",
+      "bn": "অনুগ্রহ করে বিকল্প বাস ব্যবহার করুন। এটা প্রতি ৩০ মিনিটে স্টেশনের সামনে থেকে ছাড়ে, স্টপ B। যাত্রায় প্রায় ২০ মিনিট বেশি সময় লাগবে।"
+    },
+    {
+      "de": "Fahrräder können im Bus leider nicht mitgenommen werden. Ihre Fahrkarte ist auch im Bus gültig.",
+      "en": "Unfortunately bicycles cannot be taken on the bus. Your ticket is also valid on the bus.",
+      "bn": "দুঃখিত, বাসে সাইকেল নেওয়া যাবে না। আপনার টিকিট বাসেও চলবে।"
+    },
+    {
+      "de": "Wir bitten um Ihr Verständnis.",
+      "en": "We ask for your understanding.",
+      "bn": "আপনাদের সহযোগিতা কামনা করছি।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Information"
+      ],
+      "word": "Information",
+      "article": "die",
+      "level": "A1",
+      "en": "information",
+      "bn": "তথ্য"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wegen"
+      ],
+      "word": "wegen",
+      "level": "A2",
+      "en": "because of",
+      "bn": "কারণে"
+    },
+    {
+      "forms": [
+        "fällt"
+      ],
+      "word": "fallen",
+      "level": "A2",
+      "en": "to fall",
+      "bn": "পড়ে যাওয়া"
+    },
+    {
+      "forms": [
+        "zwischen"
+      ],
+      "word": "zwischen",
+      "level": "A1",
+      "en": "between",
+      "bn": "মাঝে, মধ্যে"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "März"
+      ],
+      "word": "März",
+      "article": "der",
+      "level": "A1",
+      "en": "March",
+      "bn": "মার্চ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "benutzen"
+      ],
+      "word": "benutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "fährt"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Minuten"
+      ],
+      "word": "Minute",
+      "article": "die",
+      "level": "A1",
+      "en": "minute",
+      "bn": "মিনিট"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Bahnhof"
+      ],
+      "word": "Bahnhof",
+      "article": "der",
+      "level": "A1",
+      "en": "train station",
+      "bn": "রেলস্টেশন"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Haltestelle"
+      ],
+      "word": "Haltestelle",
+      "article": "die",
+      "level": "A1",
+      "en": "stop (bus, tram)",
+      "bn": "বাস বা ট্রামের স্টপ"
+    },
+    {
+      "forms": [
+        "Fahrt"
+      ],
+      "word": "Fahrt",
+      "article": "die",
+      "level": "A1",
+      "en": "ride, journey",
+      "bn": "যাত্রা"
+    },
+    {
+      "forms": [
+        "dauert"
+      ],
+      "word": "dauern",
+      "level": "A1",
+      "en": "to last, to take (time)",
+      "bn": "সময় লাগা"
+    },
+    {
+      "forms": [
+        "etwa"
+      ],
+      "word": "etwa",
+      "level": "A2",
+      "en": "about, approximately",
+      "bn": "প্রায়"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "Bus"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "leider"
+      ],
+      "word": "leider",
+      "level": "A1",
+      "en": "unfortunately",
+      "bn": "দুর্ভাগ্যবশত"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mitgenommen"
+      ],
+      "word": "mitnehmen",
+      "level": "A1",
+      "en": "to take along",
+      "bn": "সাথে নেওয়া"
+    },
+    {
+      "forms": [
+        "werden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Fahrkarte"
+      ],
+      "word": "Fahrkarte",
+      "article": "die",
+      "level": "A1",
+      "en": "ticket (for transport)",
+      "bn": "টিকিট"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "gültig"
+      ],
+      "word": "gültig",
+      "level": "A2",
+      "en": "valid",
+      "bn": "বৈধ"
+    },
+    {
+      "forms": [
+        "bitten"
+      ],
+      "word": "bitten",
+      "level": "A2",
+      "en": "to ask (for), to request",
+      "bn": "অনুরোধ করা"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Verständnis"
+      ],
+      "word": "Verständnis",
+      "article": "das",
+      "level": "A2",
+      "en": "understanding (noun)",
+      "bn": "বোঝাপড়া, সহানুভূতি"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum fährt der Zug nicht?",
+      "options": [
+        "Es gibt einen Streik.",
+        "Es gibt Bauarbeiten.",
+        "Das Wetter ist schlecht."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wegen Bauarbeiten fällt der Regionalexpress … aus.\"",
+        "bn": "নির্মাণকাজের কারণে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange fährt der Zug nicht?",
+      "options": [
+        "Einen Tag",
+        "Fünf Tage",
+        "Einen Monat"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "From 3 to 7 March: five days.",
+        "bn": "৩ থেকে ৭ মার্চ: পাঁচ দিন।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wo fährt der Ersatzbus ab?",
+      "options": [
+        "Vor dem Bahnhof, Haltestelle B",
+        "Am Gleis 4",
+        "In Herford"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Er fährt alle 30 Minuten vor dem Bahnhof ab, Haltestelle B.\"",
+        "bn": "স্টেশনের সামনে, স্টপ B।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Man braucht für den Bus eine neue Fahrkarte.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ihre Fahrkarte ist auch im Bus gültig.\"",
+        "bn": "আগের টিকিটই বাসে চলবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Kann man sein Fahrrad mitnehmen?",
+      "options": [
+        "Ja, im Bus.",
+        "Nein.",
+        "Nur am Wochenende."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Fahrräder können im Bus leider nicht mitgenommen werden.\"",
+        "bn": "বাসে সাইকেল নেওয়া যাবে না।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "slug": "wohnung-kuendigen",
+  "level": "B1",
+  "title": {
+    "en": "Giving notice on a flat",
+    "bn": "বাসা ছাড়ার নোটিস"
+  },
+  "summary": {
+    "en": "A tenant gives notice and asks about the handover.",
+    "bn": "একজন ভাড়াটে বাসা ছাড়ার নোটিস দেন আর হস্তান্তর নিয়ে জানতে চান।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Sehr geehrter Herr Wolf,",
+      "en": "Dear Mr Wolf,",
+      "bn": "সম্মানিত হের ভল্ফ,"
+    },
+    {
+      "de": "hiermit kündige ich meinen Mietvertrag für die Wohnung in der Bergstraße 21, 3. Stock, fristgerecht zum 31. August. Ich habe eine neue Stelle in München gefunden und ziehe deshalb um.",
+      "en": "I hereby give notice on my tenancy agreement for the flat at Bergstraße 21, 3rd floor, with the proper notice period, effective 31 August. I have found a new job in Munich and am therefore moving.",
+      "bn": "এর মাধ্যমে আমি বের্গস্ট্রাসে ২১, চারতলার বাসার ভাড়ার চুক্তি নিয়ম অনুযায়ী ৩১ আগস্ট থেকে বাতিল করছি। মিউনিখে নতুন চাকরি পেয়েছি, তাই বাসা বদলাচ্ছি।"
+    },
+    {
+      "de": "Die Kündigungsfrist beträgt laut Vertrag drei Monate. Falls Sie früher einen Nachmieter finden, würde ich auch schon Ende Juli ausziehen. Gern zeige ich Interessenten die Wohnung nach Absprache.",
+      "en": "According to the contract the notice period is three months. If you find a new tenant earlier, I would also move out at the end of July. I'd be happy to show the flat to interested people by arrangement.",
+      "bn": "চুক্তি অনুযায়ী নোটিসের সময় তিন মাস। আপনি আগে নতুন ভাড়াটে পেলে আমি জুলাইয়ের শেষেও বের হয়ে যেতে পারি। আলোচনা করে আগ্রহীদের বাসা দেখাতে আমি খুশি।"
+    },
+    {
+      "de": "Bitte teilen Sie mir einen Termin für die Wohnungsübergabe mit. Ich möchte Sie außerdem bitten, mir die Kaution von 1.200 Euro nach der Übergabe auf mein Konto zu überweisen. Die Wände habe ich bereits frisch gestrichen.",
+      "en": "Please let me know a date for the flat handover. I would also like to ask you to transfer the deposit of 1,200 euros to my account after the handover. I have already freshly painted the walls.",
+      "bn": "অনুগ্রহ করে বাসা হস্তান্তরের একটা তারিখ জানাবেন। এছাড়া অনুরোধ করছি, হস্তান্তরের পর ১,২০০ ইউরো জামানতের টাকা আমার অ্যাকাউন্টে পাঠিয়ে দেবেন। দেয়ালগুলো আমি ইতিমধ্যে নতুন করে রং করেছি।"
+    },
+    {
+      "de": "Mit freundlichen Grüßen\nMehedi Hasan",
+      "en": "Kind regards\nMehedi Hasan",
+      "bn": "শুভেচ্ছান্তে\nমেহেদী হাসান"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "geehrter"
+      ],
+      "word": "geehrt",
+      "level": "A2",
+      "en": "honoured, dear (in letters)",
+      "bn": "সম্মানিত (চিঠিতে)"
+    },
+    {
+      "forms": [
+        "Herr"
+      ],
+      "word": "Herr",
+      "article": "der",
+      "level": "A1",
+      "en": "Mr.; gentleman",
+      "bn": "জনাব; ভদ্রলোক"
+    },
+    {
+      "forms": [
+        "kündige"
+      ],
+      "word": "kündigen",
+      "level": "A2",
+      "en": "quit (a job), cancel",
+      "bn": "চাকরি ছাড়া, বাতিল করা"
+    },
+    {
+      "forms": [
+        "meinen"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Wohnung"
+      ],
+      "word": "Wohnung",
+      "article": "die",
+      "level": "A1",
+      "en": "flat, apartment",
+      "bn": "ফ্ল্যাট, বাসা"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Stock"
+      ],
+      "word": "Stock",
+      "article": "der",
+      "level": "A1",
+      "en": "floor, storey",
+      "bn": "তলা"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "August"
+      ],
+      "word": "August",
+      "article": "der",
+      "level": "A1",
+      "en": "August",
+      "bn": "আগস্ট"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "neue"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "gefunden",
+        "finden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "ziehe"
+      ],
+      "word": "ziehen",
+      "level": "A2",
+      "en": "to pull; to move",
+      "bn": "টানা; সরে যাওয়া"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "beträgt"
+      ],
+      "word": "betragen",
+      "level": "B1",
+      "en": "to amount to",
+      "bn": "পরিমাণ হওয়া"
+    },
+    {
+      "forms": [
+        "laut"
+      ],
+      "word": "laut",
+      "level": "A1",
+      "en": "loud",
+      "bn": "জোরে, উচ্চ শব্দের"
+    },
+    {
+      "forms": [
+        "Vertrag"
+      ],
+      "word": "Vertrag",
+      "article": "der",
+      "level": "A1",
+      "en": "contract",
+      "bn": "চুক্তি"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "Monate"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "Falls"
+      ],
+      "word": "falls",
+      "level": "A2",
+      "en": "in case, if",
+      "bn": "যদি, যদি এমন হয়"
+    },
+    {
+      "forms": [
+        "früher"
+      ],
+      "word": "früher",
+      "level": "A2",
+      "en": "earlier, in the past",
+      "bn": "আগে, অতীতে"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "Ende"
+      ],
+      "word": "Ende",
+      "article": "das",
+      "level": "A1",
+      "en": "end",
+      "bn": "শেষ"
+    },
+    {
+      "forms": [
+        "Juli"
+      ],
+      "word": "Juli",
+      "article": "der",
+      "level": "A1",
+      "en": "July",
+      "bn": "জুলাই"
+    },
+    {
+      "forms": [
+        "ausziehen"
+      ],
+      "word": "ausziehen",
+      "level": "A1",
+      "en": "to take off (clothes); to move out",
+      "bn": "(কাপড়) খোলা; বাসা ছেড়ে দেওয়া"
+    },
+    {
+      "forms": [
+        "Gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "zeige"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "Interessenten"
+      ],
+      "word": "Interessent",
+      "article": "der",
+      "level": "A1",
+      "en": "interested person (e.g. for a flat)",
+      "bn": "আগ্রহী ব্যক্তি"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "teilen"
+      ],
+      "word": "teilen",
+      "level": "A1",
+      "en": "to share; to divide",
+      "bn": "ভাগ করা, শেয়ার করা"
+    },
+    {
+      "forms": [
+        "Termin"
+      ],
+      "word": "Termin",
+      "article": "der",
+      "level": "A1",
+      "en": "appointment",
+      "bn": "অ্যাপয়েন্টমেন্ট, নির্ধারিত সময়"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "möchte"
+      ],
+      "word": "möchten",
+      "level": "A1",
+      "en": "would like (to)",
+      "bn": "চাওয়া (ভদ্রভাবে)"
+    },
+    {
+      "forms": [
+        "außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "bitten"
+      ],
+      "word": "bitten",
+      "level": "A2",
+      "en": "to ask (for), to request",
+      "bn": "অনুরোধ করা"
+    },
+    {
+      "forms": [
+        "Kaution"
+      ],
+      "word": "Kaution",
+      "article": "die",
+      "level": "A1",
+      "en": "deposit",
+      "bn": "জামানত"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Konto"
+      ],
+      "word": "Konto",
+      "article": "das",
+      "level": "A2",
+      "en": "account",
+      "bn": "অ্যাকাউন্ট, হিসাব"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "überweisen"
+      ],
+      "word": "überweisen",
+      "level": "A2",
+      "en": "to transfer (money)",
+      "bn": "(টাকা) পাঠানো, ট্রান্সফার করা"
+    },
+    {
+      "forms": [
+        "Wände"
+      ],
+      "word": "Wand",
+      "article": "die",
+      "level": "A1",
+      "en": "wall",
+      "bn": "দেয়াল"
+    },
+    {
+      "forms": [
+        "bereits"
+      ],
+      "word": "bereits",
+      "level": "A2",
+      "en": "already",
+      "bn": "ইতিমধ্যে"
+    },
+    {
+      "forms": [
+        "frisch"
+      ],
+      "word": "frisch",
+      "level": "A1",
+      "en": "fresh",
+      "bn": "তাজা"
+    },
+    {
+      "forms": [
+        "freundlichen"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "Grüßen"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum kündigt Herr Hasan?",
+      "options": [
+        "Die Wohnung ist zu teuer.",
+        "Er hat eine neue Stelle in München.",
+        "Er hat Streit mit den Nachbarn."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich habe eine neue Stelle in München gefunden\"",
+        "bn": "মিউনিখে নতুন চাকরি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange ist die Kündigungsfrist?",
+      "options": [
+        "Ein Monat",
+        "Drei Monate",
+        "Sechs Monate"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Kündigungsfrist beträgt laut Vertrag drei Monate.\"",
+        "bn": "তিন মাস।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann könnte er früher ausziehen?",
+      "options": [
+        "Wenn der Vermieter einen Nachmieter findet",
+        "Wenn er die Kaution bekommt",
+        "Nie"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Falls Sie früher einen Nachmieter finden\"",
+        "bn": "নতুন ভাড়াটে পাওয়া গেলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was möchte er nach der Übergabe?",
+      "options": [
+        "Die Kaution zurück",
+        "Einen neuen Vertrag",
+        "Die Möbel"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"die Kaution von 1.200 Euro … zu überweisen\"",
+        "bn": "জামানতের টাকা ফেরত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Herr Hasan muss die Wände noch streichen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Die Wände habe ich bereits frisch gestrichen.\"",
+        "bn": "আগেই রং করেছেন।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

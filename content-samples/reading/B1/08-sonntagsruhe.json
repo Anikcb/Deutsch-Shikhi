@@ -1,0 +1,756 @@
+{
+  "slug": "sonntagsruhe",
+  "level": "B1",
+  "title": {
+    "en": "Sunday rest",
+    "bn": "রবিবারের বিশ্রাম"
+  },
+  "summary": {
+    "en": "Why Germany is so quiet on Sundays.",
+    "bn": "রবিবারে জার্মানি কেন এত শান্ত।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Viele Menschen aus dem Ausland wundern sich über den Sonntag in Deutschland. Die meisten Geschäfte und Supermärkte sind geschlossen, und es ist überall sehr ruhig. Das ist im Gesetz geregelt: Der Sonntag ist ein Ruhetag.",
+      "en": "Many people from abroad are surprised by Sunday in Germany. Most shops and supermarkets are closed and it is very quiet everywhere. This is regulated by law: Sunday is a day of rest.",
+      "bn": "বিদেশ থেকে আসা অনেকে জার্মানির রবিবার দেখে অবাক হয়। বেশিরভাগ দোকান আর সুপারমার্কেট বন্ধ থাকে, আর সব জায়গায় খুব শান্ত। এটা আইনে নির্ধারিত: রবিবার বিশ্রামের দিন।"
+    },
+    {
+      "de": "Am Sonntag soll man keinen Lärm machen. Rasenmähen, Bohren oder laute Musik sind in vielen Häusern verboten. Auch Glas zum Container bringen sollte man an diesem Tag nicht. Wer sich nicht an die Regeln hält, bekommt schnell Ärger mit den Nachbarn.",
+      "en": "On Sunday you should not make noise. Mowing the lawn, drilling or loud music are forbidden in many buildings. You shouldn't take glass to the bottle bank on that day either. Anyone who doesn't follow the rules quickly gets into trouble with the neighbours.",
+      "bn": "রবিবারে শব্দ করা উচিত নয়। অনেক বাড়িতে ঘাস কাটা, ড্রিল করা বা জোরে গান বাজানো নিষেধ। এদিন কাচ কন্টেইনারে ফেলাও উচিত নয়। যারা নিয়ম মানে না, তারা দ্রুত প্রতিবেশীদের সাথে ঝামেলায় পড়ে।"
+    },
+    {
+      "de": "Es gibt aber Ausnahmen: Bäckereien dürfen am Morgen ein paar Stunden öffnen, und Geschäfte an Bahnhöfen und Tankstellen sind oft offen. Restaurants, Museen und Kinos haben am Sonntag natürlich geöffnet. Viele Familien nutzen den Tag für Spaziergänge, Ausflüge oder Besuche bei Freunden. Mir gefällt das inzwischen sehr.",
+      "en": "But there are exceptions: bakeries may open for a few hours in the morning, and shops at stations and petrol stations are often open. Restaurants, museums and cinemas are of course open on Sunday. Many families use the day for walks, trips or visiting friends. I have come to like it very much.",
+      "bn": "তবে ব্যতিক্রম আছে: বেকারি সকালে কয়েক ঘণ্টা খোলা রাখতে পারে, আর স্টেশন ও পেট্রল পাম্পের দোকান প্রায়ই খোলা থাকে। রেস্তোরাঁ, জাদুঘর আর সিনেমা হল অবশ্যই রবিবারে খোলা। অনেক পরিবার দিনটা হাঁটা, বেড়ানো বা বন্ধুদের বাসায় যাওয়ার জন্য কাজে লাগায়। এখন আমার এটা খুব ভালো লাগে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "aus"
+      ],
+      "word": "aus",
+      "level": "A1",
+      "en": "from; out of",
+      "bn": "থেকে; ভেতর থেকে বাইরে"
+    },
+    {
+      "forms": [
+        "Ausland"
+      ],
+      "word": "Ausland",
+      "article": "das",
+      "level": "A2",
+      "en": "abroad, foreign countries",
+      "bn": "বিদেশ"
+    },
+    {
+      "forms": [
+        "wundern"
+      ],
+      "word": "sich wundern",
+      "level": "A2",
+      "en": "to be surprised",
+      "bn": "অবাক হওয়া"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Sonntag"
+      ],
+      "word": "Sonntag",
+      "article": "der",
+      "level": "A1",
+      "en": "Sunday",
+      "bn": "রবিবার"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Geschäfte"
+      ],
+      "word": "Geschäft",
+      "article": "das",
+      "level": "A1",
+      "en": "shop, store; business",
+      "bn": "দোকান; ব্যবসা"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Supermärkte"
+      ],
+      "word": "Supermarkt",
+      "article": "der",
+      "level": "A1",
+      "en": "supermarket",
+      "bn": "সুপারমার্কেট"
+    },
+    {
+      "forms": [
+        "geschlossen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "überall"
+      ],
+      "word": "überall",
+      "level": "A2",
+      "en": "everywhere",
+      "bn": "সব জায়গায়"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "ruhig"
+      ],
+      "word": "ruhig",
+      "level": "A1",
+      "en": "quiet, calm",
+      "bn": "শান্ত, নীরব"
+    },
+    {
+      "forms": [
+        "Gesetz"
+      ],
+      "word": "Gesetz",
+      "article": "das",
+      "level": "A2",
+      "en": "law",
+      "bn": "আইন"
+    },
+    {
+      "forms": [
+        "geregelt"
+      ],
+      "word": "regeln",
+      "level": "B1",
+      "en": "to regulate, to settle",
+      "bn": "নিয়ন্ত্রণ করা, মীমাংসা করা"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "soll",
+        "sollte"
+      ],
+      "word": "sollen",
+      "level": "A1",
+      "en": "should, to be supposed to",
+      "bn": "উচিত হওয়া"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Lärm"
+      ],
+      "word": "Lärm",
+      "article": "der",
+      "level": "A2",
+      "en": "noise",
+      "bn": "আওয়াজ, শব্দদূষণ"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "laute"
+      ],
+      "word": "laut",
+      "level": "A1",
+      "en": "loud",
+      "bn": "জোরে, উচ্চ শব্দের"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "Häusern"
+      ],
+      "word": "Haus",
+      "article": "das",
+      "level": "A1",
+      "en": "house",
+      "bn": "বাড়ি"
+    },
+    {
+      "forms": [
+        "verboten"
+      ],
+      "word": "verboten",
+      "level": "A2",
+      "en": "forbidden",
+      "bn": "নিষিদ্ধ"
+    },
+    {
+      "forms": [
+        "Auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "Glas"
+      ],
+      "word": "Glas",
+      "article": "das",
+      "level": "A1",
+      "en": "glass",
+      "bn": "গ্লাস; কাচ"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Container"
+      ],
+      "word": "Container",
+      "article": "der",
+      "level": "B1",
+      "en": "container",
+      "bn": "কন্টেইনার"
+    },
+    {
+      "forms": [
+        "bringen"
+      ],
+      "word": "bringen",
+      "level": "A1",
+      "en": "to bring",
+      "bn": "নিয়ে আসা"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "Regeln"
+      ],
+      "word": "Regel",
+      "article": "die",
+      "level": "A2",
+      "en": "rule",
+      "bn": "নিয়ম"
+    },
+    {
+      "forms": [
+        "hält"
+      ],
+      "word": "halten",
+      "level": "A2",
+      "en": "to hold; to stop",
+      "bn": "ধরে রাখা; থামা"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "schnell"
+      ],
+      "word": "schnell",
+      "level": "A1",
+      "en": "fast, quick",
+      "bn": "দ্রুত, তাড়াতাড়ি"
+    },
+    {
+      "forms": [
+        "Ärger"
+      ],
+      "word": "Ärger",
+      "article": "der",
+      "level": "A2",
+      "en": "trouble; annoyance",
+      "bn": "ঝামেলা; বিরক্তি"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Nachbarn"
+      ],
+      "word": "Nachbar",
+      "article": "der",
+      "level": "A1",
+      "en": "neighbour (male)",
+      "bn": "প্রতিবেশী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "Ausnahmen"
+      ],
+      "word": "Ausnahme",
+      "article": "die",
+      "level": "B1",
+      "en": "exception",
+      "bn": "ব্যতিক্রম"
+    },
+    {
+      "forms": [
+        "dürfen"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "Morgen"
+      ],
+      "word": "Morgen",
+      "article": "der",
+      "level": "A1",
+      "en": "morning",
+      "bn": "সকাল"
+    },
+    {
+      "forms": [
+        "Stunden"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "öffnen",
+        "geöffnet"
+      ],
+      "word": "öffnen",
+      "level": "A1",
+      "en": "to open",
+      "bn": "খোলা"
+    },
+    {
+      "forms": [
+        "Bahnhöfen"
+      ],
+      "word": "Bahnhof",
+      "article": "der",
+      "level": "A1",
+      "en": "train station",
+      "bn": "রেলস্টেশন"
+    },
+    {
+      "forms": [
+        "Tankstellen"
+      ],
+      "word": "Tankstelle",
+      "article": "die",
+      "level": "A1",
+      "en": "petrol station",
+      "bn": "পেট্রল পাম্প"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "offen"
+      ],
+      "word": "offen",
+      "level": "A2",
+      "en": "open",
+      "bn": "খোলা; খোলামেলা"
+    },
+    {
+      "forms": [
+        "Museen"
+      ],
+      "word": "Museum",
+      "article": "das",
+      "level": "A1",
+      "en": "museum",
+      "bn": "জাদুঘর"
+    },
+    {
+      "forms": [
+        "Kinos"
+      ],
+      "word": "Kino",
+      "article": "das",
+      "level": "A1",
+      "en": "cinema",
+      "bn": "সিনেমা হল"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "natürlich"
+      ],
+      "word": "natürlich",
+      "level": "A1",
+      "en": "of course; naturally",
+      "bn": "অবশ্যই; স্বাভাবিকভাবে"
+    },
+    {
+      "forms": [
+        "Familien"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "nutzen"
+      ],
+      "word": "nutzen",
+      "level": "A2",
+      "en": "to use",
+      "bn": "ব্যবহার করা"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Spaziergänge"
+      ],
+      "word": "Spaziergang",
+      "article": "der",
+      "level": "A1",
+      "en": "walk, stroll",
+      "bn": "হাঁটাহাঁটি"
+    },
+    {
+      "forms": [
+        "Ausflüge"
+      ],
+      "word": "Ausflug",
+      "article": "der",
+      "level": "A2",
+      "en": "excursion, outing",
+      "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "Besuche"
+      ],
+      "word": "Besuch",
+      "article": "der",
+      "level": "A1",
+      "en": "visit; visitor(s)",
+      "bn": "বেড়াতে আসা; অতিথি"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Freunden"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "gefällt"
+      ],
+      "word": "gefallen",
+      "level": "A1",
+      "en": "to please (someone likes something)",
+      "bn": "ভালো লাগা"
+    },
+    {
+      "forms": [
+        "inzwischen"
+      ],
+      "word": "inzwischen",
+      "level": "A2",
+      "en": "meanwhile, by now",
+      "bn": "ইতিমধ্যে"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Warum ist der Sonntag in Deutschland ein Ruhetag?",
+      "options": [
+        "Es ist im Gesetz geregelt.",
+        "Die Geschäfte wollen es so.",
+        "Es ist eine alte Tradition ohne Regeln."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Das ist im Gesetz geregelt\"",
+        "bn": "আইনে নির্ধারিত।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sollte man am Sonntag nicht machen?",
+      "options": [
+        "Spazieren gehen",
+        "Rasen mähen",
+        "Ins Museum gehen"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Rasenmähen, Bohren oder laute Musik sind … verboten.\"",
+        "bn": "ঘাস কাটা নিষেধ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Welche Geschäfte sind oft auch am Sonntag offen?",
+      "options": [
+        "Geschäfte an Bahnhöfen",
+        "Große Supermärkte",
+        "Möbelhäuser"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Geschäfte an Bahnhöfen und Tankstellen sind oft offen\"",
+        "bn": "স্টেশনের দোকান।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Restaurants sind am Sonntag geschlossen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Restaurants, Museen und Kinos haben am Sonntag natürlich geöffnet.\"",
+        "bn": "রেস্তোরাঁ খোলা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was denkt die Autorin heute über den Sonntag?",
+      "options": [
+        "Sie findet ihn langweilig.",
+        "Sie mag ihn sehr.",
+        "Sie arbeitet lieber."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Mir gefällt das inzwischen sehr.\"",
+        "bn": "এখন তার খুব ভালো লাগে।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

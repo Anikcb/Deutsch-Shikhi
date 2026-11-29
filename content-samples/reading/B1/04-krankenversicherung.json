@@ -1,0 +1,734 @@
+{
+  "slug": "krankenversicherung",
+  "level": "B1",
+  "title": {
+    "en": "Health insurance in Germany",
+    "bn": "জার্মানিতে স্বাস্থ্যবীমা"
+  },
+  "summary": {
+    "en": "A short explanation of how health insurance works.",
+    "bn": "স্বাস্থ্যবীমা কীভাবে কাজ করে তার সংক্ষিপ্ত ব্যাখ্যা।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "In Deutschland muss jeder eine Krankenversicherung haben. Die meisten Menschen sind in einer gesetzlichen Krankenkasse, zum Beispiel bei der AOK oder der TK. Wer sehr viel verdient oder selbstständig ist, kann auch privat versichert sein.",
+      "en": "In Germany everyone must have health insurance. Most people are in a statutory health insurance fund, for example the AOK or the TK. People who earn a lot or are self-employed can also be privately insured.",
+      "bn": "জার্মানিতে সবার স্বাস্থ্যবীমা থাকতে হয়। বেশিরভাগ মানুষ সরকারি স্বাস্থ্যবীমা তহবিলে থাকে, যেমন AOK বা TK। যাদের আয় খুব বেশি বা যারা স্বনিযুক্ত, তারা বেসরকারি বীমাও নিতে পারে।"
+    },
+    {
+      "de": "Wenn man angestellt ist, bezahlen Arbeitnehmer und Arbeitgeber den Beitrag zusammen. Das Geld wird jeden Monat direkt vom Gehalt abgezogen. Kinder und Ehepartner ohne eigenes Einkommen sind oft kostenlos mitversichert.",
+      "en": "If you are employed, employee and employer pay the contribution together. The money is deducted directly from the salary every month. Children and spouses without their own income are often insured free of charge.",
+      "bn": "চাকরি করলে কর্মী আর নিয়োগকর্তা মিলে বীমার টাকা দেয়। টাকাটা প্রতি মাসে সরাসরি বেতন থেকে কেটে নেওয়া হয়। নিজস্ব আয় নেই এমন সন্তান আর স্বামী/স্ত্রী প্রায়ই বিনা খরচে বীমার আওতায় থাকে।"
+    },
+    {
+      "de": "Jedes Mitglied bekommt eine Versichertenkarte. Diese Karte muss man beim Arzt zeigen, dann rechnet die Praxis direkt mit der Krankenkasse ab. Für Medikamente bezahlt man in der Apotheke meistens nur einen kleinen Teil selbst.",
+      "en": "Every member gets an insurance card. You have to show this card at the doctor's; then the practice bills the insurance fund directly. For medicines you usually pay only a small part yourself at the pharmacy.",
+      "bn": "প্রত্যেক সদস্য একটা বীমা কার্ড পায়। ডাক্তারের কাছে এই কার্ড দেখাতে হয়, তারপর চেম্বার সরাসরি বীমা তহবিলের সাথে হিসাব মেটায়। ওষুধের জন্য ফার্মেসিতে সাধারণত সামান্য অংশ নিজে দিতে হয়।"
+    },
+    {
+      "de": "Nicht alles ist inklusive: Bei Brillen oder beim Zahnersatz muss man oft viel selbst bezahlen. Deshalb schließen manche Leute eine Zusatzversicherung ab.",
+      "en": "Not everything is included: for glasses or dentures you often have to pay a lot yourself. That's why some people take out supplementary insurance.",
+      "bn": "সব কিছু অন্তর্ভুক্ত নয়: চশমা বা কৃত্রিম দাঁতের জন্য প্রায়ই অনেক টাকা নিজে দিতে হয়। তাই কিছু মানুষ অতিরিক্ত বীমা নেয়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "muss"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "jeder"
+      ],
+      "word": "jeder",
+      "level": "A1",
+      "en": "each, every (jeder, jede, jedes)",
+      "bn": "প্রত্যেক"
+    },
+    {
+      "forms": [
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "Krankenkasse"
+      ],
+      "word": "Krankenkasse",
+      "article": "die",
+      "level": "A2",
+      "en": "health insurance fund",
+      "bn": "স্বাস্থ্যবিমা প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "verdient"
+      ],
+      "word": "verdienen",
+      "level": "A2",
+      "en": "earn",
+      "bn": "উপার্জন করা"
+    },
+    {
+      "forms": [
+        "selbstständig"
+      ],
+      "word": "selbstständig",
+      "level": "A2",
+      "en": "self-employed, independent",
+      "bn": "স্বনির্ভর, নিজের ব্যবসায় নিয়োজিত"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "privat"
+      ],
+      "word": "privat",
+      "level": "A2",
+      "en": "private",
+      "bn": "ব্যক্তিগত"
+    },
+    {
+      "forms": [
+        "versichert"
+      ],
+      "word": "versichert",
+      "level": "A2",
+      "en": "insured",
+      "bn": "বিমাকৃত"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "angestellt"
+      ],
+      "word": "angestellt",
+      "level": "B1",
+      "en": "employed",
+      "bn": "চাকরিরত, নিয়োজিত"
+    },
+    {
+      "forms": [
+        "bezahlen"
+      ],
+      "word": "bezahlen",
+      "level": "A1",
+      "en": "to pay",
+      "bn": "দাম দেওয়া"
+    },
+    {
+      "forms": [
+        "Arbeitnehmer"
+      ],
+      "word": "Arbeitnehmer",
+      "article": "der",
+      "level": "A2",
+      "en": "employee (male)",
+      "bn": "কর্মচারী"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Arbeitgeber"
+      ],
+      "word": "Arbeitgeber",
+      "article": "der",
+      "level": "A2",
+      "en": "employer",
+      "bn": "নিয়োগকর্তা"
+    },
+    {
+      "forms": [
+        "Beitrag"
+      ],
+      "word": "Beitrag",
+      "article": "der",
+      "level": "A2",
+      "en": "contribution; fee",
+      "bn": "অবদান; চাঁদা"
+    },
+    {
+      "forms": [
+        "zusammen"
+      ],
+      "word": "zusammen",
+      "level": "A1",
+      "en": "together",
+      "bn": "একসাথে"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "direkt"
+      ],
+      "word": "direkt",
+      "level": "A2",
+      "en": "direct(ly)",
+      "bn": "সরাসরি"
+    },
+    {
+      "forms": [
+        "Gehalt"
+      ],
+      "word": "Gehalt",
+      "article": "das",
+      "level": "A2",
+      "en": "salary",
+      "bn": "বেতন"
+    },
+    {
+      "forms": [
+        "abgezogen"
+      ],
+      "word": "abziehen",
+      "level": "B1",
+      "en": "to deduct, to pull off",
+      "bn": "কেটে নেওয়া, বাদ দেওয়া"
+    },
+    {
+      "forms": [
+        "ohne"
+      ],
+      "word": "ohne",
+      "level": "A1",
+      "en": "without",
+      "bn": "ছাড়া"
+    },
+    {
+      "forms": [
+        "eigenes"
+      ],
+      "word": "eigen",
+      "level": "B1",
+      "en": "own",
+      "bn": "নিজস্ব"
+    },
+    {
+      "forms": [
+        "Einkommen"
+      ],
+      "word": "Einkommen",
+      "article": "das",
+      "level": "A2",
+      "en": "income",
+      "bn": "আয়"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "kostenlos"
+      ],
+      "word": "kostenlos",
+      "level": "A2",
+      "en": "free, free of charge, gratuitous",
+      "bn": "বিনামূল্যে"
+    },
+    {
+      "forms": [
+        "Mitglied"
+      ],
+      "word": "Mitglied",
+      "article": "das",
+      "level": "A2",
+      "en": "member",
+      "bn": "সদস্য"
+    },
+    {
+      "forms": [
+        "bekommt"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Versichertenkarte"
+      ],
+      "word": "Versichertenkarte",
+      "article": "die",
+      "level": "A2",
+      "en": "health insurance card",
+      "bn": "স্বাস্থ্যবীমা কার্ড"
+    },
+    {
+      "forms": [
+        "Karte"
+      ],
+      "word": "Karte",
+      "article": "die",
+      "level": "A1",
+      "en": "card; ticket; map",
+      "bn": "কার্ড; টিকিট; মানচিত্র"
+    },
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "word": "Arzt",
+      "article": "der",
+      "level": "A1",
+      "en": "doctor (male)",
+      "bn": "ডাক্তার (পুরুষ)"
+    },
+    {
+      "forms": [
+        "zeigen"
+      ],
+      "word": "zeigen",
+      "level": "A2",
+      "en": "to show",
+      "bn": "দেখানো"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "rechnet"
+      ],
+      "word": "rechnen",
+      "level": "A2",
+      "en": "to calculate",
+      "bn": "হিসাব করা"
+    },
+    {
+      "forms": [
+        "Praxis"
+      ],
+      "word": "Praxis",
+      "article": "die",
+      "level": "A2",
+      "en": "practice (doctor's), practice",
+      "bn": "চেম্বার, অনুশীলন"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Medikamente"
+      ],
+      "word": "Medikament",
+      "article": "das",
+      "level": "A2",
+      "en": "medicine",
+      "bn": "ওষুধ"
+    },
+    {
+      "forms": [
+        "bezahlt"
+      ],
+      "word": "bezahlt",
+      "level": "A2",
+      "en": "paid",
+      "bn": "বেতনসহ, পরিশোধিত"
+    },
+    {
+      "forms": [
+        "Apotheke"
+      ],
+      "word": "Apotheke",
+      "article": "die",
+      "level": "A1",
+      "en": "pharmacy",
+      "bn": "ওষুধের দোকান, ফার্মেসি"
+    },
+    {
+      "forms": [
+        "meistens"
+      ],
+      "word": "meistens",
+      "level": "A1",
+      "en": "mostly, most of the time",
+      "bn": "বেশিরভাগ সময়"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Teil"
+      ],
+      "word": "Teil",
+      "article": "das",
+      "level": "B1",
+      "en": "part",
+      "bn": "অংশ"
+    },
+    {
+      "forms": [
+        "selbst"
+      ],
+      "word": "selbst",
+      "level": "A2",
+      "en": "oneself; even",
+      "bn": "নিজে; এমনকি"
+    },
+    {
+      "forms": [
+        "Nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "inklusive"
+      ],
+      "word": "inklusive",
+      "level": "A2",
+      "en": "including",
+      "bn": "সহ"
+    },
+    {
+      "forms": [
+        "Brillen"
+      ],
+      "word": "Brille",
+      "article": "die",
+      "level": "A1",
+      "en": "glasses",
+      "bn": "চশমা"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "schließen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "Leute"
+      ],
+      "word": "Leute",
+      "article": "die",
+      "level": "A1",
+      "en": "people",
+      "bn": "লোকজন"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wer muss in Deutschland krankenversichert sein?",
+      "options": [
+        "Nur Angestellte",
+        "Jeder",
+        "Nur Kinder"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"In Deutschland muss jeder eine Krankenversicherung haben.\"",
+        "bn": "সবাইকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer bezahlt den Beitrag bei Angestellten?",
+      "options": [
+        "Nur der Arbeitnehmer",
+        "Arbeitnehmer und Arbeitgeber zusammen",
+        "Der Staat"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"bezahlen Arbeitnehmer und Arbeitgeber den Beitrag zusammen\"",
+        "bn": "কর্মী আর নিয়োগকর্তা মিলে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Kinder ohne Einkommen sind oft kostenlos mitversichert.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Kinder und Ehepartner ohne eigenes Einkommen sind oft kostenlos mitversichert.\"",
+        "bn": "হ্যাঁ, প্রায়ই বিনা খরচে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wofür braucht man die Versichertenkarte?",
+      "options": [
+        "Für den Arztbesuch",
+        "Zum Einkaufen",
+        "Für die Bank"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Diese Karte muss man beim Arzt zeigen\"",
+        "bn": "ডাক্তারের কাছে দেখাতে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum schließen manche eine Zusatzversicherung ab?",
+      "options": [
+        "Für Brillen und Zahnersatz",
+        "Für den Arztbesuch",
+        "Weil sie Pflicht ist"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Glasses and dentures often cost a lot.",
+        "bn": "চশমা আর দাঁতে অনেক খরচ হয়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

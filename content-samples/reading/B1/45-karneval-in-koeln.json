@@ -1,0 +1,788 @@
+{
+  "slug": "karneval-in-koeln",
+  "level": "B1",
+  "title": {
+    "en": "Carnival in Cologne",
+    "bn": "কোলনের কার্নিভাল"
+  },
+  "summary": {
+    "en": "A newcomer experiences the carnival season for the first time.",
+    "bn": "একজন নবাগত প্রথমবার কার্নিভালের মৌসুম দেখেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Als ich im Februar nach Köln kam, dachte ich zuerst, die ganze Stadt sei verrückt geworden. Überall liefen Menschen in Kostümen herum – als Clowns, Piraten oder Tiere. In der Straßenbahn saß ein Mann im Bärenkostüm neben mir und hat mir ein Bonbon geschenkt.",
+      "en": "When I came to Cologne in February, at first I thought the whole city had gone crazy. Everywhere people were walking around in costumes – as clowns, pirates or animals. On the tram a man in a bear costume sat next to me and gave me a sweet.",
+      "bn": "ফেব্রুয়ারিতে কোলনে এসে প্রথমে ভেবেছিলাম পুরো শহর পাগল হয়ে গেছে। সব জায়গায় মানুষ পোশাক পরে ঘুরছে – ভাঁড়, জলদস্যু বা প্রাণী সেজে। ট্রামে ভালুক সাজা একজন লোক আমার পাশে বসে আমাকে একটা লজেন্স দিয়েছিল।"
+    },
+    {
+      "de": "Mein Kollege hat mir dann erklärt: Das ist Karneval, die „fünfte Jahreszeit“. Die wichtigsten Tage sind die Woche vor dem Aschermittwoch. Am Rosenmontag gibt es einen großen Umzug mit Wagen und Musik, und von den Wagen werfen Leute Süßigkeiten und Blumen in die Menge. Dabei ruft man „Kölle Alaaf!“. Viele Firmen und Geschäfte haben an diesem Tag geschlossen.",
+      "en": "My colleague then explained: this is carnival, the \"fifth season\". The most important days are the week before Ash Wednesday. On Rose Monday there is a big parade with floats and music, and people throw sweets and flowers from the floats into the crowd. People shout \"Kölle Alaaf!\". Many companies and shops are closed on this day.",
+      "bn": "তারপর আমার সহকর্মী বোঝাল: এটা কার্নিভাল, „পঞ্চম ঋতু“। সবচেয়ে গুরুত্বপূর্ণ দিনগুলো হলো অ্যাশ ওয়েন্সডের আগের সপ্তাহ। রোজেনমন্টাগে গাড়ি আর গানবাজনা নিয়ে বিশাল শোভাযাত্রা হয়, আর গাড়ি থেকে মানুষ ভিড়ের দিকে মিষ্টি আর ফুল ছুড়ে দেয়। তখন সবাই চিৎকার করে „কোলে আলাফ!“। অনেক কোম্পানি আর দোকান এদিন বন্ধ থাকে।"
+    },
+    {
+      "de": "Ich bin mitgegangen, mit einer roten Nase und einer bunten Perücke. Es war laut, eng und sehr lustig. Nicht alle Kölner mögen Karneval – manche fahren in dieser Zeit lieber in den Urlaub. Aber ich freue mich schon aufs nächste Jahr.",
+      "en": "I went along, with a red nose and a colourful wig. It was loud, crowded and great fun. Not all people from Cologne like carnival – some prefer to go on holiday at that time. But I'm already looking forward to next year.",
+      "bn": "আমিও গেলাম, লাল নাক আর রঙিন পরচুলা পরে। খুব শব্দ, ভিড় আর মজা হয়েছিল। কোলনের সবাই কার্নিভাল পছন্দ করে না – কেউ কেউ এ সময় বরং ছুটিতে চলে যায়। তবে আমি এখনই পরের বছরের অপেক্ষায় আছি।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Als"
+      ],
+      "word": "als",
+      "level": "A1",
+      "en": "than; as; when",
+      "bn": "চেয়ে; হিসেবে; যখন"
+    },
+    {
+      "forms": [
+        "Februar"
+      ],
+      "word": "Februar",
+      "article": "der",
+      "level": "A1",
+      "en": "February",
+      "bn": "ফেব্রুয়ারি"
+    },
+    {
+      "forms": [
+        "nach"
+      ],
+      "word": "nach",
+      "level": "A1",
+      "en": "after; to (a place)",
+      "bn": "পরে; দিকে"
+    },
+    {
+      "forms": [
+        "kam"
+      ],
+      "word": "kommen",
+      "level": "A1",
+      "en": "to come",
+      "bn": "আসা"
+    },
+    {
+      "forms": [
+        "dachte"
+      ],
+      "word": "denken",
+      "level": "A1",
+      "en": "to think",
+      "bn": "চিন্তা করা, ভাবা"
+    },
+    {
+      "forms": [
+        "zuerst"
+      ],
+      "word": "zuerst",
+      "level": "A1",
+      "en": "first, at first",
+      "bn": "প্রথমে"
+    },
+    {
+      "forms": [
+        "ganze"
+      ],
+      "word": "ganz",
+      "level": "A2",
+      "en": "whole; quite; completely",
+      "bn": "সম্পূর্ণ; বেশ; পুরোপুরি"
+    },
+    {
+      "forms": [
+        "Stadt"
+      ],
+      "word": "Stadt",
+      "article": "die",
+      "level": "A1",
+      "en": "city, town",
+      "bn": "শহর"
+    },
+    {
+      "forms": [
+        "verrückt"
+      ],
+      "word": "verrückt",
+      "level": "A2",
+      "en": "crazy",
+      "bn": "পাগল"
+    },
+    {
+      "forms": [
+        "geworden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Überall"
+      ],
+      "word": "überall",
+      "level": "A2",
+      "en": "everywhere",
+      "bn": "সব জায়গায়"
+    },
+    {
+      "forms": [
+        "liefen"
+      ],
+      "word": "laufen",
+      "level": "A1",
+      "en": "to run; to walk",
+      "bn": "দৌড়ানো; হাঁটা"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Kostümen"
+      ],
+      "word": "Kostüm",
+      "article": "das",
+      "level": "A1",
+      "en": "costume; women's suit",
+      "bn": "পোশাক, কস্টিউম"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Tiere"
+      ],
+      "word": "Tier",
+      "article": "das",
+      "level": "A2",
+      "en": "animal, beast",
+      "bn": "প্রাণী"
+    },
+    {
+      "forms": [
+        "Straßenbahn"
+      ],
+      "word": "Straßenbahn",
+      "article": "die",
+      "level": "A1",
+      "en": "tram",
+      "bn": "ট্রাম"
+    },
+    {
+      "forms": [
+        "saß"
+      ],
+      "word": "sitzen",
+      "level": "A1",
+      "en": "to sit",
+      "bn": "বসে থাকা"
+    },
+    {
+      "forms": [
+        "Mann"
+      ],
+      "word": "Mann",
+      "article": "der",
+      "level": "A1",
+      "en": "man; husband",
+      "bn": "পুরুষ, লোক; স্বামী"
+    },
+    {
+      "forms": [
+        "neben"
+      ],
+      "word": "neben",
+      "level": "A1",
+      "en": "next to",
+      "bn": "পাশে"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "hat",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "geschenkt"
+      ],
+      "word": "schenken",
+      "level": "A1",
+      "en": "to give (as a present)",
+      "bn": "উপহার দেওয়া"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Kollege"
+      ],
+      "word": "Kollege",
+      "article": "der",
+      "level": "A1",
+      "en": "colleague (male)",
+      "bn": "সহকর্মী (পুরুষ)"
+    },
+    {
+      "forms": [
+        "dann"
+      ],
+      "word": "dann",
+      "level": "A1",
+      "en": "then",
+      "bn": "তারপর"
+    },
+    {
+      "forms": [
+        "erklärt"
+      ],
+      "word": "erklären",
+      "level": "A2",
+      "en": "explain",
+      "bn": "ব্যাখ্যা করা"
+    },
+    {
+      "forms": [
+        "Karneval"
+      ],
+      "word": "Karneval",
+      "article": "der",
+      "level": "A2",
+      "en": "carnival",
+      "bn": "কার্নিভাল"
+    },
+    {
+      "forms": [
+        "Jahreszeit"
+      ],
+      "word": "Jahreszeit",
+      "article": "die",
+      "level": "A1",
+      "en": "season",
+      "bn": "ঋতু"
+    },
+    {
+      "forms": [
+        "Tage",
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "großen"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Umzug"
+      ],
+      "word": "Umzug",
+      "article": "der",
+      "level": "A1",
+      "en": "move (to a new home)",
+      "bn": "বাসা বদল"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Musik"
+      ],
+      "word": "Musik",
+      "article": "die",
+      "level": "A1",
+      "en": "music",
+      "bn": "গান, সংগীত"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "werfen"
+      ],
+      "word": "werfen",
+      "level": "A2",
+      "en": "to throw",
+      "bn": "ছোড়া"
+    },
+    {
+      "forms": [
+        "Leute"
+      ],
+      "word": "Leute",
+      "article": "die",
+      "level": "A1",
+      "en": "people",
+      "bn": "লোকজন"
+    },
+    {
+      "forms": [
+        "Blumen"
+      ],
+      "word": "Blume",
+      "article": "die",
+      "level": "A1",
+      "en": "flower",
+      "bn": "ফুল"
+    },
+    {
+      "forms": [
+        "Menge"
+      ],
+      "word": "Menge",
+      "article": "die",
+      "level": "A1",
+      "en": "amount, quantity",
+      "bn": "পরিমাণ"
+    },
+    {
+      "forms": [
+        "Dabei"
+      ],
+      "word": "dabei",
+      "level": "A1",
+      "en": "with it, at the same time, there",
+      "bn": "সাথে, একই সময়ে"
+    },
+    {
+      "forms": [
+        "ruft"
+      ],
+      "word": "rufen",
+      "level": "A2",
+      "en": "to call, to shout",
+      "bn": "ডাকা"
+    },
+    {
+      "forms": [
+        "man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Firmen"
+      ],
+      "word": "Firma",
+      "article": "die",
+      "level": "A2",
+      "en": "company, firm",
+      "bn": "কোম্পানি, প্রতিষ্ঠান"
+    },
+    {
+      "forms": [
+        "Geschäfte"
+      ],
+      "word": "Geschäft",
+      "article": "das",
+      "level": "A1",
+      "en": "shop, store; business",
+      "bn": "দোকান; ব্যবসা"
+    },
+    {
+      "forms": [
+        "an"
+      ],
+      "word": "an",
+      "level": "A1",
+      "en": "at, on, to",
+      "bn": "-তে, পাশে, দিকে"
+    },
+    {
+      "forms": [
+        "geschlossen"
+      ],
+      "word": "schließen",
+      "level": "A2",
+      "en": "to close",
+      "bn": "বন্ধ করা"
+    },
+    {
+      "forms": [
+        "roten"
+      ],
+      "word": "rot",
+      "level": "A1",
+      "en": "red",
+      "bn": "লাল"
+    },
+    {
+      "forms": [
+        "Nase"
+      ],
+      "word": "Nase",
+      "article": "die",
+      "level": "A1",
+      "en": "nose",
+      "bn": "নাক"
+    },
+    {
+      "forms": [
+        "bunten"
+      ],
+      "word": "bunt",
+      "level": "A1",
+      "en": "colourful",
+      "bn": "রঙিন"
+    },
+    {
+      "forms": [
+        "laut"
+      ],
+      "word": "laut",
+      "level": "A1",
+      "en": "loud",
+      "bn": "জোরে, উচ্চ শব্দের"
+    },
+    {
+      "forms": [
+        "eng"
+      ],
+      "word": "eng",
+      "level": "A1",
+      "en": "tight; narrow",
+      "bn": "আঁটসাঁট; সরু"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "lustig"
+      ],
+      "word": "lustig",
+      "level": "A2",
+      "en": "funny",
+      "bn": "মজার"
+    },
+    {
+      "forms": [
+        "Nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "mögen"
+      ],
+      "word": "mögen",
+      "level": "A1",
+      "en": "to like",
+      "bn": "পছন্দ করা"
+    },
+    {
+      "forms": [
+        "manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "dieser"
+      ],
+      "word": "dieser",
+      "level": "A1",
+      "en": "this (dieser, diese, dieses)",
+      "bn": "এই"
+    },
+    {
+      "forms": [
+        "Zeit"
+      ],
+      "word": "Zeit",
+      "article": "die",
+      "level": "A1",
+      "en": "time; tense (grammar)",
+      "bn": "সময়; কাল (ব্যাকরণ)"
+    },
+    {
+      "forms": [
+        "lieber"
+      ],
+      "word": "lieber",
+      "level": "A1",
+      "en": "rather, preferably",
+      "bn": "বরং"
+    },
+    {
+      "forms": [
+        "Urlaub"
+      ],
+      "word": "Urlaub",
+      "article": "der",
+      "level": "A1",
+      "en": "holiday, vacation",
+      "bn": "ছুটি"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "schon"
+      ],
+      "word": "schon",
+      "level": "A1",
+      "en": "already",
+      "bn": "ইতিমধ্যে, আগেই"
+    },
+    {
+      "forms": [
+        "nächste"
+      ],
+      "word": "nächste",
+      "level": "A1",
+      "en": "next (nächster, nächste, nächstes)",
+      "bn": "পরের, আগামী"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Was hat der Autor zuerst gedacht?",
+      "options": [
+        "Die Stadt ist verrückt geworden.",
+        "Es ist Halloween.",
+        "Es gibt einen Film."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"die ganze Stadt sei verrückt geworden\"",
+        "bn": "শহর পাগল হয়ে গেছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie nennt man Karneval auch?",
+      "options": [
+        "Die fünfte Jahreszeit",
+        "Das Fest der Lichter",
+        "Den langen Winter"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"die „fünfte Jahreszeit“\"",
+        "bn": "পঞ্চম ঋতু।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was passiert am Rosenmontag?",
+      "options": [
+        "Die Geschäfte haben lange offen.",
+        "Es gibt einen großen Umzug.",
+        "Alle bleiben zu Hause."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Rosenmontag gibt es einen großen Umzug\"",
+        "bn": "বিশাল শোভাযাত্রা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Alle Kölner lieben Karneval.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Nicht alle Kölner mögen Karneval\"",
+        "bn": "সবাই পছন্দ করে না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ruft man beim Karneval in Köln?",
+      "options": [
+        "Servus!",
+        "Kölle Alaaf!",
+        "Prost!"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Dabei ruft man „Kölle Alaaf!“\"",
+        "bn": "কোলে আলাফ!"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

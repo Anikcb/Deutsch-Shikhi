@@ -18,6 +18,7 @@ import {
 import { appRoutes } from './app.routes';
 import { offlineVocabularyInterceptor } from './data/vocabulary';
 import { ProgressSync } from './data/progress-sync';
+import { ScrollRestorer } from './data/scroll-restorer';
 import {
   provideClientHydration,
   withEventReplay,
@@ -30,8 +31,10 @@ export const appConfig: ApplicationConfig = {
     provideRouter(
       appRoutes,
       withComponentInputBinding(),
+      // ScrollRestorer does the scrolling: back returns to where the learner was, once the
+      // page has loaded enough content to get there.
       withInMemoryScrolling({
-        scrollPositionRestoration: 'top',
+        scrollPositionRestoration: 'disabled',
         anchorScrolling: 'enabled',
       }),
     ),
@@ -39,5 +42,6 @@ export const appConfig: ApplicationConfig = {
     provideAuth(),
     // Starts syncing review progress with the account whenever a learner is signed in.
     provideAppInitializer(() => void inject(ProgressSync)),
+    provideAppInitializer(() => void inject(ScrollRestorer)),
   ],
 };

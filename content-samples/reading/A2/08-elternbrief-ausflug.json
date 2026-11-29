@@ -1,0 +1,538 @@
+{
+  "slug": "elternbrief-ausflug",
+  "level": "A2",
+  "title": {
+    "en": "A letter to parents: school trip",
+    "bn": "অভিভাবকদের চিঠি: স্কুলের ভ্রমণ"
+  },
+  "summary": {
+    "en": "A teacher informs parents about a class trip to the zoo.",
+    "bn": "একজন শিক্ষক চিড়িয়াখানায় ক্লাসের ভ্রমণ সম্পর্কে অভিভাবকদের জানান।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Liebe Eltern der Klasse 3b,",
+      "en": "Dear parents of class 3b,",
+      "bn": "৩বি ক্লাসের প্রিয় অভিভাবকগণ,"
+    },
+    {
+      "de": "am Donnerstag, den 12. Juni, machen wir einen Ausflug in den Zoo. Wir treffen uns um 8:15 Uhr vor der Schule und fahren mit dem Bus. Wir sind um 14 Uhr wieder zurück.",
+      "en": "On Thursday 12 June we are going on a trip to the zoo. We meet at 8:15 in front of the school and go by bus. We will be back at 2 pm.",
+      "bn": "বৃহস্পতিবার, ১২ জুন, আমরা চিড়িয়াখানায় বেড়াতে যাব। আমরা সকাল ৮:১৫-তে স্কুলের সামনে মিলিত হব আর বাসে যাব। দুপুর ২টায় ফিরে আসব।"
+    },
+    {
+      "de": "Der Eintritt kostet 6 Euro. Bitte geben Sie Ihrem Kind das Geld bis Montag in einem Umschlag mit. Ihr Kind braucht außerdem ein Frühstück, etwas zu trinken und eine Regenjacke.",
+      "en": "Admission costs 6 euros. Please give your child the money in an envelope by Monday. Your child also needs breakfast, something to drink and a rain jacket.",
+      "bn": "প্রবেশমূল্য ৬ ইউরো। অনুগ্রহ করে সোমবারের মধ্যে একটা খামে করে টাকাটা আপনার সন্তানের সাথে দিয়ে দিন। এছাড়া আপনার সন্তানের নাস্তা, কিছু পানীয় আর একটা রেইনকোট লাগবে।"
+    },
+    {
+      "de": "Wir suchen noch zwei Eltern, die mitkommen können. Bitte melden Sie sich bei mir.",
+      "en": "We are still looking for two parents who can come along. Please let me know.",
+      "bn": "আমরা আরও দুজন অভিভাবক খুঁজছি যাঁরা সাথে যেতে পারবেন। অনুগ্রহ করে আমাকে জানান।"
+    },
+    {
+      "de": "Viele Grüße\nAnja Becker, Klassenlehrerin",
+      "en": "Best wishes\nAnja Becker, class teacher",
+      "bn": "শুভেচ্ছা সহ\nআনিয়া বেকার, শ্রেণিশিক্ষিকা"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Liebe"
+      ],
+      "word": "Liebe",
+      "article": "die",
+      "level": "A2",
+      "en": "love",
+      "bn": "ভালোবাসা"
+    },
+    {
+      "forms": [
+        "Eltern"
+      ],
+      "word": "Eltern",
+      "article": "die",
+      "level": "A1",
+      "en": "parents",
+      "bn": "বাবা-মা"
+    },
+    {
+      "forms": [
+        "Klasse"
+      ],
+      "word": "Klasse",
+      "article": "die",
+      "level": "A2",
+      "en": "class",
+      "bn": "শ্রেণি, ক্লাস"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Donnerstag"
+      ],
+      "word": "Donnerstag",
+      "article": "der",
+      "level": "A1",
+      "en": "Thursday",
+      "bn": "বৃহস্পতিবার"
+    },
+    {
+      "forms": [
+        "Juni"
+      ],
+      "word": "Juni",
+      "article": "der",
+      "level": "A1",
+      "en": "June",
+      "bn": "জুন"
+    },
+    {
+      "forms": [
+        "machen"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "Ausflug"
+      ],
+      "word": "Ausflug",
+      "article": "der",
+      "level": "A2",
+      "en": "excursion, outing",
+      "bn": "ছোট ভ্রমণ, বেড়াতে যাওয়া"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Zoo"
+      ],
+      "word": "Zoo",
+      "article": "der",
+      "level": "A1",
+      "en": "zoo",
+      "bn": "চিড়িয়াখানা"
+    },
+    {
+      "forms": [
+        "treffen"
+      ],
+      "word": "treffen",
+      "level": "A1",
+      "en": "to meet",
+      "bn": "দেখা করা"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "Schule"
+      ],
+      "word": "Schule",
+      "article": "die",
+      "level": "A1",
+      "en": "school",
+      "bn": "স্কুল, বিদ্যালয়"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "fahren"
+      ],
+      "word": "fahren",
+      "level": "A1",
+      "en": "to drive, to go",
+      "bn": "গাড়ি চালানো, যাওয়া"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Bus"
+      ],
+      "word": "Bus",
+      "article": "der",
+      "level": "A1",
+      "en": "bus",
+      "bn": "বাস"
+    },
+    {
+      "forms": [
+        "wieder"
+      ],
+      "word": "wieder",
+      "level": "A1",
+      "en": "again",
+      "bn": "আবার"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "Eintritt"
+      ],
+      "word": "Eintritt",
+      "article": "der",
+      "level": "A2",
+      "en": "entry; admission (fee)",
+      "bn": "প্রবেশ; প্রবেশমূল্য"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Bitte"
+      ],
+      "word": "bitte",
+      "level": "A1",
+      "en": "please; you're welcome",
+      "bn": "দয়া করে; আপনাকে স্বাগতম"
+    },
+    {
+      "forms": [
+        "geben"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "Kind"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "Montag"
+      ],
+      "word": "Montag",
+      "article": "der",
+      "level": "A1",
+      "en": "Monday",
+      "bn": "সোমবার"
+    },
+    {
+      "forms": [
+        "Ihr"
+      ],
+      "word": "ihr",
+      "level": "A1",
+      "en": "her; their; your (informal plural)",
+      "bn": "তার (মেয়ের); তাদের; তোমাদের"
+    },
+    {
+      "forms": [
+        "braucht"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "Frühstück"
+      ],
+      "word": "Frühstück",
+      "article": "das",
+      "level": "A1",
+      "en": "breakfast",
+      "bn": "সকালের নাস্তা"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "trinken"
+      ],
+      "word": "trinken",
+      "level": "A1",
+      "en": "to drink",
+      "bn": "পান করা"
+    },
+    {
+      "forms": [
+        "suchen"
+      ],
+      "word": "suchen",
+      "level": "A1",
+      "en": "to look for, to search",
+      "bn": "খোঁজা"
+    },
+    {
+      "forms": [
+        "noch"
+      ],
+      "word": "noch",
+      "level": "A1",
+      "en": "still; yet; more",
+      "bn": "এখনো; আরও"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "melden"
+      ],
+      "word": "sich melden",
+      "level": "A2",
+      "en": "to get in touch",
+      "bn": "যোগাযোগ করা"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Grüße"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wohin fährt die Klasse?",
+      "options": [
+        "Ins Museum",
+        "In den Zoo",
+        "Ins Schwimmbad"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"machen wir einen Ausflug in den Zoo\"",
+        "bn": "চিড়িয়াখানায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie fahren die Kinder?",
+      "options": [
+        "Mit dem Zug",
+        "Mit dem Bus",
+        "Mit dem Fahrrad"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"fahren mit dem Bus\"",
+        "bn": "বাসে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Bis wann sollen die Eltern das Geld geben?",
+      "options": [
+        "Bis Montag",
+        "Bis Donnerstag",
+        "Am Ausflugstag"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"bis Montag in einem Umschlag\"",
+        "bn": "সোমবারের মধ্যে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Kinder bekommen im Zoo ein Mittagessen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "The children must bring breakfast and a drink.",
+        "bn": "শিশুদের নিজেদের নাস্তা আনতে হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sucht Frau Becker?",
+      "options": [
+        "Einen Busfahrer",
+        "Zwei Eltern als Begleitung",
+        "Eine neue Lehrerin"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wir suchen noch zwei Eltern, die mitkommen können.\"",
+        "bn": "সাথে যাওয়ার জন্য দুজন অভিভাবক।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

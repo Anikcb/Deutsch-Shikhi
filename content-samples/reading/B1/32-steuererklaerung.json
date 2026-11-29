@@ -1,0 +1,734 @@
+{
+  "slug": "steuererklaerung",
+  "level": "B1",
+  "title": {
+    "en": "The tax return",
+    "bn": "আয়কর রিটার্ন"
+  },
+  "summary": {
+    "en": "Why filing a tax return can be worth it for employees.",
+    "bn": "কেন চাকরিজীবীদের জন্য আয়কর রিটার্ন জমা দেওয়া লাভজনক হতে পারে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "In Deutschland wird die Lohnsteuer jeden Monat automatisch vom Gehalt abgezogen. Viele Angestellte denken deshalb, dass sie keine Steuererklärung machen müssen. Das stimmt oft, aber es lohnt sich trotzdem: Im Durchschnitt bekommen Arbeitnehmer über 1.000 Euro vom Finanzamt zurück.",
+      "en": "In Germany income tax is automatically deducted from the salary every month. Many employees therefore think they don't need to file a tax return. That is often true, but it's still worth it: on average, employees get over 1,000 euros back from the tax office.",
+      "bn": "জার্মানিতে প্রতি মাসে বেতন থেকে স্বয়ংক্রিয়ভাবে আয়কর কেটে নেওয়া হয়। তাই অনেক চাকরিজীবী ভাবেন তাদের রিটার্ন জমা দিতে হবে না। প্রায়ই এটা ঠিক, তবুও এটা লাভজনক: গড়ে কর্মীরা কর অফিস থেকে ১,০০০ ইউরোর বেশি ফেরত পান।"
+    },
+    {
+      "de": "Man kann nämlich bestimmte Kosten von der Steuer absetzen. Dazu gehören zum Beispiel der Weg zur Arbeit, Fachbücher, ein Computer für den Beruf, Kosten für einen Umzug wegen einer neuen Stelle oder Deutschkurse, wenn man sie für den Job braucht. Wichtig ist, alle Rechnungen und Belege aufzuheben.",
+      "en": "You can deduct certain costs from your taxes. These include, for example, the journey to work, specialist books, a computer for work, costs of moving for a new job or German courses if you need them for your job. It's important to keep all invoices and receipts.",
+      "bn": "কারণ নির্দিষ্ট কিছু খরচ কর থেকে বাদ দেওয়া যায়। যেমন কাজে যাতায়াত, পেশাগত বই, কাজের জন্য কম্পিউটার, নতুন চাকরির জন্য বাসা বদলের খরচ বা চাকরির জন্য দরকারি জার্মান কোর্স। সব বিল আর রসিদ রেখে দেওয়া জরুরি।"
+    },
+    {
+      "de": "Die Steuererklärung macht man online mit dem Programm „ELSTER“ oder mit einer App. Wer unsicher ist, kann sich von einem Lohnsteuerhilfeverein helfen lassen. Das kostet einen kleinen Jahresbeitrag. Ich habe letztes Jahr zum ersten Mal eine Steuererklärung gemacht und 870 Euro zurückbekommen!",
+      "en": "You do the tax return online with the \"ELSTER\" programme or with an app. Anyone who is unsure can get help from an income tax assistance association. That costs a small annual fee. Last year I did a tax return for the first time and got 870 euros back!",
+      "bn": "রিটার্ন অনলাইনে „ELSTER“ প্রোগ্রাম বা কোনো অ্যাপ দিয়ে জমা দেওয়া হয়। কেউ অনিশ্চিত হলে আয়কর সহায়তা সমিতির সাহায্য নিতে পারেন। এর জন্য সামান্য বার্ষিক চাঁদা লাগে। গত বছর আমি প্রথমবার রিটার্ন জমা দিয়েছি আর ৮৭০ ইউরো ফেরত পেয়েছি!"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "In"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "wird"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Monat"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "automatisch"
+      ],
+      "word": "automatisch",
+      "level": "A2",
+      "en": "automatic",
+      "bn": "স্বয়ংক্রিয়"
+    },
+    {
+      "forms": [
+        "Gehalt"
+      ],
+      "word": "Gehalt",
+      "article": "das",
+      "level": "A2",
+      "en": "salary",
+      "bn": "বেতন"
+    },
+    {
+      "forms": [
+        "abgezogen"
+      ],
+      "word": "abziehen",
+      "level": "B1",
+      "en": "to deduct, to pull off",
+      "bn": "কেটে নেওয়া, বাদ দেওয়া"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Angestellte"
+      ],
+      "word": "Angestellte",
+      "article": "der",
+      "level": "A2",
+      "en": "employee (der/die Angestellte)",
+      "bn": "কর্মচারী"
+    },
+    {
+      "forms": [
+        "denken"
+      ],
+      "word": "denken",
+      "level": "A1",
+      "en": "to think",
+      "bn": "চিন্তা করা, ভাবা"
+    },
+    {
+      "forms": [
+        "deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "Steuererklärung"
+      ],
+      "word": "Steuererklärung",
+      "article": "die",
+      "level": "B1",
+      "en": "tax return",
+      "bn": "আয়কর রিটার্ন"
+    },
+    {
+      "forms": [
+        "machen",
+        "macht",
+        "gemacht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "müssen"
+      ],
+      "word": "müssen",
+      "level": "A1",
+      "en": "to have to, must",
+      "bn": "করতে হওয়া"
+    },
+    {
+      "forms": [
+        "stimmt"
+      ],
+      "word": "stimmen",
+      "level": "B1",
+      "en": "to be correct, to vote",
+      "bn": "ঠিক হওয়া, ভোট দেওয়া"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "Durchschnitt"
+      ],
+      "word": "Durchschnitt",
+      "article": "der",
+      "level": "A2",
+      "en": "average",
+      "bn": "গড়"
+    },
+    {
+      "forms": [
+        "bekommen"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "Arbeitnehmer"
+      ],
+      "word": "Arbeitnehmer",
+      "article": "der",
+      "level": "A2",
+      "en": "employee (male)",
+      "bn": "কর্মচারী"
+    },
+    {
+      "forms": [
+        "über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Euro"
+      ],
+      "word": "Euro",
+      "article": "der",
+      "level": "A1",
+      "en": "euro (currency)",
+      "bn": "ইউরো (মুদ্রা)"
+    },
+    {
+      "forms": [
+        "Finanzamt"
+      ],
+      "word": "Finanzamt",
+      "article": "das",
+      "level": "A2",
+      "en": "tax office",
+      "bn": "কর অফিস"
+    },
+    {
+      "forms": [
+        "zurück"
+      ],
+      "word": "zurück",
+      "level": "A1",
+      "en": "back",
+      "bn": "পেছনে, ফিরে"
+    },
+    {
+      "forms": [
+        "Man"
+      ],
+      "word": "man",
+      "level": "A1",
+      "en": "one, you (impersonal)",
+      "bn": "কেউ, মানুষ (সাধারণভাবে)"
+    },
+    {
+      "forms": [
+        "kann"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "nämlich"
+      ],
+      "word": "nämlich",
+      "level": "B1",
+      "en": "namely, you see",
+      "bn": "অর্থাৎ, আসলে"
+    },
+    {
+      "forms": [
+        "Kosten"
+      ],
+      "word": "Kosten",
+      "article": "die",
+      "level": "A2",
+      "en": "costs",
+      "bn": "খরচ"
+    },
+    {
+      "forms": [
+        "von"
+      ],
+      "word": "von",
+      "level": "A1",
+      "en": "from; of",
+      "bn": "থেকে; -এর"
+    },
+    {
+      "forms": [
+        "Steuer"
+      ],
+      "word": "Steuer",
+      "article": "die",
+      "level": "A2",
+      "en": "tax",
+      "bn": "কর"
+    },
+    {
+      "forms": [
+        "absetzen"
+      ],
+      "word": "absetzen",
+      "level": "B1",
+      "en": "to take off, to deduct, to drop off",
+      "bn": "খুলে রাখা, বাদ দেওয়া, নামিয়ে দেওয়া"
+    },
+    {
+      "forms": [
+        "Dazu"
+      ],
+      "word": "dazu",
+      "level": "A1",
+      "en": "in addition, with it",
+      "bn": "সাথে, এর সাথে"
+    },
+    {
+      "forms": [
+        "gehören"
+      ],
+      "word": "gehören",
+      "level": "A2",
+      "en": "to belong (to)",
+      "bn": "কারও হওয়া, অন্তর্ভুক্ত হওয়া"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Weg"
+      ],
+      "word": "Weg",
+      "article": "der",
+      "level": "A1",
+      "en": "way, path",
+      "bn": "পথ, রাস্তা"
+    },
+    {
+      "forms": [
+        "Arbeit"
+      ],
+      "word": "Arbeit",
+      "article": "die",
+      "level": "A1",
+      "en": "work, job",
+      "bn": "কাজ, চাকরি"
+    },
+    {
+      "forms": [
+        "Computer"
+      ],
+      "word": "Computer",
+      "article": "der",
+      "level": "A1",
+      "en": "computer",
+      "bn": "কম্পিউটার"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "Beruf"
+      ],
+      "word": "Beruf",
+      "article": "der",
+      "level": "A1",
+      "en": "occupation, profession",
+      "bn": "পেশা"
+    },
+    {
+      "forms": [
+        "Umzug"
+      ],
+      "word": "Umzug",
+      "article": "der",
+      "level": "A1",
+      "en": "move (to a new home)",
+      "bn": "বাসা বদল"
+    },
+    {
+      "forms": [
+        "wegen"
+      ],
+      "word": "wegen",
+      "level": "A2",
+      "en": "because of",
+      "bn": "কারণে"
+    },
+    {
+      "forms": [
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Deutschkurse"
+      ],
+      "word": "Deutschkurs",
+      "article": "der",
+      "level": "A1",
+      "en": "German course",
+      "bn": "জার্মান কোর্স"
+    },
+    {
+      "forms": [
+        "wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "braucht"
+      ],
+      "word": "brauchen",
+      "level": "A1",
+      "en": "to need",
+      "bn": "দরকার হওয়া, লাগা"
+    },
+    {
+      "forms": [
+        "Wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Rechnungen"
+      ],
+      "word": "Rechnung",
+      "article": "die",
+      "level": "A1",
+      "en": "bill",
+      "bn": "বিল"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Belege"
+      ],
+      "word": "Beleg",
+      "article": "der",
+      "level": "A2",
+      "en": "receipt, proof",
+      "bn": "রসিদ, প্রমাণ"
+    },
+    {
+      "forms": [
+        "online"
+      ],
+      "word": "online",
+      "level": "A2",
+      "en": "online",
+      "bn": "অনলাইন"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Programm"
+      ],
+      "word": "Programm",
+      "article": "das",
+      "level": "A2",
+      "en": "programme",
+      "bn": "অনুষ্ঠানসূচি"
+    },
+    {
+      "forms": [
+        "App"
+      ],
+      "word": "App",
+      "article": "die",
+      "level": "A2",
+      "en": "app",
+      "bn": "অ্যাপ"
+    },
+    {
+      "forms": [
+        "Wer"
+      ],
+      "word": "wer",
+      "level": "A1",
+      "en": "who",
+      "bn": "কে"
+    },
+    {
+      "forms": [
+        "helfen"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "lassen"
+      ],
+      "word": "lassen",
+      "level": "B1",
+      "en": "to let, to have something done",
+      "bn": "দেওয়া, করানো"
+    },
+    {
+      "forms": [
+        "kostet"
+      ],
+      "word": "kosten",
+      "level": "A1",
+      "en": "to cost",
+      "bn": "দাম হওয়া"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "zurückbekommen"
+      ],
+      "word": "zurückbekommen",
+      "level": "A1",
+      "en": "to get back",
+      "bn": "ফেরত পাওয়া"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie wird die Lohnsteuer bezahlt?",
+      "options": [
+        "Einmal im Jahr bar",
+        "Sie wird jeden Monat vom Gehalt abgezogen.",
+        "Der Arbeitnehmer überweist sie selbst."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"wird die Lohnsteuer jeden Monat automatisch vom Gehalt abgezogen\"",
+        "bn": "প্রতি মাসে বেতন থেকে কাটা হয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie viel bekommen Arbeitnehmer im Durchschnitt zurück?",
+      "options": [
+        "Über 1.000 Euro",
+        "Etwa 100 Euro",
+        "Nichts"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Im Durchschnitt … über 1.000 Euro\"",
+        "bn": "১,০০০ ইউরোর বেশি।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was kann man nicht von der Steuer absetzen?",
+      "options": [
+        "Den Weg zur Arbeit",
+        "Fachbücher",
+        "Urlaub am Meer"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "A holiday is not a work cost.",
+        "bn": "ছুটি কাজের খরচ নয়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Rechnungen und Belege kann man wegwerfen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Wichtig ist, alle Rechnungen und Belege aufzuheben.\"",
+        "bn": "রেখে দিতে হবে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer kann bei der Steuererklärung helfen?",
+      "options": [
+        "Ein Lohnsteuerhilfeverein",
+        "Die Krankenkasse",
+        "Der Vermieter"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"kann sich von einem Lohnsteuerhilfeverein helfen lassen\"",
+        "bn": "আয়কর সহায়তা সমিতি।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

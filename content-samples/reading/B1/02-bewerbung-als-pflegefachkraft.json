@@ -1,0 +1,606 @@
+{
+  "slug": "bewerbung-als-pflegefachkraft",
+  "level": "B1",
+  "title": {
+    "en": "Applying as a nurse",
+    "bn": "নার্স পদে আবেদন"
+  },
+  "summary": {
+    "en": "A cover letter for a nursing job in a hospital.",
+    "bn": "হাসপাতালে নার্সের চাকরির জন্য একটি আবেদনপত্র।"
+  },
+  "textType": "email",
+  "paragraphs": [
+    {
+      "de": "Sehr geehrte Frau Schulze,",
+      "en": "Dear Ms Schulze,",
+      "bn": "সম্মানিত ফ্রাউ শুলৎসে,"
+    },
+    {
+      "de": "mit großem Interesse habe ich Ihre Stellenanzeige für eine Pflegefachkraft auf der Kinderstation gelesen. Hiermit bewerbe ich mich um diese Stelle.",
+      "en": "I read your job advertisement for a nurse on the children's ward with great interest. I hereby apply for this position.",
+      "bn": "শিশু ওয়ার্ডে নার্সের পদের জন্য আপনার বিজ্ঞাপনটা আমি গভীর আগ্রহ নিয়ে পড়েছি। এর মাধ্যমে আমি এই পদের জন্য আবেদন করছি।"
+    },
+    {
+      "de": "Ich habe in Dhaka eine Ausbildung zur Krankenschwester gemacht und danach fünf Jahre in einer Kinderklinik gearbeitet. Seit letztem Jahr lebe ich in Deutschland. Meine Ausbildung wurde vor zwei Monaten anerkannt, und ich habe das Sprachzertifikat B2 bestanden.",
+      "en": "I trained as a nurse in Dhaka and then worked in a children's hospital for five years. I have been living in Germany since last year. My training was recognised two months ago, and I passed the B2 language certificate.",
+      "bn": "আমি ঢাকায় নার্সিং প্রশিক্ষণ নিয়েছি, তারপর পাঁচ বছর একটা শিশু হাসপাতালে কাজ করেছি। গত বছর থেকে জার্মানিতে আছি। দুই মাস আগে আমার প্রশিক্ষণ স্বীকৃতি পেয়েছে, আর আমি B2 ভাষা সনদ পাস করেছি।"
+    },
+    {
+      "de": "Die Arbeit mit Kindern macht mir große Freude. Ich bin belastbar, arbeite gern im Team und habe keine Probleme mit Schichtdienst. Besonders interessiert mich, dass Sie neuen Mitarbeitern eine lange Einarbeitung anbieten.",
+      "en": "Working with children gives me great joy. I can handle pressure, like working in a team and have no problems with shift work. I am especially interested in the fact that you offer new staff a long induction period.",
+      "bn": "শিশুদের সাথে কাজ করতে আমার খুব ভালো লাগে। আমি চাপ সামলাতে পারি, দলে কাজ করতে পছন্দ করি, আর শিফটে কাজে আমার কোনো সমস্যা নেই। বিশেষ করে আমার আগ্রহ এই কারণে যে আপনারা নতুন কর্মীদের দীর্ঘ সময় ধরে কাজ শেখান।"
+    },
+    {
+      "de": "Über eine Einladung zu einem persönlichen Gespräch freue ich mich sehr.\nMit freundlichen Grüßen\nShirin Akhter",
+      "en": "I would be very pleased to be invited to an interview.\nKind regards\nShirin Akhter",
+      "bn": "একটি সাক্ষাৎকারের আমন্ত্রণ পেলে আমি খুব খুশি হব।\nশুভেচ্ছান্তে\nশিরিন আখতার"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "geehrte"
+      ],
+      "word": "geehrt",
+      "level": "A2",
+      "en": "honoured, dear (in letters)",
+      "bn": "সম্মানিত (চিঠিতে)"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "word": "Frau",
+      "article": "die",
+      "level": "A1",
+      "en": "woman; wife; Mrs.",
+      "bn": "নারী, মহিলা; স্ত্রী; মিসেস"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "großem",
+        "große"
+      ],
+      "word": "groß",
+      "level": "A1",
+      "en": "big; tall",
+      "bn": "বড়; লম্বা"
+    },
+    {
+      "forms": [
+        "Interesse"
+      ],
+      "word": "Interesse",
+      "article": "das",
+      "level": "A2",
+      "en": "interest",
+      "bn": "আগ্রহ"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Stellenanzeige"
+      ],
+      "word": "Stellenanzeige",
+      "article": "die",
+      "level": "A2",
+      "en": "job advertisement",
+      "bn": "চাকরির বিজ্ঞাপন"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "auf"
+      ],
+      "word": "auf",
+      "level": "A1",
+      "en": "on",
+      "bn": "উপরে"
+    },
+    {
+      "forms": [
+        "gelesen"
+      ],
+      "word": "lesen",
+      "level": "A1",
+      "en": "to read",
+      "bn": "পড়া"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Stelle"
+      ],
+      "word": "Stelle",
+      "article": "die",
+      "level": "A2",
+      "en": "job, position",
+      "bn": "চাকরি, পদ"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Ausbildung"
+      ],
+      "word": "Ausbildung",
+      "article": "die",
+      "level": "A1",
+      "en": "vocational training (Ausbildung)",
+      "bn": "পেশাগত প্রশিক্ষণ"
+    },
+    {
+      "forms": [
+        "Krankenschwester"
+      ],
+      "word": "Krankenschwester",
+      "article": "die",
+      "level": "A1",
+      "en": "nurse (female)",
+      "bn": "নার্স (নারী)"
+    },
+    {
+      "forms": [
+        "gemacht",
+        "macht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "danach"
+      ],
+      "word": "danach",
+      "level": "A1",
+      "en": "after that",
+      "bn": "এরপর"
+    },
+    {
+      "forms": [
+        "fünf"
+      ],
+      "word": "fünf",
+      "level": "A1",
+      "en": "five (5)",
+      "bn": "পাঁচ (৫)"
+    },
+    {
+      "forms": [
+        "Jahre",
+        "Jahr"
+      ],
+      "word": "Jahr",
+      "article": "das",
+      "level": "A1",
+      "en": "year",
+      "bn": "বছর"
+    },
+    {
+      "forms": [
+        "gearbeitet",
+        "arbeite"
+      ],
+      "word": "arbeiten",
+      "level": "A1",
+      "en": "to work",
+      "bn": "কাজ করা"
+    },
+    {
+      "forms": [
+        "Seit"
+      ],
+      "word": "seit",
+      "level": "A2",
+      "en": "since; for (time)",
+      "bn": "থেকে (সময়)"
+    },
+    {
+      "forms": [
+        "lebe"
+      ],
+      "word": "leben",
+      "level": "A1",
+      "en": "to live",
+      "bn": "বেঁচে থাকা, বাস করা"
+    },
+    {
+      "forms": [
+        "Meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "wurde"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "vor"
+      ],
+      "word": "vor",
+      "level": "A1",
+      "en": "before; in front of",
+      "bn": "আগে; সামনে"
+    },
+    {
+      "forms": [
+        "zwei"
+      ],
+      "word": "zwei",
+      "level": "A1",
+      "en": "two (2)",
+      "bn": "দুই (২)"
+    },
+    {
+      "forms": [
+        "Monaten"
+      ],
+      "word": "Monat",
+      "article": "der",
+      "level": "A1",
+      "en": "month",
+      "bn": "মাস"
+    },
+    {
+      "forms": [
+        "anerkannt"
+      ],
+      "word": "anerkennen",
+      "level": "B1",
+      "en": "to recognise, to acknowledge",
+      "bn": "স্বীকৃতি দেওয়া, মেনে নেওয়া"
+    },
+    {
+      "forms": [
+        "bestanden"
+      ],
+      "word": "bestehen",
+      "level": "A2",
+      "en": "pass (an exam)",
+      "bn": "পাস করা"
+    },
+    {
+      "forms": [
+        "Arbeit"
+      ],
+      "word": "Arbeit",
+      "article": "die",
+      "level": "A1",
+      "en": "work, job",
+      "bn": "কাজ, চাকরি"
+    },
+    {
+      "forms": [
+        "Kindern"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "Freude"
+      ],
+      "word": "Freude",
+      "article": "die",
+      "level": "A2",
+      "en": "joy",
+      "bn": "আনন্দ"
+    },
+    {
+      "forms": [
+        "gern"
+      ],
+      "word": "gern",
+      "level": "A1",
+      "en": "gladly, with pleasure",
+      "bn": "সানন্দে"
+    },
+    {
+      "forms": [
+        "Probleme"
+      ],
+      "word": "Problem",
+      "article": "das",
+      "level": "A1",
+      "en": "problem",
+      "bn": "সমস্যা"
+    },
+    {
+      "forms": [
+        "Schichtdienst"
+      ],
+      "word": "Schichtdienst",
+      "article": "der",
+      "level": "B1",
+      "en": "shift work",
+      "bn": "শিফটে কাজ"
+    },
+    {
+      "forms": [
+        "Besonders"
+      ],
+      "word": "besonders",
+      "level": "A2",
+      "en": "especially",
+      "bn": "বিশেষ করে"
+    },
+    {
+      "forms": [
+        "interessiert"
+      ],
+      "word": "interessiert",
+      "level": "B1",
+      "en": "interested",
+      "bn": "আগ্রহী"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "neuen"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Mitarbeitern"
+      ],
+      "word": "Mitarbeiter",
+      "article": "der",
+      "level": "A1",
+      "en": "employee, staff member (male)",
+      "bn": "কর্মী, কর্মচারী"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "Einarbeitung"
+      ],
+      "word": "Einarbeitung",
+      "article": "die",
+      "level": "B1",
+      "en": "induction, training period",
+      "bn": "কাজ শেখানোর সময়"
+    },
+    {
+      "forms": [
+        "anbieten"
+      ],
+      "word": "anbieten",
+      "level": "A2",
+      "en": "to offer",
+      "bn": "প্রস্তাব দেওয়া"
+    },
+    {
+      "forms": [
+        "Über"
+      ],
+      "word": "über",
+      "level": "A1",
+      "en": "over, above; about",
+      "bn": "উপরে; সম্পর্কে"
+    },
+    {
+      "forms": [
+        "Einladung"
+      ],
+      "word": "Einladung",
+      "article": "die",
+      "level": "A1",
+      "en": "invitation",
+      "bn": "দাওয়াত, নিমন্ত্রণ"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "persönlichen"
+      ],
+      "word": "persönlich",
+      "level": "A2",
+      "en": "personal; in person",
+      "bn": "ব্যক্তিগত; সরাসরি"
+    },
+    {
+      "forms": [
+        "Gespräch"
+      ],
+      "word": "Gespräch",
+      "article": "das",
+      "level": "A2",
+      "en": "conversation, talk",
+      "bn": "আলাপ, কথোপকথন"
+    },
+    {
+      "forms": [
+        "freundlichen"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "Grüßen"
+      ],
+      "word": "Gruß",
+      "article": "der",
+      "level": "A2",
+      "en": "greeting",
+      "bn": "শুভেচ্ছা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Für welche Stelle bewirbt sich Shirin?",
+      "options": [
+        "Ärztin in einer Praxis",
+        "Pflegefachkraft auf der Kinderstation",
+        "Erzieherin im Kindergarten"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"eine Pflegefachkraft auf der Kinderstation\"",
+        "bn": "শিশু ওয়ার্ডে নার্স।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wie lange hat sie in Dhaka in einer Kinderklinik gearbeitet?",
+      "options": [
+        "Zwei Jahre",
+        "Fünf Jahre",
+        "Ein Jahr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"fünf Jahre in einer Kinderklinik\"",
+        "bn": "পাঁচ বছর।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Ihre Ausbildung ist in Deutschland noch nicht anerkannt.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Meine Ausbildung wurde vor zwei Monaten anerkannt\"",
+        "bn": "দুই মাস আগে স্বীকৃতি পেয়েছে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was sagt Shirin über Schichtdienst?",
+      "options": [
+        "Sie möchte nur morgens arbeiten.",
+        "Er ist kein Problem für sie.",
+        "Sie hat keine Erfahrung damit."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"habe keine Probleme mit Schichtdienst\"",
+        "bn": "শিফটে সমস্যা নেই।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was gefällt ihr besonders an der Stelle?",
+      "options": [
+        "Das hohe Gehalt",
+        "Die lange Einarbeitung",
+        "Die Nähe zur Wohnung"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"dass Sie neuen Mitarbeitern eine lange Einarbeitung anbieten\"",
+        "bn": "দীর্ঘ সময় ধরে কাজ শেখানো।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

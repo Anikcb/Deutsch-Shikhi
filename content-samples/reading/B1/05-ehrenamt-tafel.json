@@ -1,0 +1,743 @@
+{
+  "slug": "ehrenamt-tafel",
+  "level": "B1",
+  "title": {
+    "en": "Volunteering at the food bank",
+    "bn": "খাদ্য ব্যাংকে স্বেচ্ছাসেবা"
+  },
+  "summary": {
+    "en": "A student talks about her volunteer work.",
+    "bn": "একজন ছাত্রী তার স্বেচ্ছাসেবী কাজের কথা বলে।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Jeden Dienstagnachmittag helfe ich bei der Tafel in unserem Stadtteil. Die Tafel sammelt Lebensmittel, die Supermärkte und Bäckereien nicht mehr verkaufen können, zum Beispiel Brot vom Vortag oder Obst mit kleinen Flecken. Menschen mit wenig Geld können diese Lebensmittel sehr günstig bekommen.",
+      "en": "Every Tuesday afternoon I help at the food bank in our district. The food bank collects food that supermarkets and bakeries can no longer sell, for example bread from the day before or fruit with small spots. People with little money can get this food very cheaply.",
+      "bn": "প্রতি মঙ্গলবার বিকেলে আমি আমাদের এলাকার টাফেলে (খাদ্য ব্যাংক) সাহায্য করি। টাফেল এমন খাবার সংগ্রহ করে যা সুপারমার্কেট আর বেকারি আর বিক্রি করতে পারে না, যেমন আগের দিনের রুটি বা ছোট দাগওয়ালা ফল। কম টাকার মানুষেরা এই খাবার খুব সস্তায় পায়।"
+    },
+    {
+      "de": "Ich sortiere das Gemüse, packe Tüten und spreche mit den Kunden. Viele sind ältere Menschen mit einer kleinen Rente, andere sind Familien mit Kindern. Manche schämen sich am Anfang ein bisschen. Deshalb ist es wichtig, freundlich zu sein und niemanden zu bewerten.",
+      "en": "I sort the vegetables, pack bags and talk to the customers. Many are older people with a small pension, others are families with children. Some are a little ashamed at first. That's why it's important to be friendly and not to judge anyone.",
+      "bn": "আমি সবজি বাছাই করি, ব্যাগ ভরি আর গ্রাহকদের সাথে কথা বলি। অনেকে কম পেনশনের বয়স্ক মানুষ, অন্যরা সন্তানসহ পরিবার। কেউ কেউ শুরুতে একটু লজ্জা পায়। তাই বন্ধুসুলভ থাকা আর কাউকে বিচার না করা জরুরি।"
+    },
+    {
+      "de": "Ich bekomme für meine Arbeit kein Geld. Trotzdem lohnt es sich für mich: Ich spreche jede Woche viel Deutsch, habe neue Freunde gefunden und weiß, dass ich etwas Sinnvolles tue. Außerdem landet weniger Essen im Müll.",
+      "en": "I don't get any money for my work. Still, it's worth it for me: I speak a lot of German every week, have found new friends and know that I'm doing something meaningful. Besides, less food ends up in the bin.",
+      "bn": "এই কাজের জন্য আমি কোনো টাকা পাই না। তবুও আমার জন্য এটা সার্থক: প্রতি সপ্তাহে অনেক জার্মান বলি, নতুন বন্ধু পেয়েছি, আর জানি যে আমি অর্থবহ কিছু করছি। তাছাড়া কম খাবার ময়লায় যায়।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "helfe"
+      ],
+      "word": "helfen",
+      "level": "A1",
+      "en": "to help",
+      "bn": "সাহায্য করা"
+    },
+    {
+      "forms": [
+        "bei"
+      ],
+      "word": "bei",
+      "level": "A2",
+      "en": "at (someone's place); near; with",
+      "bn": "-এর কাছে, -এর বাড়িতে"
+    },
+    {
+      "forms": [
+        "Tafel"
+      ],
+      "word": "Tafel",
+      "article": "die",
+      "level": "A1",
+      "en": "board, blackboard; bar (of chocolate)",
+      "bn": "ব্ল্যাকবোর্ড; (চকলেটের) বার"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "Stadtteil"
+      ],
+      "word": "Stadtteil",
+      "article": "der",
+      "level": "B1",
+      "en": "district",
+      "bn": "শহরের এলাকা"
+    },
+    {
+      "forms": [
+        "sammelt"
+      ],
+      "word": "sammeln",
+      "level": "A2",
+      "en": "to collect",
+      "bn": "সংগ্রহ করা"
+    },
+    {
+      "forms": [
+        "Lebensmittel"
+      ],
+      "word": "Lebensmittel",
+      "article": "das",
+      "level": "A1",
+      "en": "food, groceries",
+      "bn": "খাদ্যদ্রব্য, মুদি সামগ্রী"
+    },
+    {
+      "forms": [
+        "Supermärkte"
+      ],
+      "word": "Supermarkt",
+      "article": "der",
+      "level": "A1",
+      "en": "supermarket",
+      "bn": "সুপারমার্কেট"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "Bäckereien"
+      ],
+      "word": "Bäckerei",
+      "article": "die",
+      "level": "A1",
+      "en": "bakery",
+      "bn": "বেকারি"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "verkaufen"
+      ],
+      "word": "verkaufen",
+      "level": "A1",
+      "en": "to sell",
+      "bn": "বিক্রি করা"
+    },
+    {
+      "forms": [
+        "können"
+      ],
+      "word": "können",
+      "level": "A1",
+      "en": "can, to be able to",
+      "bn": "পারা"
+    },
+    {
+      "forms": [
+        "zum"
+      ],
+      "word": "zum",
+      "level": "A1",
+      "en": "to the; for the (zu dem)",
+      "bn": "-তে; -এর জন্য"
+    },
+    {
+      "forms": [
+        "Beispiel"
+      ],
+      "word": "Beispiel",
+      "article": "das",
+      "level": "A1",
+      "en": "example",
+      "bn": "উদাহরণ"
+    },
+    {
+      "forms": [
+        "Brot"
+      ],
+      "word": "Brot",
+      "article": "das",
+      "level": "A1",
+      "en": "bread",
+      "bn": "রুটি"
+    },
+    {
+      "forms": [
+        "oder"
+      ],
+      "word": "oder",
+      "level": "A1",
+      "en": "or",
+      "bn": "অথবা"
+    },
+    {
+      "forms": [
+        "Obst"
+      ],
+      "word": "Obst",
+      "article": "das",
+      "level": "A1",
+      "en": "fruit",
+      "bn": "ফল"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "kleinen"
+      ],
+      "word": "klein",
+      "level": "A1",
+      "en": "small; short",
+      "bn": "ছোট; খাটো"
+    },
+    {
+      "forms": [
+        "Flecken"
+      ],
+      "word": "Fleck",
+      "article": "der",
+      "level": "A2",
+      "en": "stain, spot",
+      "bn": "দাগ"
+    },
+    {
+      "forms": [
+        "wenig"
+      ],
+      "word": "wenig",
+      "level": "A1",
+      "en": "little, not much",
+      "bn": "কম, অল্প"
+    },
+    {
+      "forms": [
+        "Geld"
+      ],
+      "word": "Geld",
+      "article": "das",
+      "level": "A1",
+      "en": "money",
+      "bn": "টাকা, অর্থ"
+    },
+    {
+      "forms": [
+        "sehr"
+      ],
+      "word": "sehr",
+      "level": "A1",
+      "en": "very",
+      "bn": "খুব"
+    },
+    {
+      "forms": [
+        "günstig"
+      ],
+      "word": "günstig",
+      "level": "A1",
+      "en": "inexpensive, good value",
+      "bn": "সস্তা, সাশ্রয়ী"
+    },
+    {
+      "forms": [
+        "bekommen",
+        "bekomme"
+      ],
+      "word": "bekommen",
+      "level": "A1",
+      "en": "to get, to receive",
+      "bn": "পাওয়া"
+    },
+    {
+      "forms": [
+        "sortiere"
+      ],
+      "word": "sortieren",
+      "level": "A2",
+      "en": "to sort",
+      "bn": "বাছাই করা, সাজানো"
+    },
+    {
+      "forms": [
+        "Gemüse"
+      ],
+      "word": "Gemüse",
+      "article": "das",
+      "level": "A1",
+      "en": "vegetables",
+      "bn": "শাকসবজি"
+    },
+    {
+      "forms": [
+        "packe"
+      ],
+      "word": "packen",
+      "level": "A2",
+      "en": "pack",
+      "bn": "গোছানো, প্যাক করা"
+    },
+    {
+      "forms": [
+        "Tüten"
+      ],
+      "word": "Tüte",
+      "article": "die",
+      "level": "A1",
+      "en": "bag (plastic or paper)",
+      "bn": "ব্যাগ, ঠোঙা"
+    },
+    {
+      "forms": [
+        "spreche"
+      ],
+      "word": "sprechen",
+      "level": "A1",
+      "en": "to speak",
+      "bn": "কথা বলা"
+    },
+    {
+      "forms": [
+        "Kunden"
+      ],
+      "word": "Kunde",
+      "article": "der",
+      "level": "A1",
+      "en": "customer (male)",
+      "bn": "ক্রেতা, গ্রাহক (পুরুষ)"
+    },
+    {
+      "forms": [
+        "Viele"
+      ],
+      "word": "viele",
+      "level": "A1",
+      "en": "many",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Menschen"
+      ],
+      "word": "Mensch",
+      "article": "der",
+      "level": "A1",
+      "en": "person, human being",
+      "bn": "মানুষ"
+    },
+    {
+      "forms": [
+        "Rente"
+      ],
+      "word": "Rente",
+      "article": "die",
+      "level": "B1",
+      "en": "pension",
+      "bn": "অবসরভাতা, পেনশন"
+    },
+    {
+      "forms": [
+        "andere"
+      ],
+      "word": "andere",
+      "level": "A1",
+      "en": "other (anderer, andere, anderes)",
+      "bn": "অন্য"
+    },
+    {
+      "forms": [
+        "Familien"
+      ],
+      "word": "Familie",
+      "article": "die",
+      "level": "A1",
+      "en": "family",
+      "bn": "পরিবার"
+    },
+    {
+      "forms": [
+        "Kindern"
+      ],
+      "word": "Kind",
+      "article": "das",
+      "level": "A1",
+      "en": "child",
+      "bn": "শিশু, বাচ্চা"
+    },
+    {
+      "forms": [
+        "Manche"
+      ],
+      "word": "manche",
+      "level": "B1",
+      "en": "some, many a",
+      "bn": "কিছু, কোনো কোনো"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Anfang"
+      ],
+      "word": "Anfang",
+      "article": "der",
+      "level": "A2",
+      "en": "beginning, start",
+      "bn": "শুরু"
+    },
+    {
+      "forms": [
+        "Deshalb"
+      ],
+      "word": "deshalb",
+      "level": "A2",
+      "en": "hence, thus, therefore",
+      "bn": "সেজন্য"
+    },
+    {
+      "forms": [
+        "es"
+      ],
+      "word": "es",
+      "level": "A1",
+      "en": "it",
+      "bn": "এটা"
+    },
+    {
+      "forms": [
+        "wichtig"
+      ],
+      "word": "wichtig",
+      "level": "A1",
+      "en": "important",
+      "bn": "গুরুত্বপূর্ণ"
+    },
+    {
+      "forms": [
+        "freundlich"
+      ],
+      "word": "freundlich",
+      "level": "A1",
+      "en": "friendly, kind",
+      "bn": "বন্ধুসুলভ, ভদ্র"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "für"
+      ],
+      "word": "für",
+      "level": "A1",
+      "en": "for",
+      "bn": "জন্য"
+    },
+    {
+      "forms": [
+        "meine"
+      ],
+      "word": "meinen",
+      "level": "A2",
+      "en": "to mean; to think",
+      "bn": "বোঝানো; মনে করা"
+    },
+    {
+      "forms": [
+        "Arbeit"
+      ],
+      "word": "Arbeit",
+      "article": "die",
+      "level": "A1",
+      "en": "work, job",
+      "bn": "কাজ, চাকরি"
+    },
+    {
+      "forms": [
+        "kein"
+      ],
+      "word": "kein",
+      "level": "A1",
+      "en": "no, not any",
+      "bn": "কোনো ... না"
+    },
+    {
+      "forms": [
+        "Trotzdem"
+      ],
+      "word": "trotzdem",
+      "level": "A2",
+      "en": "nevertheless",
+      "bn": "তবুও"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "viel"
+      ],
+      "word": "viel",
+      "level": "A1",
+      "en": "a lot, much",
+      "bn": "অনেক"
+    },
+    {
+      "forms": [
+        "Deutsch"
+      ],
+      "word": "Deutsch",
+      "article": "das",
+      "level": "A1",
+      "en": "German (language)",
+      "bn": "জার্মান ভাষা"
+    },
+    {
+      "forms": [
+        "habe"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "neue"
+      ],
+      "word": "neu",
+      "level": "A1",
+      "en": "new",
+      "bn": "নতুন"
+    },
+    {
+      "forms": [
+        "Freunde"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "gefunden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "weiß"
+      ],
+      "word": "weiß",
+      "level": "A1",
+      "en": "white",
+      "bn": "সাদা"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "etwas"
+      ],
+      "word": "etwas",
+      "level": "A1",
+      "en": "something",
+      "bn": "কিছু"
+    },
+    {
+      "forms": [
+        "tue"
+      ],
+      "word": "tun",
+      "level": "A1",
+      "en": "to do",
+      "bn": "করা"
+    },
+    {
+      "forms": [
+        "Außerdem"
+      ],
+      "word": "außerdem",
+      "level": "A2",
+      "en": "besides, moreover",
+      "bn": "তাছাড়া"
+    },
+    {
+      "forms": [
+        "landet"
+      ],
+      "word": "landen",
+      "level": "B1",
+      "en": "to land on/in something",
+      "bn": "অবতরণ করা, গিয়ে পড়া"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "Müll"
+      ],
+      "word": "Müll",
+      "article": "der",
+      "level": "A1",
+      "en": "rubbish, garbage",
+      "bn": "ময়লা, আবর্জনা"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Woher bekommt die Tafel die Lebensmittel?",
+      "options": [
+        "Vom Staat",
+        "Von Supermärkten und Bäckereien",
+        "Von einem Bauernhof"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Lebensmittel, die Supermärkte und Bäckereien nicht mehr verkaufen können\"",
+        "bn": "সুপারমার্কেট আর বেকারি থেকে।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wer kauft bei der Tafel ein?",
+      "options": [
+        "Menschen mit wenig Geld",
+        "Nur Studenten",
+        "Restaurants"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Menschen mit wenig Geld\"",
+        "bn": "কম টাকার মানুষ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum ist Freundlichkeit besonders wichtig?",
+      "options": [
+        "Die Kunden bezahlen viel.",
+        "Manche Kunden schämen sich.",
+        "Der Chef kontrolliert alles."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Manche schämen sich am Anfang ein bisschen.\"",
+        "bn": "কেউ কেউ লজ্জা পায়।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Die Studentin bekommt 12 Euro pro Stunde.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Ich bekomme für meine Arbeit kein Geld.\"",
+        "bn": "সে কোনো টাকা পায় না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Was ist für sie kein Vorteil der Arbeit?",
+      "options": [
+        "Sie spricht viel Deutsch.",
+        "Sie bekommt kostenloses Essen.",
+        "Sie hat neue Freunde gefunden."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She mentions German, friends and doing something meaningful – not free food.",
+        "bn": "জার্মান বলা, বন্ধু আর অর্থবহ কাজের কথা বলে – বিনামূল্যে খাবারের কথা নয়।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

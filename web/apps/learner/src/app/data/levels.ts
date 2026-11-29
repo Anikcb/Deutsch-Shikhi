@@ -13,6 +13,8 @@ export interface Level {
   hasVocabulary?: boolean;
   /** True when the level has grammar, reading and listening lessons. */
   hasLessons?: boolean;
+  /** True when the level has reading lessons (a level may have them before grammar and listening). */
+  hasReading?: boolean;
 }
 
 /** CEFR levels in learning order. */
@@ -49,6 +51,7 @@ export const LEVELS: readonly Level[] = [
       'Describe experiences, plans and opinions. Often needed for visas and Ausbildung.',
     topics: ['Opinions', 'Media', 'Jobs', 'Living in Germany'],
     hasVocabulary: true,
+    hasReading: true,
   },
   {
     code: 'B2',

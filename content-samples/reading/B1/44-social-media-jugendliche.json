@@ -1,0 +1,735 @@
+{
+  "slug": "social-media-jugendliche",
+  "level": "B1",
+  "title": {
+    "en": "Teenagers and social media",
+    "bn": "কিশোর-কিশোরী আর সোশ্যাল মিডিয়া"
+  },
+  "summary": {
+    "en": "A mother and her son discuss screen time.",
+    "bn": "একজন মা আর তার ছেলে স্ক্রিন টাইম নিয়ে কথা বলেন।"
+  },
+  "textType": "story",
+  "paragraphs": [
+    {
+      "de": "Rina Sarkar, Mutter: „Mein Sohn Aryan ist 14 und verbringt jeden Tag drei bis vier Stunden am Handy. Er schaut Videos, spielt Spiele und schreibt mit Freunden. Ich mache mir Sorgen, weil er weniger schläft und seine Noten in Mathe schlechter geworden sind. Früher hat er Fußball gespielt, jetzt hat er dazu keine Lust mehr.“",
+      "en": "Rina Sarkar, mother: \"My son Aryan is 14 and spends three to four hours a day on his phone. He watches videos, plays games and chats with friends. I'm worried because he sleeps less and his maths grades have got worse. He used to play football; now he doesn't feel like it any more.\"",
+      "bn": "রিনা সরকার, মা: „আমার ছেলে আরিয়ানের বয়স ১৪, সে প্রতিদিন তিন-চার ঘণ্টা মোবাইলে কাটায়। ভিডিও দেখে, গেম খেলে আর বন্ধুদের সাথে চ্যাট করে। আমি চিন্তিত, কারণ সে কম ঘুমায় আর গণিতে তার নম্বর কমে গেছে। আগে সে ফুটবল খেলত, এখন আর ইচ্ছা করে না।“"
+    },
+    {
+      "de": "Aryan, 14: „Alle in meiner Klasse sind ständig online. Wenn ich nicht in der Gruppe bin, verpasse ich alles, was die anderen planen. Ich lerne auch manchmal mit Videos, das ist nicht nur Zeitverschwendung. Aber ich gebe zu, dass ich abends oft zu lange am Handy bin.“",
+      "en": "Aryan, 14: \"Everyone in my class is online all the time. If I'm not in the group, I miss everything the others are planning. I also sometimes learn with videos – it's not just a waste of time. But I admit that I'm often on my phone too long in the evenings.\"",
+      "bn": "আরিয়ান, ১৪: „আমার ক্লাসের সবাই সারাক্ষণ অনলাইনে থাকে। গ্রুপে না থাকলে অন্যরা যা পরিকল্পনা করে সব মিস করি। আমি মাঝে মাঝে ভিডিও দেখে পড়াশোনাও করি, এটা শুধু সময় নষ্ট নয়। তবে স্বীকার করছি, সন্ধ্যায় প্রায়ই অনেকক্ষণ মোবাইলে থাকি।“"
+    },
+    {
+      "de": "Die beiden haben einen Kompromiss gefunden: Unter der Woche gibt Aryan sein Handy um 21 Uhr ab, und beim Essen sind alle Handys tabu – auch das der Mutter. Am Wochenende darf er länger spielen, wenn er vorher seine Hausaufgaben gemacht hat.",
+      "en": "The two of them have found a compromise: during the week Aryan hands in his phone at 9 pm, and phones are off-limits at mealtimes – including his mother's. At the weekend he may play longer if he has done his homework first.",
+      "bn": "দুজনে একটা আপসে পৌঁছেছে: সপ্তাহের দিনে আরিয়ান রাত ৯টায় মোবাইল জমা দেয়, আর খাওয়ার সময় সবার মোবাইল নিষেধ – মায়েরটাও। সপ্তাহান্তে আগে বাড়ির কাজ শেষ করলে সে বেশিক্ষণ খেলতে পারে।"
+    }
+  ],
+  "words": [
+    {
+      "forms": [
+        "Mutter"
+      ],
+      "word": "Mutter",
+      "article": "die",
+      "level": "A1",
+      "en": "mother",
+      "bn": "মা"
+    },
+    {
+      "forms": [
+        "Mein"
+      ],
+      "word": "mein",
+      "level": "A1",
+      "en": "my",
+      "bn": "আমার"
+    },
+    {
+      "forms": [
+        "Sohn"
+      ],
+      "word": "Sohn",
+      "article": "der",
+      "level": "A1",
+      "en": "son",
+      "bn": "ছেলে, পুত্র"
+    },
+    {
+      "forms": [
+        "und"
+      ],
+      "word": "und",
+      "level": "A1",
+      "en": "and",
+      "bn": "এবং, আর"
+    },
+    {
+      "forms": [
+        "verbringt"
+      ],
+      "word": "verbringen",
+      "level": "A2",
+      "en": "to spend (time)",
+      "bn": "(সময়) কাটানো"
+    },
+    {
+      "forms": [
+        "Tag"
+      ],
+      "word": "Tag",
+      "article": "der",
+      "level": "A1",
+      "en": "day",
+      "bn": "দিন"
+    },
+    {
+      "forms": [
+        "drei"
+      ],
+      "word": "drei",
+      "level": "A1",
+      "en": "three (3)",
+      "bn": "তিন (৩)"
+    },
+    {
+      "forms": [
+        "bis"
+      ],
+      "word": "bis",
+      "level": "A1",
+      "en": "until; as far as",
+      "bn": "পর্যন্ত"
+    },
+    {
+      "forms": [
+        "vier"
+      ],
+      "word": "vier",
+      "level": "A1",
+      "en": "four (4)",
+      "bn": "চার (৪)"
+    },
+    {
+      "forms": [
+        "Stunden"
+      ],
+      "word": "Stunde",
+      "article": "die",
+      "level": "A1",
+      "en": "hour; lesson",
+      "bn": "ঘণ্টা; ক্লাস"
+    },
+    {
+      "forms": [
+        "am"
+      ],
+      "word": "am",
+      "level": "A1",
+      "en": "on the, at the (an dem)",
+      "bn": "-তে (যেমন: am Montag = সোমবারে)"
+    },
+    {
+      "forms": [
+        "Handy",
+        "Handys"
+      ],
+      "word": "Handy",
+      "article": "das",
+      "level": "A1",
+      "en": "mobile phone",
+      "bn": "মোবাইল ফোন"
+    },
+    {
+      "forms": [
+        "schaut"
+      ],
+      "word": "schauen",
+      "level": "A2",
+      "en": "to look",
+      "bn": "তাকানো, দেখা"
+    },
+    {
+      "forms": [
+        "Videos"
+      ],
+      "word": "Video",
+      "article": "das",
+      "level": "A2",
+      "en": "video",
+      "bn": "ভিডিও"
+    },
+    {
+      "forms": [
+        "spielt",
+        "gespielt",
+        "spielen"
+      ],
+      "word": "spielen",
+      "level": "A1",
+      "en": "to play",
+      "bn": "খেলা, বাজানো"
+    },
+    {
+      "forms": [
+        "Spiele"
+      ],
+      "word": "Spiel",
+      "article": "das",
+      "level": "A1",
+      "en": "game, match",
+      "bn": "খেলা, ম্যাচ"
+    },
+    {
+      "forms": [
+        "schreibt"
+      ],
+      "word": "schreiben",
+      "level": "A1",
+      "en": "to write",
+      "bn": "লেখা"
+    },
+    {
+      "forms": [
+        "mit"
+      ],
+      "word": "mit",
+      "level": "A1",
+      "en": "with; by (transport)",
+      "bn": "সাথে; দিয়ে, করে"
+    },
+    {
+      "forms": [
+        "Freunden"
+      ],
+      "word": "Freund",
+      "article": "der",
+      "level": "A1",
+      "en": "friend (male); boyfriend",
+      "bn": "বন্ধু (ছেলে); প্রেমিক"
+    },
+    {
+      "forms": [
+        "mache",
+        "gemacht"
+      ],
+      "word": "machen",
+      "level": "A1",
+      "en": "to make, to do",
+      "bn": "করা, বানানো"
+    },
+    {
+      "forms": [
+        "Sorgen"
+      ],
+      "word": "Sorge",
+      "article": "die",
+      "level": "A2",
+      "en": "worry",
+      "bn": "দুশ্চিন্তা"
+    },
+    {
+      "forms": [
+        "weil"
+      ],
+      "word": "weil",
+      "level": "A2",
+      "en": "because, as, for",
+      "bn": "কারণ"
+    },
+    {
+      "forms": [
+        "schläft"
+      ],
+      "word": "schlafen",
+      "level": "A1",
+      "en": "to sleep",
+      "bn": "ঘুমানো"
+    },
+    {
+      "forms": [
+        "Noten"
+      ],
+      "word": "Note",
+      "article": "die",
+      "level": "A1",
+      "en": "grade, mark",
+      "bn": "নম্বর, গ্রেড"
+    },
+    {
+      "forms": [
+        "in"
+      ],
+      "word": "in",
+      "level": "A1",
+      "en": "in, into",
+      "bn": "-এর ভেতরে, -তে"
+    },
+    {
+      "forms": [
+        "schlechter"
+      ],
+      "word": "schlecht",
+      "level": "A1",
+      "en": "bad",
+      "bn": "খারাপ"
+    },
+    {
+      "forms": [
+        "geworden"
+      ],
+      "word": "werden",
+      "level": "A1",
+      "en": "to become",
+      "bn": "হওয়া"
+    },
+    {
+      "forms": [
+        "Früher"
+      ],
+      "word": "früher",
+      "level": "A2",
+      "en": "earlier, in the past",
+      "bn": "আগে, অতীতে"
+    },
+    {
+      "forms": [
+        "hat",
+        "haben"
+      ],
+      "word": "haben",
+      "level": "A1",
+      "en": "to have",
+      "bn": "থাকা, আছে"
+    },
+    {
+      "forms": [
+        "Fußball"
+      ],
+      "word": "Fußball",
+      "article": "der",
+      "level": "A1",
+      "en": "football",
+      "bn": "ফুটবল"
+    },
+    {
+      "forms": [
+        "jetzt"
+      ],
+      "word": "jetzt",
+      "level": "A1",
+      "en": "now",
+      "bn": "এখন"
+    },
+    {
+      "forms": [
+        "dazu"
+      ],
+      "word": "dazu",
+      "level": "A1",
+      "en": "in addition, with it",
+      "bn": "সাথে, এর সাথে"
+    },
+    {
+      "forms": [
+        "Lust"
+      ],
+      "word": "Lust",
+      "article": "die",
+      "level": "A1",
+      "en": "desire, feel like",
+      "bn": "ইচ্ছা, মন চাওয়া"
+    },
+    {
+      "forms": [
+        "mehr"
+      ],
+      "word": "mehr",
+      "level": "A1",
+      "en": "more",
+      "bn": "আরও বেশি"
+    },
+    {
+      "forms": [
+        "Alle"
+      ],
+      "word": "alle",
+      "level": "A1",
+      "en": "all, everyone",
+      "bn": "সবাই, সব"
+    },
+    {
+      "forms": [
+        "Klasse"
+      ],
+      "word": "Klasse",
+      "article": "die",
+      "level": "A2",
+      "en": "class",
+      "bn": "শ্রেণি, ক্লাস"
+    },
+    {
+      "forms": [
+        "ständig"
+      ],
+      "word": "ständig",
+      "level": "A1",
+      "en": "constantly",
+      "bn": "সারাক্ষণ"
+    },
+    {
+      "forms": [
+        "online"
+      ],
+      "word": "online",
+      "level": "A2",
+      "en": "online",
+      "bn": "অনলাইন"
+    },
+    {
+      "forms": [
+        "Wenn"
+      ],
+      "word": "wenn",
+      "level": "A2",
+      "en": "when, if",
+      "bn": "যখন, যদি"
+    },
+    {
+      "forms": [
+        "nicht"
+      ],
+      "word": "nicht",
+      "level": "A1",
+      "en": "not",
+      "bn": "না"
+    },
+    {
+      "forms": [
+        "Gruppe"
+      ],
+      "word": "Gruppe",
+      "article": "die",
+      "level": "A2",
+      "en": "group",
+      "bn": "দল"
+    },
+    {
+      "forms": [
+        "verpasse"
+      ],
+      "word": "verpassen",
+      "level": "A2",
+      "en": "miss",
+      "bn": "মিস করা, ধরতে না পারা"
+    },
+    {
+      "forms": [
+        "was"
+      ],
+      "word": "was",
+      "level": "A1",
+      "en": "what",
+      "bn": "কী"
+    },
+    {
+      "forms": [
+        "planen"
+      ],
+      "word": "planen",
+      "level": "A1",
+      "en": "to plan",
+      "bn": "পরিকল্পনা করা"
+    },
+    {
+      "forms": [
+        "lerne"
+      ],
+      "word": "lernen",
+      "level": "A1",
+      "en": "to learn",
+      "bn": "শেখা"
+    },
+    {
+      "forms": [
+        "auch"
+      ],
+      "word": "auch",
+      "level": "A1",
+      "en": "also, too",
+      "bn": "-ও"
+    },
+    {
+      "forms": [
+        "manchmal"
+      ],
+      "word": "manchmal",
+      "level": "A1",
+      "en": "sometimes",
+      "bn": "মাঝে মাঝে"
+    },
+    {
+      "forms": [
+        "nur"
+      ],
+      "word": "nur",
+      "level": "A1",
+      "en": "only",
+      "bn": "শুধু"
+    },
+    {
+      "forms": [
+        "Aber"
+      ],
+      "word": "aber",
+      "level": "A1",
+      "en": "but",
+      "bn": "কিন্তু"
+    },
+    {
+      "forms": [
+        "gebe",
+        "gibt"
+      ],
+      "word": "geben",
+      "level": "A1",
+      "en": "to give",
+      "bn": "দেওয়া"
+    },
+    {
+      "forms": [
+        "zu"
+      ],
+      "word": "zu",
+      "level": "A1",
+      "en": "to; too (much)",
+      "bn": "দিকে, কাছে; খুব বেশি"
+    },
+    {
+      "forms": [
+        "dass"
+      ],
+      "word": "dass",
+      "level": "A2",
+      "en": "that",
+      "bn": "যে"
+    },
+    {
+      "forms": [
+        "oft"
+      ],
+      "word": "oft",
+      "level": "A1",
+      "en": "often",
+      "bn": "প্রায়ই"
+    },
+    {
+      "forms": [
+        "lange"
+      ],
+      "word": "lange",
+      "level": "A1",
+      "en": "for a long time",
+      "bn": "অনেকক্ষণ ধরে"
+    },
+    {
+      "forms": [
+        "Kompromiss"
+      ],
+      "word": "Kompromiss",
+      "article": "der",
+      "level": "B1",
+      "en": "compromise",
+      "bn": "আপস"
+    },
+    {
+      "forms": [
+        "gefunden"
+      ],
+      "word": "finden",
+      "level": "A1",
+      "en": "to find; to think (have an opinion)",
+      "bn": "খুঁজে পাওয়া; মনে করা"
+    },
+    {
+      "forms": [
+        "Unter"
+      ],
+      "word": "unter",
+      "level": "A1",
+      "en": "under, below",
+      "bn": "নিচে"
+    },
+    {
+      "forms": [
+        "Woche"
+      ],
+      "word": "Woche",
+      "article": "die",
+      "level": "A1",
+      "en": "week",
+      "bn": "সপ্তাহ"
+    },
+    {
+      "forms": [
+        "sein"
+      ],
+      "word": "sein",
+      "level": "A1",
+      "en": "his; its",
+      "bn": "তার (ছেলের); এর"
+    },
+    {
+      "forms": [
+        "um"
+      ],
+      "word": "um",
+      "level": "A1",
+      "en": "at (a time); around",
+      "bn": "-টায়; চারপাশে"
+    },
+    {
+      "forms": [
+        "Uhr"
+      ],
+      "word": "Uhr",
+      "article": "die",
+      "level": "A1",
+      "en": "clock, watch; o'clock",
+      "bn": "ঘড়ি; ...টা (সময় বলতে)"
+    },
+    {
+      "forms": [
+        "ab"
+      ],
+      "word": "ab",
+      "level": "A1",
+      "en": "from (… on)",
+      "bn": "থেকে (শুরু করে)"
+    },
+    {
+      "forms": [
+        "Essen"
+      ],
+      "word": "Essen",
+      "article": "das",
+      "level": "A1",
+      "en": "food; meal",
+      "bn": "খাবার"
+    },
+    {
+      "forms": [
+        "Wochenende"
+      ],
+      "word": "Wochenende",
+      "article": "das",
+      "level": "A1",
+      "en": "weekend",
+      "bn": "সপ্তাহান্ত"
+    },
+    {
+      "forms": [
+        "darf"
+      ],
+      "word": "dürfen",
+      "level": "A1",
+      "en": "to be allowed to",
+      "bn": "অনুমতি থাকা"
+    },
+    {
+      "forms": [
+        "vorher"
+      ],
+      "word": "vorher",
+      "level": "A2",
+      "en": "before, previously",
+      "bn": "আগে"
+    },
+    {
+      "forms": [
+        "Hausaufgaben"
+      ],
+      "word": "Hausaufgabe",
+      "article": "die",
+      "level": "A1",
+      "en": "homework",
+      "bn": "বাড়ির কাজ"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Wie lange ist Aryan jeden Tag am Handy?",
+      "options": [
+        "Eine Stunde",
+        "Drei bis vier Stunden",
+        "Den ganzen Tag"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"drei bis vier Stunden am Handy\"",
+        "bn": "তিন-চার ঘণ্টা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Worüber macht sich die Mutter Sorgen?",
+      "options": [
+        "Er schläft weniger und hat schlechtere Noten.",
+        "Er hat keine Freunde.",
+        "Er spielt zu viel Fußball."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"weil er weniger schläft und seine Noten in Mathe schlechter geworden sind\"",
+        "bn": "কম ঘুম আর নম্বর কমা।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Warum ist Aryan gern online?",
+      "options": [
+        "Er möchte nichts verpassen.",
+        "Er langweilt sich in der Schule.",
+        "Seine Mutter will es."
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Wenn ich nicht in der Gruppe bin, verpasse ich alles\"",
+        "bn": "কিছু মিস করতে চায় না।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Beim Essen darf nur die Mutter ihr Handy benutzen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"beim Essen sind alle Handys tabu – auch das der Mutter\"",
+        "bn": "মায়ের মোবাইলও নিষেধ।"
+      }
+    },
+    {
+      "type": "choice",
+      "prompt": "Wann darf Aryan länger spielen?",
+      "options": [
+        "Jeden Abend",
+        "Am Wochenende nach den Hausaufgaben",
+        "Nie"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "\"Am Wochenende darf er länger spielen, wenn er vorher seine Hausaufgaben gemacht hat.\"",
+        "bn": "সপ্তাহান্তে বাড়ির কাজের পর।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}
