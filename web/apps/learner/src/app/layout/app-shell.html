@@ -39,6 +39,7 @@
         />
       </form>
       <div class="top-right">
+        <ds-theme-toggle />
         <a class="btn btn-ghost btn-sm" routerLink="/">Home</a>
         @if (user(); as user) {
         <span class="who" [title]="user.email">{{ user.displayName }}</span>

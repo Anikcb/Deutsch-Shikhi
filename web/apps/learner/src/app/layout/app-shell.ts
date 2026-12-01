@@ -20,6 +20,7 @@ import { LevelCode, findLevel } from '../data/levels';
 import { SECTIONS } from '../data/sections';
 import { Icon, IconName } from '../shared/icon';
 import { Logo } from '../shared/logo';
+import { ThemeToggle } from '../shared/theme-toggle';
 
 interface NavItem {
   label: string;
@@ -84,7 +85,7 @@ export function navGroups(code: LevelCode): NavGroup[] {
 /** Sidebar and top bar around the learning screens. */
 @Component({
   selector: 'ds-app-shell',
-  imports: [RouterOutlet, RouterLink, Icon, Logo],
+  imports: [RouterOutlet, RouterLink, Icon, Logo, ThemeToggle],
   templateUrl: './app-shell.html',
   styleUrl: './app-shell.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

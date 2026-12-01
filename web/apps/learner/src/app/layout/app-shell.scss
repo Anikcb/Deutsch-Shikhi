@@ -13,8 +13,9 @@
   height: 100vh;
   padding: 18px 14px;
   overflow-y: auto;
-  background: var(--board);
-  color: var(--board-text);
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+  color: var(--fg);
 }
 
 .side ds-logo {
@@ -22,23 +23,23 @@
 }
 
 .side-label {
-  padding: 14px 10px 6px;
-  font-family: var(--f-board);
-  font-weight: 600;
-  font-size: 12px;
-  letter-spacing: 0.16em;
+  padding: 18px 12px 6px;
+  font-family: var(--f-body);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--board-dim);
+  color: var(--muted);
 }
 
 .nav {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  color: var(--board-text);
-  font-weight: 600;
+  padding: 9px 12px;
+  border-radius: var(--r);
+  color: var(--muted);
+  font-weight: 500;
   font-size: 15px;
   text-decoration: none;
 }
@@ -49,12 +50,12 @@
 }
 
 .nav:hover {
-  background: rgb(255 255 255 / 6%);
+  color: var(--fg);
 }
 
 .nav.active {
-  background: var(--board-fg);
-  color: var(--board);
+  background: var(--surface-2);
+  color: var(--accent);
 }
 
 .soon {
@@ -70,7 +71,7 @@
   margin-top: auto;
   padding: 14px 10px 4px;
   font-size: 13px;
-  color: var(--board-dim);
+  color: var(--muted);
 }
 
 .topbar {
@@ -102,6 +103,10 @@
   color: var(--muted);
 }
 
+.search:focus-within {
+  border-color: var(--line-strong);
+}
+
 .search input {
   flex: 1;
   min-width: 0;
@@ -122,7 +127,7 @@
   max-width: 160px;
   overflow: hidden;
   padding: 0 4px;
-  font-weight: 700;
+  font-weight: 600;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -194,10 +199,10 @@
   gap: 14px;
   max-width: min(420px, calc(100vw - 32px));
   padding: 14px 16px;
-  border-radius: 16px;
-  background: var(--board);
-  color: var(--board-text);
-  box-shadow: var(--shadow-lg);
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--fg);
   animation: toast-in 0.35s ease-out;
 }
 
@@ -208,12 +213,12 @@
 }
 
 .stamp-toast strong {
-  color: var(--board-fg);
+  color: var(--accent);
   font-size: 16px;
 }
 
 .stamp-toast a {
-  color: var(--board-fg);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -223,9 +228,9 @@
   flex-shrink: 0;
   width: 58px;
   height: 58px;
-  border: 3px double var(--board-fg);
+  border: 3px double var(--accent);
   border-radius: 50%;
-  color: var(--board-fg);
+  color: var(--accent);
   font-family: var(--f-board);
   font-size: 18px;
   font-weight: 700;
@@ -236,7 +241,7 @@
   align-self: start;
   border: 0;
   background: transparent;
-  color: var(--board-dim);
+  color: var(--muted);
   font-size: 22px;
   line-height: 1;
   cursor: pointer;

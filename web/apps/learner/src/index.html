@@ -5,18 +5,27 @@
     <title>Deutsch-Shikhi — জার্মান শিখুন</title>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#0a1420" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0f0f0c" />
     <meta
       name="description"
       content="Learn German from A1 to C2 with explanations in Bengali and English. Vocabulary, grammar, video tutorials and Goethe, telc and ÖSD exam preparation."
     />
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script>
+      // Apply the saved theme before the first paint, so there is no flash.
+      try {
+        var t = localStorage.getItem('ds-theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.dataset.theme = t;
+        }
+      } catch (e) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Baloo+Da+2:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600&display=swap"
     />
   </head>
   <body>

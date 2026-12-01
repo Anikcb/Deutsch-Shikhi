@@ -62,11 +62,11 @@ describe('Home', () => {
     );
   });
 
-  it('draws the six levels as stops linking to their pages', async () => {
+  it('lists the six levels on the departure board, linking to their pages', async () => {
     const { el } = await createHome();
-    const stops = Array.from(el.querySelectorAll('ds-route-line a.stop')).map(
-      (a) => a.getAttribute('href'),
-    );
+    const stops = Array.from(
+      el.querySelectorAll('ds-departure-board a.dest'),
+    ).map((a) => a.getAttribute('href'));
 
     expect(stops).toEqual([
       '/levels/A1',
@@ -75,6 +75,22 @@ describe('Home', () => {
       '/levels/B2',
       '/levels/C1',
       '/levels/C2',
+    ]);
+  });
+
+  it('lists all six parts of a level, reading included', async () => {
+    const { el } = await createHome();
+    const parts = Array.from(el.querySelectorAll('a.part')).map((a) =>
+      a.getAttribute('href'),
+    );
+
+    expect(parts).toEqual([
+      '/levels/A1/vocabulary',
+      '/levels/A1/grammar',
+      '/levels/A1/reading',
+      '/levels/A1/listening',
+      '/levels/A1/tutorials',
+      '/levels/A1/tests',
     ]);
   });
 

@@ -1,12 +1,9 @@
 .board {
   background: var(--board-2);
   border: 1px solid var(--board-line);
-  border-radius: 18px;
-  padding: 18px;
+  border-radius: 10px;
+  padding: clamp(16px, 3vw, 32px);
   color: var(--board-text);
-  box-shadow:
-    var(--shadow-lg),
-    inset 0 1px 0 rgb(255 255 255 / 5%);
 }
 
 .board-head {
@@ -44,7 +41,8 @@
   width: clamp(20px, 3.1vw, 34px);
   height: clamp(32px, 4.6vw, 50px);
   border-radius: 5px;
-  background: #050c14;
+  background: #090907;
+  box-shadow: inset 0 0 0 1px #1f1e19;
   color: var(--board-fg);
   font-family: var(--f-board);
   font-weight: 700;
@@ -109,6 +107,31 @@ td b {
   font-weight: 600;
 }
 
+tbody tr {
+  position: relative;
+  transition: background-color 0.15s ease;
+}
+
+tbody tr:hover {
+  background: var(--board-line);
+}
+
+// The destination link covers the whole row.
+.dest {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dest::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+tbody tr:hover .dest b {
+  color: var(--board-fg);
+}
+
 .dim {
   color: var(--board-dim);
 }
@@ -134,7 +157,7 @@ td b {
 }
 
 .st-ok {
-  color: #6ee7b7;
+  color: var(--board-ok);
 }
 
 .st-soon {

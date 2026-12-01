@@ -8,6 +8,7 @@ import {
   signal,
   viewChildren,
 } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { LEVELS } from '../../data/levels';
 
 /** German word, Bengali meaning, English gloss. */
@@ -38,6 +39,7 @@ const STATUS: Record<string, { text: string; cls: string }> = {
 /** Split-flap board cycling German words, with the levels as departures. */
 @Component({
   selector: 'ds-departure-board',
+  imports: [RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './departure-board.html',
   styleUrl: './departure-board.scss',

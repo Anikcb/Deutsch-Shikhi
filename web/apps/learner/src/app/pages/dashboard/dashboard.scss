@@ -35,19 +35,19 @@
 }
 
 .tile .label {
-  font-family: var(--f-board);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-family: var(--f-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .tile strong {
   font-family: var(--f-display);
-  font-size: 40px;
-  font-weight: 800;
-  line-height: 1.1;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1;
 }
 
 .tile.due {
@@ -99,7 +99,7 @@
   align-items: flex-end;
   width: 100%;
   max-width: 34px;
-  border-radius: 8px;
+  border-radius: 2px;
   background: var(--surface-2);
   overflow: hidden;
 }
@@ -107,8 +107,8 @@
 .fill {
   width: 100%;
   min-height: 0;
-  background: var(--green);
-  border-radius: 8px;
+  background: var(--line-strong);
+  border-radius: 2px;
 }
 
 .day {

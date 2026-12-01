@@ -1,73 +1,92 @@
 // ---------------------------------------------------------------
-// Deutsch-Shikhi design system
-// Concept: the learner's journey from Dhaka to Deutschland, told with
-// departure boards and an S-Bahn line. Colours come from both flags:
-// the red they share, German gold and Bangladesh green.
+// Deutsch-Shikhi design system: "Abend"
+// Quiet and dark, like a cinema before the film starts. German is set
+// large in a serif, Bengali sits under it like a subtitle, and one warm
+// amber marks what matters. The split-flap departure board stays as the
+// one loud object on the page.
+//
+// Dark ("Abend") is the default. Light ("Morgen") is warm paper with the
+// same ink and a deeper amber. The theme follows the device until the
+// learner picks one with the toggle, which sets data-theme on <html>.
+// The departure board and other dark panels keep their night palette in
+// both themes.
 // ---------------------------------------------------------------
 :root {
-  --bg: #f4f6f9;
-  --surface: #ffffff;
-  --surface-2: #ecf0f5;
-  --line: #dae1ea;
-  --fg: #0e1828;
-  --muted: #536173;
-  --brand: #14365a;
-  --on-brand: #ffffff;
-  --accent: #d93a46;
-  --on-accent: #ffffff;
-  --accent-soft: #fce7e9;
-  --gold: #8f6200;
-  --gold-soft: #fff3d4;
-  --green: #0a7a55;
-  --green-soft: #ddf3ea;
-  --der: #2462cf;
-  --die: #ce2e3e;
-  --das: #08865c;
+  --bg: #0f0f0c;
+  --surface: #17160f;
+  --surface-2: #211f17;
+  --line: #2a2924;
+  --line-strong: #4a473f;
+  --fg: #ede8dc;
+  --muted: #a39e91;
+  --faint: #6e6a60;
+  --brand: #ede8dc;
+  --on-brand: #0f0f0c;
+  --accent: #e9b44c;
+  --on-accent: #0f0f0c;
+  --accent-soft: #2e2717;
+  --gold: #e9b44c;
+  --gold-soft: #2e2717;
+  --green: #9cc9a4;
+  --green-soft: #1b281d;
+  --der: #8fb3f0;
+  --die: #f0908a;
+  --das: #8fd3a8;
 
-  // The departure board keeps one look in both themes.
-  --board: #0a1420;
-  --board-2: #132232;
-  --board-line: #22364b;
-  --board-fg: #f6c445;
-  --board-text: #e8eef5;
-  --board-dim: #8ea3ba;
+  // The departure board: the same night palette, flaps in amber.
+  --board: #0f0f0c;
+  --board-2: #17160f;
+  --board-line: #2a2924;
+  --board-fg: #e9b44c;
+  --board-text: #ede8dc;
+  --board-dim: #a39e91;
+  --board-ok: #9cc9a4;
 
-  --shadow: 0 1px 2px rgb(14 24 40 / 6%), 0 8px 24px rgb(14 24 40 / 7%);
-  --shadow-lg: 0 24px 60px rgb(10 20 32 / 18%);
-  --f-display: 'Bricolage Grotesque', 'Hind Siliguri', system-ui, sans-serif;
+  --shadow: none;
+  --shadow-lg: none;
+  --f-display: 'Instrument Serif', 'Tiro Bangla', Georgia, serif;
   --f-body:
-    'Instrument Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    'Hanken Grotesk', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
   --f-board: 'Barlow Condensed', 'Arial Narrow', 'Hind Siliguri', sans-serif;
-  --f-bn: 'Baloo Da 2', 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  --f-bn: 'Tiro Bangla', 'Noto Serif Bengali', serif;
   --f-bn-text: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
-  --r: 14px;
-  --measure: 1200px;
+  --r: 6px;
+  --measure: 1240px;
+  color-scheme: dark;
+}
+
+@mixin morgen {
+  --bg: #f5f0e6;
+  --surface: #ede6d8;
+  --surface-2: #e4dbc9;
+  --line: #d8d0bf;
+  --line-strong: #b4ab98;
+  --fg: #1c1a15;
+  --muted: #625d51;
+  --faint: #8d877a;
+  --brand: #1c1a15;
+  --on-brand: #f5f0e6;
+  --accent: #9a5f08;
+  --on-accent: #fffaf0;
+  --accent-soft: #f2e2c0;
+  --gold: #9a5f08;
+  --gold-soft: #f2e2c0;
+  --green: #2c7343;
+  --green-soft: #dcead8;
+  --der: #2453b0;
+  --die: #b3303a;
+  --das: #1d7449;
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a111b;
-    --surface: #111b28;
-    --surface-2: #182536;
-    --line: #24354a;
-    --fg: #e8eef6;
-    --muted: #9aabc0;
-    --brand: #a9cbf0;
-    --on-brand: #0a111b;
-    --accent: #ff7079;
-    --on-accent: #1e0507;
-    --accent-soft: #3a1a20;
-    --gold: #f5c55b;
-    --gold-soft: #33290f;
-    --green: #45c995;
-    --green-soft: #12301f;
-    --der: #79a6f5;
-    --die: #ff7b88;
-    --das: #4ccb98;
-    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 30%);
-    color-scheme: dark;
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme='dark']) {
+    @include morgen;
   }
+}
+
+:root[data-theme='light'] {
+  @include morgen;
 }
 
 *,
@@ -86,8 +105,15 @@ body {
   color: var(--fg);
   font-family: var(--f-body);
   font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  // Instrument Serif and Tiro Bangla have one weight; never fake a bold.
+  font-synthesis-weight: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 h1,
@@ -96,8 +122,9 @@ h3,
 h4 {
   margin: 0;
   font-family: var(--f-display);
-  line-height: 1.12;
-  letter-spacing: -0.015em;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 
@@ -106,7 +133,13 @@ p {
 }
 
 a {
-  color: var(--brand);
+  color: var(--fg);
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent);
 }
 
 button {
@@ -165,7 +198,7 @@ button {
   padding: 10px 20px;
   border-radius: 999px;
   border: 1.5px solid transparent;
-  font-weight: 700;
+  font-weight: 600;
   font-size: 15px;
   text-decoration: none;
   cursor: pointer;
@@ -176,7 +209,9 @@ button {
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .btn-accent {
@@ -195,19 +230,35 @@ button {
   border-color: var(--line);
 }
 
-.btn-ghost:hover {
-  background: var(--surface-2);
+.btn-ghost {
+  border-color: var(--line-strong);
 }
 
 .btn-board {
-  background: var(--board-fg);
-  color: var(--board);
+  background: var(--fg);
+  color: var(--bg);
 }
 
 .btn-board-ghost {
   background: transparent;
-  color: var(--board-text);
-  border-color: rgb(232 238 245 / 30%);
+  color: var(--fg);
+  border-color: var(--line-strong);
+}
+
+// A quiet text link with a hairline under it.
+.link-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  color: var(--fg);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.link-line:hover {
+  border-bottom-color: var(--accent);
 }
 
 .btn-sm {
@@ -227,10 +278,11 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 3px 10px;
+  padding: 2px 10px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
@@ -268,16 +320,23 @@ button {
 }
 
 .eyebrow {
-  font-family: var(--f-board);
-  font-weight: 600;
-  font-size: 14px;
-  letter-spacing: 0.14em;
+  font-family: var(--f-body);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
+  color: var(--muted);
+}
+
+// Serif accent inside a headline: italic, often amber.
+.serif-em {
+  font-family: var(--f-display);
+  font-style: italic;
   color: var(--accent);
 }
 
 .bar {
-  height: 8px;
+  height: 4px;
   border-radius: 99px;
   background: var(--surface-2);
   overflow: hidden;
@@ -310,15 +369,14 @@ button {
 }
 
 .page-head h1 {
-  font-size: clamp(28px, 3.4vw, 40px);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
 .page-head .bn-display {
   color: var(--muted);
   font-size: 20px;
-  font-weight: 700;
 }
 
 .crumbs {
@@ -382,9 +440,9 @@ button {
   font-weight: 400;
   min-height: 48px;
   padding: 10px 14px;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--surface);
+  border-radius: var(--r);
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
   color: var(--fg);
   width: 100%;
 }
@@ -398,18 +456,18 @@ button {
 
 .art-btn {
   min-height: 64px;
-  border-radius: 14px;
-  border: 2px solid currentColor;
+  border-radius: var(--r);
+  border: 1px solid currentColor;
   background: transparent;
   font-family: var(--f-display);
-  font-weight: 800;
-  font-size: 24px;
+  font-size: 30px;
+  font-style: italic;
   cursor: pointer;
-  transition: transform 0.12s ease;
+  transition: background-color 0.15s ease;
 }
 
 .art-btn:hover {
-  transform: translateY(-2px);
+  background: var(--surface-2);
 }
 
 .art-btn.is-right {
@@ -417,7 +475,7 @@ button {
 }
 
 .art-btn.is-right span {
-  color: var(--surface);
+  color: var(--bg);
 }
 
 .art-btn.is-wrong {

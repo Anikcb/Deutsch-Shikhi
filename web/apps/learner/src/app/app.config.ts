@@ -16,6 +16,7 @@ import {
   withInMemoryScrolling,
 } from '@angular/router';
 import { appRoutes } from './app.routes';
+import { offlineLessonsInterceptor } from './data/lessons';
 import { offlineVocabularyInterceptor } from './data/vocabulary';
 import { ProgressSync } from './data/progress-sync';
 import { ScrollRestorer } from './data/scroll-restorer';
@@ -38,7 +39,14 @@ export const appConfig: ApplicationConfig = {
         anchorScrolling: 'enabled',
       }),
     ),
-    provideHttpClient(withFetch(), withInterceptors([authInterceptor, offlineVocabularyInterceptor])),
+    provideHttpClient(
+      withFetch(),
+      withInterceptors([
+        authInterceptor,
+        offlineVocabularyInterceptor,
+        offlineLessonsInterceptor,
+      ]),
+    ),
     provideAuth(),
     // Starts syncing review progress with the account whenever a learner is signed in.
     provideAppInitializer(() => void inject(ProgressSync)),

@@ -1,68 +1,166 @@
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="route-tag"
-        ><b>DAC → DE</b> Deine Route nach Deutschland</span
+  <div class="wrap">
+    <p class="eyebrow">Szene 1 · Am Bahnhof · A1</p>
+    <h1 lang="de">
+      „Entschuldigung, wann fährt der nächste Zug nach
+      <span class="serif-em">Köln</span>?“
+    </h1>
+    <p class="bn-line" lang="bn">„{{ scene.bn }}“</p>
+
+    <div class="player">
+      @if (speech.supported) {
+      <button
+        type="button"
+        class="play"
+        [attr.aria-label]="speech.speaking() ? 'Stop' : 'Play the sentence'"
+        (click)="toggleScene()"
       >
-      <h1>Von Dhaka<br />nach <em>Deutschland.</em></h1>
-      <p class="bn-line">জার্মান শিখুন, ধাপে ধাপে, বাংলায়।</p>
-      <p class="lead">
-        Vocabulary, grammar, video lessons and mock exams, explained in Bengali
-        and English. Built for Ausbildung, study and work in Germany.
-      </p>
-      <div class="hero-cta">
-        <a class="btn btn-board btn-lg" routerLink="/join"
-          >Start free · বিনামূল্যে শুরু</a
-        >
-        <a class="btn btn-board-ghost btn-lg" routerLink="/levels/A1/vocabulary"
-          >@if (wordCount(); as count) { Browse {{ count | number }} words }
-          @else { Browse the words }</a
-        >
+        @if (speech.speaking()) {
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="6" y="5" width="4" height="14" />
+          <rect x="14" y="5" width="4" height="14" />
+        </svg>
+        } @else {
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 4.5v15l13-7.5z" />
+        </svg>
+        }
+      </button>
+      }
+      <div class="wave" [class.live]="speech.speaking()" aria-hidden="true">
+        @for (h of bars; track $index) {
+        <span
+          [style.height.px]="h"
+          [style.animation-delay.ms]="$index * 23"
+        ></span>
+        }
       </div>
-      <div class="proof">
-        <span class="word-count"
-          >@if (wordCount(); as count) { <b>{{ count | number }}</b> } {{
-          liveLevels() }} words live</span
-        >
-        <span><b lang="bn">বাংলা</b> + English explanations</span>
-        <span><b>Goethe · telc · ÖSD</b> exam formats</span>
-      </div>
+      <span class="who">Mina, at the information desk</span>
     </div>
-    <ds-departure-board />
+
+    <div class="hero-cta">
+      <a
+        class="btn btn-board btn-lg"
+        routerLink="/levels/A1/listening/am-bahnhof"
+        >Begin with scene one</a
+      >
+      <a class="link-line" routerLink="/levels/A1/vocabulary"
+        >@if (wordCount(); as count) { Browse {{ count | number }} words } @else
+        { Browse the words } →</a
+      >
+    </div>
+    <p class="proof">
+      <span class="word-count"
+        >@if (wordCount(); as count) { <b>{{ count | number }}</b> } {{
+        liveLevels() }} words live</span
+      >
+      <span><b lang="bn">বাংলা</b> + English explanations</span>
+      <span><b>Goethe · telc · ÖSD</b> exam formats</span>
+    </p>
   </div>
 </section>
 
 <section class="band" aria-labelledby="route-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Your route · তোমার পথ</span>
-      <h2 id="route-title">Six stops from your first word to fluency.</h2>
-      <p class="bn-display">প্রথম শব্দ থেকে সাবলীলতা পর্যন্ত ছয়টি স্টেশন।</p>
+    <div class="sec-head split">
+      <h2 id="route-title">
+        Six chapters, <span class="soft">one journey.</span>
+      </h2>
+      <p class="bn" lang="bn">প্রথম শব্দ থেকে সাবলীলতা পর্যন্ত ছয়টি স্টেশন।</p>
     </div>
-    <ds-route-line current="A1" />
+    <ds-departure-board />
   </div>
 </section>
 
-<section class="band band-alt" aria-labelledby="try-title">
+<section class="band" aria-labelledby="method-title">
+  <div class="wrap">
+    <h2 id="method-title" class="statement">
+      Learn German the way you learned your first language:
+      <span class="soft">by listening.</span>
+    </h2>
+    <ol class="three">
+      <li>
+        <span class="step-no">1</span>
+        <h3>Hör zu</h3>
+        <p class="bn" lang="bn">শুনুন</p>
+        <p class="muted">
+          Short scenes from daily life in Germany: the station, the café, the
+          doctor. Hear them before you read them.
+        </p>
+      </li>
+      <li>
+        <span class="step-no">2</span>
+        <h3>Lies mit</h3>
+        <p class="bn" lang="bn">সাথে পড়ুন</p>
+        <p class="muted">
+          The transcript follows the voice line by line, with the Bengali
+          meaning under each sentence when you want it.
+        </p>
+      </li>
+      <li>
+        <span class="step-no">3</span>
+        <h3>Sprich nach</h3>
+        <p class="bn" lang="bn">বলে দেখুন</p>
+        <p class="muted">
+          Play any line again and say it out loud until it sounds right. Then
+          answer the questions about the scene.
+        </p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band band-alt" aria-labelledby="script-title">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 id="script-title">Im Café <span class="soft">— transcript</span></h2>
+      <span class="eyebrow">A1 · Hören · Rafi in Hamburg</span>
+    </div>
+    <div class="script">
+      @for (line of cafe; track $index) {
+      <div
+        class="script-line"
+        [class.on]="speech.current() === $index && cafePlaying()"
+      >
+        <span class="speaker">{{ line.speaker }}</span>
+        <span lang="de" class="de">{{ line.de }}</span>
+        <span lang="bn" class="bn">{{ line.bn }}</span>
+      </div>
+      }
+    </div>
+    <div class="script-foot">
+      @if (speech.supported) {
+      <button type="button" class="btn btn-ghost" (click)="toggleCafe()">
+        {{ cafePlaying() ? 'Stop' : 'Listen to these lines' }}
+      </button>
+      }
+      <a class="link-line" routerLink="/levels/A1/listening/im-cafe"
+        >Open the whole scene →</a
+      >
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="try-title">
   <div class="wrap try">
     <div>
-      <span class="eyebrow">Try it now</span>
-      <h2 id="try-title" class="big">der, die oder das?</h2>
-      <p class="bn-display sub">জার্মান শেখার সবচেয়ে কঠিন অংশ, সহজ নিয়মে।</p>
+      <p class="eyebrow">Try it now</p>
+      <h2 id="try-title" class="big">
+        der, die <span class="soft">oder</span> das?
+      </h2>
+      <p class="bn sub" lang="bn">জার্মান শেখার সবচেয়ে কঠিন অংশ, সহজ নিয়মে।</p>
       <p class="muted body">
         Every German noun has a gender. The trainer teaches the patterns that
         explain many of them, then drills the rest.
       </p>
-      <a class="btn btn-brand" routerLink="/levels/A1/articles"
-        >Open the full trainer</a
+      <a class="link-line" routerLink="/levels/A1/articles"
+        >Open the full trainer →</a
       >
     </div>
     <div class="try-card">
-      <p class="muted counter">
-        Noun {{ teaserIndex() + 1 }} of {{ teaserCount }}
-      </p>
+      <p class="counter">Noun {{ teaserIndex() + 1 }} of {{ teaserCount }}</p>
       <p class="try-word" lang="de">{{ noun().word }}</p>
-      <p class="bn-display try-bn">{{ noun().bn }}</p>
+      <p class="bn try-bn" lang="bn">{{ noun().bn }}</p>
       <div class="art-btns">
         @for (a of articles; track a) {
         <button
@@ -89,7 +187,7 @@
         }
       </div>
       @if (picked()) {
-      <button type="button" class="btn btn-ghost btn-sm" (click)="next()">
+      <button type="button" class="link-line next" (click)="next()">
         Next noun →
       </button>
       }
@@ -97,133 +195,88 @@
   </div>
 </section>
 
-<section class="band" aria-labelledby="tickets-title">
+<section class="band" aria-labelledby="parts-title">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Every level, five tickets</span>
-      <h2 id="tickets-title">
-        Learn it, hear it, see it, practise it, prove it.
+    <div class="sec-head split">
+      <h2 id="parts-title">
+        Every level, <span class="soft">six parts.</span>
       </h2>
-      <p class="bn-display">প্রতিটি লেভেলে পাঁচটি অংশ, আলাদা আলাদা।</p>
+      <p class="bn" lang="bn">প্রতিটি লেভেলে ছয়টি অংশ, আলাদা আলাদা।</p>
     </div>
-    <div class="tickets">
-      <a class="ticket" routerLink="/levels/A1/vocabulary">
-        <span class="tk-no">Ticket 01</span>
-        <h3>Vocabulary</h3>
-        <span class="bn-display tk-bn">শব্দভান্ডার</span>
-        <p>
-          Words by topic with article, plural, Bengali meaning, audio and verb
-          tables.
-        </p>
-        <span class="tk-foot"
-          ><span class="chip c-green"
-            >Live@if (wordCount(); as count) { · {{ count | number }} words
-            }</span
-          ><ds-icon name="arrow"
-        /></span>
+    <div class="parts-list">
+      @for (part of parts; track part.name; let i = $index) {
+      <a class="part" [routerLink]="part.link">
+        <span class="part-no">0{{ i + 1 }}</span>
+        <span class="part-name"
+          ><b>{{ part.name }}</b>
+          <span class="bn" lang="bn">{{ part.bn }}</span></span
+        >
+        <span class="part-text muted">{{ part.text }}</span>
+        <span class="part-status" [class.live]="part.live"
+          >{{ part.live ? 'Open' : 'Coming soon' }}</span
+        >
       </a>
-      <a class="ticket" routerLink="/levels/A1/grammar">
-        <span class="tk-no">Ticket 02</span>
-        <h3>Grammar</h3>
-        <span class="bn-display tk-bn">ব্যাকরণ</span>
-        <p>
-          One topic at a time, explained in Bengali first, with tables, examples
-          and practice.
-        </p>
-        <span class="tk-foot"
-          ><span class="chip c-green">Live · A1 + A2</span><ds-icon name="arrow"
-        /></span>
-      </a>
-      <a class="ticket" routerLink="/levels/A1/listening">
-        <span class="tk-no">Ticket 03</span>
-        <h3>Listening</h3>
-        <span class="bn-display tk-bn">শোনা</span>
-        <p>
-          Hören practice with everyday dialogues and announcements, transcripts
-          and questions.
-        </p>
-        <span class="tk-foot"
-          ><span class="chip c-green">Live · A1 + A2</span><ds-icon name="arrow"
-        /></span>
-      </a>
-      <a class="ticket" routerLink="/levels/A1/tutorials">
-        <span class="tk-no">Ticket 04</span>
-        <h3>Tutorials</h3>
-        <span class="bn-display tk-bn">টিউটোরিয়াল</span>
-        <p>
-          Short video lessons from real situations, with notes, transcript and a
-          quiz.
-        </p>
-        <span class="tk-foot"
-          ><span class="chip c-gold">Coming soon</span><ds-icon name="arrow"
-        /></span>
-      </a>
-      <a class="ticket" routerLink="/levels/A1/tests">
-        <span class="tk-no">Ticket 05</span>
-        <h3>Mock exams</h3>
-        <span class="bn-display tk-bn">মক পরীক্ষা</span>
-        <p>
-          Mock exams in Goethe, telc and ÖSD format. Teachers review writing and
-          speaking.
-        </p>
-        <span class="tk-foot"
-          ><span class="chip c-gold">Coming soon</span><ds-icon name="arrow"
-        /></span>
-      </a>
+      }
     </div>
   </div>
 </section>
 
-<section class="band band-dark" aria-labelledby="exam-title">
+<section class="band band-alt" aria-labelledby="exam-title">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow gold">Exam preparation</span>
-      <h2 id="exam-title">Walk into the exam room knowing the format.</h2>
-      <p class="bn-display">Goethe, telc ও ÖSD পরীক্ষার প্রস্তুতি।</p>
+      <p class="eyebrow">Exam preparation</p>
+      <h2 id="exam-title">
+        Walk into the exam room <span class="soft">knowing the format.</span>
+      </h2>
+      <p class="bn" lang="bn">Goethe, telc ও ÖSD পরীক্ষার প্রস্তুতি।</p>
     </div>
     <div class="exams">
-      <div class="exam-card">
+      <div>
         <h3>Goethe-Institut</h3>
-        <p>
+        <p class="muted">
           Germany’s cultural institute. Its exams from A1 to C2 are widely
           accepted for visas, study and work.
         </p>
       </div>
-      <div class="exam-card">
+      <div>
         <h3>telc</h3>
-        <p>
+        <p class="muted">
           A non-profit test provider with general, job-oriented and university
           exams.
         </p>
       </div>
-      <div class="exam-card">
+      <div>
         <h3>ÖSD</h3>
-        <p>
+        <p class="muted">
           The Austrian German Language Diploma, recognised in Germany, Austria
           and Switzerland.
         </p>
       </div>
     </div>
-    <div class="parts">
-      <span>Lesen · পড়া</span><span>Hören · শোনা</span
-      ><span>Schreiben · লেখা</span><span>Sprechen · বলা</span>
-    </div>
-    <p class="disclaimer">
+    <p class="skills">
+      <span>Lesen · <span lang="bn">পড়া</span></span>
+      <span>Hören · <span lang="bn">শোনা</span></span>
+      <span>Schreiben · <span lang="bn">লেখা</span></span>
+      <span>Sprechen · <span lang="bn">বলা</span></span>
+    </p>
+    <p class="disclaimer muted">
       Deutsch-Shikhi prepares you for these exams and does not issue
       certificates. You sit the official exam at a test centre.
     </p>
-    <a class="btn btn-board" routerLink="/exams">Exam preparation</a>
+    <a class="link-line" routerLink="/exams">Exam preparation →</a>
   </div>
 </section>
 
 <section class="band" aria-labelledby="dest-title">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Where are you headed?</span>
-      <h2 id="dest-title">Pick your destination. We plan the route.</h2>
+      <p class="eyebrow">Where are you headed?</p>
+      <h2 id="dest-title">
+        Pick your destination. <span class="soft">We plan the route.</span>
+      </h2>
     </div>
     <div class="journeys">
-      <div class="journey">
+      <div>
         <span class="tag">B1+</span>
         <h3>Ausbildung</h3>
         <p class="muted">
@@ -231,7 +284,7 @@
           programmes ask for B1 or B2.
         </p>
       </div>
-      <div class="journey">
+      <div>
         <span class="tag">B2+</span>
         <h3>Studium</h3>
         <p class="muted">
@@ -239,7 +292,7 @@
           level.
         </p>
       </div>
-      <div class="journey">
+      <div>
         <span class="tag">A2–B1</span>
         <h3>Arbeit</h3>
         <p class="muted">
@@ -247,7 +300,7 @@
           calls.
         </p>
       </div>
-      <div class="journey">
+      <div>
         <span class="tag">A1</span>
         <h3>Familie</h3>
         <p class="muted">
@@ -262,12 +315,9 @@
   </div>
 </section>
 
-<section class="band band-alt" aria-labelledby="faq-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Questions</span>
-      <h2 id="faq-title">Before you board.</h2>
-    </div>
+<section class="band" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <h2 id="faq-title">Before <span class="soft">the curtain.</span></h2>
     <div class="faq">
       <details>
         <summary>Is Deutsch-Shikhi free?</summary>
@@ -299,11 +349,9 @@
 </section>
 
 <section class="cta">
-  <div class="wrap cta-inner">
-    <div>
-      <h2>Your boarding pass is ready.</h2>
-      <p class="bn-display">আজই জার্মান শেখা শুরু করুন।</p>
-    </div>
-    <a class="btn btn-lg cta-btn" routerLink="/join">Create free account</a>
+  <div class="wrap">
+    <p class="bn" lang="bn">প্রথম দৃশ্যটা আজই দেখুন।</p>
+    <h2>Der Vorhang <span class="serif-em">geht auf.</span></h2>
+    <a class="btn btn-board btn-lg" routerLink="/join">Create free account</a>
   </div>
 </section>

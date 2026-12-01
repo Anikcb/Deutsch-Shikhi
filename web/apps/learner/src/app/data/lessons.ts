@@ -1,3 +1,6 @@
+import { HttpErrorResponse, HttpInterceptorFn } from '@angular/common/http';
+import { catchError, throwError } from 'rxjs';
+
 /** Lessons from the Content service; the shapes follow content-samples/<kind>/<kind>.schema.json. */
 
 export type LessonKind = 'grammar' | 'listening' | 'reading';
@@ -78,13 +81,7 @@ export interface ListeningLesson {
 }
 
 export type TextType =
-  | 'email'
-  | 'message'
-  | 'notice'
-  | 'ad'
-  | 'story'
-  | 'postcard'
-  | 'schedule';
+  'email' | 'message' | 'notice' | 'ad' | 'story' | 'postcard' | 'schedule';
 
 /** A word the learner can tap; forms are the spellings in the text. */
 export interface ReadingWord {
@@ -122,7 +119,8 @@ const TEXT_WORD = /\p{L}+(?:-\p{L}+)*/gu;
 export function wordIndex(words: ReadingWord[]): Map<string, ReadingWord> {
   const index = new Map<string, ReadingWord>();
   for (const word of words)
-    for (const form of word.forms) index.set(form.toLocaleLowerCase('de'), word);
+    for (const form of word.forms)
+      index.set(form.toLocaleLowerCase('de'), word);
   return index;
 }
 
@@ -181,6 +179,50 @@ function normalise(text: string): string {
     .replace(/[.!?]$/, '')
     .toLocaleLowerCase('de');
 }
+
+/**
+ * The copy bundled with the app (public build of content-samples, see
+ * scripts/bundle-lessons.mjs): a level's list is index.json, a lesson is <slug>.json.
+ */
+export function offlineLessonsUrl(
+  kind: LessonKind,
+  level: string,
+  slug?: string,
+): string {
+  return `/data/lessons/${kind}/${level.toUpperCase()}/${slug ?? 'index'}.json`;
+}
+
+const LESSONS =
+  /^\/api\/content\/levels\/([A-Za-z0-9]+)\/(grammar|listening|reading)(?:\/([^/]+))?$/;
+
+/**
+ * Falls back to the bundled lessons when the Content service cannot be reached
+ * (network error or a 5xx from the gateway), e.g. when the learner app runs on its own.
+ */
+export const offlineLessonsInterceptor: HttpInterceptorFn = (request, next) => {
+  const match = LESSONS.exec(request.url);
+  if (!match) return next(request);
+  const [, level, kind, slug] = match;
+  return next(request).pipe(
+    catchError((error: unknown) => {
+      if (
+        error instanceof HttpErrorResponse &&
+        (error.status === 0 || error.status >= 500)
+      ) {
+        console.warn(
+          `Content service unavailable (${error.status}); using the bundled ${level} ${kind}.`,
+        );
+        const url = offlineLessonsUrl(
+          kind as LessonKind,
+          level,
+          slug && encodeURIComponent(decodeURIComponent(slug)),
+        );
+        return next(request.clone({ url }));
+      }
+      return throwError(() => error);
+    }),
+  );
+};
 
 /** True when the answer is right: the option's index for choice, the typed text for fill. */
 export function isCorrect(

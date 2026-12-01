@@ -17,8 +17,21 @@
     {
       "name": "learner",
       "runtimeExecutable": "sh",
-      "runtimeArgs": ["-c", "cd web && npx nx serve learner"],
+      "runtimeArgs": [
+        "-c",
+        "cd web && npx nx serve learner"
+      ],
       "port": 4200,
+      "autoPort": false
+    },
+    {
+      "name": "learner-offline",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "cd web && NX_DAEMON=false NX_WORKSPACE_DATA_DIRECTORY=tmp/nx-offline services__gateway__http__0=http://127.0.0.1:9 npx nx serve learner --port 4310"
+      ],
+      "port": 4310,
       "autoPort": false
     }
   ]

@@ -2,15 +2,13 @@
   <div class="wrap head-inner">
     <ds-logo />
     <div class="actions">
+      <ds-theme-toggle />
       @if (user(); as user) {
       <a class="btn btn-board btn-sm" routerLink="/dashboard"
         >Continue learning</a
       >
       } @else {
-      <a
-        class="btn btn-board-ghost btn-sm login"
-        routerLink="/join"
-        [queryParams]="{ mode: 'login' }"
+      <a class="login" routerLink="/join" [queryParams]="{ mode: 'login' }"
         >Log in</a
       >
       <a class="btn btn-board btn-sm" routerLink="/join">Start free</a>
@@ -36,6 +34,8 @@
       <h2>Learn</h2>
       <a routerLink="/levels/A1/vocabulary">Vocabulary</a>
       <a routerLink="/levels/A1/flashcards">Flashcards</a>
+      <a routerLink="/levels/A1/reading">Reading</a>
+      <a routerLink="/levels/A1/listening">Listening</a>
       <a routerLink="/levels/A1/articles">der · die · das trainer</a>
       <a routerLink="/exams">Exam preparation</a>
     </div>

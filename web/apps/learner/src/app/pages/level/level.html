@@ -3,13 +3,13 @@
   <a routerLink="/levels">Levels</a> / {{ level.code }}
 </nav>
 
-<section class="card panel line-card">
+<section class="line-card" aria-label="All levels">
   <ds-route-line [current]="level.code" />
 </section>
 
 <div class="page-head">
   <div>
-    <h1>{{ level.code }} · {{ level.de }}</h1>
+    <h1>{{ level.code }} · <span class="soft">{{ level.de }}</span></h1>
     <p class="bn-display">{{ level.nameBn }} · {{ level.name }}</p>
   </div>
   @if (level.hasVocabulary) {
@@ -35,28 +35,28 @@
 <p class="summary">{{ level.summary }}</p>
 
 <div class="tiles">
-  @for (section of sections; track section.id) {
-  <a class="card panel tile section-tile" [routerLink]="sectionLink(section)">
-    <div class="tile-head">
-      <span class="tile-icon"
-        ><ds-icon [name]="section.icon" [size]="26"
-      /></span>
-      <div>
-        <h2>{{ section.title }}</h2>
-        <span class="bn-display tile-bn">{{ section.titleBn }}</span>
-      </div>
-    </div>
+  @for (section of sections; track section.id; let i = $index) {
+  <a
+    class="tile section-tile"
+    [class.off]="!isAvailable(section)"
+    [routerLink]="sectionLink(section)"
+  >
+    <span class="tile-no">0{{ i + 1 }}</span>
+    <span class="tile-name">
+      <h2>{{ section.title }}</h2>
+      <span class="bn-display tile-bn">{{ section.titleBn }}</span>
+    </span>
     <p class="muted">{{ section.summary }}</p>
     @if (isAvailable(section)) {
-    <span class="chip c-green">Available now</span>
+    <span class="state live">Available now</span>
     } @else {
-    <span class="chip c-gold">Coming soon</span>
+    <span class="state">Coming soon</span>
     }
   </a>
   }
 </div>
 
-<section class="card panel prep">
+<section class="prep">
   <div>
     <h2>Prepares you for</h2>
     <p class="muted">

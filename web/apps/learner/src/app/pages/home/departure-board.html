@@ -27,7 +27,9 @@
         <tr>
           <td class="code">{{ row.code }}</td>
           <td>
-            <b>{{ row.de }}</b>
+            <a class="dest" [routerLink]="['/levels', row.code]"
+              ><b>{{ row.de }}</b></a
+            >
             <span lang="bn" class="dim">· {{ row.bn }}</span>
           </td>
           <td class="st {{ row.cls }}">{{ row.status }}</td>

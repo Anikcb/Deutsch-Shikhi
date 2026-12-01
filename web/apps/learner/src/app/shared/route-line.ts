@@ -37,8 +37,8 @@ import { LEVELS } from '../data/levels';
       position: absolute;
       left: 8%;
       right: 8%;
-      top: 37px;
-      height: 8px;
+      top: 40px;
+      height: 2px;
       border-radius: 99px;
       background: linear-gradient(
         90deg,
@@ -63,12 +63,11 @@ import { LEVELS } from '../data/levels';
       width: 46px;
       height: 46px;
       border-radius: 50%;
-      border: 5px solid var(--line);
-      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
       color: var(--muted);
-      font-family: var(--f-board);
-      font-weight: 700;
-      font-size: 17px;
+      font-family: var(--f-display);
+      font-size: 19px;
       transition: transform 0.2s ease;
     }
     .live .dot {
@@ -85,7 +84,8 @@ import { LEVELS } from '../data/levels';
     }
     strong {
       font-family: var(--f-display);
-      font-size: 17px;
+      font-weight: 400;
+      font-size: 20px;
       margin-top: 4px;
     }
     .bn {
@@ -104,11 +104,11 @@ import { LEVELS } from '../data/levels';
         padding: 0 0 0 8px;
       }
       .line::before {
-        left: 27px;
+        left: 30px;
         right: auto;
         top: 24px;
         bottom: 24px;
-        width: 8px;
+        width: 2px;
         height: auto;
         background: linear-gradient(
           180deg,
