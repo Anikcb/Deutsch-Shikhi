@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Herr Fischer,\nkann ich im Dezember zwei Wochen frei haben? Ich will meine Familie in Bangladesch besuchen, ich war schon lange nicht mehr dort. Mein Kollege Tim macht dann meine Arbeit, er hat ja gesagt. Bitte sag mir bald bescheid.\nViele Grüße\nAkib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but too casual for a request to your boss.",
+          "bn": "পরিষ্কার, কিন্তু বসের কাছে অনুরোধের জন্য বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: schon lange nicht mehr.",
+          "bn": "ভালো শব্দ: schon lange nicht mehr।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A du form and a small letter in the last sentence.",
+          "bn": "শেষ বাক্যে একটি du-রূপ আর একটি ছোট হাতের অক্ষর।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Herr Fischer",
+        "corrected": "Sehr geehrter Herr Fischer",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Sehr geehrter Herr Fischer sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Sehr geehrter Herr Fischer বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "Bitte sag mir bald bescheid",
+        "corrected": "Bitte sagen Sie mir bald Bescheid",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Your boss gets Sie: sagen Sie. Also, Bescheid is a noun, so it has a capital B.",
+          "bn": "বসকে Sie: sagen Sie। আর Bescheid বিশেষ্য, তাই বড় হাতের B।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Fischer,\nkann ich im Dezember zwei Wochen frei haben? Ich will meine Familie in Bangladesch besuchen, ich war schon lange nicht mehr dort. Mein Kollege Tim macht dann meine Arbeit, er hat ja gesagt. Bitte sagen Sie mir bald Bescheid.\nViele Grüße\nAkib",
+    "praise": {
+      "en": "ich war schon lange nicht mehr dort: a natural, correct phrase.",
+      "bn": "ich war schon lange nicht mehr dort: একটি স্বাভাবিক ও সঠিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "The content is complete. For your boss use the formal frame: Sehr geehrter Herr Fischer, Sie, Mit freundlichen Grüßen.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ। বসের জন্য আনুষ্ঠানিক কাঠামো ব্যবহার করুন: Sehr geehrter Herr Fischer, Sie, Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

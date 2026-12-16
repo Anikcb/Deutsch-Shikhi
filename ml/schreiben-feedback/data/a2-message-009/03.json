@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe einen Job in einer Bäckerei bekommen. Ich freue sehr, weil ich kann morgens arbeiten und nachmittags lernen. Möchtest du mit mir feiern? Ich lade dich zum Essen ein.\nViele Grüße\nMunna",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bäckerei, morgens, nachmittags.",
+          "bn": "ভালো শব্দ: Bäckerei, morgens, nachmittags।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A missing reflexive pronoun and word order after weil.",
+          "bn": "একটি reflexive সর্বনাম বাদ পড়েছে, আর weil-এর পরে শব্দক্রম।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich freue sehr",
+        "corrected": "Ich freue mich sehr",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "sich freuen needs mich: Ich freue mich.",
+          "bn": "sich freuen-এর সঙ্গে mich লাগে: Ich freue mich।"
+        }
+      },
+      {
+        "original": "weil ich kann morgens arbeiten und nachmittags lernen",
+        "corrected": "weil ich morgens arbeiten und nachmittags lernen kann",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the modal (kann) goes to the very end.",
+          "bn": "weil-এর পরে Modalverb (kann) একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich habe einen Job in einer Bäckerei bekommen. Ich freue mich sehr, weil ich morgens arbeiten und nachmittags lernen kann. Möchtest du mit mir feiern? Ich lade dich zum Essen ein.\nViele Grüße\nMunna",
+    "praise": {
+      "en": "Ich lade dich zum Essen ein: separable verb correct.",
+      "bn": "Ich lade dich zum Essen ein: বিচ্ছেদযোগ্য ক্রিয়া ঠিক।"
+    },
+    "summary": {
+      "en": "A happy message. First, sich freuen with mich; then the modal at the end after weil.",
+      "bn": "একটি আনন্দময় মেসেজ। প্রথমে mich-সহ sich freuen; তারপর weil-এর পরে Modalverb শেষে।"
+    },
+    "practice": [
+      "reflexive-verbs",
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

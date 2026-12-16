@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe eine neue Arbeit gefunden! Ich bin jetzt Verkäufer in einem Handyladen. Ich bin sehr glücklich über die Arbeit, weil ich viel Deutsch sprechen kann. Komm am Freitag zu mir, wir feiern!\nLG\nNayan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with weil.",
+          "bn": "পরিষ্কার, weil-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Verkäufer, Handyladen.",
+          "bn": "ভালো শব্দ: Verkäufer, Handyladen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the notes are only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যগুলো শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich bin sehr glücklich über die Arbeit",
+        "corrected": "Ich freue mich sehr über die Stelle",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "glücklich über is understandable, but for good news Germans say sich freuen über.",
+          "bn": "glücklich über বোঝা যায়, তবে ভালো খবরে জার্মানরা বলে sich freuen über।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich habe eine neue Arbeit gefunden! Ich bin jetzt Verkäufer in einem Handyladen. Ich freue mich sehr über die Stelle, weil ich viel Deutsch sprechen kann. Komm am Freitag zu mir, wir feiern!\nLG\nNayan",
+    "praise": {
+      "en": "weil ich viel Deutsch sprechen kann: the modal at the very end, perfect.",
+      "bn": "weil ich viel Deutsch sprechen kann: Modalverb একদম শেষে, নিখুঁত।"
+    },
+    "summary": {
+      "en": "Correct and happy. Learn sich freuen über (about something now) and sich freuen auf (about something to come).",
+      "bn": "সঠিক ও আনন্দময়। sich freuen über (এখনকার কিছু নিয়ে) আর sich freuen auf (আসন্ন কিছু নিয়ে) শিখে নিন।"
+    },
+    "practice": [
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

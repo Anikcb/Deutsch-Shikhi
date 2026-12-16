@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nwie geht es dir? Ich freue mich sehr! Wann kommst du nach Berlin? Mit dem Bus oder mit dem Zug? Schreib mir bitte bald.\nViele Grüße\nTonmoy",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "You ask when he arrives, but don't say what you will do together.",
+          "bn": "কখন পৌঁছাবে জিজ্ঞেস করেছেন, কিন্তু একসঙ্গে কী করবেন বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Friendly and natural.",
+          "bn": "আন্তরিক ও স্বাভাবিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: mit dem Bus, mit dem Zug, Schreib mir.",
+          "bn": "ভালো শব্দ: mit dem Bus, mit dem Zug, Schreib mir।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Karim,\nwie geht es dir? Ich freue mich sehr! Wann kommst du nach Berlin? Mit dem Bus oder mit dem Zug? Schreib mir bitte bald.\nViele Grüße\nTonmoy",
+    "praise": {
+      "en": "Schreib mir bitte bald is a correct du imperative.",
+      "bn": "Schreib mir bitte bald একটি সঠিক du-আদেশবাচক রূপ।"
+    },
+    "summary": {
+      "en": "Correct German. Add the second point: what you will do together, for example Wir fahren zum Brandenburger Tor.",
+      "bn": "জার্মান সঠিক। দ্বিতীয় বিষয়টি যোগ করুন: একসঙ্গে কী করবেন, যেমন Wir fahren zum Brandenburger Tor।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

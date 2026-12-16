@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Max, Hamburg war toll. Hafen, Fisch. Nächstes Mal zusammen?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "missing",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (9 words). The trip is only hinted at, nothing about what you liked best, and the suggestion is unclear.",
+          "bn": "অনেক বেশি ছোট (৯টি শব্দ)। ভ্রমণের শুধু ইঙ্গিত আছে, কোনটা সবচেয়ে ভালো লেগেছে তা নেই, আর প্রস্তাবটিও অস্পষ্ট।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes, not a message; no greeting or closing.",
+          "bn": "মেসেজ নয়, নোট; কোনো সম্ভাষণ বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words for A2.",
+          "bn": "A2-এর জন্য শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Single nouns instead of a sentence.",
+          "bn": "বাক্যের বদলে শুধু বিশেষ্য।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hafen, Fisch.",
+        "corrected": "Ich habe den Hafen gesehen und Fisch gegessen.",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "Tell what you did in a full Perfekt sentence: Ich habe den Hafen gesehen und Fisch gegessen.",
+          "bn": "কী করেছেন, পূর্ণ Perfekt বাক্যে বলুন: Ich habe den Hafen gesehen und Fisch gegessen।"
+        }
+      }
+    ],
+    "correctedText": "Max, Hamburg war toll. Ich habe den Hafen gesehen und Fisch gegessen. Nächstes Mal zusammen?",
+    "praise": {
+      "en": "Hamburg war toll uses the past of sein correctly.",
+      "bn": "Hamburg war toll-এ sein-এর অতীতরূপ ঠিকভাবে ব্যবহার হয়েছে।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in sentences: what you did (Perfekt), what you liked best (Am besten hat mir … gefallen), and Fahren wir nächstes Mal zusammen hin?",
+      "bn": "বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: কী করেছেন (Perfekt), কোনটা সবচেয়ে ভালো লেগেছে (Am besten hat mir … gefallen), আর Fahren wir nächstes Mal zusammen hin?"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

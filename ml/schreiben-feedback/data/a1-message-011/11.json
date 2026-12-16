@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\nseit heute Morgen ist die Heizung in meiner Wohnung kalt. Ich habe kein warmes Wasser. Können Sie mir bitte helfen? Das ist sehr dringend.\nVielen Dank\nShirin Akter",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: the problem and the request for help are there, but not when you are at home.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: সমস্যা আর সাহায্যের অনুরোধ আছে, কিন্তু কখন বাসায় থাকেন তা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: warmes Wasser, dringend.",
+          "bn": "ভালো শব্দ: warmes Wasser, dringend।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Braun,\nseit heute Morgen ist die Heizung in meiner Wohnung kalt. Ich habe kein warmes Wasser. Können Sie mir bitte helfen? Das ist sehr dringend.\nVielen Dank\nShirin Akter",
+    "praise": {
+      "en": "Ich habe kein warmes Wasser is correct: kein and the adjective ending fit Wasser.",
+      "bn": "Ich habe kein warmes Wasser ঠিক আছে: kein আর বিশেষণের শেষাংশ Wasser-এর সাথে মিলেছে।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add when he can come, for example Ich bin ab 15 Uhr zu Hause.",
+      "bn": "সবকিছু ঠিক আছে। তিনি কখন আসতে পারবেন তা যোগ করুন, যেমন Ich bin ab 15 Uhr zu Hause।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

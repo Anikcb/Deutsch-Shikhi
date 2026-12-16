@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nkennen Sie das Restaurant Kebab-Haus? Dort gibt es sehr gute Döner und viele Salat. Es ist in der Hauptstraße 5. Soll ich mitkommen?\nTschüss\nJahid",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Sie to a friend and a plural; the meaning is clear.",
+          "bn": "বন্ধুকে Sie আর একটি বহুবচন; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "kennen Sie",
+        "corrected": "kennst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Emma is a friend: kennst du …?",
+          "bn": "এমা বন্ধু: kennst du …?"
+        }
+      },
+      {
+        "original": "viele Salat",
+        "corrected": "viele Salate",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "viele needs the plural: der Salat, die Salate.",
+          "bn": "viele-এর পরে বহুবচন: der Salat, die Salate।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Emma,\nkennst du das Restaurant Kebab-Haus? Dort gibt es sehr gute Döner und viele Salate. Es ist in der Hauptstraße 5. Soll ich mitkommen?\nTschüss\nJahid",
+    "praise": {
+      "en": "Soll ich mitkommen? is the perfect phrase here.",
+      "bn": "এখানে Soll ich mitkommen? একদম সঠিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "A useful tip. Use du with friends, and plurals after viele.",
+      "bn": "একটি কাজের পরামর্শ। বন্ধুদের du বলুন, আর viele-এর পরে বহুবচন।"
+    },
+    "practice": [
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

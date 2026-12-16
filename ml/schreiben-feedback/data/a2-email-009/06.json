@@ -1,0 +1,139 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Sophie,\nvielen Dank für die Woche! Mir haben die viele Museen in Köln gefallen. Die Fahrt war lang, ich habe sechs Stunde im Bus gesessen. Im Sommer du kannst zu mir kommen. Dann wir besuchen zusammen den Zoo.\nTschüss\nSimanto",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Museen, im Bus sitzen.",
+          "bn": "ভালো শব্দ: Museen, im Bus sitzen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Four mistakes, two of them with word order; the meaning is clear.",
+          "bn": "চারটি ভুল, যার দুটি শব্দক্রমের; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die viele Museen",
+        "corrected": "die vielen Museen",
+        "type": "adjective-ending",
+        "severity": "error",
+        "explain": {
+          "en": "After die in the plural, the adjective ends in -en: die vielen Museen.",
+          "bn": "বহুবচনে die-এর পরে বিশেষণের শেষে -en: die vielen Museen।"
+        }
+      },
+      {
+        "original": "sechs Stunde",
+        "corrected": "sechs Stunden",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "die Stunde, die Stunden.",
+          "bn": "die Stunde-এর বহুবচন die Stunden।"
+        }
+      },
+      {
+        "original": "Im Sommer du kannst",
+        "corrected": "Im Sommer kannst du",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Im Sommer the verb comes second.",
+          "bn": "Im Sommer-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "Dann wir besuchen",
+        "corrected": "Dann besuchen wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Dann the verb comes second.",
+          "bn": "Dann-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Sophie,\nvielen Dank für die Woche! Mir haben die vielen Museen in Köln gefallen. Die Fahrt war lang, ich habe sechs Stunden im Bus gesessen. Im Sommer kannst du zu mir kommen. Dann besuchen wir zusammen den Zoo.\nTschüss\nSimanto",
+    "praise": {
+      "en": "Mir haben … gefallen: plural verb for the museums, right.",
+      "bn": "Mir haben … gefallen: জাদুঘরগুলোর জন্য বহুবচন ক্রিয়া, ঠিক।"
+    },
+    "summary": {
+      "en": "A complete email. Practise the verb in second place after time words (Im Sommer, Dann).",
+      "bn": "একটি সম্পূর্ণ ইমেইল। সময়বাচক শব্দের পরে দ্বিতীয় স্থানে ক্রিয়া অনুশীলন করুন (Im Sommer, Dann)।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

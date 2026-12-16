@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Hanna,\nich liebe Pohela Boishakh. Das ist das Neujahrsfest in Bangladesch, im April. Am Morgen wir gehen in den Ramna Park und hören Lieder. Ich trage einen rot Sari. Am liebsten esse ich Panta Ilish, das ist Reis in Wasser mit gebratenem Fisch.\nTschüss\nKonok",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and you explain the dish for Hanna.",
+          "bn": "পরিষ্কার, আর হান্নার জন্য খাবারটি বুঝিয়েছেন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Neujahrsfest, Lieder, gebraten.",
+          "bn": "ভালো শব্দ: Neujahrsfest, Lieder, gebraten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One verb in the wrong place and one missing adjective ending.",
+          "bn": "একটি ক্রিয়া ভুল জায়গায় আর একটি বিশেষণের শেষাংশ বাদ।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Am Morgen wir gehen",
+        "corrected": "Am Morgen gehen wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Am Morgen the verb comes second.",
+          "bn": "Am Morgen-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "einen rot Sari",
+        "corrected": "einen roten Sari",
+        "type": "adjective-ending",
+        "severity": "error",
+        "explain": {
+          "en": "After einen the adjective ends in -en: einen roten Sari.",
+          "bn": "einen-এর পরে বিশেষণের শেষে -en: einen roten Sari।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Hanna,\nich liebe Pohela Boishakh. Das ist das Neujahrsfest in Bangladesch, im April. Am Morgen gehen wir in den Ramna Park und hören Lieder. Ich trage einen roten Sari. Am liebsten esse ich Panta Ilish, das ist Reis in Wasser mit gebratenem Fisch.\nTschüss\nKonok",
+    "praise": {
+      "en": "mit gebratenem Fisch: a difficult Dativ ending, and you got it right.",
+      "bn": "mit gebratenem Fisch: একটি কঠিন Dativ শেষাংশ, আর আপনি ঠিক লিখেছেন।"
+    },
+    "summary": {
+      "en": "A lively email. Practise the verb in second place after Am Morgen, Danach, Im Sommer.",
+      "bn": "একটি প্রাণবন্ত ইমেইল। Am Morgen, Danach, Im Sommer-এর পরে দ্বিতীয় স্থানে ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

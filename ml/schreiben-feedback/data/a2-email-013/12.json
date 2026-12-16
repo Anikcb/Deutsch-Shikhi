@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\nmein Lieblingsfest ist Weihnachten. Wir feiern es am 24. und 25. Dezember. Am Heiligabend schmücken wir den Baum und singen Lieder, und dann packen wir die Geschenke aus. Am liebsten esse ich an Weihnachten Plätzchen und Gänsebraten. Das Essen ist sehr lecker und sehr gut.\nViele Grüße\nJoseph Gomes",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Christmas and when, what you do, and your favourite food.",
+          "bn": "তিনটি বিষয়ই আছে: বড়দিন আর কখন, কী করেন, আর প্রিয় খাবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Heiligabend, schmücken, auspacken.",
+          "bn": "ভালো শব্দ: Heiligabend, schmücken, auspacken।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "sehr lecker und sehr gut",
+        "corrected": "einfach köstlich",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but lecker and gut say the same thing twice. One stronger word sounds better: einfach köstlich.",
+          "bn": "ঠিক আছে, কিন্তু lecker আর gut একই কথা দুবার বলে। একটি জোরালো শব্দ ভালো শোনায়: einfach köstlich।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\nmein Lieblingsfest ist Weihnachten. Wir feiern es am 24. und 25. Dezember. Am Heiligabend schmücken wir den Baum und singen Lieder, und dann packen wir die Geschenke aus. Am liebsten esse ich an Weihnachten Plätzchen und Gänsebraten. Das Essen ist einfach köstlich.\nViele Grüße\nJoseph Gomes",
+    "praise": {
+      "en": "dann packen wir die Geschenke aus is correct: the prefix aus goes to the end.",
+      "bn": "dann packen wir die Geschenke aus ঠিক আছে: উপসর্গ aus শেষে যায়।"
+    },
+    "summary": {
+      "en": "A correct and complete email. The only note is to avoid saying the same thing twice.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ ইমেইল। মন্তব্য শুধু একই কথা দুবার না বলা নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

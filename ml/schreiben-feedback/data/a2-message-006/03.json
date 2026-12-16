@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\ngestern ich habe meinen Schlüssel verloren. Ich habe überall gesucht, aber ich habe ihn nicht gefindet. Haben Sie einen Ersatzschlüssel? Ich kann Sie heute um 18 Uhr treffen.\nMit freundlichen Grüßen\nRakibul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and joined with aber.",
+          "bn": "পরিষ্কার, aber দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: überall, Ersatzschlüssel.",
+          "bn": "ভালো শব্দ: überall, Ersatzschlüssel।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Word order and one participle; the meaning is clear.",
+          "bn": "শব্দক্রম আর একটি participle; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gestern ich habe",
+        "corrected": "gestern habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After gestern the verb comes second: gestern habe ich.",
+          "bn": "gestern-এর পরে ক্রিয়া দ্বিতীয় স্থানে: gestern habe ich।"
+        }
+      },
+      {
+        "original": "gefindet",
+        "corrected": "gefunden",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "finden is irregular: the participle is gefunden.",
+          "bn": "finden অনিয়মিত: participle হলো gefunden।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Krüger,\ngestern habe ich meinen Schlüssel verloren. Ich habe überall gesucht, aber ich habe ihn nicht gefunden. Haben Sie einen Ersatzschlüssel? Ich kann Sie heute um 18 Uhr treffen.\nMit freundlichen Grüßen\nRakibul",
+    "praise": {
+      "en": "Ich habe überall gesucht: a correct regular participle.",
+      "bn": "Ich habe überall gesucht: একটি সঠিক নিয়মিত participle।"
+    },
+    "summary": {
+      "en": "A clear message. Learn the common irregular participles: gefunden, gegangen, gesehen, gegessen.",
+      "bn": "একটি পরিষ্কার মেসেজ। প্রচলিত অনিয়মিত participle শিখে নিন: gefunden, gegangen, gesehen, gegessen।"
+    },
+    "practice": [
+      "perfect-tense",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

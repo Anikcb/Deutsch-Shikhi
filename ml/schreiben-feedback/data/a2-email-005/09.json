@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nherzlichen Glückwunsch! Das ist wirklich eine tolle Nachricht. Ich nehme deine Einladung gern ab. Ich freue mich schon sehr auf das Fest. Was wünschst du dir zur Hochzeit? Und kann ich meinen Bruder mitbringen? Er ist gerade bei mir zu Besuch.\nLiebe Grüße\nMorshed",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Congratulations, the gift question and bringing your brother are there. But the sentence meant as yes uses the wrong verb.",
+          "bn": "অভিনন্দন, উপহারের প্রশ্ন আর ভাইকে সাথে আনার কথা আছে। কিন্তু হ্যাঁ বলার বাক্যটিতে ভুল ক্রিয়া ব্যবহার হয়েছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and clear.",
+          "bn": "আন্তরিক ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Fest, sich wünschen, zu Besuch.",
+          "bn": "ভালো শব্দ: Fest, sich wünschen, zu Besuch।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one separable verb has the wrong prefix.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি বিচ্ছেদযোগ্য ক্রিয়ার উপসর্গ ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich nehme deine Einladung gern ab",
+        "corrected": "Ich nehme deine Einladung gern an",
+        "type": "separable-verb",
+        "severity": "meaning",
+        "explain": {
+          "en": "annehmen means to accept. abnehmen means to take off or to lose weight. To accept an invitation: Ich nehme die Einladung an.",
+          "bn": "annehmen মানে গ্রহণ করা। abnehmen মানে খুলে নেওয়া বা ওজন কমানো। নিমন্ত্রণ গ্রহণ করতে: Ich nehme die Einladung an।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nherzlichen Glückwunsch! Das ist wirklich eine tolle Nachricht. Ich nehme deine Einladung gern an. Ich freue mich schon sehr auf das Fest. Was wünschst du dir zur Hochzeit? Und kann ich meinen Bruder mitbringen? Er ist gerade bei mir zu Besuch.\nLiebe Grüße\nMorshed",
+    "praise": {
+      "en": "Was wünschst du dir zur Hochzeit? is correct, with dir.",
+      "bn": "Was wünschst du dir zur Hochzeit? ঠিক আছে, dir-সহ।"
+    },
+    "summary": {
+      "en": "Correct German, but the prefix changes everything: an (accept), ab (take off).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু উপসর্গই সব বদলে দেয়: an (গ্রহণ), ab (খুলে নেওয়া)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

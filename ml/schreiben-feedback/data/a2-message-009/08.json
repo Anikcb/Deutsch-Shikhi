@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hey Ali,\nstell dir vor, ich bin jetzt Kassiererin im Supermarkt! Ich bin so froh, dass ich nicht mehr nachts arbeiten muss. Lass uns am Freitag zusammen essen gehen. Ich lade dich ein!\nDeine Mou",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the job (cashier), why you are glad, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: চাকরি (ক্যাশিয়ার), কেন খুশি, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and natural.",
+          "bn": "প্রাণবন্ত ও স্বাভাবিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Stell dir vor, Kassiererin, nachts.",
+          "bn": "ভালো শব্দ: Stell dir vor, Kassiererin, nachts।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass the verb muss is correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass-এর পরে ক্রিয়া muss ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hey Ali,\nstell dir vor, ich bin jetzt Kassiererin im Supermarkt! Ich bin so froh, dass ich nicht mehr nachts arbeiten muss. Lass uns am Freitag zusammen essen gehen. Ich lade dich ein!\nDeine Mou",
+    "praise": {
+      "en": "dass ich nicht mehr nachts arbeiten muss is correct, and Lass uns … gehen is a natural invitation.",
+      "bn": "dass ich nicht mehr nachts arbeiten muss ঠিক, আর Lass uns … gehen একটি স্বাভাবিক নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "A natural and correct message. Nothing to correct.",
+      "bn": "একটি স্বাভাবিক ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

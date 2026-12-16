@@ -1,0 +1,107 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nwann kommt du am Bahnhof an? Ich warte dort auf dich. Am Abend wir kochen zusammen Fisch-Curry, wie Mama. Am Sonntag gehen wir in den Park.\nDein Bruder\nRony",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points are there.",
+          "bn": "দুটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well ordered.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: warten auf, wie Mama.",
+          "bn": "ভালো শব্দ: warten auf, wie Mama।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A verb ending and a word-order mistake; the meaning is clear.",
+          "bn": "একটি ক্রিয়ার শেষাংশ আর একটি শব্দক্রমের ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "kommt du",
+        "corrected": "kommst du",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "With du the verb ends in -st: du kommst.",
+          "bn": "du-এর সঙ্গে ক্রিয়ার শেষে -st: du kommst।"
+        }
+      },
+      {
+        "original": "Am Abend wir kochen",
+        "corrected": "Am Abend kochen wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Am Abend the verb comes second: Am Abend kochen wir.",
+          "bn": "Am Abend-এর পরে ক্রিয়া দ্বিতীয় স্থানে: Am Abend kochen wir।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nwann kommst du am Bahnhof an? Ich warte dort auf dich. Am Abend kochen wir zusammen Fisch-Curry, wie Mama. Am Sonntag gehen wir in den Park.\nDein Bruder\nRony",
+    "praise": {
+      "en": "Am Sonntag gehen wir in den Park: right word order and Akkusativ.",
+      "bn": "Am Sonntag gehen wir in den Park: শব্দক্রম আর Akkusativ ঠিক।"
+    },
+    "summary": {
+      "en": "A warm message. First, the du ending -st; then keep the verb second after Am Abend, as you did after Am Sonntag.",
+      "bn": "একটি আন্তরিক মেসেজ। প্রথমে du-এর শেষাংশ -st; তারপর Am Sonntag-এর পরে যেমন করেছেন, Am Abend-এর পরেও ক্রিয়া দ্বিতীয় স্থানে রাখুন।"
+    },
+    "practice": [
+      "regular-verbs-present",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

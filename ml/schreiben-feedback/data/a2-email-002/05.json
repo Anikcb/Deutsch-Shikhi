@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a2-email-002",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie sind in eine neue Wohnung umgezogen. Schreiben Sie Ihrer Freundin Clara eine E-Mail.",
+      "en": "You have moved into a new flat. Write an email to your friend Clara.",
+      "bn": "আপনি নতুন একটি ফ্ল্যাটে উঠেছেন। আপনার বান্ধবী ক্লারাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie die Wohnung.",
+        "en": "Describe the flat.",
+        "bn": "ফ্ল্যাটটি কেমন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Vergleichen Sie sie mit Ihrer alten Wohnung.",
+        "en": "Compare it with your old flat.",
+        "bn": "আগের ফ্ল্যাটের সঙ্গে তুলনা করুন।"
+      },
+      {
+        "de": "Laden Sie Clara ein.",
+        "en": "Invite Clara to visit.",
+        "bn": "ক্লারাকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Clara,\nmeine neue Wohnung ist toll! Ich habe das Sofa in dem Wohnzimmer gestellt und die Bilder an der Wand gehängt. Die alte Wohnung war dunkler und lauter. Möchten Sie mich am Samstag besuchen? Ich mache Kuchen.\nViele Grüße\nAyon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The comparison and the invitation are there; the flat itself is hardly described.",
+          "bn": "তুলনা আর নিমন্ত্রণ আছে; ফ্ল্যাটটির বর্ণনা প্রায় নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: stellen, hängen, dunkler, lauter.",
+          "bn": "ভালো শব্দ: stellen, hängen, dunkler, lauter।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two two-way prepositions and a Sie to a friend.",
+          "bn": "দুটি two-way preposition আর বন্ধুকে একবার Sie।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in dem Wohnzimmer gestellt",
+        "corrected": "ins Wohnzimmer gestellt",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "stellen is a movement (wohin?), so the Akkusativ: ins Wohnzimmer.",
+          "bn": "stellen মানে কোথাও রাখা (wohin?), তাই Akkusativ: ins Wohnzimmer।"
+        }
+      },
+      {
+        "original": "an der Wand gehängt",
+        "corrected": "an die Wand gehängt",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Same with hängen as a movement: an die Wand.",
+          "bn": "নড়াচড়া বোঝাতে hängen-এর সঙ্গেও একই: an die Wand।"
+        }
+      },
+      {
+        "original": "Möchten Sie",
+        "corrected": "Möchtest du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Clara is a friend: Möchtest du …?",
+          "bn": "ক্লারা বন্ধু: Möchtest du …?"
+        }
+      }
+    ],
+    "correctedText": "Liebe Clara,\nmeine neue Wohnung ist toll! Ich habe das Sofa ins Wohnzimmer gestellt und die Bilder an die Wand gehängt. Die alte Wohnung war dunkler und lauter. Möchtest du mich am Samstag besuchen? Ich mache Kuchen.\nViele Grüße\nAyon",
+    "praise": {
+      "en": "dunkler und lauter: two correct comparatives.",
+      "bn": "dunkler und lauter: দুটি সঠিক comparative।"
+    },
+    "summary": {
+      "en": "A friendly email. Describe the flat a little more, and practise wohin? + Akkusativ: ins Wohnzimmer, an die Wand.",
+      "bn": "একটি আন্তরিক ইমেইল। ফ্ল্যাটের আরেকটু বর্ণনা দিন, আর wohin? + Akkusativ অনুশীলন করুন: ins Wohnzimmer, an die Wand।"
+    },
+    "practice": [
+      "two-way-prepositions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Hoffmann,\nam Freitag feiere ich mit Freunden meinen Abschluss. Es tut mir leid, es wird bestimmt laut. Hast du Lust zu kommen? Dein Mann ist natürlich auch eingeladen.\nViele Grüße\nFahim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the party, an apology for the noise, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: পার্টি, শব্দের জন্য দুঃখপ্রকাশ, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Abschluss, bestimmt, eingeladen.",
+          "bn": "ভালো শব্দ: Abschluss, bestimmt, eingeladen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: to your neighbour Frau Hoffmann you write Sie and Ihr.",
+          "bn": "দুটি সম্বোধনের ভুল: প্রতিবেশী Frau Hoffmann-কে Sie আর Ihr দিয়ে লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hast du",
+        "corrected": "Haben Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You call her Frau Hoffmann, so use Sie: Haben Sie Lust …?",
+          "bn": "আপনি তাঁকে Frau Hoffmann বলছেন, তাই Sie ব্যবহার করুন: Haben Sie Lust …?"
+        }
+      },
+      {
+        "original": "Dein Mann",
+        "corrected": "Ihr Mann",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With Sie the possessive is Ihr: Ihr Mann.",
+          "bn": "Sie-এর সাথে অধিকারবাচক হলো Ihr: Ihr Mann।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Hoffmann,\nam Freitag feiere ich mit Freunden meinen Abschluss. Es tut mir leid, es wird bestimmt laut. Haben Sie Lust zu kommen? Ihr Mann ist natürlich auch eingeladen.\nViele Grüße\nFahim",
+    "praise": {
+      "en": "am Freitag feiere ich mit Freunden meinen Abschluss is correct word order.",
+      "bn": "am Freitag feiere ich mit Freunden meinen Abschluss বাক্যক্রম ঠিক।"
+    },
+    "summary": {
+      "en": "A complete and friendly note. Use Sie and Ihr with Frau Hoffmann.",
+      "bn": "একটি সম্পূর্ণ ও বন্ধুসুলভ চিরকুট। Frau Hoffmann-এর সাথে Sie আর Ihr ব্যবহার করুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein",
+      "possessive-articles"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

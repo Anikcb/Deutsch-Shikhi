@@ -1,0 +1,32 @@
+{
+  "id": "a2-message-009",
+  "level": "A2",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+    "en": "You have found a new job. Write a message to your friend Ali.",
+    "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, was für eine Arbeit es ist.",
+      "en": "Say what kind of job it is.",
+      "bn": "কী ধরনের কাজ, তা লিখুন।"
+    },
+    {
+      "de": "Schreiben Sie, warum Sie sich freuen.",
+      "en": "Say why you are happy about it.",
+      "bn": "কেন আপনি খুশি, তা লিখুন।"
+    },
+    {
+      "de": "Laden Sie ihn zum Feiern ein.",
+      "en": "Invite him to celebrate.",
+      "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

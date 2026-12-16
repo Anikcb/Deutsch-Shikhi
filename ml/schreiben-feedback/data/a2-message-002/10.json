@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-002",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie waren gestern nicht im Deutschkurs. Schreiben Sie Ihrem Lehrer, Herrn Yilmaz, eine Nachricht.",
+      "en": "You weren't at your German class yesterday. Write a message to your teacher, Herr Yilmaz.",
+      "bn": "গতকাল আপনি জার্মান ক্লাসে ছিলেন না। আপনার শিক্ষক হের ইলমাজকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Entschuldigen Sie sich und nennen Sie den Grund.",
+        "en": "Apologise and give the reason.",
+        "bn": "দুঃখ প্রকাশ করে কারণটি জানান।"
+      },
+      {
+        "de": "Fragen Sie, was der Kurs gemacht hat.",
+        "en": "Ask what the class did.",
+        "bn": "ক্লাসে কী করা হয়েছে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es Hausaufgaben gibt.",
+        "en": "Ask whether there is homework.",
+        "bn": "বাড়ির কাজ আছে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Yilmaz,\nich bin gestern nicht in den Kurs gekommen, weil mein Bus ist ausgefallen. Entschuldigung! Was haben Sie gemacht? Haben wir Hausaufgaben bekommt?\nViele Grüße\nAfsana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: an apology with a reason, what the class did, and the homework.",
+          "bn": "তিনটি বিষয়ই আছে: কারণসহ দুঃখপ্রকাশ, ক্লাসে কী হয়েছে, আর হোমওয়ার্ক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ausfallen, Hausaufgaben.",
+          "bn": "ভালো শব্দ: ausfallen, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the verb after weil and a past participle. The meaning is clear.",
+          "bn": "দুটি ভুল: weil-এর পরের ক্রিয়া আর একটি পাস্ট পার্টিসিপল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil mein Bus ist ausgefallen",
+        "corrected": "weil mein Bus ausgefallen ist",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb goes to the end. In the Perfekt that is ist, after the participle.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া শেষে যায়। Perfekt-এ সেটি ist, পার্টিসিপলের পরে।"
+        }
+      },
+      {
+        "original": "bekommt",
+        "corrected": "bekommen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "The past participle of bekommen is bekommen; verbs starting with be- take no ge-.",
+          "bn": "bekommen-এর পাস্ট পার্টিসিপল bekommen; be- দিয়ে শুরু হওয়া ক্রিয়ায় ge- লাগে না।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Yilmaz,\nich bin gestern nicht in den Kurs gekommen, weil mein Bus ausgefallen ist. Entschuldigung! Was haben Sie gemacht? Haben wir Hausaufgaben bekommen?\nViele Grüße\nAfsana",
+    "praise": {
+      "en": "ich bin gestern nicht in den Kurs gekommen is correct: kommen takes sein in the Perfekt.",
+      "bn": "ich bin gestern nicht in den Kurs gekommen ঠিক আছে: Perfekt-এ kommen-এর সাথে sein।"
+    },
+    "summary": {
+      "en": "A complete and polite message. After weil, the conjugated verb comes last, also in the Perfekt.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। weil-এর পরে রূপান্তরিত ক্রিয়া সবার শেষে, Perfekt-এও।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Jonas, vielen dank für die Einladung. Ich kann am Samstag nicht kommen, ich arbeite. Mein Chef anruft mich immer am Wochenende. Viel Spaß auf der Party!\nTschüss\nImran",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: you thank Jonas and give a reason, but you don't suggest another day.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: ধন্যবাদ আর কারণ আছে, কিন্তু অন্য কোনো দিনের প্রস্তাব নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear message with a friendly opening, a nice wish for the party and a closing.",
+          "bn": "বন্ধুসুলভ শুরু, পার্টির জন্য সুন্দর শুভেচ্ছা আর সমাপ্তিসহ একটি পরিষ্কার মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Einladung, Wochenende, Viel Spaß auf der Party.",
+          "bn": "মানানসই শব্দ: Einladung, Wochenende, Viel Spaß auf der Party।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a capital letter and a separable verb. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি বড় হাতের অক্ষর আর একটি বিচ্ছেদযোগ্য ক্রিয়া। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "vielen dank",
+        "corrected": "vielen Dank",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Dank is a noun, and every German noun starts with a capital letter.",
+          "bn": "Dank একটি বিশেষ্য, আর জার্মানে প্রতিটি বিশেষ্য বড় হাতের অক্ষরে শুরু হয়।"
+        }
+      },
+      {
+        "original": "anruft mich immer am Wochenende",
+        "corrected": "ruft mich immer am Wochenende an",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "anrufen is a separable verb: ruft goes in second place and an goes to the end of the sentence.",
+          "bn": "anrufen একটি বিচ্ছেদযোগ্য ক্রিয়া: ruft বসে দ্বিতীয় স্থানে, আর an যায় বাক্যের একদম শেষে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas, vielen Dank für die Einladung. Ich kann am Samstag nicht kommen, ich arbeite. Mein Chef ruft mich immer am Wochenende an. Viel Spaß auf der Party!\nTschüss\nImran",
+    "praise": {
+      "en": "Viel Spaß auf der Party! is a warm, natural thing to write to a friend.",
+      "bn": "Viel Spaß auf der Party! বন্ধুকে লেখার জন্য একটি আন্তরিক ও স্বাভাবিক কথা।"
+    },
+    "summary": {
+      "en": "A friendly message, but one point is missing: suggest another day, for example Hast du am Sonntag Zeit? Then practise separable verbs like anrufen.",
+      "bn": "বন্ধুসুলভ মেসেজ, তবে একটি বিষয় বাদ পড়েছে: অন্য একটি দিনের প্রস্তাব দিন, যেমন Hast du am Sonntag Zeit? তারপর anrufen-এর মতো বিচ্ছেদযোগ্য ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "separable-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

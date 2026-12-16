@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo, wann Kurs? Preis? Abends möglich? Danke, Selim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "partly",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (8 words). Each point is only hinted at with one or two words.",
+          "bn": "অনেক বেশি ছোট (৮টি শব্দ)। প্রতিটি বিষয় শুধু এক-দুই শব্দে ইঙ্গিত করা।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "No real email: no formal opening, no sentences, no closing.",
+          "bn": "সত্যিকারের ইমেইল নয়: আনুষ্ঠানিক শুরু, বাক্য বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words for an A2 email.",
+          "bn": "A2 ইমেইলের জন্য শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Questions without verbs.",
+          "bn": "ক্রিয়াহীন প্রশ্ন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "wann Kurs?",
+        "corrected": "wann beginnt der Kurs?",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A question needs a verb and an article: Wann beginnt der Kurs?",
+          "bn": "প্রশ্নে ক্রিয়া আর আর্টিকেল লাগে: Wann beginnt der Kurs?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren, wann beginnt der Kurs? Preis? Abends möglich? Danke, Selim",
+    "praise": {
+      "en": "Each of your questions points at a task point.",
+      "bn": "আপনার প্রতিটি প্রশ্ন কোনো না কোনো বিষয়ের দিকে ইঙ্গিত করে।"
+    },
+    "summary": {
+      "en": "An email needs 40 to 70 words: Sehr geehrte Damen und Herren, why you write, three full questions, and Mit freundlichen Grüßen.",
+      "bn": "একটি ইমেইলে ৪০ থেকে ৭০টি শব্দ লাগে: Sehr geehrte Damen und Herren, কেন লিখছেন, তিনটি পূর্ণ প্রশ্ন, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

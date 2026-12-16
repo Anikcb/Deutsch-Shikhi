@@ -1,0 +1,107 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\nder Postbote hat ein Paket für Sie bei mir abgegeben. Sie kann es heute nach 17 Uhr abholen. Mein Mann ist auch zu Hause, er heißen Jamal.\nMit freundlichen Grüßen\nShirin Akter",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: the parcel and a time after 5 pm.",
+          "bn": "দুটি বিষয়ই আছে: পার্সেল আর বিকেল ৫টার পরের সময়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with a helpful extra detail.",
+          "bn": "পরিষ্কার ও ভদ্র, সঙ্গে কাজের একটি বাড়তি তথ্য।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Exact words: abgeben, abholen.",
+          "bn": "যথাযথ শব্দ: abgeben, abholen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two verb endings are wrong; the meaning is clear.",
+          "bn": "দুটি ক্রিয়ার শেষাংশ ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Sie kann",
+        "corrected": "Sie können",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "Polite Sie takes the same form as plural sie: Sie können.",
+          "bn": "ভদ্র Sie-এর সঙ্গে বহুবচন sie-এর মতো একই রূপ: Sie können।"
+        }
+      },
+      {
+        "original": "er heißen",
+        "corrected": "er heißt",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "With er the verb ends in -t: er heißt.",
+          "bn": "er-এর সঙ্গে ক্রিয়ার শেষে -t: er heißt।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\nder Postbote hat ein Paket für Sie bei mir abgegeben. Sie können es heute nach 17 Uhr abholen. Mein Mann ist auch zu Hause, er heißt Jamal.\nMit freundlichen Grüßen\nShirin Akter",
+    "praise": {
+      "en": "der Postbote hat … abgegeben is a correct Perfekt.",
+      "bn": "der Postbote hat … abgegeben একটি সঠিক Perfekt।"
+    },
+    "summary": {
+      "en": "A helpful note. First, practise verb endings: ich -e, du -st, er -t, wir and Sie -en.",
+      "bn": "একটি কাজের নোট। প্রথমে ক্রিয়ার শেষাংশ অনুশীলন করুন: ich -e, du -st, er -t, wir আর Sie -en।"
+    },
+    "practice": [
+      "regular-verbs-present",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

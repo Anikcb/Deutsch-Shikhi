@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nich war mit meiner Familie in Hamburg. Wir haben in ein Hotel an der Alster geschlafen und sind auf den Michel gestiegen. Der Blick von der Turm war toll! Nächstes Mal kommst du mit, okay?\nTschüss\nOmi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the hotel and the Michel, the view, and next time.",
+          "bn": "তিনটি বিষয়ই আছে: হোটেল আর Michel, দৃশ্য, আর পরের বার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and well ordered.",
+          "bn": "প্রাণবন্ত ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Blick, steigen, an der Alster.",
+          "bn": "ভালো শব্দ: Blick, steigen, an der Alster।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two case mistakes after prepositions; the meaning is clear.",
+          "bn": "preposition-এর পরে case-এর দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in ein Hotel",
+        "corrected": "in einem Hotel",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "in for where (wo?) takes the Dativ: in einem Hotel.",
+          "bn": "কোথায় (wo?) বোঝাতে in-এর পরে Dativ: in einem Hotel।"
+        }
+      },
+      {
+        "original": "von der Turm",
+        "corrected": "vom Turm",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Turm is masculine (der Turm) and von takes the Dativ: von dem Turm, shortened to vom Turm.",
+          "bn": "Turm পুংলিঙ্গ (der Turm), আর von-এর পরে Dativ: von dem Turm, সংক্ষেপে vom Turm।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Max,\nich war mit meiner Familie in Hamburg. Wir haben in einem Hotel an der Alster geschlafen und sind auf den Michel gestiegen. Der Blick vom Turm war toll! Nächstes Mal kommst du mit, okay?\nTschüss\nOmi",
+    "praise": {
+      "en": "sind auf den Michel gestiegen: sein with steigen and the Akkusativ for direction, both right.",
+      "bn": "sind auf den Michel gestiegen: steigen-এর সঙ্গে sein আর দিক বোঝাতে Akkusativ, দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A vivid message. Practise the two-way prepositions: wo? takes the Dativ (in einem Hotel), wohin? the Akkusativ (auf den Michel).",
+      "bn": "একটি জীবন্ত মেসেজ। two-way preposition অনুশীলন করুন: wo? হলে Dativ (in einem Hotel), wohin? হলে Akkusativ (auf den Michel)।"
+    },
+    "practice": [
+      "two-way-prepositions",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

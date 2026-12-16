@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\nin meiner Wohnung funktioniert die Heizung seit gestern nicht. Es ist sehr kalt. Können Sie bitte einen Techniker schicken? Ich bin jeden Tag ab 16 Uhr zu Hause.\nMit freundlichen Grüßen\nSalma Rahman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the problem, a request for a technician, and when you are home.",
+          "bn": "তিনটি বিষয়ই আছে: সমস্যা, টেকনিশিয়ান পাঠানোর অনুরোধ, আর কখন বাড়িতে থাকেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear, polite message in a sensible order.",
+          "bn": "যুক্তিসংগত ক্রমে পরিষ্কার ও ভদ্র মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Exact words: funktioniert nicht, Techniker, seit gestern.",
+          "bn": "যথাযথ শব্দ: funktioniert nicht, Techniker, seit gestern।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Braun,\nin meiner Wohnung funktioniert die Heizung seit gestern nicht. Es ist sehr kalt. Können Sie bitte einen Techniker schicken? Ich bin jeden Tag ab 16 Uhr zu Hause.\nMit freundlichen Grüßen\nSalma Rahman",
+    "praise": {
+      "en": "seit gestern is exactly right for a problem that started yesterday and still goes on.",
+      "bn": "গতকাল শুরু হয়ে এখনো চলছে এমন সমস্যার জন্য seit gestern একদম ঠিক।"
+    },
+    "summary": {
+      "en": "A perfect message to a landlord: he knows what is wrong, what you want and when to come.",
+      "bn": "বাড়িওয়ালার জন্য একটি নিখুঁত মেসেজ: তিনি জানেন কী সমস্যা, আপনি কী চান আর কখন আসতে হবে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

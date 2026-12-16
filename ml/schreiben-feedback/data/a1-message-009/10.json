@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nArif ist krank. Er hat seit zwei Tage Fieber und schläft viel. Heute bleibt er zu Hause. Morgen er kommt wieder, hoffentlich.\nViele Grüße\nTanvir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: Arif is sick and should be back tomorrow.",
+          "bn": "দুটি বিষয়ই আছে: Arif অসুস্থ আর আশা করা যায় কাল ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: seit, Fieber, hoffentlich.",
+          "bn": "ভালো শব্দ: seit, Fieber, hoffentlich।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a noun ending after seit and the verb position. The meaning is clear.",
+          "bn": "দুটি ভুল: seit-এর পরে বিশেষ্যের শেষাংশ আর ক্রিয়ার জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "seit zwei Tage",
+        "corrected": "seit zwei Tagen",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "seit takes the dative, and in the dative plural the noun adds -n: seit zwei Tagen.",
+          "bn": "seit-এর পরে ডেটিভ হয়, আর ডেটিভ বহুবচনে বিশেষ্যের শেষে -n যোগ হয়: seit zwei Tagen।"
+        }
+      },
+      {
+        "original": "Morgen er kommt",
+        "corrected": "Morgen kommt er",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Morgen comes the verb, then the subject: Morgen kommt er.",
+          "bn": "Morgen-এর পরে ক্রিয়া, তারপর কর্তা: Morgen kommt er।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif ist krank. Er hat seit zwei Tagen Fieber und schläft viel. Heute bleibt er zu Hause. Morgen kommt er wieder, hoffentlich.\nViele Grüße\nTanvir",
+    "praise": {
+      "en": "Heute bleibt er zu Hause is correct: the verb is second after Heute.",
+      "bn": "Heute bleibt er zu Hause ঠিক আছে: Heute-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A clear message. You wrote Heute bleibt er correctly; do the same with Morgen kommt er.",
+      "bn": "একটি পরিষ্কার মেসেজ। Heute bleibt er ঠিক লিখেছেন; Morgen kommt er-এও একই নিয়ম মানুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

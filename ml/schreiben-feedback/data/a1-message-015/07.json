@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich möchte bei FitPlus Mitglied werden. Wie sind Ihre Öffnungszeiten am Wochenende? Und was kostet ein Monat?\nVielen Dank für Ihre Antwort.\nMit freundlichen Grüßen\nSadman Hossain",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: the opening hours (at the weekend) and the price for a month.",
+          "bn": "দুটি বিষয়ই আছে: খোলার সময় (সপ্তাহান্তে) আর এক মাসের দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "The right words: Mitglied, Öffnungszeiten, kosten.",
+          "bn": "সঠিক শব্দ: Mitglied, Öffnungszeiten, kosten।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich möchte bei FitPlus Mitglied werden. Wie sind Ihre Öffnungszeiten am Wochenende? Und was kostet ein Monat?\nVielen Dank für Ihre Antwort.\nMit freundlichen Grüßen\nSadman Hossain",
+    "praise": {
+      "en": "ich möchte … Mitglied werden is correct: werden goes to the end.",
+      "bn": "ich möchte … Mitglied werden ঠিক আছে: werden শেষে যায়।"
+    },
+    "summary": {
+      "en": "A complete, correct and polite message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও ভদ্র মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

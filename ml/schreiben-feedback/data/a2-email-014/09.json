@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter heißt Afsana und ist neun Jahre alt. Sie spielt jeden Nachmittag mit den Nachbarskindern Fußball und möchte jetzt richtig trainieren. Wann ist bei Ihnen das Training für Mädchen? Und wie viel verdient man als Mitglied im Monat?\nMit freundlichen Grüßen\nJahid Hasan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Your daughter and the training time are there. But you ask what a member earns, not what membership costs.",
+          "bn": "আপনার মেয়ে আর অনুশীলনের সময় আছে। কিন্তু আপনি জিজ্ঞেস করেছেন সদস্য কত আয় করে, সদস্য হতে কত খরচ তা নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Nachbarskinder, trainieren, Mitglied.",
+          "bn": "ভালো শব্দ: Nachbarskinder, trainieren, Mitglied।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb changes the question.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া প্রশ্নটাই বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "verdient man",
+        "corrected": "bezahlt man",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "verdienen means to earn money. You want to know what you pay: Wie viel bezahlt man als Mitglied?",
+          "bn": "verdienen মানে টাকা আয় করা। আপনি জানতে চান কত টাকা দিতে হবে: Wie viel bezahlt man als Mitglied?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter heißt Afsana und ist neun Jahre alt. Sie spielt jeden Nachmittag mit den Nachbarskindern Fußball und möchte jetzt richtig trainieren. Wann ist bei Ihnen das Training für Mädchen? Und wie viel bezahlt man als Mitglied im Monat?\nMit freundlichen Grüßen\nJahid Hasan",
+    "praise": {
+      "en": "mit den Nachbarskindern is correct: the dative plural ends in -n.",
+      "bn": "mit den Nachbarskindern ঠিক আছে: ডেটিভ বহুবচনের শেষে -n।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair verdienen (earn) and bezahlen (pay).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু verdienen (আয় করা) আর bezahlen (টাকা দেওয়া) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Jan,\nwas für eine schöne Nachricht! Ich gratuliere dir und Lisa von Herzen. Danke für die Einladung, ich bin auf jeden Fall dabei. Sag mir bitte, was ihr euch zur Hochzeit wünscht. Außerdem wollte ich fragen, ob ich meinen Mann mitbringen darf.\nBis bald\nPapia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: congratulations, yes, the gift wish, and bringing your husband.",
+          "bn": "চারটি বিষয়ই আছে: অভিনন্দন, হ্যাঁ, উপহারের ইচ্ছা, আর স্বামীকে সাথে আনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Natural and well linked.",
+          "bn": "স্বাভাবিক ও ভালোভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: von Herzen, auf jeden Fall, dabei sein.",
+          "bn": "ভালো শব্দ: von Herzen, auf jeden Fall, dabei sein।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. In the was and ob clauses the verbs (wünscht, darf) are correctly at the end.",
+          "bn": "কোনো ভুল নেই। was আর ob-বাক্যে ক্রিয়া (wünscht, darf) ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Jan,\nwas für eine schöne Nachricht! Ich gratuliere dir und Lisa von Herzen. Danke für die Einladung, ich bin auf jeden Fall dabei. Sag mir bitte, was ihr euch zur Hochzeit wünscht. Außerdem wollte ich fragen, ob ich meinen Mann mitbringen darf.\nBis bald\nPapia",
+    "praise": {
+      "en": "Ich gratuliere dir uses the dative correctly, and was ihr euch … wünscht has the right reflexive pronoun.",
+      "bn": "Ich gratuliere dir-এ ডেটিভ ঠিকভাবে ব্যবহৃত, আর was ihr euch … wünscht-এ সঠিক আত্মবাচক সর্বনাম।"
+    },
+    "summary": {
+      "en": "A natural and correct email. Nothing to correct.",
+      "bn": "একটি স্বাভাবিক ও নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

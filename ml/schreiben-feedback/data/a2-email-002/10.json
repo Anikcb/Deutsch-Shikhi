@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-002",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie sind in eine neue Wohnung umgezogen. Schreiben Sie Ihrer Freundin Clara eine E-Mail.",
+      "en": "You have moved into a new flat. Write an email to your friend Clara.",
+      "bn": "আপনি নতুন একটি ফ্ল্যাটে উঠেছেন। আপনার বান্ধবী ক্লারাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie die Wohnung.",
+        "en": "Describe the flat.",
+        "bn": "ফ্ল্যাটটি কেমন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Vergleichen Sie sie mit Ihrer alten Wohnung.",
+        "en": "Compare it with your old flat.",
+        "bn": "আগের ফ্ল্যাটের সঙ্গে তুলনা করুন।"
+      },
+      {
+        "de": "Laden Sie Clara ein.",
+        "en": "Invite Clara to visit.",
+        "bn": "ক্লারাকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Clara,\nich wohne jetzt in eine schöne Wohnung im Zentrum. Sie hat ein großes Wohnzimmer und eine neue Küche. Meine alte Wohnung war kleiner und lauter, weil sie war direkt an der Straße. Jetzt ist es viel ruhiger. Besuch mich doch bald!\nViele Grüße\nMahmuda",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the flat, a comparison, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: ফ্ল্যাট, তুলনা, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a reason in the comparison.",
+          "bn": "পরিষ্কার, তুলনায় একটি কারণসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Zentrum, lauter, ruhiger.",
+          "bn": "ভালো শব্দ: Zentrum, lauter, ruhiger।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a two-way preposition and the verb after weil. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি দ্বিমুখী অব্যয় আর weil-এর পরের ক্রিয়া। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in eine schöne Wohnung",
+        "corrected": "in einer schönen Wohnung",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "wohnen says where you are, not where you go, so in takes the dative: in einer schönen Wohnung.",
+          "bn": "wohnen বলে আপনি কোথায় আছেন, কোথায় যাচ্ছেন তা নয়, তাই in-এর পরে ডেটিভ: in einer schönen Wohnung।"
+        }
+      },
+      {
+        "original": "weil sie war direkt an der Straße",
+        "corrected": "weil sie direkt an der Straße war",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb (war) goes to the very end.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া (war) একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Clara,\nich wohne jetzt in einer schönen Wohnung im Zentrum. Sie hat ein großes Wohnzimmer und eine neue Küche. Meine alte Wohnung war kleiner und lauter, weil sie direkt an der Straße war. Jetzt ist es viel ruhiger. Besuch mich doch bald!\nViele Grüße\nMahmuda",
+    "praise": {
+      "en": "kleiner und lauter and viel ruhiger are correct comparatives.",
+      "bn": "kleiner und lauter আর viel ruhiger নির্ভুল তুলনামূলক রূপ।"
+    },
+    "summary": {
+      "en": "A complete email with good comparisons. Practise the dative after in with wohnen, and the verb at the end after weil.",
+      "bn": "ভালো তুলনাসহ একটি সম্পূর্ণ ইমেইল। wohnen-এর সাথে in-এর পরে ডেটিভ, আর weil-এর পরে ক্রিয়া শেষে অনুশীলন করুন।"
+    },
+    "practice": [
+      "two-way-prepositions",
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

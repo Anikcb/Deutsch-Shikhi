@@ -1,0 +1,96 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nArif hat seit gestern Fieber und ist sehr müde. Er bleibt heute bei mir zu Hause. Kannst du mir bitte sagen, was die Kinder morgen machen?\nViele Grüße\nTania",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Arif's illness is clear, but you don't say when he will be back.",
+          "bn": "আরিফের অসুস্থতার কথা পরিষ্কার, কিন্তু কবে ফিরবে তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a sensible question at the end.",
+          "bn": "পরিষ্কার, শেষে একটি যুক্তিসংগত প্রশ্ন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: seit gestern, müde.",
+          "bn": "ভালো শব্দ: seit gestern, müde।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One du to the teacher; the rest is correct.",
+          "bn": "শিক্ষিকাকে একবার du বলা; বাকি সব ঠিক।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Say Sie to the nursery teacher: Können Sie mir bitte sagen …?",
+          "bn": "কিন্ডারগার্টেনের শিক্ষিকাকে Sie বলুন: Können Sie mir bitte sagen …?"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif hat seit gestern Fieber und ist sehr müde. Er bleibt heute bei mir zu Hause. Können Sie mir bitte sagen, was die Kinder morgen machen?\nViele Grüße\nTania",
+    "praise": {
+      "en": "seit gestern is exactly right for 'since yesterday'.",
+      "bn": "'গতকাল থেকে' বোঝাতে seit gestern একদম ঠিক।"
+    },
+    "summary": {
+      "en": "Good German. Add when Arif will be back (Er kommt am Montag wieder), and use Sie with teachers.",
+      "bn": "ভালো জার্মান। আরিফ কবে ফিরবে যোগ করুন (Er kommt am Montag wieder), আর শিক্ষকদের Sie বলুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

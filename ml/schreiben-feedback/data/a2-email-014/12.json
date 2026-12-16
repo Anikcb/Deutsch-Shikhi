@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter Liza ist acht Jahre alt und sehr sportlich. Im Sommer hat sie bei einem Fußballcamp mitgemacht, und jetzt möchte sie in einem Verein spielen. Wann ist das Training für Kinder? Was kostet die Mitgliedschaft im Jahr? Ich freue mich auf deine Antwort.\nMit freundlichen Grüßen\nMoni Begum",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your daughter, the training, and the yearly cost.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার মেয়ে, অনুশীলন, আর বছরের খরচ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: sportlich, mitmachen, Fußballcamp.",
+          "bn": "ভালো শব্দ: sportlich, mitmachen, Fußballcamp।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One register mistake at the end: to a club you write Sie.",
+          "bn": "শেষে সম্বোধনের একটি ভুল: ক্লাবকে Sie দিয়ে লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "deine Antwort",
+        "corrected": "Ihre Antwort",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "The email is formal (Sehr geehrte Damen und Herren), so use Ihre, with a capital I.",
+          "bn": "ইমেইলটি আনুষ্ঠানিক (Sehr geehrte Damen und Herren), তাই বড় হাতের I দিয়ে Ihre ব্যবহার করুন।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Liza ist acht Jahre alt und sehr sportlich. Im Sommer hat sie bei einem Fußballcamp mitgemacht, und jetzt möchte sie in einem Verein spielen. Wann ist das Training für Kinder? Was kostet die Mitgliedschaft im Jahr? Ich freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nMoni Begum",
+    "praise": {
+      "en": "hat sie bei einem Fußballcamp mitgemacht is a correct Perfekt of a separable verb.",
+      "bn": "hat sie bei einem Fußballcamp mitgemacht একটি বিভাজ্য ক্রিয়ার নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "A complete email. Keep Sie and Ihre to the very last line.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। একদম শেষ লাইন পর্যন্ত Sie আর Ihre বজায় রাখুন।"
+    },
+    "practice": [
+      "possessive-articles"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

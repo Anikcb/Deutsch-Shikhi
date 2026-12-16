@@ -1,0 +1,82 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": { "min": 20, "max": 40 }
+  },
+  "answer": "Liebe Frau Becker,\nich bin krank und kann morgen nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Vielen Dank!\nMit freundlichen Grüßen\nNadia Rahman",
+  "feedback": {
+    "version": 1,
+    "points": ["covered", "covered", "covered"],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are covered in two short sentences.",
+          "bn": "মাত্র দুটি ছোট বাক্যে তিনটি বিষয়ই বলা হয়েছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Right for a teacher: Liebe Frau Becker, Sie throughout, und to join the ideas, and Mit freundlichen Grüßen.",
+          "bn": "শিক্ষিকাকে লেখার জন্য একদম ঠিক: Liebe Frau Becker, পুরো লেখায় Sie, und দিয়ে ভাবনা যুক্ত করা, আর Mit freundlichen Grüßen।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Exactly the words this situation needs: krank, Kurs, Hausaufgaben, schicken.",
+          "bn": "এই পরিস্থিতিতে যে শব্দগুলো দরকার ঠিক সেগুলোই: krank, Kurs, Hausaufgaben, schicken।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. The modal verbs are used correctly: kann … kommen, Können Sie … schicken.",
+          "bn": "কোনো ভুল নেই। Modalverb ঠিকভাবে ব্যবহার করেছেন: kann … kommen, Können Sie … schicken।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Frau Becker,\nich bin krank und kann morgen nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Vielen Dank!\nMit freundlichen Grüßen\nNadia Rahman",
+    "praise": {
+      "en": "The polite request is just right: Können Sie mir bitte … schicken?",
+      "bn": "ভদ্রভাবে অনুরোধটি একদম ঠিক হয়েছে: Können Sie mir bitte … schicken?"
+    },
+    "summary": {
+      "en": "A complete and correct message in the right tone. To go further, add one detail, for example since when you have been ill (seit gestern).",
+      "bn": "সঠিক সুরে লেখা একটি সম্পূর্ণ ও নির্ভুল মেসেজ। আরও এগোতে চাইলে একটি তথ্য যোগ করুন, যেমন কবে থেকে অসুস্থ (seit gestern)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Worked example written by Claude for the rubric: a correct answer must get no corrections. Needs a teacher check and a native Bengali check."
+  }
+}

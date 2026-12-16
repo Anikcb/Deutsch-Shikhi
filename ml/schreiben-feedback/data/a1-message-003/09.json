@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-003",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie gehen heute einkaufen. Schreiben Sie Ihrem Mitbewohner Lukas eine Nachricht.",
+      "en": "You are going shopping today. Write a message to your flatmate Lukas.",
+      "bn": "আপনি আজ বাজার করতে যাচ্ছেন। আপনার ফ্ল্যাটমেট লুকাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie einkaufen gehen.",
+        "en": "Say when you are going shopping.",
+        "bn": "কখন বাজারে যাচ্ছেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, was er braucht.",
+        "en": "Ask what he needs.",
+        "bn": "তার কী লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er am Abend mit Ihnen kocht.",
+        "en": "Ask whether he will cook with you in the evening.",
+        "bn": "সন্ধ্যায় আপনার সঙ্গে রান্না করবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lukas,\nich gehe heute Nachmittag in den Supermarkt. Brauchst du Brot oder Obst? Schreib mir einfach. Kochst du heute Abend für mich? Ich habe Hunger!\nViele Grüße\nSumon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "When and what he needs are there. But you ask if he cooks for you, not with you.",
+          "bn": "কখন আর তার কী লাগবে তা আছে। কিন্তু জিজ্ঞেস করেছেন সে আপনার জন্য রান্না করবে কি না, আপনার সাথে নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and natural.",
+          "bn": "পরিষ্কার ও স্বাভাবিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Supermarkt, Brot, Obst, Hunger.",
+          "bn": "ভালো শব্দ: Supermarkt, Brot, Obst, Hunger।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one small word changes the meaning of the question.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ছোট শব্দ প্রশ্নের অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "für mich",
+        "corrected": "mit mir",
+        "type": "preposition",
+        "severity": "meaning",
+        "explain": {
+          "en": "für mich means for me: Lukas cooks alone and you eat. The task asks if he cooks together with you: mit mir.",
+          "bn": "für mich মানে আমার জন্য: Lukas একা রান্না করবে আর আপনি খাবেন। কাজটি জানতে চায় সে আপনার সাথে একসাথে রান্না করবে কি না: mit mir।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lukas,\nich gehe heute Nachmittag in den Supermarkt. Brauchst du Brot oder Obst? Schreib mir einfach. Kochst du heute Abend mit mir? Ich habe Hunger!\nViele Grüße\nSumon",
+    "praise": {
+      "en": "in den Supermarkt is correct: in with the accusative when you go somewhere.",
+      "bn": "in den Supermarkt ঠিক আছে: কোথাও যাওয়ার সময় in-এর পরে অ্যাকুজেটিভ।"
+    },
+    "summary": {
+      "en": "Correct German, but ask the right question: mit mir means together. für mich asks him to do the work.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু সঠিক প্রশ্নটি করুন: mit mir মানে একসাথে। für mich মানে কাজটা তাকে করতে বলছেন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

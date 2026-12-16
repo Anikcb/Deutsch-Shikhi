@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Samir,\ntoll, dass du Deutsch lernen möchtest! Mein Kurs ist jeden Montag und Mittwoch von 18 bis 20 Uhr an der Volkshochschule am Markt. Mir gefällt, dass wir viel sprechen. Nicht so gut finde ich, dass die Gruppe sehr groß ist. Mein Tipp: Hör jeden Tag deutsche Podcasts!\nViele Grüße\nSiam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where, what you like and don't like, and a tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায়, কী ভালো লাগে আর কী লাগে না, আর একটি পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and balanced, with two dass clauses.",
+          "bn": "পরিষ্কার ও ভারসাম্যপূর্ণ, দুটি dass-বাক্যসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Volkshochschule, Gruppe, Podcasts.",
+          "bn": "ভালো শব্দ: Volkshochschule, Gruppe, Podcasts।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass the verbs are correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass-এর পরে ক্রিয়াগুলো ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Lieber Samir,\ntoll, dass du Deutsch lernen möchtest! Mein Kurs ist jeden Montag und Mittwoch von 18 bis 20 Uhr an der Volkshochschule am Markt. Mir gefällt, dass wir viel sprechen. Nicht so gut finde ich, dass die Gruppe sehr groß ist. Mein Tipp: Hör jeden Tag deutsche Podcasts!\nViele Grüße\nSiam",
+    "praise": {
+      "en": "Nicht so gut finde ich, dass die Gruppe sehr groß ist: a nice way to say what you don't like, and correct.",
+      "bn": "Nicht so gut finde ich, dass die Gruppe sehr groß ist: কী ভালো লাগে না তা বলার একটি সুন্দর ও নির্ভুল উপায়।"
+    },
+    "summary": {
+      "en": "A complete, correct and helpful email. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও কাজের ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

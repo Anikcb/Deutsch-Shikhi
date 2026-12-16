@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrter Herr Fischer,\nich möchte vom 12. bis 26. Dezember Urlaub machen. Meine Familie in Sylhet feiert eine große Hochzeit. Ich habe Herr Becker gefragt. Er sagt, dass er macht meine Arbeit in dieser Zeit. Ist das in Ordnung?\nMit freundlichen Grüßen\nJewel Miah",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the dates, the reason (a family wedding), and who does your work.",
+          "bn": "তিনটি বিষয়ই আছে: তারিখ, কারণ (পারিবারিক বিয়ে), আর কে আপনার কাজ করবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Urlaub machen, feiern, in Ordnung.",
+          "bn": "ভালো শব্দ: Urlaub machen, feiern, in Ordnung।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the ending of Herr and the verb after dass. The meaning is clear.",
+          "bn": "দুটি ভুল: Herr-এর শেষাংশ আর dass-এর পরের ক্রিয়া। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Herr Becker gefragt",
+        "corrected": "Herrn Becker gefragt",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Herr adds -n when it is not the subject: Ich habe Herrn Becker gefragt.",
+          "bn": "Herr কর্তা না হলে শেষে -n যোগ হয়: Ich habe Herrn Becker gefragt।"
+        }
+      },
+      {
+        "original": "dass er macht meine Arbeit in dieser Zeit",
+        "corrected": "dass er meine Arbeit in dieser Zeit macht",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass the conjugated verb (macht) goes to the very end.",
+          "bn": "dass-এর পরে রূপান্তরিত ক্রিয়া (macht) একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Fischer,\nich möchte vom 12. bis 26. Dezember Urlaub machen. Meine Familie in Sylhet feiert eine große Hochzeit. Ich habe Herrn Becker gefragt. Er sagt, dass er meine Arbeit in dieser Zeit macht. Ist das in Ordnung?\nMit freundlichen Grüßen\nJewel Miah",
+    "praise": {
+      "en": "Ist das in Ordnung? is a polite, natural question.",
+      "bn": "Ist das in Ordnung? একটি ভদ্র, স্বাভাবিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A complete email. Remember Herrn when he is the object, and the verb at the end after dass.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। কর্ম হলে Herrn মনে রাখুন, আর dass-এর পরে ক্রিয়া শেষে।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

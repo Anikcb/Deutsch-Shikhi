@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\nich habe ein Paket für Sie. Der Postbote hat es heute Morgen gebracht. Ich arbeite heute bis 18 Uhr. Sie können das Paket bis 18 Uhr abholen.\nMit freundlichen Grüßen\nSathi Paul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say you have the parcel. But the pickup time doesn't work: you are at work until 18:00.",
+          "bn": "পার্সেল আপনার কাছে আছে তা বলেছেন। কিন্তু নেওয়ার সময়টা মেলে না: ১৮টা পর্যন্ত আপনি কাজে থাকবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Postbote, heute Morgen, abholen.",
+          "bn": "ভালো শব্দ: Postbote, heute Morgen, abholen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one small word makes the time impossible.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ছোট শব্দ সময়টাকে অসম্ভব করে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "bis 18 Uhr abholen",
+        "corrected": "ab 18 Uhr abholen",
+        "type": "preposition",
+        "severity": "meaning",
+        "explain": {
+          "en": "bis means until. You are at work until 18:00, so he can come from 18:00: ab 18 Uhr.",
+          "bn": "bis মানে পর্যন্ত। আপনি ১৮টা পর্যন্ত কাজে, তাই তিনি আসতে পারবেন ১৮টা থেকে: ab 18 Uhr।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\nich habe ein Paket für Sie. Der Postbote hat es heute Morgen gebracht. Ich arbeite heute bis 18 Uhr. Sie können das Paket ab 18 Uhr abholen.\nMit freundlichen Grüßen\nSathi Paul",
+    "praise": {
+      "en": "Der Postbote hat es heute Morgen gebracht is a correct Perfekt.",
+      "bn": "Der Postbote hat es heute Morgen gebracht একটি নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair ab (from) and bis (until): Herr Wagner would come while you are out.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু ab (থেকে) আর bis (পর্যন্ত) জোড়াটি শিখুন: Herr Wagner এমন সময় আসবেন যখন আপনি বাইরে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

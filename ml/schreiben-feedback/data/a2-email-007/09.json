@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nmein Kurs ist bei der Caritas in der Lindenstraße, immer dienstags und freitags um 9 Uhr. Die Übungen gefallen mir sehr. Aber mir gefällt nicht, dass die Lehrerin so geduldig ist. Sie wird schnell böse. Mein Tipp: Sieh Filme mit deutschen Untertiteln!\nLiebe Grüße\nRiya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "When, where and a tip are there. But what you dislike doesn't make sense: patience is a good thing.",
+          "bn": "কখন, কোথায় আর পরামর্শ আছে। কিন্তু কী অপছন্দ তা অর্থপূর্ণ নয়: ধৈর্য তো ভালো জিনিস।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Übungen, Untertitel, böse werden.",
+          "bn": "ভালো শব্দ: Übungen, Untertitel, böse werden।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one adjective says the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি বিশেষণ উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "geduldig",
+        "corrected": "ungeduldig",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "geduldig means patient. A teacher who gets angry quickly is ungeduldig (impatient).",
+          "bn": "geduldig মানে ধৈর্যশীল। যে শিক্ষক তাড়াতাড়ি রেগে যান তিনি ungeduldig (অধৈর্য)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Samir,\nmein Kurs ist bei der Caritas in der Lindenstraße, immer dienstags und freitags um 9 Uhr. Die Übungen gefallen mir sehr. Aber mir gefällt nicht, dass die Lehrerin so ungeduldig ist. Sie wird schnell böse. Mein Tipp: Sieh Filme mit deutschen Untertiteln!\nLiebe Grüße\nRiya",
+    "praise": {
+      "en": "Die Übungen gefallen mir sehr is correct: plural verb and dative mir.",
+      "bn": "Die Übungen gefallen mir sehr ঠিক আছে: বহুবচন ক্রিয়া আর ডেটিভ mir।"
+    },
+    "summary": {
+      "en": "Correct German, but un- turns an adjective into its opposite: geduldig, ungeduldig.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু un- একটি বিশেষণকে উল্টো করে দেয়: geduldig, ungeduldig।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

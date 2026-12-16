@@ -1,0 +1,32 @@
+{
+  "id": "a2-message-006",
+  "level": "A2",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+    "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+    "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, was passiert ist.",
+      "en": "Say what happened.",
+      "bn": "কী হয়েছে, তা লিখুন।"
+    },
+    {
+      "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+      "en": "Ask whether he has a spare key.",
+      "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Schreiben Sie, wann Sie ihn treffen können.",
+      "en": "Say when you can meet him.",
+      "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

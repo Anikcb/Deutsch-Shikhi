@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo,\nich habe vor drei Wochen ein Buch ausgeliehen. Ich kann es nicht pünktlich zurückgeben, weil ich habe es verloren. Ich suche es noch. Kann ich es länger behalten? Muss ich zahlen?\nGrüße\nKaniz",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason (it's lost), keeping it longer, and whether you must pay.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ (হারিয়ে গেছে), বেশি দিন রাখা, আর টাকা দিতে হবে কি না।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear and honest, but Hallo is too casual for a library.",
+          "bn": "পরিষ্কার ও সৎ, কিন্তু লাইব্রেরির জন্য Hallo বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ausleihen, zurückgeben, behalten.",
+          "bn": "ভালো শব্দ: ausleihen, zurückgeben, behalten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake with the verb after weil. The meaning is clear.",
+          "bn": "weil-এর পরের ক্রিয়া নিয়ে একটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "weil ich habe es verloren",
+        "corrected": "weil ich es verloren habe",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb goes to the end. In the Perfekt, habe comes after the participle.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া শেষে যায়। Perfekt-এ habe বসে পার্টিসিপলের পরে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe vor drei Wochen ein Buch ausgeliehen. Ich kann es nicht pünktlich zurückgeben, weil ich es verloren habe. Ich suche es noch. Kann ich es länger behalten? Muss ich zahlen?\nGrüße\nKaniz",
+    "praise": {
+      "en": "ich habe … ein Buch ausgeliehen is a correct Perfekt of a separable verb.",
+      "bn": "ich habe … ein Buch ausgeliehen একটি বিচ্ছেদযোগ্য ক্রিয়ার নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "A complete message. After weil, put habe at the very end.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। weil-এর পরে habe একদম শেষে বসান।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

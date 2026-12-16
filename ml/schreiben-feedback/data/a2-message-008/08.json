@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich bin im Moment in Bangladesch und kann das Buch nicht rechtzeitig zurückgeben. Ist es möglich, die Leihfrist zu verlängern? Könnten Sie mir sagen, ob das etwas kostet?\nViele Grüße\nJahid",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason (you are abroad), extending the loan, and the cost.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ (বিদেশে আছেন), মেয়াদ বাড়ানো, আর খরচ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and very polite.",
+          "bn": "পরিষ্কার ও খুব ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: rechtzeitig, Leihfrist, verlängern.",
+          "bn": "ভালো শব্দ: rechtzeitig, Leihfrist, verlängern।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. The zu-infinitive and the ob clause are both correct.",
+          "bn": "কোনো ভুল নেই। zu-ইনফিনিটিভ আর ob-বাক্য দুটিই ঠিক।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich bin im Moment in Bangladesch und kann das Buch nicht rechtzeitig zurückgeben. Ist es möglich, die Leihfrist zu verlängern? Könnten Sie mir sagen, ob das etwas kostet?\nViele Grüße\nJahid",
+    "praise": {
+      "en": "Ist es möglich, die Leihfrist zu verlängern? and ob das etwas kostet are both correct.",
+      "bn": "Ist es möglich, die Leihfrist zu verlängern? আর ob das etwas kostet দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "Correct, polite and above A2 level. Nothing to correct.",
+      "bn": "নির্ভুল, ভদ্র আর A2-এর চেয়েও এগিয়ে। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

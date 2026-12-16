@@ -1,0 +1,119 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmein Internet funktioniert seit sieben Tage nicht. Ich habe der Router mehrmals neu gestartet, aber es hilft nicht. Ich brauche dringend einen Techniker, denn meine Kinder machen ihre Hausaufgaben online. Bitte sagen Sie mir auch, ob ich für diese Woche weniger zahlen muss.\nMit freundlichen Grüßen\nTasnim Ara",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the problem, what you tried, a technician, and the price.",
+          "bn": "চারটি বিষয়ই আছে: সমস্যা, কী চেষ্টা করেছেন, টেকনিশিয়ান, আর দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and the reason with denn is convincing.",
+          "bn": "পরিষ্কার, আর denn দিয়ে দেওয়া কারণটি বিশ্বাসযোগ্য।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: mehrmals, dringend, Hausaufgaben.",
+          "bn": "ভালো শব্দ: mehrmals, dringend, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two case mistakes. The meaning is clear.",
+          "bn": "কারক নিয়ে দুটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "seit sieben Tage",
+        "corrected": "seit sieben Tagen",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "seit takes the dative, and in the dative plural the noun adds -n: seit sieben Tagen.",
+          "bn": "seit-এর পরে ডেটিভ, আর ডেটিভ বহুবচনে বিশেষ্যের শেষে -n: seit sieben Tagen।"
+        }
+      },
+      {
+        "original": "der Router",
+        "corrected": "den Router",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Router is the object of neu starten, so it is accusative: den Router.",
+          "bn": "Router হলো neu starten-এর কর্ম, তাই অ্যাকুজেটিভ: den Router।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Internet funktioniert seit sieben Tagen nicht. Ich habe den Router mehrmals neu gestartet, aber es hilft nicht. Ich brauche dringend einen Techniker, denn meine Kinder machen ihre Hausaufgaben online. Bitte sagen Sie mir auch, ob ich für diese Woche weniger zahlen muss.\nMit freundlichen Grüßen\nTasnim Ara",
+    "praise": {
+      "en": "ob ich für diese Woche weniger zahlen muss is correct: muss at the end.",
+      "bn": "ob ich für diese Woche weniger zahlen muss ঠিক আছে: muss শেষে।"
+    },
+    "summary": {
+      "en": "A complete email. Practise the dative after seit and the accusative for the object.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। seit-এর পরে ডেটিভ আর কর্মের জন্য অ্যাকুজেটিভ অনুশীলন করুন।"
+    },
+    "practice": [
+      "dative",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

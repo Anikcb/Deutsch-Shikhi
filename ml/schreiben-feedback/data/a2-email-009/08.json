@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Sophie,\nich bin gestern Abend gut zu Hause angekommen. Die Fahrt war ruhig und ich habe fast die ganze Zeit geschlafen. Danke, dass ich bei dir wohnen durfte! Am schönsten fand ich den Abend im Brauhaus mit deinen Freunden. Wann besuchst du mich in Leipzig? Mein Sofa wartet auf dich!\nLiebe Grüße\nMahi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the trip home, thanks, the best evening, and an invitation.",
+          "bn": "চারটি বিষয়ই আছে: বাড়ি ফেরার যাত্রা, ধন্যবাদ, সবচেয়ে ভালো সন্ধ্যা, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Natural and lively.",
+          "bn": "স্বাভাবিক ও প্রাণবন্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ankommen, Brauhaus, warten auf.",
+          "bn": "ভালো শব্দ: ankommen, Brauhaus, warten auf।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass the modal durfte is correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass-এর পরে মোডাল durfte ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Sophie,\nich bin gestern Abend gut zu Hause angekommen. Die Fahrt war ruhig und ich habe fast die ganze Zeit geschlafen. Danke, dass ich bei dir wohnen durfte! Am schönsten fand ich den Abend im Brauhaus mit deinen Freunden. Wann besuchst du mich in Leipzig? Mein Sofa wartet auf dich!\nLiebe Grüße\nMahi",
+    "praise": {
+      "en": "Danke, dass ich bei dir wohnen durfte uses the past of dürfen correctly, above A2.",
+      "bn": "Danke, dass ich bei dir wohnen durfte-এ dürfen-এর অতীত রূপ ঠিকভাবে ব্যবহৃত, যা A2-এর চেয়েও এগিয়ে।"
+    },
+    "summary": {
+      "en": "A natural and correct email. Nothing to correct.",
+      "bn": "একটি স্বাভাবিক ও নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Hoffmann,\nich möchte Ihnen Bescheid sagen: Am Freitagabend gebe ich eine Party. Es kann leider etwas laut werden. Dafür möchte ich mich entschuldigen.\nMit freundlichen Grüßen\nKawsar Ahmed",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: you tell her about the party and apologise, but you don't invite her.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: পার্টির কথা জানিয়েছেন আর দুঃখপ্রকাশ করেছেন, কিন্তু তাঁকে নিমন্ত্রণ করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bescheid sagen, eine Party geben, sich entschuldigen.",
+          "bn": "ভালো শব্দ: Bescheid sagen, eine Party geben, sich entschuldigen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Hoffmann,\nich möchte Ihnen Bescheid sagen: Am Freitagabend gebe ich eine Party. Es kann leider etwas laut werden. Dafür möchte ich mich entschuldigen.\nMit freundlichen Grüßen\nKawsar Ahmed",
+    "praise": {
+      "en": "Dafür möchte ich mich entschuldigen is correct: the reflexive mich and entschuldigen at the end.",
+      "bn": "Dafür möchte ich mich entschuldigen ঠিক আছে: আত্মবাচক mich আর শেষে entschuldigen।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add the invitation, for example Sie sind herzlich eingeladen!",
+      "bn": "সবকিছু ঠিক আছে। নিমন্ত্রণটি যোগ করুন, যেমন Sie sind herzlich eingeladen!"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

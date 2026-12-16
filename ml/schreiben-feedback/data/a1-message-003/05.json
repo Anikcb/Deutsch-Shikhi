@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-003",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie gehen heute einkaufen. Schreiben Sie Ihrem Mitbewohner Lukas eine Nachricht.",
+      "en": "You are going shopping today. Write a message to your flatmate Lukas.",
+      "bn": "আপনি আজ বাজার করতে যাচ্ছেন। আপনার ফ্ল্যাটমেট লুকাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie einkaufen gehen.",
+        "en": "Say when you are going shopping.",
+        "bn": "কখন বাজারে যাচ্ছেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, was er braucht.",
+        "en": "Ask what he needs.",
+        "bn": "তার কী লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er am Abend mit Ihnen kocht.",
+        "en": "Ask whether he will cook with you in the evening.",
+        "bn": "সন্ধ্যায় আপনার সঙ্গে রান্না করবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lukas, ich kaufe heute ein. Brauchst du Eier oder Milch? Ich mitbringe alles. Und kochen wir zusammen am Abend? Ich habe ein neues Rezept.\nLG\nSadia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Cooking and his needs are there; heute says the day but not when, so that point is partly done.",
+          "bn": "রান্না আর তার কী লাগবে তা আছে; heute দিন বলে, কিন্তু কখন যাবেন তা বলে না, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Natural and well connected; the new recipe is a nice reason to cook together.",
+          "bn": "স্বাভাবিক ও সুন্দরভাবে যুক্ত; নতুন রেসিপি একসঙ্গে রান্নার একটি সুন্দর কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: einkaufen, Eier, Rezept.",
+          "bn": "ভালো শব্দ: einkaufen, Eier, Rezept।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One separable-verb mistake.",
+          "bn": "বিচ্ছেদযোগ্য ক্রিয়ার একটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich mitbringe alles",
+        "corrected": "Ich bringe alles mit",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "mitbringen is separable: bringe goes in second place and mit goes to the end. You did it right with ich kaufe … ein.",
+          "bn": "mitbringen বিচ্ছেদযোগ্য: bringe দ্বিতীয় স্থানে, আর mit যায় শেষে। ich kaufe … ein-এ আপনি ঠিকই করেছেন।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lukas, ich kaufe heute ein. Brauchst du Eier oder Milch? Ich bringe alles mit. Und kochen wir zusammen am Abend? Ich habe ein neues Rezept.\nLG\nSadia",
+    "praise": {
+      "en": "Ich kaufe heute ein: a separable verb, correctly split.",
+      "bn": "Ich kaufe heute ein: বিচ্ছেদযোগ্য ক্রিয়া, ঠিকভাবে আলাদা করা।"
+    },
+    "summary": {
+      "en": "A friendly message. Give a clear time (um 17 Uhr), and split every separable verb the way you split einkaufen.",
+      "bn": "একটি আন্তরিক মেসেজ। একটি নির্দিষ্ট সময় দিন (um 17 Uhr), আর einkaufen-এর মতো প্রতিটি বিচ্ছেদযোগ্য ক্রিয়া আলাদা করুন।"
+    },
+    "practice": [
+      "separable-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nder Zug steht seit 30 Minuten in Göttingen. Es gibt einen Unfall. Deshalb ich komme ein Stunde später. Es tut mir sehr leid.\nMit freundlichen Grüßen\nHabib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: you'll be an hour late, why (an accident), and an apology.",
+          "bn": "তিনটি বিষয়ই আছে: এক ঘণ্টা দেরি হবে, কেন (দুর্ঘটনা), আর দুঃখপ্রকাশ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal, with Deshalb linking cause and result.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক, Deshalb কারণ ও ফলাফলকে যুক্ত করেছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Unfall, seit 30 Minuten, Es tut mir leid.",
+          "bn": "ভালো শব্দ: Unfall, seit 30 Minuten, Es tut mir leid।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes in one sentence: the verb position and an article. The meaning is clear.",
+          "bn": "একটি বাক্যে দুটি ভুল: ক্রিয়ার জায়গা আর একটি আর্টিকেল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Deshalb ich komme",
+        "corrected": "Deshalb komme ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Deshalb takes the first place, so the verb comes right after it, then ich.",
+          "bn": "Deshalb প্রথম স্থান নেয়, তাই তার ঠিক পরেই ক্রিয়া, তারপর ich।"
+        }
+      },
+      {
+        "original": "ein Stunde",
+        "corrected": "eine Stunde",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Stunde is feminine (die Stunde), so: eine Stunde.",
+          "bn": "Stunde স্ত্রীলিঙ্গ (die Stunde), তাই: eine Stunde।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Schneider,\nder Zug steht seit 30 Minuten in Göttingen. Es gibt einen Unfall. Deshalb komme ich eine Stunde später. Es tut mir sehr leid.\nMit freundlichen Grüßen\nHabib",
+    "praise": {
+      "en": "seit 30 Minuten and einen Unfall are both correct.",
+      "bn": "seit 30 Minuten আর einen Unfall দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "A complete and polite message. After Deshalb, the verb comes next.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। Deshalb-এর পরেই ক্রিয়া আসে।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "articles-ein-kein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

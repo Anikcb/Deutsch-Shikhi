@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe eine neue Arbeit als Programmierer gefunden! Die Arbeit ist interessanter als meine alte und das Gehalt ist mehr hoch. Ich lade dich zum Essen ein. Hast du am Freitag Zeit?\nDein Tamim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the job (programmer), why you are happy, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: চাকরি (প্রোগ্রামার), কেন খুশি, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a comparison as the reason.",
+          "bn": "পরিষ্কার, কারণ হিসেবে একটি তুলনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Programmierer, interessanter, Gehalt.",
+          "bn": "ভালো শব্দ: Programmierer, interessanter, Gehalt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake in a comparison. The meaning is clear.",
+          "bn": "একটি তুলনায় একটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mehr hoch",
+        "corrected": "höher",
+        "type": "word-choice",
+        "severity": "error",
+        "explain": {
+          "en": "German forms the comparative with -er, not with mehr: hoch becomes höher.",
+          "bn": "জার্মানে তুলনামূলক রূপ হয় -er দিয়ে, mehr দিয়ে নয়: hoch হয়ে যায় höher।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich habe eine neue Arbeit als Programmierer gefunden! Die Arbeit ist interessanter als meine alte und das Gehalt ist höher. Ich lade dich zum Essen ein. Hast du am Freitag Zeit?\nDein Tamim",
+    "praise": {
+      "en": "interessanter als meine alte is a correct comparison.",
+      "bn": "interessanter als meine alte একটি নির্ভুল তুলনা।"
+    },
+    "summary": {
+      "en": "A complete message. You used -er correctly in interessanter; hoch is irregular: höher.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। interessanter-এ -er ঠিকভাবে ব্যবহার করেছেন; hoch অনিয়মিত: höher।"
+    },
+    "practice": [
+      "comparison"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

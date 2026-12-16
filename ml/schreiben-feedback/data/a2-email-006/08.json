@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmein Mann und ich planen im August eine Reise nach München. Könnten Sie mir bitte sagen, ob Sie vom 20. bis zum 23. August ein Doppelzimmer frei haben und was es mit Frühstück kostet? Wir kommen mit dem Zug an. Welche U-Bahn fährt vom Bahnhof zu Ihnen?\nVielen Dank und freundliche Grüße\nSadia Islam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: a free double room, the price with breakfast, and which underground line to take.",
+          "bn": "তিনটি বিষয়ই আছে: খালি ডাবল রুম, নাস্তাসহ দাম, আর কোন পাতাল ট্রেনে আসতে হবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Very clear, with two questions joined in one polite sentence.",
+          "bn": "খুব পরিষ্কার, দুটি প্রশ্ন একটি ভদ্র বাক্যে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Doppelzimmer, ankommen, U-Bahn.",
+          "bn": "ভালো শব্দ: Doppelzimmer, ankommen, U-Bahn।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. In the ob and was clauses the verbs (haben, kostet) are correctly at the end.",
+          "bn": "কোনো ভুল নেই। ob আর was-বাক্যে ক্রিয়া (haben, kostet) ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Mann und ich planen im August eine Reise nach München. Könnten Sie mir bitte sagen, ob Sie vom 20. bis zum 23. August ein Doppelzimmer frei haben und was es mit Frühstück kostet? Wir kommen mit dem Zug an. Welche U-Bahn fährt vom Bahnhof zu Ihnen?\nVielen Dank und freundliche Grüße\nSadia Islam",
+    "praise": {
+      "en": "ob Sie … ein Doppelzimmer frei haben und was es mit Frühstück kostet: two correct indirect questions in one sentence.",
+      "bn": "ob Sie … ein Doppelzimmer frei haben und was es mit Frühstück kostet: একটি বাক্যে দুটি নির্ভুল পরোক্ষ প্রশ্ন।"
+    },
+    "summary": {
+      "en": "An excellent, polite email. Nothing to correct.",
+      "bn": "একটি চমৎকার, ভদ্র ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\nvielen Dank für deine Gastfreundschaft! Am besten hat mir der Kölner Dom gefallen, besonders der Blick von oben. Die Rückfahrt war sehr bequem: Der Zug war total voll und ich musste fünf Stunden stehen. Besuch mich doch im Sommer in Bremen!\nDeine Lamia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks, the best part and the invitation are there. But the trip home is called comfortable, and then you describe the opposite.",
+          "bn": "ধন্যবাদ, সবচেয়ে ভালো অংশ আর নিমন্ত্রণ আছে। কিন্তু বাড়ি ফেরাকে আরামদায়ক বলা হয়েছে, তারপর উল্টোটা বর্ণনা করা হয়েছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and warm.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Gastfreundschaft, Blick von oben.",
+          "bn": "ভালো শব্দ: Gastfreundschaft, Blick von oben।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one adjective says the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি বিশেষণ উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "sehr bequem",
+        "corrected": "sehr unbequem",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "bequem means comfortable. Standing for five hours in a full train is unbequem (uncomfortable).",
+          "bn": "bequem মানে আরামদায়ক। ভরা ট্রেনে পাঁচ ঘণ্টা দাঁড়িয়ে থাকা unbequem (অস্বস্তিকর)।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sophie,\nvielen Dank für deine Gastfreundschaft! Am besten hat mir der Kölner Dom gefallen, besonders der Blick von oben. Die Rückfahrt war sehr unbequem: Der Zug war total voll und ich musste fünf Stunden stehen. Besuch mich doch im Sommer in Bremen!\nDeine Lamia",
+    "praise": {
+      "en": "vielen Dank für deine Gastfreundschaft is an elegant, correct thank-you.",
+      "bn": "vielen Dank für deine Gastfreundschaft একটি সুন্দর, নির্ভুল ধন্যবাদ।"
+    },
+    "summary": {
+      "en": "Correct German, but un- makes the opposite: bequem, unbequem.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু un- উল্টো অর্থ তৈরি করে: bequem, unbequem।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

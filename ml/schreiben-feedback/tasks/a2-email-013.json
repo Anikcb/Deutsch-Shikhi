@@ -1,0 +1,32 @@
+{
+  "id": "a2-email-013",
+  "level": "A2",
+  "kind": "email",
+  "register": "informal",
+  "situation": {
+    "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+    "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+    "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+      "en": "Say which festival it is and when it is celebrated.",
+      "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+    },
+    {
+      "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+      "en": "Describe what you do on that day.",
+      "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+    },
+    {
+      "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+      "en": "Say what you like eating most on that day.",
+      "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

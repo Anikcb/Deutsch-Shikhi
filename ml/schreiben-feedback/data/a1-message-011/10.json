@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\nder Heizung im Wohnzimmer ist kaputt. Es ist nur 15 Grad warm. Können Sie kommen morgen? Ich bin von 8 bis 12 Uhr zu Hause.\nMit freundlichen Grüßen\nLiton",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the broken heater, the request to come, and when you are home.",
+          "bn": "তিনটি বিষয়ই আছে: নষ্ট হিটার, আসার অনুরোধ, আর কখন বাসায় থাকেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Wohnzimmer, kaputt, 15 Grad.",
+          "bn": "ভালো শব্দ: Wohnzimmer, kaputt, 15 Grad।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: an article and the place of the infinitive. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি আর্টিকেল আর ইনফিনিটিভের জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "der Heizung",
+        "corrected": "die Heizung",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Heizung is feminine: die Heizung. Words ending in -ung are always feminine.",
+          "bn": "Heizung স্ত্রীলিঙ্গ: die Heizung। -ung দিয়ে শেষ হওয়া শব্দ সবসময় স্ত্রীলিঙ্গ।"
+        }
+      },
+      {
+        "original": "Können Sie kommen morgen?",
+        "corrected": "Können Sie morgen kommen?",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With können, the second verb (kommen) goes to the end; morgen comes before it.",
+          "bn": "können-এর সাথে দ্বিতীয় ক্রিয়া (kommen) শেষে যায়; morgen তার আগে বসে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Braun,\ndie Heizung im Wohnzimmer ist kaputt. Es ist nur 15 Grad warm. Können Sie morgen kommen? Ich bin von 8 bis 12 Uhr zu Hause.\nMit freundlichen Grüßen\nLiton",
+    "praise": {
+      "en": "Ich bin von 8 bis 12 Uhr zu Hause gives a clear time window.",
+      "bn": "Ich bin von 8 bis 12 Uhr zu Hause একটি পরিষ্কার সময়সীমা দিয়েছে।"
+    },
+    "summary": {
+      "en": "A complete message. Learn the rule that -ung words are feminine, and put the infinitive at the end.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। -ung শব্দ স্ত্রীলিঙ্গ, এই নিয়মটি শিখুন, আর ইনফিনিটিভ শেষে বসান।"
+    },
+    "practice": [
+      "articles-ein-kein",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

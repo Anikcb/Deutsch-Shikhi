@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nich kann dir das Restaurant Dilli empfehlen. Das Curry ist sehr lecker und die Leute sind nett. Es ist in der Schillerstraße 12. Soll ich mitkommen?\nLiebe Grüße\nArpita",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: a recommendation with reasons, the address, and the offer to come.",
+          "bn": "তিনটি বিষয়ই আছে: কারণসহ সুপারিশ, ঠিকানা, আর সাথে যাওয়ার প্রস্তাব।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: empfehlen, lecker, Curry.",
+          "bn": "ভালো শব্দ: empfehlen, lecker, Curry।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die Leute sind nett",
+        "corrected": "die Bedienung ist nett",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but for the people who serve in a restaurant Germans usually say die Bedienung.",
+          "bn": "সঠিক, তবে রেস্তোরাঁয় যারা পরিবেশন করে তাদের জার্মানরা সাধারণত বলে die Bedienung।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Emma,\nich kann dir das Restaurant Dilli empfehlen. Das Curry ist sehr lecker und die Bedienung ist nett. Es ist in der Schillerstraße 12. Soll ich mitkommen?\nLiebe Grüße\nArpita",
+    "praise": {
+      "en": "ich kann dir das Restaurant Dilli empfehlen is correct: dative dir and empfehlen at the end.",
+      "bn": "ich kann dir das Restaurant Dilli empfehlen ঠিক আছে: ডেটিভ dir আর শেষে empfehlen।"
+    },
+    "summary": {
+      "en": "A correct and complete tip. The only note is a more typical restaurant word.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ পরামর্শ। মন্তব্য শুধু রেস্তোরাঁর জন্য আরও প্রচলিত একটি শব্দ নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

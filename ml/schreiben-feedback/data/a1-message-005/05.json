@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a1-message-005",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Sie können nicht kommen. Schreiben Sie der Praxis eine Nachricht.",
+      "en": "You have an appointment with Dr Schulz on Thursday at 10 am. You can't come. Write a message to the practice.",
+      "bn": "বৃহস্পতিবার সকাল ১০টায় ডা. শুলৎসের কাছে আপনার অ্যাপয়েন্টমেন্ট আছে। আপনি যেতে পারবেন না। চেম্বারে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie den Termin ab.",
+        "en": "Cancel the appointment.",
+        "bn": "অ্যাপয়েন্টমেন্টটি বাতিল করুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen neuen Termin.",
+        "en": "Ask for a new appointment.",
+        "bn": "নতুন একটি অ্যাপয়েন্টমেন্ট চান।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nleider kann ich am donnerstag nicht zu Dr. Schulz kommen. Ich habe eine wichtige Prüfung an der Uni. Können Sie mir bitte einen neuen Termin geben? Nächste Woche habe ich jeden Tag zeit.\nMit freundlichen Grüßen\nSultana Parvin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points, and you even say when you are free.",
+          "bn": "তিনটি বিষয়ই আছে, আর কখন সময় আছে তা-ও বলেছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A polite, well-organised message.",
+          "bn": "ভদ্র ও সুন্দরভাবে সাজানো মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: wichtige Prüfung, jeden Tag.",
+          "bn": "ভালো শব্দ: wichtige Prüfung, jeden Tag।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two capital-letter mistakes; the grammar is correct.",
+          "bn": "বড় হাতের অক্ষরের দুটি ভুল; ব্যাকরণ ঠিক আছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am donnerstag",
+        "corrected": "am Donnerstag",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Days of the week are nouns: Donnerstag with a capital D.",
+          "bn": "সপ্তাহের দিনগুলো বিশেষ্য: Donnerstag বড় হাতের D দিয়ে।"
+        }
+      },
+      {
+        "original": "Tag zeit",
+        "corrected": "Tag Zeit",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Zeit is a noun: capital Z.",
+          "bn": "Zeit একটি বিশেষ্য: বড় হাতের Z।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nleider kann ich am Donnerstag nicht zu Dr. Schulz kommen. Ich habe eine wichtige Prüfung an der Uni. Können Sie mir bitte einen neuen Termin geben? Nächste Woche habe ich jeden Tag Zeit.\nMit freundlichen Grüßen\nSultana Parvin",
+    "praise": {
+      "en": "Nächste Woche habe ich jeden Tag Zeit: the verb is right in second place.",
+      "bn": "Nächste Woche habe ich jeden Tag Zeit: ক্রিয়া একদম ঠিক দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A complete, polite message. Just check capital letters on nouns, including days of the week, before you send.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। পাঠানোর আগে শুধু বিশেষ্যের বড় হাতের অক্ষর মিলিয়ে নিন, সপ্তাহের দিনগুলোসহ।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

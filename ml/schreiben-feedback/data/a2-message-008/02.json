@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe ein Buch aus Ihrer Bibliothek. Ich kann es nicht bis Freitag bringen, weil ich krank bin. Kann ich das Buch länger haben? Muss ich Geld bezahlen?\nMit freundlichen Grüßen\nHasan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with weil.",
+          "bn": "পরিষ্কার ও ভদ্র, weil-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Simple words where more exact ones exist.",
+          "bn": "যেখানে আরও নির্দিষ্ট শব্দ আছে, সেখানে সহজ শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the notes are only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যগুলো শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "bis Freitag bringen",
+        "corrected": "bis Freitag zurückbringen",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "For returning something, Germans say zurückbringen.",
+          "bn": "কিছু ফেরত দিতে জার্মানরা বলে zurückbringen।"
+        }
+      },
+      {
+        "original": "länger haben",
+        "corrected": "länger behalten",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "behalten (keep) is the usual word here.",
+          "bn": "এখানে প্রচলিত শব্দ behalten (রেখে দেওয়া)।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe ein Buch aus Ihrer Bibliothek. Ich kann es nicht bis Freitag zurückbringen, weil ich krank bin. Kann ich das Buch länger behalten? Muss ich Geld bezahlen?\nMit freundlichen Grüßen\nHasan",
+    "praise": {
+      "en": "weil ich krank bin: verb at the end, correct.",
+      "bn": "weil ich krank bin: ক্রিয়া শেষে, সঠিক।"
+    },
+    "summary": {
+      "en": "Correct German. To sound more natural, learn the library words: zurückbringen, behalten, verlängern, Gebühr.",
+      "bn": "সঠিক জার্মান। আরও স্বাভাবিক শোনাতে লাইব্রেরির শব্দগুলো শিখুন: zurückbringen, behalten, verlängern, Gebühr।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

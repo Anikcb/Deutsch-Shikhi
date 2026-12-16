@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Mia!\nIch bin noch auf dem Bus. Der Bus hat Verspätung, ich komme später. Ich glaube, ich bin um halb acht da. Gehst du schon rein? Ich schreibe dir.\nBis bald\nKoli",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you will be late, and there by half past seven.",
+          "bn": "দুটি বিষয়ই আছে: দেরি হবে, আর সাড়ে সাতটায় পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Natural and well connected.",
+          "bn": "স্বাভাবিক ও সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Very natural: halb acht, Ich glaube, Gehst du schon rein?",
+          "bn": "খুব স্বাভাবিক: halb acht, Ich glaube, Gehst du schon rein?"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One preposition mistake.",
+          "bn": "একটি preposition-এর ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "auf dem Bus",
+        "corrected": "im Bus",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "You are inside the bus, so in: im Bus. auf dem Bus would mean on its roof.",
+          "bn": "আপনি বাসের ভেতরে, তাই in: im Bus। auf dem Bus মানে বাসের ছাদের ওপরে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Mia!\nIch bin noch im Bus. Der Bus hat Verspätung, ich komme später. Ich glaube, ich bin um halb acht da. Gehst du schon rein? Ich schreibe dir.\nBis bald\nKoli",
+    "praise": {
+      "en": "um halb acht is the German way to say 7:30, and you used it correctly.",
+      "bn": "um halb acht হলো ৭:৩০ বলার জার্মান ধরন, আর আপনি তা ঠিকভাবে ব্যবহার করেছেন।"
+    },
+    "summary": {
+      "en": "A natural, almost perfect message. Remember im Bus, im Zug, but auf dem Fahrrad.",
+      "bn": "স্বাভাবিক, প্রায় নিখুঁত মেসেজ। মনে রাখুন: im Bus, im Zug, কিন্তু auf dem Fahrrad।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

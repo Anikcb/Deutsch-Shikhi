@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nich mache einen Deutschkurs bei der Caritas, jeden Vormittag von 9 bis 12 Uhr. Der Kurs ist kostenlos, das ist toll. Die Lehrerin ist geduldig und wir machen viele Spiele. Aber manchmal ist es mir zu langsam, weil viele Teilnehmer erst anfangen.\nBis bald\nRiad",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "When, where and your opinion are there, but no tip for Samir.",
+          "bn": "কখন, কোথায় আর আপনার মতামত আছে, কিন্তু সামিরের জন্য কোনো পরামর্শ নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and balanced, with aber and weil.",
+          "bn": "পরিষ্কার ও ভারসাম্যপূর্ণ, aber আর weil-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: kostenlos, geduldig, Teilnehmer.",
+          "bn": "শক্ত শব্দ: kostenlos, geduldig, Teilnehmer।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Samir,\nich mache einen Deutschkurs bei der Caritas, jeden Vormittag von 9 bis 12 Uhr. Der Kurs ist kostenlos, das ist toll. Die Lehrerin ist geduldig und wir machen viele Spiele. Aber manchmal ist es mir zu langsam, weil viele Teilnehmer erst anfangen.\nBis bald\nRiad",
+    "praise": {
+      "en": "weil viele Teilnehmer erst anfangen: the separable verb stays together at the end.",
+      "bn": "weil viele Teilnehmer erst anfangen: বিচ্ছেদযোগ্য ক্রিয়াটি শেষে একসঙ্গে থাকে।"
+    },
+    "summary": {
+      "en": "Excellent German. Add the last point, a tip: Mein Tipp: Sprich so viel wie möglich!",
+      "bn": "চমৎকার জার্মান। শেষ বিষয়টি, একটি পরামর্শ, যোগ করুন: Mein Tipp: Sprich so viel wie möglich!"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

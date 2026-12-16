@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe eine Stelle als Koch in einem Hotel bekommen. Ich ärgere mich sehr, weil ich jetzt mehr Geld verdiene. Komm am Sonntag zu mir, wir feiern!\nViele Grüße\nAsad",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The job and the invitation are there. But you say you are annoyed, not happy, about earning more.",
+          "bn": "চাকরি আর নিমন্ত্রণ আছে। কিন্তু আপনি বলছেন বেশি আয় করায় আপনি বিরক্ত, খুশি নন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Stelle, verdienen, feiern.",
+          "bn": "ভালো শব্দ: Stelle, verdienen, feiern।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb says the opposite of your feeling.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া আপনার অনুভূতির উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich ärgere mich sehr",
+        "corrected": "Ich freue mich sehr",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "sich ärgern means to be annoyed or angry. To be happy is sich freuen.",
+          "bn": "sich ärgern মানে বিরক্ত বা রাগ হওয়া। খুশি হওয়া হলো sich freuen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich habe eine Stelle als Koch in einem Hotel bekommen. Ich freue mich sehr, weil ich jetzt mehr Geld verdiene. Komm am Sonntag zu mir, wir feiern!\nViele Grüße\nAsad",
+    "praise": {
+      "en": "weil ich jetzt mehr Geld verdiene is a correct weil clause.",
+      "bn": "weil ich jetzt mehr Geld verdiene একটি নির্ভুল weil-বাক্য।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair sich freuen (happy) and sich ärgern (annoyed).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু sich freuen (খুশি) আর sich ärgern (বিরক্ত) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

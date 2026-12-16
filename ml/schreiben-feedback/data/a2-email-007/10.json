@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nmein Kurs ist in die Sprachschule am Bahnhof, jeden Abend um 19 Uhr. Die Lehrer sind nett und der Unterricht ist interessant. Die Pausen sind mir zu kurz. Mein Tipp: Du sollst lernen jeden Tag zehn neue Wörter.\nViele Grüße\nHasib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where, what you like and don't like, and a tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায়, কী ভালো লাগে আর কী লাগে না, আর একটি পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Unterricht, Pausen, interessant.",
+          "bn": "ভালো শব্দ: Unterricht, Pausen, interessant।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a two-way preposition and the place of the infinitive. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি দ্বিমুখী অব্যয় আর ইনফিনিটিভের জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in die Sprachschule",
+        "corrected": "in der Sprachschule",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "The course is in the school (where?), so in takes the dative: in der Sprachschule.",
+          "bn": "কোর্সটি স্কুলের ভেতরে (কোথায়?), তাই in-এর পরে ডেটিভ: in der Sprachschule।"
+        }
+      },
+      {
+        "original": "Du sollst lernen jeden Tag zehn neue Wörter",
+        "corrected": "Du sollst jeden Tag zehn neue Wörter lernen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With sollst, the infinitive lernen goes to the very end.",
+          "bn": "sollst-এর সাথে ইনফিনিটিভ lernen একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Samir,\nmein Kurs ist in der Sprachschule am Bahnhof, jeden Abend um 19 Uhr. Die Lehrer sind nett und der Unterricht ist interessant. Die Pausen sind mir zu kurz. Mein Tipp: Du sollst jeden Tag zehn neue Wörter lernen.\nViele Grüße\nHasib",
+    "praise": {
+      "en": "Die Pausen sind mir zu kurz is a natural sentence with the dative mir.",
+      "bn": "Die Pausen sind mir zu kurz ডেটিভ mir-সহ একটি স্বাভাবিক বাক্য।"
+    },
+    "summary": {
+      "en": "A complete email. Use the dative for places after in, and put the infinitive at the end.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। জায়গা বোঝাতে in-এর পরে ডেটিভ, আর ইনফিনিটিভ শেষে বসান।"
+    },
+    "practice": [
+      "two-way-prepositions",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\nich habe heute Morgen meinen Schlüssel beim Joggen verloren. Haben Sie vielleicht einen Ersatzschlüssel für meine Wohnung? Ich bin ab 15 Uhr vor dem Haus.\nViele Grüße\nAnisur Rahman, Wohnung 7",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what happened, the question about a spare key, and when you can meet.",
+          "bn": "তিনটি বিষয়ই আছে: কী হয়েছে, বাড়তি চাবির প্রশ্ন, আর কখন দেখা করতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: beim Joggen, Ersatzschlüssel, vor dem Haus.",
+          "bn": "ভালো শব্দ: beim Joggen, Ersatzschlüssel, vor dem Haus।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Krüger,\nich habe heute Morgen meinen Schlüssel beim Joggen verloren. Haben Sie vielleicht einen Ersatzschlüssel für meine Wohnung? Ich bin ab 15 Uhr vor dem Haus.\nViele Grüße\nAnisur Rahman, Wohnung 7",
+    "praise": {
+      "en": "ich habe … meinen Schlüssel … verloren is a correct Perfekt, with meinen in the accusative.",
+      "bn": "ich habe … meinen Schlüssel … verloren একটি নির্ভুল Perfekt, অ্যাকুজেটিভে meinen।"
+    },
+    "summary": {
+      "en": "A complete, correct and polite message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও ভদ্র মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

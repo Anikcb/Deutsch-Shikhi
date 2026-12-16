@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lena,\nja, ich komme mit! Um 15 Uhr habe ich Zeit. Wo treffen wir uns? Ich bin neu hier. Weißt du, wo ist das Schwimmbad?\nLG\nJoy",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: yes, 15:00, and where to meet.",
+          "bn": "তিনটি বিষয়ই আছে: হ্যাঁ, ১৫টা, আর কোথায় দেখা হবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and saying you are new explains the last question.",
+          "bn": "পরিষ্কার, আর নতুন এসেছেন বলায় শেষ প্রশ্নটির কারণ বোঝা যায়।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: mitkommen, Zeit haben, Schwimmbad.",
+          "bn": "ভালো শব্দ: mitkommen, Zeit haben, Schwimmbad।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake in a question inside a sentence. The meaning is clear.",
+          "bn": "বাক্যের ভেতরের একটি প্রশ্নে একটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wo ist das Schwimmbad",
+        "corrected": "wo das Schwimmbad ist",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Weißt du, … the question is inside the sentence, so the verb goes to the end: wo das Schwimmbad ist.",
+          "bn": "Weißt du, …-এর পরে প্রশ্নটি বাক্যের ভেতরে, তাই ক্রিয়া শেষে যায়: wo das Schwimmbad ist।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lena,\nja, ich komme mit! Um 15 Uhr habe ich Zeit. Wo treffen wir uns? Ich bin neu hier. Weißt du, wo das Schwimmbad ist?\nLG\nJoy",
+    "praise": {
+      "en": "Um 15 Uhr habe ich Zeit and Wo treffen wir uns? are both correct.",
+      "bn": "Um 15 Uhr habe ich Zeit আর Wo treffen wir uns? দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "A complete reply. A direct question is Wo ist das Schwimmbad?, but after Weißt du the verb moves to the end.",
+      "bn": "একটি সম্পূর্ণ উত্তর। সরাসরি প্রশ্ন হলো Wo ist das Schwimmbad?, কিন্তু Weißt du-এর পরে ক্রিয়া শেষে চলে যায়।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

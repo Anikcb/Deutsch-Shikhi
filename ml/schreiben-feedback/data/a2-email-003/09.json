@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe am Montag bei Ihnen eine rote Jacke in Größe S bestellt. Heute habe ich sie bekommen und anprobiert. Leider ist sie zu klein. Können Sie mir die Jacke in einer kleineren Größe schicken? Die alte Jacke schicke ich zurück.\nMit freundlichen Grüßen\nNargis",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The order and the problem are there. But you ask for an even smaller size, and the jacket is already too small.",
+          "bn": "অর্ডার আর সমস্যা আছে। কিন্তু আপনি আরও ছোট সাইজ চাইছেন, অথচ জ্যাকেটটি এমনিতেই খুব ছোট।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anprobieren, zurückschicken.",
+          "bn": "ভালো শব্দ: anprobieren, zurückschicken।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one comparative asks for the wrong size.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি তুলনামূলক রূপ ভুল সাইজ চাইছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "kleineren",
+        "corrected": "größeren",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "The jacket is too small, so you need a bigger one: in einer größeren Größe.",
+          "bn": "জ্যাকেটটি খুব ছোট, তাই আপনার দরকার বড়টি: in einer größeren Größe।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe am Montag bei Ihnen eine rote Jacke in Größe S bestellt. Heute habe ich sie bekommen und anprobiert. Leider ist sie zu klein. Können Sie mir die Jacke in einer größeren Größe schicken? Die alte Jacke schicke ich zurück.\nMit freundlichen Grüßen\nNargis",
+    "praise": {
+      "en": "Heute habe ich sie bekommen und anprobiert: two correct participles without ge- in the right places.",
+      "bn": "Heute habe ich sie bekommen und anprobiert: সঠিক জায়গায় ge- ছাড়া দুটি নির্ভুল পার্টিসিপল।"
+    },
+    "summary": {
+      "en": "Correct German, but the shop would send you a jacket that is even smaller. Check größer and kleiner.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু দোকান আপনাকে আরও ছোট জ্যাকেট পাঠাবে। größer আর kleiner মিলিয়ে নিন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

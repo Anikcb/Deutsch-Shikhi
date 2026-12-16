@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nendlich! Ich habe eine Kündigung von der Firma Siemens bekommen. Ich arbeite dort als Elektriker. Das ist mein Traumjob, und ich verdiene mehr als früher. Wir müssen feiern! Hast du am Sonntag Zeit?\nViele Grüße\nIstiak",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Excited and clear.",
+          "bn": "উচ্ছ্বসিত ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word that reverses the news.",
+          "bn": "একটি ভুল শব্দ খবরটাই উল্টে দিয়েছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "eine Kündigung is a dismissal, so Ali will think you lost a job.",
+          "bn": "eine Kündigung মানে চাকরিচ্যুতি, তাই আলী ভাববে আপনি চাকরি হারিয়েছেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Kündigung",
+        "corrected": "Zusage",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "eine Zusage is a yes from the company; eine Kündigung ends a job.",
+          "bn": "eine Zusage মানে কোম্পানির সম্মতি; eine Kündigung মানে চাকরির সমাপ্তি।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nendlich! Ich habe eine Zusage von der Firma Siemens bekommen. Ich arbeite dort als Elektriker. Das ist mein Traumjob, und ich verdiene mehr als früher. Wir müssen feiern! Hast du am Sonntag Zeit?\nViele Grüße\nIstiak",
+    "praise": {
+      "en": "mehr als früher: a correct comparison.",
+      "bn": "mehr als früher: একটি সঠিক তুলনা।"
+    },
+    "summary": {
+      "en": "Great news, but learn job words carefully: Zusage, Absage, Kündigung, Vertrag.",
+      "bn": "দারুণ খবর, তবে চাকরির শব্দগুলো সাবধানে শিখুন: Zusage, Absage, Kündigung, Vertrag।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

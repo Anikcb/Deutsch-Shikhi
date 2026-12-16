@@ -1,0 +1,27 @@
+{
+  "id": "a1-message-004",
+  "level": "A1",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+    "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+    "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, dass Sie später kommen.",
+      "en": "Say that you will be late.",
+      "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+    },
+    {
+      "de": "Schreiben Sie, wann Sie da sind.",
+      "en": "Say when you will be there.",
+      "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

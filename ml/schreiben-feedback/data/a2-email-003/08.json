@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nletzte Woche habe ich bei Ihnen eine schwarze Winterjacke gekauft. Heute ist das Paket angekommen, aber ich habe gemerkt, dass die Jacke zu eng ist. Ich möchte fragen, ob ich sie in einer größeren Größe bekommen kann.\nVielen Dank für Ihre Hilfe.\nMit freundlichen Grüßen\nRahela Parvin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what you bought, the problem (too tight), and the exchange for a bigger size.",
+          "bn": "তিনটি বিষয়ই আছে: কী কিনেছেন, সমস্যা (খুব আঁটসাঁট), আর বড় সাইজে বদল।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with dass and ob linking the ideas.",
+          "bn": "পরিষ্কার, dass আর ob দিয়ে ভাবনাগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Winterjacke, merken, eng, größer.",
+          "bn": "ভালো শব্দ: Winterjacke, merken, eng, größer।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass and ob the verbs are correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass আর ob-এর পরে ক্রিয়া ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nletzte Woche habe ich bei Ihnen eine schwarze Winterjacke gekauft. Heute ist das Paket angekommen, aber ich habe gemerkt, dass die Jacke zu eng ist. Ich möchte fragen, ob ich sie in einer größeren Größe bekommen kann.\nVielen Dank für Ihre Hilfe.\nMit freundlichen Grüßen\nRahela Parvin",
+    "praise": {
+      "en": "ob ich sie in einer größeren Größe bekommen kann: verb at the end and a correct adjective ending.",
+      "bn": "ob ich sie in einer größeren Größe bekommen kann: ক্রিয়া শেষে আর বিশেষণের শেষাংশ ঠিক।"
+    },
+    "summary": {
+      "en": "A correct and polite email. Nothing to correct.",
+      "bn": "একটি নির্ভুল ও ভদ্র ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

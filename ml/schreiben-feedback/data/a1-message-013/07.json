@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Verspätung. Es gibt eine Störung auf der Strecke. Ich komme also erst um 10 Uhr ins Büro. Bitte entschuldigen Sie.\nMit freundlichen Grüßen\nNaim Uddin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: you'll be late (10:00), why (a fault on the line), and an apology.",
+          "bn": "তিনটি বিষয়ই আছে: দেরি হবে (১০টা), কেন (লাইনে সমস্যা), আর দুঃখপ্রকাশ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal, linked with also.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক, also দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Störung, Strecke, erst um 10 Uhr.",
+          "bn": "ভালো শব্দ: Störung, Strecke, erst um 10 Uhr।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Verspätung. Es gibt eine Störung auf der Strecke. Ich komme also erst um 10 Uhr ins Büro. Bitte entschuldigen Sie.\nMit freundlichen Grüßen\nNaim Uddin",
+    "praise": {
+      "en": "erst um 10 Uhr is a natural way to say not before 10.",
+      "bn": "erst um 10 Uhr মানে ১০টার আগে নয়, বলার একটি স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "A complete, correct and polite message to your boss. Nothing to correct.",
+      "bn": "বসকে লেখা একটি সম্পূর্ণ, নির্ভুল ও ভদ্র মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

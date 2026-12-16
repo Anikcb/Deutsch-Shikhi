@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a2-message-002",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie waren gestern nicht im Deutschkurs. Schreiben Sie Ihrem Lehrer, Herrn Yilmaz, eine Nachricht.",
+      "en": "You weren't at your German class yesterday. Write a message to your teacher, Herr Yilmaz.",
+      "bn": "গতকাল আপনি জার্মান ক্লাসে ছিলেন না। আপনার শিক্ষক হের ইলমাজকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Entschuldigen Sie sich und nennen Sie den Grund.",
+        "en": "Apologise and give the reason.",
+        "bn": "দুঃখ প্রকাশ করে কারণটি জানান।"
+      },
+      {
+        "de": "Fragen Sie, was der Kurs gemacht hat.",
+        "en": "Ask what the class did.",
+        "bn": "ক্লাসে কী করা হয়েছে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es Hausaufgaben gibt.",
+        "en": "Ask whether there is homework.",
+        "bn": "বাড়ির কাজ আছে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Herr Yilmaz,\nsorry, ich war gestern nicht da. Ich hatte Fieber. Was habt ihr gemacht? Kannst du mir die Hausaufgaben schicken?\nDanke und viele Grüße\nRana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order. (Was habt ihr gemacht? is fine: ihr means the whole class.)",
+          "bn": "পরিষ্কার ক্রম। (Was habt ihr gemacht? ঠিক আছে: ihr মানে পুরো ক্লাস।)"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Simple but enough.",
+          "bn": "সহজ কিন্তু যথেষ্ট।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes with your teacher.",
+          "bn": "শিক্ষকের সঙ্গে register-এর দুটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Herr Yilmaz",
+        "corrected": "Lieber Herr Yilmaz",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Lieber Herr Yilmaz sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Lieber Herr Yilmaz বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "sorry",
+        "corrected": "Entschuldigung",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "sorry is for friends. To a teacher: Entschuldigung or Es tut mir leid.",
+          "bn": "sorry বন্ধুদের জন্য। শিক্ষককে: Entschuldigung বা Es tut mir leid।"
+        }
+      },
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Herr Yilmaz is your teacher: Können Sie mir die Hausaufgaben schicken?",
+          "bn": "হের ইলমাজ আপনার শিক্ষক: Können Sie mir die Hausaufgaben schicken?"
+        }
+      }
+    ],
+    "correctedText": "Lieber Herr Yilmaz,\nEntschuldigung, ich war gestern nicht da. Ich hatte Fieber. Was habt ihr gemacht? Können Sie mir die Hausaufgaben schicken?\nDanke und viele Grüße\nRana",
+    "praise": {
+      "en": "Was habt ihr gemacht? correctly uses ihr for the whole class.",
+      "bn": "Was habt ihr gemacht?-এ পুরো ক্লাসের জন্য ihr ঠিকভাবে ব্যবহার করেছেন।"
+    },
+    "summary": {
+      "en": "A complete message. With teachers use Sie for the teacher (ihr is still fine for the class) and avoid sorry.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। শিক্ষককে Sie বলুন (ক্লাসের জন্য ihr ঠিক আছে), আর sorry এড়িয়ে চলুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

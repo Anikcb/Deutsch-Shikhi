@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lena,\nam Sonntag kann ich leider nicht schwimmen, ich habe keine Badehose. Vielleicht um 15 Uhr ins Kino? Wo treffen wir uns?\nViele Grüße\nIqbal",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "missing",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "The task was to say yes, but you say no; the time is for the cinema, not swimming; the meeting place is asked.",
+          "bn": "কাজটি ছিল রাজি হওয়া, কিন্তু আপনি না বলেছেন; সময়টি সিনেমার জন্য, সাঁতারের নয়; দেখা করার জায়গা জিজ্ঞেস করেছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with a new suggestion.",
+          "bn": "পরিষ্কার ও ভদ্র, সঙ্গে নতুন প্রস্তাব।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: leider, Badehose.",
+          "bn": "ভালো শব্দ: leider, Badehose।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Lena,\nam Sonntag kann ich leider nicht schwimmen, ich habe keine Badehose. Vielleicht um 15 Uhr ins Kino? Wo treffen wir uns?\nViele Grüße\nIqbal",
+    "praise": {
+      "en": "keine Badehose: you used kein correctly with a noun.",
+      "bn": "keine Badehose: বিশেষ্যের সঙ্গে kein ঠিকভাবে ব্যবহার করেছেন।"
+    },
+    "summary": {
+      "en": "Your German is correct, but read the task points carefully: here you had to say yes and suggest a time for swimming.",
+      "bn": "আপনার জার্মান সঠিক, তবে কাজের বিষয়গুলো মন দিয়ে পড়ুন: এখানে রাজি হতে হতো আর সাঁতারের সময় প্রস্তাব করতে হতো।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

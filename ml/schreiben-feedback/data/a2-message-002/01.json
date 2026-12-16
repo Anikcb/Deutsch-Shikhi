@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-002",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie waren gestern nicht im Deutschkurs. Schreiben Sie Ihrem Lehrer, Herrn Yilmaz, eine Nachricht.",
+      "en": "You weren't at your German class yesterday. Write a message to your teacher, Herr Yilmaz.",
+      "bn": "গতকাল আপনি জার্মান ক্লাসে ছিলেন না। আপনার শিক্ষক হের ইলমাজকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Entschuldigen Sie sich und nennen Sie den Grund.",
+        "en": "Apologise and give the reason.",
+        "bn": "দুঃখ প্রকাশ করে কারণটি জানান।"
+      },
+      {
+        "de": "Fragen Sie, was der Kurs gemacht hat.",
+        "en": "Ask what the class did.",
+        "bn": "ক্লাসে কী করা হয়েছে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es Hausaufgaben gibt.",
+        "en": "Ask whether there is homework.",
+        "bn": "বাড়ির কাজ আছে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Herr Yilmaz,\nentschuldigen Sie bitte, dass ich gestern nicht im Kurs war. Mein Sohn war krank, deshalb musste ich zu Hause bleiben. Was haben Sie im Unterricht gemacht? Gibt es Hausaufgaben?\nViele Grüße\nNasrin Akter",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: apology with the reason, what the class did, and homework.",
+          "bn": "তিনটি বিষয়ই আছে: কারণসহ দুঃখপ্রকাশ, ক্লাসে কী হয়েছে, আর বাড়ির কাজ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model message with dass and deshalb.",
+          "bn": "dass আর deshalb-সহ একটি আদর্শ মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good A2 words: Unterricht, deshalb, musste.",
+          "bn": "A2-এর ভালো শব্দ: Unterricht, deshalb, musste।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Lieber Herr Yilmaz,\nentschuldigen Sie bitte, dass ich gestern nicht im Kurs war. Mein Sohn war krank, deshalb musste ich zu Hause bleiben. Was haben Sie im Unterricht gemacht? Gibt es Hausaufgaben?\nViele Grüße\nNasrin Akter",
+    "praise": {
+      "en": "deshalb musste ich zu Hause bleiben: Präteritum of müssen and the verb right after deshalb.",
+      "bn": "deshalb musste ich zu Hause bleiben: müssen-এর Präteritum আর deshalb-এর ঠিক পরে ক্রিয়া।"
+    },
+    "summary": {
+      "en": "A perfect A2 message. You use the past of müssen naturally; try the same with können and wollen.",
+      "bn": "একটি নিখুঁত A2 মেসেজ। müssen-এর অতীতরূপ স্বাভাবিকভাবে ব্যবহার করেছেন; können আর wollen দিয়েও চেষ্টা করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

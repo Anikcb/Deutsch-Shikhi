@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter Sumi ist elf Jahre alt. Sie spielt seit drei Jahren Fußball und hat schon zwei Pokale gewinnt. Sie interessiert für Ihren Verein, weil viele Freundinnen von ihr dort spielen. Wann ist das Training? Was kostet die Mitgliedschaft?\nMit freundlichen Grüßen\nAbdul Malek",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your daughter, the training, and the cost.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার মেয়ে, অনুশীলন, আর খরচ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a good reason after weil.",
+          "bn": "পরিষ্কার, weil-এর পরে একটি ভালো কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Pokale, sich interessieren für.",
+          "bn": "ভালো শব্দ: Pokale, sich interessieren für।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a past participle and a missing reflexive pronoun. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি পার্টিসিপল আর একটি বাদ পড়া আত্মবাচক সর্বনাম। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gewinnt",
+        "corrected": "gewonnen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "gewinnen is irregular in the Perfekt: hat gewonnen.",
+          "bn": "Perfekt-এ gewinnen অনিয়মিত: hat gewonnen।"
+        }
+      },
+      {
+        "original": "Sie interessiert für",
+        "corrected": "Sie interessiert sich für",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "sich interessieren für is reflexive: you need sich after the verb.",
+          "bn": "sich interessieren für একটি আত্মবাচক ক্রিয়া: ক্রিয়ার পরে sich লাগবে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Sumi ist elf Jahre alt. Sie spielt seit drei Jahren Fußball und hat schon zwei Pokale gewonnen. Sie interessiert sich für Ihren Verein, weil viele Freundinnen von ihr dort spielen. Wann ist das Training? Was kostet die Mitgliedschaft?\nMit freundlichen Grüßen\nAbdul Malek",
+    "praise": {
+      "en": "seit drei Jahren is correct: seit with the dative plural -n.",
+      "bn": "seit drei Jahren ঠিক আছে: seit-এর সাথে ডেটিভ বহুবচনের -n।"
+    },
+    "summary": {
+      "en": "A complete email. Learn gewonnen and keep sich with interessieren.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। gewonnen শিখুন আর interessieren-এর সাথে sich রাখুন।"
+    },
+    "practice": [
+      "perfect-tense",
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

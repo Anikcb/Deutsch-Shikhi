@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Becker,\nich bin krank. Ich habe Kopfschmerzen und Fieber. Morgen ich kann nicht zum Kurs kommen. Kannst du mir bitte die Hausaufgaben schicken?\nViele Grüße\nShakil",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: you are ill, you won't come tomorrow, and you ask for the homework.",
+          "bn": "তিনটি বিষয়ই আছে: আপনি অসুস্থ, কাল আসবেন না, আর বাড়ির কাজ চেয়েছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear order and a fitting opening and closing for your teacher.",
+          "bn": "পরিষ্কার ক্রম, আর শিক্ষিকার জন্য মানানসই শুরু ও শেষ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Kopfschmerzen, Fieber, Hausaufgaben.",
+          "bn": "ভালো শব্দ: Kopfschmerzen, Fieber, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes, one with word order and one du instead of Sie. The meaning is clear.",
+          "bn": "দুটি ভুল, একটি শব্দক্রমে আর একটি Sie-র বদলে du। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Morgen ich kann",
+        "corrected": "Morgen kann ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "The sentence starts with Morgen, so the verb kann comes second, then ich.",
+          "bn": "বাক্য Morgen দিয়ে শুরু, তাই ক্রিয়া kann দ্বিতীয় স্থানে, তারপর ich।"
+        }
+      },
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You say Sie to your teacher, so Können Sie, not Kannst du. You started politely with Liebe Frau Becker.",
+          "bn": "শিক্ষিকাকে Sie বলা হয়, তাই Kannst du নয়, Können Sie। আপনি তো Liebe Frau Becker দিয়ে ভদ্রভাবেই শুরু করেছিলেন।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Becker,\nich bin krank. Ich habe Kopfschmerzen und Fieber. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken?\nViele Grüße\nShakil",
+    "praise": {
+      "en": "Ich habe Kopfschmerzen und Fieber says exactly what is wrong, in correct German.",
+      "bn": "Ich habe Kopfschmerzen und Fieber সঠিক জার্মানে ঠিক কী সমস্যা, তা বলে দেয়।"
+    },
+    "summary": {
+      "en": "A complete message. First, keep to Sie with your teacher; then remember the verb in second place after Morgen or Heute.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। প্রথমে খেয়াল রাখুন, শিক্ষিকাকে সবসময় Sie; তারপর মনে রাখুন, Morgen বা Heute-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich möchte einen Deutschkurs bei Ihnen machen. Können Sie mir sagen, wann beginnt der Kurs? Ich möchte auch wissen, wie viel kostet der Kurs. Gibt es einen Kurs am Abend? Ich arbeite bis 17 Uhr.\nMit freundlichen Grüßen\nSharif",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with a reason for the evening course.",
+          "bn": "পরিষ্কার ও ভদ্র, সন্ধ্যার কোর্সের কারণসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two indirect questions with the verb in the wrong place; the meaning is clear.",
+          "bn": "দুটি পরোক্ষ প্রশ্নে ক্রিয়ার জায়গা ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wann beginnt der Kurs?",
+        "corrected": "wann der Kurs beginnt?",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Können Sie mir sagen, the question becomes a side clause: the verb goes to the end.",
+          "bn": "Können Sie mir sagen-এর পরে প্রশ্নটি উপবাক্য হয়ে যায়: ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "wie viel kostet der Kurs.",
+        "corrected": "wie viel der Kurs kostet.",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Same rule after Ich möchte wissen: wie viel der Kurs kostet.",
+          "bn": "Ich möchte wissen-এর পরেও একই নিয়ম: wie viel der Kurs kostet।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich möchte einen Deutschkurs bei Ihnen machen. Können Sie mir sagen, wann der Kurs beginnt? Ich möchte auch wissen, wie viel der Kurs kostet. Gibt es einen Kurs am Abend? Ich arbeite bis 17 Uhr.\nMit freundlichen Grüßen\nSharif",
+    "praise": {
+      "en": "Gibt es einen Kurs am Abend? is a correct direct question.",
+      "bn": "Gibt es einen Kurs am Abend? একটি সঠিক সরাসরি প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A complete email. Practise indirect questions: after Können Sie mir sagen or Ich möchte wissen, the verb goes last, as after weil and dass.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। পরোক্ষ প্রশ্ন অনুশীলন করুন: Können Sie mir sagen বা Ich möchte wissen-এর পরে ক্রিয়া শেষে যায়, weil আর dass-এর পরের মতো।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

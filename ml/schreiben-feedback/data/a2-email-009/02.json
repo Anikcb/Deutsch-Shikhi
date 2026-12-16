@@ -1,0 +1,119 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\ndanke für alles! Die Woche bei dir war wunderbar. Am besten hat mir der Dom gefallen. Die Reise nach Hause war okay, aber ich habe in Frankfurt umgestiegen und der Zug war sehr voll. Besuch mich bald! Ich koche für dir Biryani.\nViele Grüße\nAlif",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and clear.",
+          "bn": "আন্তরিক ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: wunderbar, umsteigen, voll.",
+          "bn": "ভালো শব্দ: wunderbar, umsteigen, voll।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A Perfekt with haben and a case after für; the meaning is clear.",
+          "bn": "haben-সহ একটি Perfekt আর für-এর পরে একটি case; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "habe in Frankfurt umgestiegen",
+        "corrected": "bin in Frankfurt umgestiegen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "umsteigen is movement: ich bin umgestiegen.",
+          "bn": "umsteigen চলাচল বোঝায়: ich bin umgestiegen।"
+        }
+      },
+      {
+        "original": "für dir",
+        "corrected": "für dich",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "für takes the Akkusativ: für dich.",
+          "bn": "für-এর পরে Akkusativ: für dich।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sophie,\ndanke für alles! Die Woche bei dir war wunderbar. Am besten hat mir der Dom gefallen. Die Reise nach Hause war okay, aber ich bin in Frankfurt umgestiegen und der Zug war sehr voll. Besuch mich bald! Ich koche für dich Biryani.\nViele Grüße\nAlif",
+    "praise": {
+      "en": "Am besten hat mir der Dom gefallen: correct Perfekt of gefallen.",
+      "bn": "Am besten hat mir der Dom gefallen: gefallen-এর সঠিক Perfekt।"
+    },
+    "summary": {
+      "en": "A warm email. Learn sein with travel verbs (umsteigen, fahren, fliegen) and für + Akkusativ.",
+      "bn": "একটি আন্তরিক ইমেইল। ভ্রমণের ক্রিয়ার সঙ্গে sein (umsteigen, fahren, fliegen) আর für + Akkusativ শিখুন।"
+    },
+    "practice": [
+      "perfect-tense",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-004",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+      "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+      "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie sich vor.",
+        "en": "Introduce yourself.",
+        "bn": "নিজের পরিচয় দিন।"
+      },
+      {
+        "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+        "en": "Say what experience you have.",
+        "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie arbeiten können.",
+        "en": "Say when you can work.",
+        "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Lohn.",
+        "en": "Ask about the pay.",
+        "bn": "বেতন কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Lang,\nich heiße Sabbir Khan und bin 20 Jahre alt. Ich habe schon ein Jahr als Kellner in einem Restaurant gearbeitet und spreche gut Englisch. Ich kann jeden Samstag und Sonntag arbeiten. Wie viel muss ich pro Stunde bezahlen?\nMit freundlichen Grüßen\nSabbir Khan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Who you are, your experience and when you can work are there. But the last question asks what you must pay, not what you earn.",
+          "bn": "আপনি কে, অভিজ্ঞতা আর কখন কাজ করতে পারবেন তা আছে। কিন্তু শেষ প্রশ্নটি জানতে চায় আপনাকে কত দিতে হবে, আপনি কত আয় করবেন তা নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Kellner, Erfahrung, jeden Samstag.",
+          "bn": "ভালো শব্দ: Kellner, Erfahrung, jeden Samstag।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but the pay question means the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু বেতনের প্রশ্নটির অর্থ উল্টো।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "muss ich pro Stunde bezahlen",
+        "corrected": "verdiene ich pro Stunde",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "bezahlen means to pay. As a worker you get money: verdienen (earn). Wie viel verdiene ich pro Stunde?",
+          "bn": "bezahlen মানে টাকা দেওয়া। কর্মী হিসেবে আপনি টাকা পান: verdienen (আয় করা)। Wie viel verdiene ich pro Stunde?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Lang,\nich heiße Sabbir Khan und bin 20 Jahre alt. Ich habe schon ein Jahr als Kellner in einem Restaurant gearbeitet und spreche gut Englisch. Ich kann jeden Samstag und Sonntag arbeiten. Wie viel verdiene ich pro Stunde?\nMit freundlichen Grüßen\nSabbir Khan",
+    "praise": {
+      "en": "Ich habe schon ein Jahr als Kellner … gearbeitet is a correct Perfekt.",
+      "bn": "Ich habe schon ein Jahr als Kellner … gearbeitet একটি নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "Correct German, but Frau Lang would think you want to pay her. Ask what you verdienen.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু Frau Lang ভাববেন আপনি তাঁকে টাকা দিতে চান। আপনি কত verdienen তা জিজ্ঞেস করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

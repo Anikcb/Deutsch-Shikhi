@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nseit letztem Montag habe ich kein Internet. Ich habe den Router neu gestartet und Ihre Hotline angerufen, aber niemand hat geantwortet. Bitte schicken Sie mir einen Techniker. Ich hoffe, ich muss für diese Woche mehr bezahlen.\nMit freundlichen Grüßen\nFahim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The problem, what you tried and the technician are there; the price question says the opposite of what you mean.",
+          "bn": "সমস্যা, কী চেষ্টা করেছেন আর টেকনিশিয়ান আছে; দামের কথাটি আপনার বক্তব্যের উল্টো।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word in the last sentence.",
+          "bn": "শেষ বাক্যে একটি ভুল শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "mehr bezahlen means paying more, so the provider reads that you hope for a higher bill.",
+          "bn": "mehr bezahlen মানে বেশি টাকা দেওয়া, তাই কোম্পানি পড়বে যে আপনি বেশি বিল চান।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mehr",
+        "corrected": "weniger",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "mehr is more; less is weniger.",
+          "bn": "mehr মানে বেশি; কম হলো weniger।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nseit letztem Montag habe ich kein Internet. Ich habe den Router neu gestartet und Ihre Hotline angerufen, aber niemand hat geantwortet. Bitte schicken Sie mir einen Techniker. Ich hoffe, ich muss für diese Woche weniger bezahlen.\nMit freundlichen Grüßen\nFahim",
+    "praise": {
+      "en": "Ich habe … Ihre Hotline angerufen, aber niemand hat geantwortet: strong detail for a complaint.",
+      "bn": "Ich habe … Ihre Hotline angerufen, aber niemand hat geantwortet: অভিযোগের জন্য জোরালো তথ্য।"
+    },
+    "summary": {
+      "en": "A good complaint. Read the last sentence again before sending: you want to pay weniger.",
+      "bn": "একটি ভালো অভিযোগ। পাঠানোর আগে শেষ বাক্যটি আবার পড়ুন: আপনি weniger দিতে চান।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

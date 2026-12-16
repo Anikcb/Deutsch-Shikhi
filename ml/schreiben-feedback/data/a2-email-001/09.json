@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige in der Zeitung gesehen. Ich möchte gern Deutsch lernen. Wann fängt der Kurs an und was kostet er? Ich arbeite jeden Tag von 8 bis 17 Uhr. Gibt es auch einen Kurs am Vormittag?\nMit freundlichen Grüßen\nBabul Hossain",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You ask about the start and the price. But you ask about a morning course, and you work in the morning.",
+          "bn": "শুরু আর দাম জিজ্ঞেস করেছেন। কিন্তু সকালের কোর্সের কথা জিজ্ঞেস করেছেন, অথচ সকালে আপনি কাজ করেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Anzeige, anfangen, kosten.",
+          "bn": "ভালো শব্দ: Anzeige, anfangen, kosten।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one time word makes the question useless for you.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি সময়বাচক শব্দ প্রশ্নটিকে আপনার জন্য অর্থহীন করে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Vormittag",
+        "corrected": "am Abend",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Vormittag is the morning, when you are at work. After 17:00 you need a course am Abend (in the evening).",
+          "bn": "Vormittag মানে সকাল, যখন আপনি কাজে থাকেন। ১৭টার পরে আপনার দরকার am Abend (সন্ধ্যায়) কোর্স।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige in der Zeitung gesehen. Ich möchte gern Deutsch lernen. Wann fängt der Kurs an und was kostet er? Ich arbeite jeden Tag von 8 bis 17 Uhr. Gibt es auch einen Kurs am Abend?\nMit freundlichen Grüßen\nBabul Hossain",
+    "praise": {
+      "en": "Wann fängt der Kurs an und was kostet er? is correct: the separable verb anfangen is split properly.",
+      "bn": "Wann fängt der Kurs an und was kostet er? ঠিক আছে: বিচ্ছেদযোগ্য ক্রিয়া anfangen ঠিকভাবে আলাদা হয়েছে।"
+    },
+    "summary": {
+      "en": "Correct German, but check the times of day: Vormittag (morning), Nachmittag (afternoon), Abend (evening).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু দিনের সময়গুলো খেয়াল করুন: Vormittag (সকাল), Nachmittag (বিকেল), Abend (সন্ধ্যা)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

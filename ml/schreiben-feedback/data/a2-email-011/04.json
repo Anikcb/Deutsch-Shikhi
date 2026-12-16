@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Nina,\nlass uns im Sommer nach Hamburg fahren! Die Stadt liegt am Wasser, und abends kann man am Hafen spazieren gehen. Im August habe ich drei Wochenenden Urlaub. Wollen wir mit dem Zug oder mit dem Auto fahren? Mit dem Zug sind wir in drei Stunden dort.\nLiebe Grüße\nOrnob",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The destination and the transport question are there; your free time says something you didn't mean.",
+          "bn": "গন্তব্য আর যাতায়াতের প্রশ্ন আছে; ছুটির সময় নিয়ে যা লিখেছেন তা আপনি বোঝাতে চাননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well organised.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word in a key sentence.",
+          "bn": "মূল বাক্যে একটি ভুল শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "drei Wochenenden means three weekends, so Nina will think you have only Saturdays and Sundays free.",
+          "bn": "drei Wochenenden মানে তিনটি সপ্তাহান্ত, তাই নিনা ভাববে আপনি শুধু শনি-রবিবার ফাঁকা।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "drei Wochenenden",
+        "corrected": "drei Wochen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "die Woche is a week; das Wochenende is only Saturday and Sunday.",
+          "bn": "die Woche মানে সপ্তাহ; das Wochenende মানে শুধু শনি আর রবিবার।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Nina,\nlass uns im Sommer nach Hamburg fahren! Die Stadt liegt am Wasser, und abends kann man am Hafen spazieren gehen. Im August habe ich drei Wochen Urlaub. Wollen wir mit dem Zug oder mit dem Auto fahren? Mit dem Zug sind wir in drei Stunden dort.\nLiebe Grüße\nOrnob",
+    "praise": {
+      "en": "lass uns … fahren!: a friendly way to make a suggestion.",
+      "bn": "lass uns … fahren!: প্রস্তাব দেওয়ার একটি আন্তরিক উপায়।"
+    },
+    "summary": {
+      "en": "A lively email. Learn die Woche and das Wochenende as a pair so the dates are clear.",
+      "bn": "একটি প্রাণবন্ত ইমেইল। তারিখ পরিষ্কার রাখতে die Woche আর das Wochenende জোড়া হিসেবে শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-010",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind neu in Bremen und müssen sich anmelden. Schreiben Sie dem Bürgeramt eine E-Mail.",
+      "en": "You are new in Bremen and need to register your address. Write an email to the citizens' office.",
+      "bn": "আপনি ব্রেমেনে নতুন এসেছেন, ঠিকানা নিবন্ধন (Anmeldung) করতে হবে। নাগরিক অফিসে (Bürgeramt) একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bitten Sie um einen Termin.",
+        "en": "Ask for an appointment.",
+        "bn": "একটি অ্যাপয়েন্টমেন্ট চান।"
+      },
+      {
+        "de": "Fragen Sie, welche Dokumente Sie brauchen.",
+        "en": "Ask which documents you need.",
+        "bn": "কোন কোন কাগজপত্র লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nseit Anfang des Monats wohne ich in Bremen-Vegesack. Ich möchte Sie bitten, mir einen Termin für die Anmeldung zu geben. Könnten Sie mir außerdem mitteilen, welche Unterlagen ich brauche? Am besten passt es mir montags oder freitags am Vormittag.\nVielen Dank!\nMit freundlichen Grüßen\nNafisa Karim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: an appointment, the papers, and the best times for you.",
+          "bn": "তিনটি বিষয়ই আছে: অ্যাপয়েন্টমেন্ট, কাগজপত্র, আর আপনার সুবিধাজনক সময়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Very clear and polite.",
+          "bn": "খুব পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Anmeldung, Unterlagen, mitteilen.",
+          "bn": "ভালো শব্দ: Anmeldung, Unterlagen, mitteilen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. The zu-infinitive and the indirect question with welche are both correct.",
+          "bn": "কোনো ভুল নেই। zu-ইনফিনিটিভ আর welche দিয়ে পরোক্ষ প্রশ্ন দুটিই ঠিক।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nseit Anfang des Monats wohne ich in Bremen-Vegesack. Ich möchte Sie bitten, mir einen Termin für die Anmeldung zu geben. Könnten Sie mir außerdem mitteilen, welche Unterlagen ich brauche? Am besten passt es mir montags oder freitags am Vormittag.\nVielen Dank!\nMit freundlichen Grüßen\nNafisa Karim",
+    "praise": {
+      "en": "welche Unterlagen ich brauche is a correct indirect question: brauche is at the end.",
+      "bn": "welche Unterlagen ich brauche একটি নির্ভুল পরোক্ষ প্রশ্ন: brauche শেষে।"
+    },
+    "summary": {
+      "en": "A polished, correct email above A2 level. Nothing to correct.",
+      "bn": "A2-এর চেয়েও এগিয়ে থাকা একটি গোছানো, নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

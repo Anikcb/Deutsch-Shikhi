@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nmein Zug hat leider eine Stunde Verspätung, weil es ein technisches Problem gibt. Ich komme erst um 10 Uhr ins Büro. Es tut mir sehr leid.\nMit freundlichen Grüßen\nAnwar Hossain",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: late, a technical problem, and an apology.",
+          "bn": "তিনটি বিষয়ই আছে: দেরি, কারিগরি সমস্যা, আর দুঃখপ্রকাশ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model formal message, with the reason joined by weil.",
+          "bn": "আদর্শ আনুষ্ঠানিক মেসেজ, weil দিয়ে কারণ যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Precise words: Verspätung, technisches Problem, erst um 10 Uhr.",
+          "bn": "নির্ভুল শব্দ: Verspätung, technisches Problem, erst um 10 Uhr।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Schneider,\nmein Zug hat leider eine Stunde Verspätung, weil es ein technisches Problem gibt. Ich komme erst um 10 Uhr ins Büro. Es tut mir sehr leid.\nMit freundlichen Grüßen\nAnwar Hossain",
+    "praise": {
+      "en": "weil es ein technisches Problem gibt: the verb is right at the end.",
+      "bn": "weil es ein technisches Problem gibt: ক্রিয়া একদম ঠিক শেষে।"
+    },
+    "summary": {
+      "en": "An excellent message; erst um 10 Uhr shows you know how to say 'not until'.",
+      "bn": "চমৎকার মেসেজ; erst um 10 Uhr দেখায় যে 'এর আগে নয়' বলতে জানেন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

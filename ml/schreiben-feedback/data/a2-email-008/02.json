@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrter Herr Fischer,\nich möchte im Dezember zwei Wochen Urlaub, vom 15. bis 29. Dezember. Ich fliege nach Bangladesch, weil meine Schwester heiratet. Ich habe mit Herr Koch gesprochen. Er sagt, dass er kann meine Arbeit machen.\nMit freundlichen Grüßen\nShuvra",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and complete.",
+          "bn": "পরিষ্কার ও সম্পূর্ণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Herr needs an ending, and one verb is in the wrong place.",
+          "bn": "Herr-এর শেষাংশ লাগবে, আর একটি ক্রিয়া ভুল জায়গায়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mit Herr Koch",
+        "corrected": "mit Herrn Koch",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Herr changes in the Dativ and Akkusativ: mit Herrn Koch.",
+          "bn": "Dativ আর Akkusativ-এ Herr বদলে যায়: mit Herrn Koch।"
+        }
+      },
+      {
+        "original": "dass er kann meine Arbeit machen",
+        "corrected": "dass er meine Arbeit machen kann",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass the modal (kann) goes to the very end.",
+          "bn": "dass-এর পরে Modalverb (kann) একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Fischer,\nich möchte im Dezember zwei Wochen Urlaub, vom 15. bis 29. Dezember. Ich fliege nach Bangladesch, weil meine Schwester heiratet. Ich habe mit Herrn Koch gesprochen. Er sagt, dass er meine Arbeit machen kann.\nMit freundlichen Grüßen\nShuvra",
+    "praise": {
+      "en": "weil meine Schwester heiratet: here the verb is right at the end.",
+      "bn": "weil meine Schwester heiratet: এখানে ক্রিয়া একদম ঠিক শেষে।"
+    },
+    "summary": {
+      "en": "A complete request. Learn Herr → Herrn after mit, für, an; and put the modal last after dass, as you did after weil.",
+      "bn": "একটি সম্পূর্ণ অনুরোধ। mit, für, an-এর পরে Herr → Herrn শিখুন; আর weil-এর পরে যেমন করেছেন, dass-এর পরেও Modalverb শেষে বসান।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

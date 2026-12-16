@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Samir,\nich lerne Deutsch an der Volkshochschule in der Neustadt. Der Kurs ist montags bis donnerstags von 8:30 bis 12 Uhr. Mir gefällt, dass wir oft Spiele machen. Was ich nicht mag: Wir haben sehr viele Hausaufgaben. Komm doch mal mit!\nDein Ashraf",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: when and where and what you like and don't like, but no learning tip.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: কখন ও কোথায় আর কী ভালো লাগে ও লাগে না, কিন্তু শেখার কোনো পরামর্শ নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: montags bis donnerstags, Spiele, Hausaufgaben.",
+          "bn": "ভালো শব্দ: montags bis donnerstags, Spiele, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Lieber Samir,\nich lerne Deutsch an der Volkshochschule in der Neustadt. Der Kurs ist montags bis donnerstags von 8:30 bis 12 Uhr. Mir gefällt, dass wir oft Spiele machen. Was ich nicht mag: Wir haben sehr viele Hausaufgaben. Komm doch mal mit!\nDein Ashraf",
+    "praise": {
+      "en": "Was ich nicht mag: … is a natural, correct way to introduce what you dislike.",
+      "bn": "Was ich nicht mag: … অপছন্দের কথা শুরু করার একটি স্বাভাবিক, নির্ভুল উপায়।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add a tip, for example Lern jeden Tag ein bisschen.",
+      "bn": "সবকিছু ঠিক আছে। একটি পরামর্শ যোগ করুন, যেমন Lern jeden Tag ein bisschen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

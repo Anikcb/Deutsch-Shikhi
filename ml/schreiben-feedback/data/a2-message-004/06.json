@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Frau Hoffmann, Freitag Party. Sorry! Kommen Sie?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). The day is there but no time; Sorry doesn't say what for; the invitation is there.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। দিন আছে কিন্তু সময় নেই; Sorry দিয়ে কীসের জন্য বোঝা যায় না; নিমন্ত্রণটি আছে।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes, no greeting or closing.",
+          "bn": "নোটের মতো, কোনো সম্ভাষণ বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words.",
+          "bn": "শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Two mistakes in seven words.",
+          "bn": "সাতটি শব্দে দুটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Freitag Party",
+        "corrected": "Am Freitag mache ich eine Party",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "German needs a full sentence: Am Freitag mache ich eine Party.",
+          "bn": "জার্মানে পূর্ণ বাক্য লাগে: Am Freitag mache ich eine Party।"
+        }
+      },
+      {
+        "original": "Sorry!",
+        "corrected": "Entschuldigung für den Lärm!",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Sorry is too casual for a neighbour you call Frau Hoffmann, and it doesn't say what for.",
+          "bn": "যে প্রতিবেশীকে Frau Hoffmann বলছেন, তাঁর জন্য Sorry বেশি ঘরোয়া, আর কীসের জন্য তা-ও বলে না।"
+        }
+      }
+    ],
+    "correctedText": "Frau Hoffmann, Am Freitag mache ich eine Party. Entschuldigung für den Lärm! Kommen Sie?",
+    "praise": {
+      "en": "Kommen Sie? is a correct, polite question.",
+      "bn": "Kommen Sie? একটি সঠিক ও ভদ্র প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in full sentences: Liebe Frau Hoffmann, the time of the party, Entschuldigung für den Lärm, the invitation, and Viele Grüße.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Liebe Frau Hoffmann, পার্টির সময়, Entschuldigung für den Lärm, নিমন্ত্রণ, আর Viele Grüße।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

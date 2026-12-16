@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nim August mache ich Urlaub in München. Können Sie mir sagen, ob vom 5. bis 8. August ein Zimmer frei sind? Was kostet eine Nacht mit Frühstück? Und wie komme ich vom Bahnhof nach dem Hotel? Ich habe viel Gepäck.\nViele Grüße\nAlamgir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: a free room, the price, and the way from the station.",
+          "bn": "তিনটি বিষয়ই আছে: খালি ঘর, দাম, আর স্টেশন থেকে পথ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and mentioning the luggage is useful.",
+          "bn": "পরিষ্কার, আর লাগেজের কথা বলাটা কাজের।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Urlaub, Gepäck.",
+          "bn": "ভালো শব্দ: Urlaub, Gepäck।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a verb form and a preposition. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি ক্রিয়ারূপ আর একটি অব্যয়। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein Zimmer frei sind",
+        "corrected": "ein Zimmer frei ist",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "The subject ein Zimmer is singular, so the verb is ist, not sind.",
+          "bn": "কর্তা ein Zimmer একবচন, তাই ক্রিয়া ist, sind নয়।"
+        }
+      },
+      {
+        "original": "nach dem Hotel",
+        "corrected": "zum Hotel",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "nach is for cities and countries (nach München). To a building or place you use zu: zum Hotel.",
+          "bn": "nach শহর আর দেশের জন্য (nach München)। কোনো ভবন বা জায়গায় যেতে zu: zum Hotel।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nim August mache ich Urlaub in München. Können Sie mir sagen, ob vom 5. bis 8. August ein Zimmer frei ist? Was kostet eine Nacht mit Frühstück? Und wie komme ich vom Bahnhof zum Hotel? Ich habe viel Gepäck.\nViele Grüße\nAlamgir",
+    "praise": {
+      "en": "The ob clause puts the verb at the end correctly; only its form is wrong.",
+      "bn": "ob-বাক্যে ক্রিয়া ঠিকভাবেই শেষে বসেছে; শুধু তার রূপটি ভুল।"
+    },
+    "summary": {
+      "en": "A complete email. Check that the verb matches the subject, and use zu for buildings.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। ক্রিয়া কর্তার সাথে মিলছে কি না দেখুন, আর ভবনের জন্য zu ব্যবহার করুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

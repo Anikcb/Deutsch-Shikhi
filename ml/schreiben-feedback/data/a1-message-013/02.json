@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nich komme heute eine Stunde später, weil mein Zug hat Verspätung. Ich bin um 9:30 Uhr im Büro.\nMit freundlichen Grüßen\nKhaled",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Late and why are there, but there is no apology.",
+          "bn": "দেরি আর কারণ আছে, কিন্তু কোনো দুঃখপ্রকাশ নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with weil for the reason.",
+          "bn": "পরিষ্কার ও ভদ্র, কারণের জন্য weil।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Verspätung, Büro.",
+          "bn": "মানানসই শব্দ: Verspätung, Büro।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One word-order mistake after weil.",
+          "bn": "weil-এর পরে শব্দক্রমের একটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil mein Zug hat Verspätung",
+        "corrected": "weil mein Zug Verspätung hat",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the verb goes to the end: weil mein Zug Verspätung hat.",
+          "bn": "weil-এর পরে ক্রিয়া শেষে যায়: weil mein Zug Verspätung hat।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Schneider,\nich komme heute eine Stunde später, weil mein Zug Verspätung hat. Ich bin um 9:30 Uhr im Büro.\nMit freundlichen Grüßen\nKhaled",
+    "praise": {
+      "en": "Ich bin um 9:30 Uhr im Büro gives your boss a clear time.",
+      "bn": "Ich bin um 9:30 Uhr im Büro বসকে একটি পরিষ্কার সময় জানায়।"
+    },
+    "summary": {
+      "en": "Clear and nearly correct. Add an apology (Es tut mir leid or Entschuldigen Sie bitte), and put the verb at the end after weil.",
+      "bn": "পরিষ্কার ও প্রায় নির্ভুল। একটি দুঃখপ্রকাশ যোগ করুন (Es tut mir leid বা Entschuldigen Sie bitte), আর weil-এর পরে ক্রিয়া শেষে বসান।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

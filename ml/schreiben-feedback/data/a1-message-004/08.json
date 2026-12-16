@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hi Mia,\nich glaube, dass ich zu spät komme. Der Bus steht im Stau. Ich bin in zehn Minuten da, also um zehn nach sieben. Warte bitte auf mich!\nKuss\nLima",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you'll be late and you'll be there at ten past seven.",
+          "bn": "দুটি বিষয়ই আছে: দেরি হবে আর সাতটা বেজে দশে পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and natural, with the reason in the middle.",
+          "bn": "পরিষ্কার ও স্বাভাবিক, মাঝখানে কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: im Stau stehen, zehn nach sieben, warten auf.",
+          "bn": "ভালো শব্দ: im Stau stehen, zehn nach sieben, warten auf।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass the verb komme is correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass-এর পরে ক্রিয়া komme ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hi Mia,\nich glaube, dass ich zu spät komme. Der Bus steht im Stau. Ich bin in zehn Minuten da, also um zehn nach sieben. Warte bitte auf mich!\nKuss\nLima",
+    "praise": {
+      "en": "dass ich zu spät komme is correct: after dass the verb goes to the end.",
+      "bn": "dass ich zu spät komme ঠিক আছে: dass-এর পরে ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "A correct message with a dass sentence and the time told the German way. Nothing to correct.",
+      "bn": "একটি নির্ভুল মেসেজ, সাথে dass-বাক্য আর জার্মান কায়দায় সময় বলা। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

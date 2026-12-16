@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nArif ist krank und hat Bauchschmerzen. Er kann heute nicht kommen. Wir gehen zum Arzt. Er kommt letzte Woche wieder.\nVielen Dank und viele Grüße\nShapla",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Arif is sick, that is clear. But letzte Woche is in the past, so Frau Klein doesn't know when he comes back.",
+          "bn": "Arif অসুস্থ, তা পরিষ্কার। কিন্তু letzte Woche অতীতের কথা, তাই Frau Klein জানেন না সে কবে ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bauchschmerzen, zum Arzt gehen.",
+          "bn": "ভালো শব্দ: Bauchschmerzen, zum Arzt gehen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word puts his return in the past.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ তার ফেরাকে অতীতে নিয়ে গেছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "letzte Woche",
+        "corrected": "nächste Woche",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "letzte Woche means last week (in the past). For the coming week say nächste Woche.",
+          "bn": "letzte Woche মানে গত সপ্তাহ (অতীত)। আসছে সপ্তাহ বোঝাতে বলুন nächste Woche।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif ist krank und hat Bauchschmerzen. Er kann heute nicht kommen. Wir gehen zum Arzt. Er kommt nächste Woche wieder.\nVielen Dank und viele Grüße\nShapla",
+    "praise": {
+      "en": "Wir gehen zum Arzt is correct and natural.",
+      "bn": "Wir gehen zum Arzt ঠিক ও স্বাভাবিক।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair letzte Woche (past) and nächste Woche (future).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু letzte Woche (অতীত) আর nächste Woche (ভবিষ্যৎ) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

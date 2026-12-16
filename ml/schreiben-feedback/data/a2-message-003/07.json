@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nich war am Wochenende in Hamburg! Ich bin an der Elbe spazieren gegangen und habe Fischbrötchen gegessen. Am besten hat mir die Elbphilharmonie gefallen. Fahren wir nächstes Mal zusammen hin?\nBis bald\nTanim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what you did, what you liked best, and going together next time.",
+          "bn": "তিনটি বিষয়ই আছে: কী করেছেন, সবচেয়ে কী ভালো লেগেছে, আর পরেরবার একসাথে যাওয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and lively.",
+          "bn": "পরিষ্কার ও প্রাণবন্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: spazieren gehen, Fischbrötchen, Elbphilharmonie.",
+          "bn": "ভালো শব্দ: spazieren gehen, Fischbrötchen, Elbphilharmonie।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Max,\nich war am Wochenende in Hamburg! Ich bin an der Elbe spazieren gegangen und habe Fischbrötchen gegessen. Am besten hat mir die Elbphilharmonie gefallen. Fahren wir nächstes Mal zusammen hin?\nBis bald\nTanim",
+    "praise": {
+      "en": "Ich bin … gegangen und habe … gegessen: sein and haben are both chosen correctly in the Perfekt.",
+      "bn": "Ich bin … gegangen und habe … gegessen: Perfekt-এ sein আর haben দুটিই ঠিকভাবে বেছে নেওয়া।"
+    },
+    "summary": {
+      "en": "A complete and correct message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

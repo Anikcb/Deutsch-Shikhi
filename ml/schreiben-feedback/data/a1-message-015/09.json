@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Studio. Wann haben Sie geöffnet? Ich möchte morgens trainieren. Was kostet ein Mond bei Ihnen?\nMit freundlichen Grüßen\nAyesha",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You ask about the opening hours. The price question uses a wrong word, so it doesn't ask about a month.",
+          "bn": "খোলার সময় জিজ্ঞেস করেছেন। দামের প্রশ্নে একটি ভুল শব্দ আছে, তাই এটি এক মাসের কথা জিজ্ঞেস করছে না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Good words like sich interessieren für, but one important word is wrong.",
+          "bn": "sich interessieren für-এর মতো ভালো শব্দ আছে, কিন্তু একটি গুরুত্বপূর্ণ শব্দ ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word changes the meaning.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein Mond",
+        "corrected": "ein Monat",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "der Mond is the moon. A month is der Monat.",
+          "bn": "der Mond মানে চাঁদ। মাস হলো der Monat।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Studio. Wann haben Sie geöffnet? Ich möchte morgens trainieren. Was kostet ein Monat bei Ihnen?\nMit freundlichen Grüßen\nAyesha",
+    "praise": {
+      "en": "ich interessiere mich für Ihr Studio is a correct reflexive verb with für.",
+      "bn": "ich interessiere mich für Ihr Studio für-সহ একটি নির্ভুল আত্মবাচক ক্রিয়া।"
+    },
+    "summary": {
+      "en": "Correct German, but Mond and Monat are different words: the moon and a month.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু Mond আর Monat আলাদা শব্দ: চাঁদ আর মাস।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

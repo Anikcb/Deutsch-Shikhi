@@ -1,0 +1,108 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\nnoch einmal danke für deine Gastfreundschaft! Ich habe mich bei dir sehr gelangweilt. Am besten war unser Spaziergang im Stadtwald. Die Rückfahrt war schnell und bequem. Hast du im Mai Zeit? Dann kannst du bei mir wohnen.\nViele Grüße\nNasima",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Strong words like Gastfreundschaft, but one wrong verb.",
+          "bn": "Gastfreundschaft-এর মতো শক্ত শব্দ, কিন্তু একটি ভুল ক্রিয়া।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "sich langweilen means to be bored, which would hurt Sophie.",
+          "bn": "sich langweilen মানে বিরক্ত হওয়া, যা সোফিকে কষ্ট দেবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gelangweilt",
+        "corrected": "wohlgefühlt",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "sich langweilen is to be bored; to feel at home is sich wohlfühlen.",
+          "bn": "sich langweilen মানে বিরক্ত লাগা; আরাম বোধ করা হলো sich wohlfühlen।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sophie,\nnoch einmal danke für deine Gastfreundschaft! Ich habe mich bei dir sehr wohlgefühlt. Am besten war unser Spaziergang im Stadtwald. Die Rückfahrt war schnell und bequem. Hast du im Mai Zeit? Dann kannst du bei mir wohnen.\nViele Grüße\nNasima",
+    "praise": {
+      "en": "Gastfreundschaft is an excellent word for thanking a host.",
+      "bn": "আতিথ্যের জন্য ধন্যবাদ দিতে Gastfreundschaft একটি চমৎকার শব্দ।"
+    },
+    "summary": {
+      "en": "A warm email with one unlucky word. Learn sich wohlfühlen (feel at home) and sich langweilen (be bored) as opposites.",
+      "bn": "একটি আন্তরিক ইমেইল, কিন্তু একটি দুর্ভাগ্যজনক শব্দ। sich wohlfühlen (আরাম বোধ করা) আর sich langweilen (বিরক্ত লাগা) বিপরীত হিসেবে শিখুন।"
+    },
+    "practice": [
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

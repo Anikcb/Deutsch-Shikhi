@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nich war in Hamburg! Am Samstag mache ich eine Fahrradtour an der Elbe und am Sonntag besuche ich das Miniatur Wunderland. Das war das Beste! Kommst du nächstes Mal mit?\nLiebe Grüße\nShamim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what you did, the best part, and next time together.",
+          "bn": "তিনটি বিষয়ই আছে: কী করেছেন, সবচেয়ে ভালো অংশ, আর পরেরবার একসাথে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with und linking the two days.",
+          "bn": "পরিষ্কার, und দিয়ে দুটি দিন যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Fahrradtour, Elbe, das Beste.",
+          "bn": "ভালো শব্দ: Fahrradtour, Elbe, das Beste।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two verbs are in the present, but the weekend is over. The meaning is still clear from ich war.",
+          "bn": "দুটি ক্রিয়া বর্তমান কালে, অথচ সপ্তাহান্ত শেষ। তবে ich war থেকে অর্থ এখনও পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Am Samstag mache ich eine Fahrradtour an der Elbe",
+        "corrected": "Am Samstag habe ich eine Fahrradtour an der Elbe gemacht",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "You are telling about the past, so use the Perfekt: habe … gemacht.",
+          "bn": "আপনি অতীতের কথা বলছেন, তাই Perfekt ব্যবহার করুন: habe … gemacht।"
+        }
+      },
+      {
+        "original": "am Sonntag besuche ich das Miniatur Wunderland",
+        "corrected": "am Sonntag habe ich das Miniatur Wunderland besucht",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "Also in the past: habe … besucht. besuchen takes no ge- in the participle.",
+          "bn": "এটিও অতীত: habe … besucht। besuchen-এর পার্টিসিপলে ge- লাগে না।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Max,\nich war in Hamburg! Am Samstag habe ich eine Fahrradtour an der Elbe gemacht und am Sonntag habe ich das Miniatur Wunderland besucht. Das war das Beste! Kommst du nächstes Mal mit?\nLiebe Grüße\nShamim",
+    "praise": {
+      "en": "an der Elbe is correct: a place, so the dative.",
+      "bn": "an der Elbe ঠিক আছে: জায়গা, তাই ডেটিভ।"
+    },
+    "summary": {
+      "en": "A complete message. When you tell about the weekend, use the Perfekt all the way through.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। সপ্তাহান্তের কথা বলার সময় পুরোটা জুড়েই Perfekt ব্যবহার করুন।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

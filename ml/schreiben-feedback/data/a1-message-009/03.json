@@ -1,0 +1,96 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nmein Sohn Arif ist krank. Sein Bauch tut weh und er hat Fieber. Wir gehen heute zum Arzt. Ich glaube, sie kommt am Mittwoch wieder.\nMit freundlichen Grüßen\nSelina Haque",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: Arif is ill and should be back on Wednesday.",
+          "bn": "দুটি বিষয়ই আছে: আরিফ অসুস্থ, আর বুধবার ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear, sensible order.",
+          "bn": "পরিষ্কার ও যুক্তিসংগত ক্রম।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Sein Bauch tut weh, zum Arzt.",
+          "bn": "ভালো শব্দ: Sein Bauch tut weh, zum Arzt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One pronoun mistake; the meaning is clear from the context.",
+          "bn": "একটি সর্বনামের ভুল; প্রসঙ্গ থেকে অর্থ বোঝা যায়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "sie kommt",
+        "corrected": "er kommt",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "Arif is a boy, so er. Bengali has one word for he and she, but German has er (he) and sie (she).",
+          "bn": "আরিফ ছেলে, তাই er। বাংলায় সবার জন্য 'সে', কিন্তু জার্মানে er (ছেলে) আর sie (মেয়ে) আলাদা।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nmein Sohn Arif ist krank. Sein Bauch tut weh und er hat Fieber. Wir gehen heute zum Arzt. Ich glaube, er kommt am Mittwoch wieder.\nMit freundlichen Grüßen\nSelina Haque",
+    "praise": {
+      "en": "Sein Bauch tut weh: the right possessive for Arif, and a natural phrase.",
+      "bn": "Sein Bauch tut weh: আরিফের জন্য সঠিক possessive, আর স্বাভাবিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "A clear, polite message. Check er and sie: you got sein right, so er follows the same way.",
+      "bn": "একটি পরিষ্কার ও ভদ্র মেসেজ। er আর sie মিলিয়ে নিন: sein তো ঠিকই লিখেছেন, er-ও একই নিয়মে।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

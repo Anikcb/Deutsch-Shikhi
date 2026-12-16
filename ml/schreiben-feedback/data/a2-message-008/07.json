@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich kann das Buch leider nicht pünktlich zurückbringen, weil ich krank bin. Darf ich es eine Woche länger behalten? Muss ich dafür eine Gebühr bezahlen?\nMit freundlichen Grüßen\nAfroza Khatun",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason, keeping it longer, and whether there is a fee.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ, বেশি দিন রাখা, আর কোনো ফি আছে কি না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "The right words: zurückbringen, behalten, Gebühr.",
+          "bn": "সঠিক শব্দ: zurückbringen, behalten, Gebühr।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After weil the verb bin is correctly at the end.",
+          "bn": "কোনো ভুল নেই। weil-এর পরে ক্রিয়া bin ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich kann das Buch leider nicht pünktlich zurückbringen, weil ich krank bin. Darf ich es eine Woche länger behalten? Muss ich dafür eine Gebühr bezahlen?\nMit freundlichen Grüßen\nAfroza Khatun",
+    "praise": {
+      "en": "Darf ich es eine Woche länger behalten? is correct: the infinitive behalten is at the end.",
+      "bn": "Darf ich es eine Woche länger behalten? ঠিক আছে: ইনফিনিটিভ behalten শেষে।"
+    },
+    "summary": {
+      "en": "A complete, correct and polite message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও ভদ্র মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

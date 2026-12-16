@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige für den Deutschkurs gelesen. Ich habe ein paar Fragen. Wann startet der Kurs? Was ist der Preis für den Kurs? Und haben Sie auch einen Kurs am Abend? Ich arbeite nämlich bis 16 Uhr.\nMit freundlichen Grüßen\nKamrul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the start, the price and an evening course.",
+          "bn": "তিনটি বিষয়ই আছে: শুরু, দাম আর সন্ধ্যার কোর্স।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with nämlich giving the reason naturally.",
+          "bn": "পরিষ্কার, nämlich দিয়ে স্বাভাবিকভাবে কারণ দেওয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Anzeige, starten, nämlich.",
+          "bn": "ভালো শব্দ: Anzeige, starten, nämlich।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Was ist der Preis für den Kurs?",
+        "corrected": "Was kostet der Kurs?",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but Germans usually ask with kosten: Was kostet der Kurs?",
+          "bn": "সঠিক, তবে জার্মানরা সাধারণত kosten দিয়ে জিজ্ঞেস করে: Was kostet der Kurs?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige für den Deutschkurs gelesen. Ich habe ein paar Fragen. Wann startet der Kurs? Was kostet der Kurs? Und haben Sie auch einen Kurs am Abend? Ich arbeite nämlich bis 16 Uhr.\nMit freundlichen Grüßen\nKamrul",
+    "praise": {
+      "en": "Ich arbeite nämlich bis 16 Uhr: nämlich is a natural way to give a reason.",
+      "bn": "Ich arbeite nämlich bis 16 Uhr: nämlich কারণ দেওয়ার একটি স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "A correct and complete email. The only note is a shorter, more typical question.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ ইমেইল। মন্তব্য শুধু একটি ছোট, আরও প্রচলিত প্রশ্ন নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

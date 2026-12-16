@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Julia,\ngute Besserung! Ich hoffe, Ihnen geht es bald besser. Ich habe morgen frei. Ich kann für dich kochen oder mit deinem Hund spazieren gehen. Darf ich nachmittags vorbeikommen?\nViele Grüße\nNoor",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well organised.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good A2 words: spazieren gehen, vorbeikommen.",
+          "bn": "A2-এর ভালো শব্দ: spazieren gehen, vorbeikommen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie form to a friend.",
+          "bn": "বন্ধুকে একবার Sie-রূপ।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihnen",
+        "corrected": "dir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Julia is a friend; you use du everywhere else, so dir here too.",
+          "bn": "ইউলিয়া বন্ধু; বাকি সব জায়গায় du ব্যবহার করেছেন, তাই এখানেও dir।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Julia,\ngute Besserung! Ich hoffe, dir geht es bald besser. Ich habe morgen frei. Ich kann für dich kochen oder mit deinem Hund spazieren gehen. Darf ich nachmittags vorbeikommen?\nViele Grüße\nNoor",
+    "praise": {
+      "en": "mit deinem Hund: correct Dativ after mit.",
+      "bn": "mit deinem Hund: mit-এর পরে সঠিক Dativ।"
+    },
+    "summary": {
+      "en": "A lovely message. Keep du all the way through, including in fixed phrases like Wie geht es dir?",
+      "bn": "একটি সুন্দর মেসেজ। পুরো লেখায় du রাখুন, Wie geht es dir?-এর মতো বাঁধা বাক্যেও।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

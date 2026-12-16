@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Hanna,\ndu fragst, welches Fest ich am liebsten mag. Das ist Eid al-Fitr, weil die ganze Familie zusammenkommt. Man feiert es am Ende des Ramadans. Nach dem Gebet besuchen wir unsere Großeltern. Ich finde es schön, dass alle neue Kleider tragen. Am liebsten esse ich Biryani und danach Shemai.\nViele Grüße\nArif",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Eid and when, what you do, and your favourite food.",
+          "bn": "তিনটি বিষয়ই আছে: ঈদ আর কখন, কী করেন, আর প্রিয় খাবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with weil and dass giving reasons.",
+          "bn": "পরিষ্কার, weil আর dass দিয়ে কারণ দেওয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: zusammenkommen, Gebet, Großeltern.",
+          "bn": "ভালো শব্দ: zusammenkommen, Gebet, Großeltern।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After welches, weil and dass the verbs are correctly at the end, and zusammenkommt stays together there.",
+          "bn": "কোনো ভুল নেই। welches, weil আর dass-এর পরে ক্রিয়াগুলো ঠিকভাবেই শেষে, আর zusammenkommt সেখানে একসাথে থাকে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Hanna,\ndu fragst, welches Fest ich am liebsten mag. Das ist Eid al-Fitr, weil die ganze Familie zusammenkommt. Man feiert es am Ende des Ramadans. Nach dem Gebet besuchen wir unsere Großeltern. Ich finde es schön, dass alle neue Kleider tragen. Am liebsten esse ich Biryani und danach Shemai.\nViele Grüße\nArif",
+    "praise": {
+      "en": "weil die ganze Familie zusammenkommt: at the end of the clause the separable verb is written as one word.",
+      "bn": "weil die ganze Familie zusammenkommt: বাক্যাংশের শেষে বিভাজ্য ক্রিয়া এক শব্দে লেখা হয়।"
+    },
+    "summary": {
+      "en": "A warm and correct email. Nothing to correct.",
+      "bn": "একটি আন্তরিক ও নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

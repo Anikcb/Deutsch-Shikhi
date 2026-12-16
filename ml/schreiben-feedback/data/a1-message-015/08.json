@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Guten Tag,\nich möchte gern wissen, wann Ihr Studio geöffnet ist. Ich arbeite bis 17 Uhr. Können Sie mir auch sagen, was ein Monat bei Ihnen kostet?\nViele Grüße\nMaliha Sultana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: the opening hours and the price for a month.",
+          "bn": "দুটি বিষয়ই আছে: খোলার সময় আর এক মাসের দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and both questions are polite indirect questions.",
+          "bn": "পরিষ্কার, আর দুটি প্রশ্নই ভদ্র পরোক্ষ প্রশ্ন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: geöffnet, wissen, kosten.",
+          "bn": "ভালো শব্দ: geöffnet, wissen, kosten।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. In wann … geöffnet ist and was … kostet the verb is correctly at the end.",
+          "bn": "কোনো ভুল নেই। wann … geöffnet ist আর was … kostet-এ ক্রিয়া ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Guten Tag,\nich möchte gern wissen, wann Ihr Studio geöffnet ist. Ich arbeite bis 17 Uhr. Können Sie mir auch sagen, was ein Monat bei Ihnen kostet?\nViele Grüße\nMaliha Sultana",
+    "praise": {
+      "en": "wann Ihr Studio geöffnet ist and was ein Monat bei Ihnen kostet are correct indirect questions: the verb goes to the end.",
+      "bn": "wann Ihr Studio geöffnet ist আর was ein Monat bei Ihnen kostet নির্ভুল পরোক্ষ প্রশ্ন: ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "Very polite and correct, above A1. Nothing to correct.",
+      "bn": "খুব ভদ্র ও নির্ভুল, A1-এর চেয়েও এগিয়ে। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

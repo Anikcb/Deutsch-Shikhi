@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Hoffmann,\nich habe am Freitag Geburtstag und mache abends eine Party. Es wird ein bisschen leise, das tut mir leid. Haben Sie Lust, auch zu kommen?\nHerzliche Grüße\nMunia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The party and the invitation are there. But you apologise that it will be quiet, not loud.",
+          "bn": "পার্টি আর নিমন্ত্রণ আছে। কিন্তু আপনি দুঃখপ্রকাশ করছেন যে চুপচাপ থাকবে, শব্দ হবে বলে নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Geburtstag, Lust haben.",
+          "bn": "ভালো শব্দ: Geburtstag, Lust haben।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word says the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "leise",
+        "corrected": "laut",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "leise means quiet. You want to apologise for the noise: Es wird ein bisschen laut.",
+          "bn": "leise মানে চুপচাপ। আপনি শব্দের জন্য দুঃখপ্রকাশ করতে চান: Es wird ein bisschen laut।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Hoffmann,\nich habe am Freitag Geburtstag und mache abends eine Party. Es wird ein bisschen laut, das tut mir leid. Haben Sie Lust, auch zu kommen?\nHerzliche Grüße\nMunia",
+    "praise": {
+      "en": "Haben Sie Lust, auch zu kommen? is a correct and polite invitation.",
+      "bn": "Haben Sie Lust, auch zu kommen? একটি নির্ভুল ও ভদ্র নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair laut (loud) and leise (quiet).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু laut (জোরে) আর leise (আস্তে) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

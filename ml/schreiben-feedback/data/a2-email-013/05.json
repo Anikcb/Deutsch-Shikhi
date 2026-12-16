@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\ndanke für Ihre Frage! Mein Lieblingsfest ist Silvester am 31. Dezember. Letztes Jahr ich habe mit Freunden auf einer Brücke das Feuerwerk gesehen. Danach wir haben bis drei Uhr getanzt. Am liebsten esse ich an Silvester Raclette mit Kartoffeln.\nGanz liebe Grüße\nArafat",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively, with a story from last year.",
+          "bn": "প্রাণবন্ত, গত বছরের একটি গল্পসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Feuerwerk, Brücke, Raclette.",
+          "bn": "ভালো শব্দ: Feuerwerk, Brücke, Raclette।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie to a friend and two verbs in the wrong place.",
+          "bn": "বন্ধুকে একবার Sie আর দুটি ক্রিয়া ভুল জায়গায়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihre Frage",
+        "corrected": "deine Frage",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hanna is a friend: deine Frage.",
+          "bn": "হান্না বন্ধু: deine Frage।"
+        }
+      },
+      {
+        "original": "Letztes Jahr ich habe",
+        "corrected": "Letztes Jahr habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Letztes Jahr the verb comes second.",
+          "bn": "Letztes Jahr-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "Danach wir haben",
+        "corrected": "Danach haben wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Danach the verb comes second too.",
+          "bn": "Danach-এর পরেও ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\ndanke für deine Frage! Mein Lieblingsfest ist Silvester am 31. Dezember. Letztes Jahr habe ich mit Freunden auf einer Brücke das Feuerwerk gesehen. Danach haben wir bis drei Uhr getanzt. Am liebsten esse ich an Silvester Raclette mit Kartoffeln.\nGanz liebe Grüße\nArafat",
+    "praise": {
+      "en": "wir haben bis drei Uhr getanzt: a correct Perfekt.",
+      "bn": "wir haben bis drei Uhr getanzt: একটি সঠিক Perfekt।"
+    },
+    "summary": {
+      "en": "A fun email. Keep du with friends, and put the verb second after time words.",
+      "bn": "একটি মজার ইমেইল। বন্ধুদের সঙ্গে du রাখুন, আর সময়বাচক শব্দের পরে ক্রিয়া দ্বিতীয় স্থানে বসান।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

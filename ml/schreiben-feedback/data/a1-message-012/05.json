@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Ja! 10 Uhr? Wo?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (4 words). Yes and a time are there; Wo? hints at the meeting place.",
+          "bn": "অনেক বেশি ছোট (৪টি শব্দ)। হ্যাঁ আর সময় আছে; Wo? দেখা করার জায়গার ইঙ্গিত দেয়।"
+        }
+      },
+      "coherence": {
+        "score": 0,
+        "reason": {
+          "en": "Single words, not a text: no greeting, no sentences, no closing.",
+          "bn": "শুধু আলাদা শব্দ, কোনো লেখা নয়: সম্ভাষণ, বাক্য বা সমাপ্তি কিছুই নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 0,
+        "reason": {
+          "en": "Too little German to judge.",
+          "bn": "বিচার করার মতো জার্মান খুবই কম।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Ja! 10 Uhr? Wo?",
+    "praise": {
+      "en": "Ja! answers Lena clearly.",
+      "bn": "Ja! লেনাকে পরিষ্কার উত্তর দেয়।"
+    },
+    "summary": {
+      "en": "Write real sentences, 20 to 40 words: Hallo Lena, ja, gern! Wollen wir um 10 Uhr gehen? Wo treffen wir uns? and a closing.",
+      "bn": "সত্যিকারের বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Hallo Lena, ja, gern! Wollen wir um 10 Uhr gehen? Wo treffen wir uns? আর একটি সমাপ্তি।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

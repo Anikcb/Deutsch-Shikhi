@@ -1,0 +1,110 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nim August besuche ich mit meiner Frau München. Wir möchten drei Nächte in Ihrem Hotel schlafen. Haben Sie vom 20. bis 23. August ein Doppelzimmer frei? Was kostet das Zimmer mit Frühling? Gibt es einen Bus vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nKarim Uddin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The room and the way are there; the price question asks about the wrong thing, so it is partly done.",
+          "bn": "রুম আর পথের কথা আছে; দামের প্রশ্নটি ভুল জিনিস নিয়ে, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well organised.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word in a key question.",
+          "bn": "মূল প্রশ্নে একটি ভুল শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "mit Frühling means 'with spring', so the hotel won't understand the price question.",
+          "bn": "mit Frühling মানে 'বসন্তসহ', তাই হোটেল দামের প্রশ্নটি বুঝবে না।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hotel schlafen",
+        "corrected": "Hotel übernachten",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but for hotels Germans say übernachten.",
+          "bn": "সঠিক, তবে হোটেলের ক্ষেত্রে জার্মানরা বলে übernachten।"
+        }
+      },
+      {
+        "original": "mit Frühling",
+        "corrected": "mit Frühstück",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "der Frühling is spring; breakfast is das Frühstück.",
+          "bn": "der Frühling মানে বসন্ত; নাশতা হলো das Frühstück।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nim August besuche ich mit meiner Frau München. Wir möchten drei Nächte in Ihrem Hotel übernachten. Haben Sie vom 20. bis 23. August ein Doppelzimmer frei? Was kostet das Zimmer mit Frühstück? Gibt es einen Bus vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nKarim Uddin",
+    "praise": {
+      "en": "vom Bahnhof zum Hotel: the short forms are used naturally.",
+      "bn": "vom Bahnhof zum Hotel: সংক্ষিপ্ত রূপগুলো স্বাভাবিকভাবে ব্যবহার হয়েছে।"
+    },
+    "summary": {
+      "en": "A good enquiry. Check similar words before sending: Frühstück/Frühling, and learn übernachten for hotels.",
+      "bn": "একটি ভালো জিজ্ঞাসা। পাঠানোর আগে কাছাকাছি শব্দ মিলিয়ে নিন: Frühstück/Frühling, আর হোটেলের জন্য übernachten শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

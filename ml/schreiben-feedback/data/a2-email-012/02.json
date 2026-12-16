@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmein Internet geht seit einer Woche nicht. Ich arbeite von zu Hause, deshalb ist das ein großes Problem für mich. Ich habe den Router neu gestartet und alle Kabel kontrolliert. Können Sie bitte einen Techniker zu mir schicken? Ich bin jeden Tag ab 15 Uhr zu Hause.\nMit freundlichen Grüßen\nLima Akter",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The problem, what you tried and the technician are there, but not the question about paying less.",
+          "bn": "সমস্যা, কী চেষ্টা করেছেন আর টেকনিশিয়ান আছে, কিন্তু কম টাকা দেওয়ার প্রশ্নটি নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with deshalb to explain why it matters.",
+          "bn": "পরিষ্কার, কেন জরুরি তা বোঝাতে deshalb।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: neu starten, Kabel, kontrollieren.",
+          "bn": "ভালো শব্দ: neu starten, Kabel, kontrollieren।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Internet geht seit einer Woche nicht. Ich arbeite von zu Hause, deshalb ist das ein großes Problem für mich. Ich habe den Router neu gestartet und alle Kabel kontrolliert. Können Sie bitte einen Techniker zu mir schicken? Ich bin jeden Tag ab 15 Uhr zu Hause.\nMit freundlichen Grüßen\nLima Akter",
+    "praise": {
+      "en": "Ich bin jeden Tag ab 15 Uhr zu Hause: useful for booking the technician.",
+      "bn": "Ich bin jeden Tag ab 15 Uhr zu Hause: টেকনিশিয়ান পাঠানোর জন্য কাজের তথ্য।"
+    },
+    "summary": {
+      "en": "Excellent German. Add the last point: Bezahle ich für diese Woche weniger?",
+      "bn": "চমৎকার জার্মান। শেষ বিষয়টি যোগ করুন: Bezahle ich für diese Woche weniger?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

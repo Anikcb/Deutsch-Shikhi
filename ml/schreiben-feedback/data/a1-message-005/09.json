@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-005",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Sie können nicht kommen. Schreiben Sie der Praxis eine Nachricht.",
+      "en": "You have an appointment with Dr Schulz on Thursday at 10 am. You can't come. Write a message to the practice.",
+      "bn": "বৃহস্পতিবার সকাল ১০টায় ডা. শুলৎসের কাছে আপনার অ্যাপয়েন্টমেন্ট আছে। আপনি যেতে পারবেন না। চেম্বারে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie den Termin ab.",
+        "en": "Cancel the appointment.",
+        "bn": "অ্যাপয়েন্টমেন্টটি বাতিল করুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen neuen Termin.",
+        "en": "Ask for a new appointment.",
+        "bn": "নতুন একটি অ্যাপয়েন্টমেন্ট চান।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe am Dienstag um 10 Uhr einen Termin bei Dr. Schulz. Ich kann leider nicht kommen. Ich habe eine Prüfung. Bitte geben Sie mir einen neuen Termin.\nMit freundlichen Grüßen\nRiya Das",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "A reason and a request for a new appointment are there. But you cancel a Tuesday appointment; yours is on Thursday.",
+          "bn": "কারণ আর নতুন অ্যাপয়েন্টমেন্টের অনুরোধ আছে। কিন্তু বাতিল করেছেন মঙ্গলবারের অ্যাপয়েন্টমেন্ট; আপনারটা বৃহস্পতিবারে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Termin, Prüfung, einen neuen Termin.",
+          "bn": "ভালো শব্দ: Termin, Prüfung, einen neuen Termin।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but the wrong day changes the meaning.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু ভুল দিনটি অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Dienstag",
+        "corrected": "am Donnerstag",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Dienstag is Tuesday; your appointment is on Donnerstag (Thursday). The practice would cancel the wrong appointment.",
+          "bn": "Dienstag মানে মঙ্গলবার; আপনার অ্যাপয়েন্টমেন্ট Donnerstag (বৃহস্পতিবার)। প্র্যাকটিস ভুল অ্যাপয়েন্টমেন্ট বাতিল করবে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Ich kann leider nicht kommen. Ich habe eine Prüfung. Bitte geben Sie mir einen neuen Termin.\nMit freundlichen Grüßen\nRiya Das",
+    "praise": {
+      "en": "einen neuen Termin is correct: accusative with the right adjective ending.",
+      "bn": "einen neuen Termin ঠিক আছে: সঠিক বিশেষণ-শেষাংশসহ অ্যাকুজেটিভ।"
+    },
+    "summary": {
+      "en": "Correct German, but Dienstag and Donnerstag are easy to mix up. Always check the day.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু Dienstag আর Donnerstag সহজেই গুলিয়ে যায়। দিনটি সবসময় মিলিয়ে নিন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

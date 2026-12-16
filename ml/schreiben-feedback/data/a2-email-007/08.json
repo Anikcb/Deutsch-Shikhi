@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nich gehe dreimal pro Woche vormittags zur Sprachschule Lingua in der Bahnhofstraße. Die Lehrerin erklärt die Grammatik sehr gut, deshalb macht mir der Unterricht Spaß. Leider ist der Kurs ziemlich teuer. Ein Tipp: Schreib dir neue Wörter immer mit dem Artikel auf, zum Beispiel der Tisch.\nBis bald\nNasrin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where, what is good and bad, and a useful tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায়, কী ভালো আর কী খারাপ, আর একটি কাজের পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with deshalb and Leider linking the ideas.",
+          "bn": "পরিষ্কার, deshalb আর Leider দিয়ে ভাবনাগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: erklären, Unterricht, Spaß machen, aufschreiben.",
+          "bn": "ভালো শব্দ: erklären, Unterricht, Spaß machen, aufschreiben।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Samir,\nich gehe dreimal pro Woche vormittags zur Sprachschule Lingua in der Bahnhofstraße. Die Lehrerin erklärt die Grammatik sehr gut, deshalb macht mir der Unterricht Spaß. Leider ist der Kurs ziemlich teuer. Ein Tipp: Schreib dir neue Wörter immer mit dem Artikel auf, zum Beispiel der Tisch.\nBis bald\nNasrin",
+    "praise": {
+      "en": "deshalb macht mir der Unterricht Spaß: the verb is correctly right after deshalb.",
+      "bn": "deshalb macht mir der Unterricht Spaß: deshalb-এর ঠিক পরেই ক্রিয়া, একদম ঠিক।"
+    },
+    "summary": {
+      "en": "A correct email with a very good learning tip. Nothing to correct.",
+      "bn": "খুব ভালো একটি শেখার পরামর্শসহ নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

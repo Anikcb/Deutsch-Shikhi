@@ -1,0 +1,37 @@
+{
+  "id": "a2-email-004",
+  "level": "A2",
+  "kind": "email",
+  "register": "formal",
+  "situation": {
+    "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+    "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+    "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Stellen Sie sich vor.",
+      "en": "Introduce yourself.",
+      "bn": "নিজের পরিচয় দিন।"
+    },
+    {
+      "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+      "en": "Say what experience you have.",
+      "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+    },
+    {
+      "de": "Schreiben Sie, wann Sie arbeiten können.",
+      "en": "Say when you can work.",
+      "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+    },
+    {
+      "de": "Fragen Sie nach dem Lohn.",
+      "en": "Ask about the pay.",
+      "bn": "বেতন কত, জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

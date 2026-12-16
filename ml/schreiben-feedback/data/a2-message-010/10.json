@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Meier,\nvielen Dank für die Einladung. Leider ich kann am Dienstag nicht kommen, weil ich muss meine Mutter zum Arzt bringen. Geht es auch am Donnerstag?\nViele Grüße\nPolash Mia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: thanks, the reason (your mother's doctor's appointment), and Thursday.",
+          "bn": "তিনটি বিষয়ই আছে: ধন্যবাদ, কারণ (মায়ের ডাক্তার দেখানো), আর বৃহস্পতিবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Einladung, zum Arzt bringen.",
+          "bn": "ভালো শব্দ: Einladung, zum Arzt bringen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes with the verb position. The meaning is clear.",
+          "bn": "ক্রিয়ার জায়গা নিয়ে দুটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Leider ich kann",
+        "corrected": "Leider kann ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Leider takes the first place, so the verb kann comes right after it.",
+          "bn": "Leider প্রথম স্থান নেয়, তাই তার ঠিক পরেই ক্রিয়া kann।"
+        }
+      },
+      {
+        "original": "weil ich muss meine Mutter zum Arzt bringen",
+        "corrected": "weil ich meine Mutter zum Arzt bringen muss",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb (muss) goes to the very end.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া (muss) একদম শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Meier,\nvielen Dank für die Einladung. Leider kann ich am Dienstag nicht kommen, weil ich meine Mutter zum Arzt bringen muss. Geht es auch am Donnerstag?\nViele Grüße\nPolash Mia",
+    "praise": {
+      "en": "Geht es auch am Donnerstag? is a short, polite suggestion.",
+      "bn": "Geht es auch am Donnerstag? একটি ছোট, ভদ্র প্রস্তাব।"
+    },
+    "summary": {
+      "en": "A complete message. The verb is second in a main sentence and last after weil.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। সাধারণ বাক্যে ক্রিয়া দ্বিতীয় স্থানে, আর weil-এর পরে সবার শেষে।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Mia,\nsorry, mein Bus ist zu spät. Ich bin in 15 Minuten da. Vielleicht wir sehen den Film um 19:30 Uhr? Warte bitte vor dem Kino.\nLiebe Grüße\nTareq",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you are late and will be there in 15 minutes.",
+          "bn": "দুটি বিষয়ই আছে: দেরি হচ্ছে আর ১৫ মিনিটে পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a helpful suggestion about the film.",
+          "bn": "পরিষ্কার, সঙ্গে সিনেমা নিয়ে একটি কাজের প্রস্তাব।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: in 15 Minuten, vor dem Kino.",
+          "bn": "ভালো শব্দ: in 15 Minuten, vor dem Kino।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One word-order mistake.",
+          "bn": "শব্দক্রমের একটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Vielleicht wir sehen",
+        "corrected": "Vielleicht sehen wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Vielleicht takes first place, so the verb sehen comes second, before wir.",
+          "bn": "Vielleicht প্রথম স্থান নেয়, তাই ক্রিয়া sehen দ্বিতীয় স্থানে, wir-এর আগে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Mia,\nsorry, mein Bus ist zu spät. Ich bin in 15 Minuten da. Vielleicht sehen wir den Film um 19:30 Uhr? Warte bitte vor dem Kino.\nLiebe Grüße\nTareq",
+    "praise": {
+      "en": "Warte bitte vor dem Kino is a correct du request, with vor dem in the Dativ.",
+      "bn": "Warte bitte vor dem Kino একটি সঠিক du-অনুরোধ, আর vor dem Dativ-এ ঠিক আছে।"
+    },
+    "summary": {
+      "en": "A clear, helpful message. One thing to practise: after words like vielleicht, dann and heute, the verb comes next.",
+      "bn": "পরিষ্কার ও কাজের মেসেজ। একটি জিনিস অনুশীলন করুন: vielleicht, dann বা heute-এর পরে সঙ্গে সঙ্গে ক্রিয়া বসে।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

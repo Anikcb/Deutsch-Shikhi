@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Jonas,\nvielen Dank für Ihre Einladung. Ich kann leider nicht kommen, mein Schwester hat am Samstag Hochzeit. Wir fahren nach Hamburg. Hast du am nächsten Wochenende Zeit? Ich koche für dich Biryani!\nViele Grüße\nRiya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: thanks, the reason (your sister's wedding) and next weekend.",
+          "bn": "তিনটি বিষয়ই আছে: ধন্যবাদ, কারণ (বোনের বিয়ে) আর পরের সপ্তাহান্ত।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear, friendly message with a nice offer at the end.",
+          "bn": "শেষে সুন্দর একটি প্রস্তাবসহ পরিষ্কার ও বন্ধুসুলভ মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Hochzeit, Wochenende, kochen.",
+          "bn": "ভালো শব্দ: Hochzeit, Wochenende, kochen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: one Sie to a friend, and one possessive ending. The meaning is clear.",
+          "bn": "দুটি ভুল: বন্ধুকে একবার Sie বলা, আর একটি possessive-এর শেষাংশ। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihre Einladung",
+        "corrected": "deine Einladung",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Jonas is a friend, so it is du all the way: deine Einladung, not Ihre. Later you write du correctly.",
+          "bn": "ইয়োনাস বন্ধু, তাই পুরো লেখায় du: Ihre নয়, deine Einladung। পরে আপনি du ঠিকই লিখেছেন।"
+        }
+      },
+      {
+        "original": "mein Schwester",
+        "corrected": "meine Schwester",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Schwester is feminine (die Schwester), so my is meine.",
+          "bn": "Schwester স্ত্রীলিঙ্গ (die Schwester), তাই 'আমার' হবে meine।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas,\nvielen Dank für deine Einladung. Ich kann leider nicht kommen, meine Schwester hat am Samstag Hochzeit. Wir fahren nach Hamburg. Hast du am nächsten Wochenende Zeit? Ich koche für dich Biryani!\nViele Grüße\nRiya",
+    "praise": {
+      "en": "Ich koche für dich Biryani! is a warm invitation, and für dich is exactly right.",
+      "bn": "Ich koche für dich Biryani! একটি আন্তরিক নিমন্ত্রণ, আর für dich একদম ঠিক।"
+    },
+    "summary": {
+      "en": "A complete, friendly message. First, keep to du for a friend all the way through; then practise mein/meine with feminine nouns.",
+      "bn": "একটি সম্পূর্ণ ও বন্ধুসুলভ মেসেজ। প্রথমে খেয়াল রাখুন, বন্ধুকে পুরো লেখায় du বলবেন; তারপর স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে mein/meine অনুশীলন করুন।"
+    },
+    "practice": [
+      "possessive-articles"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

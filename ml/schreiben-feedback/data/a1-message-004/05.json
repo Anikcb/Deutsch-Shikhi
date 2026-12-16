@@ -1,0 +1,104 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Mia, entschuldigung! Mein Bus kommt nicht pünktlich. Ich komme früher, um 19:15 Uhr. Bitte warte auf mich.\nViele Grüße\nSabbir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The time is clear (19:15), but früher says you are early, so 'I will be late' is only partly done.",
+          "bn": "সময় পরিষ্কার (১৯:১৫), কিন্তু früher মানে আগে আসা, তাই 'দেরি হবে' বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear order: apology, reason, time, request.",
+          "bn": "পরিষ্কার ক্রম: দুঃখপ্রকাশ, কারণ, সময়, অনুরোধ।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word says the opposite.",
+          "bn": "একটি ভুল শব্দে উল্টো অর্থ হয়েছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "früher makes Mia think you are coming earlier.",
+          "bn": "früher পড়ে মিয়া ভাববে আপনি আগে আসছেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "entschuldigung",
+        "corrected": "Entschuldigung",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Entschuldigung is a noun, so it starts with a capital letter.",
+          "bn": "Entschuldigung একটি বিশেষ্য, তাই বড় হাতের অক্ষরে শুরু হয়।"
+        }
+      },
+      {
+        "original": "früher",
+        "corrected": "später",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "früher means earlier; you mean später (later).",
+          "bn": "früher মানে আগে; আপনি বোঝাতে চেয়েছেন später (পরে)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Mia, Entschuldigung! Mein Bus kommt nicht pünktlich. Ich komme später, um 19:15 Uhr. Bitte warte auf mich.\nViele Grüße\nSabbir",
+    "praise": {
+      "en": "Bitte warte auf mich is correct: warten auf + Akkusativ.",
+      "bn": "Bitte warte auf mich ঠিক আছে: warten auf + Akkusativ।"
+    },
+    "summary": {
+      "en": "Clear and polite, but check pairs of opposites before sending: früher and später, früh and spät.",
+      "bn": "পরিষ্কার ও ভদ্র, তবে পাঠানোর আগে বিপরীত শব্দজোড়া মিলিয়ে নিন: früher আর später, früh আর spät।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

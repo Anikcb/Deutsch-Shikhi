@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\nich mag Eid al-Adha am meisten. Das Fest ist etwa zwei Monate nach dem Ramadan. Am Morgen beten wir, danach verkaufen wir viel Fleisch an arme Familien und Nachbarn. Am liebsten esse ich an diesem Tag Biryani mit Rindfleisch. Abends kommen viele Gäste zu uns.\nLiebe Grüße\nSiam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The festival and the food are there; what you do on the day says something you didn't mean.",
+          "bn": "উৎসব আর খাবারের কথা আছে; দিনে কী করেন তা নিয়ে যা লিখেছেন তা আপনি বোঝাতে চাননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a good order through the day.",
+          "bn": "পরিষ্কার, দিনের সুন্দর ক্রমসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong verb changes the custom.",
+          "bn": "একটি ভুল ক্রিয়ায় রীতিটাই বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "verkaufen means to sell, so Hanna will think you sell the meat to poor families.",
+          "bn": "verkaufen মানে বিক্রি করা, তাই হান্না ভাববে আপনি গরিব পরিবারের কাছে মাংস বিক্রি করেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "verkaufen",
+        "corrected": "verschenken",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "verkaufen is to sell; to give away is verschenken.",
+          "bn": "verkaufen মানে বিক্রি করা; বিনামূল্যে দেওয়া হলো verschenken।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\nich mag Eid al-Adha am meisten. Das Fest ist etwa zwei Monate nach dem Ramadan. Am Morgen beten wir, danach verschenken wir viel Fleisch an arme Familien und Nachbarn. Am liebsten esse ich an diesem Tag Biryani mit Rindfleisch. Abends kommen viele Gäste zu uns.\nLiebe Grüße\nSiam",
+    "praise": {
+      "en": "etwa zwei Monate nach dem Ramadan: a clear way to explain a moving date.",
+      "bn": "etwa zwei Monate nach dem Ramadan: বদলে যাওয়া তারিখ বোঝানোর একটি পরিষ্কার উপায়।"
+    },
+    "summary": {
+      "en": "A warm email. Learn verkaufen (sell) and verschenken (give away) as a pair.",
+      "bn": "একটি আন্তরিক ইমেইল। verkaufen (বিক্রি করা) আর verschenken (বিনামূল্যে দেওয়া) জোড়া হিসেবে শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

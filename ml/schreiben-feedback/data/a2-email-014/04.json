@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter Tania ist zehn Jahre alt und spielt seit zwei Jahren Fußball. Sie steht gern im Tor. An welchen Tagen trainieren die Mädchen bei Ihnen? Und was kostet die Meisterschaft im Jahr? Ich freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nShirin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Your daughter and the training days are there; the cost question asks about the wrong thing.",
+          "bn": "আপনার মেয়ে আর অনুশীলনের দিনের কথা আছে; খরচের প্রশ্নটি ভুল জিনিস নিয়ে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word in a key question.",
+          "bn": "মূল প্রশ্নে একটি ভুল শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "die Meisterschaft is a championship, so the club won't understand you mean membership.",
+          "bn": "die Meisterschaft মানে চ্যাম্পিয়নশিপ, তাই ক্লাব বুঝবে না যে আপনি সদস্যপদের কথা বলছেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Meisterschaft",
+        "corrected": "Mitgliedschaft",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "die Mitgliedschaft is membership; die Meisterschaft is a championship.",
+          "bn": "die Mitgliedschaft মানে সদস্যপদ; die Meisterschaft মানে চ্যাম্পিয়নশিপ।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Tania ist zehn Jahre alt und spielt seit zwei Jahren Fußball. Sie steht gern im Tor. An welchen Tagen trainieren die Mädchen bei Ihnen? Und was kostet die Mitgliedschaft im Jahr? Ich freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nShirin",
+    "praise": {
+      "en": "spielt seit zwei Jahren Fußball: seit with the present tense, exactly right.",
+      "bn": "spielt seit zwei Jahren Fußball: seit-এর সঙ্গে বর্তমান কাল, একদম ঠিক।"
+    },
+    "summary": {
+      "en": "A good email. Check long words that look alike before sending: Mitgliedschaft and Meisterschaft.",
+      "bn": "একটি ভালো ইমেইল। পাঠানোর আগে দেখতে একই রকম লম্বা শব্দ মিলিয়ে নিন: Mitgliedschaft আর Meisterschaft।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

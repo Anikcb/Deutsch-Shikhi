@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Tochter 9 Jahre, Fußball. Training wann? Kosten? Gruß Ruma",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "partly",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (9 words). Each point is only a word or two.",
+          "bn": "অনেক বেশি ছোট (৯টি শব্দ)। প্রতিটি বিষয় শুধু এক-দুই শব্দ।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "No greeting, no sentences.",
+          "bn": "সম্ভাষণ বা বাক্য কিছুই নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words.",
+          "bn": "শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Notes without verbs.",
+          "bn": "ক্রিয়াহীন নোট।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Tochter 9 Jahre, Fußball.",
+        "corrected": "Meine Tochter ist 9 Jahre alt und spielt gern Fußball.",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "Write a full sentence: Meine Tochter ist 9 Jahre alt und spielt gern Fußball.",
+          "bn": "পূর্ণ বাক্য লিখুন: Meine Tochter ist 9 Jahre alt und spielt gern Fußball।"
+        }
+      }
+    ],
+    "correctedText": "Meine Tochter ist 9 Jahre alt und spielt gern Fußball. Training wann? Kosten? Gruß Ruma",
+    "praise": {
+      "en": "You picked the right two questions.",
+      "bn": "আপনি সঠিক দুটি প্রশ্নই বেছে নিয়েছেন।"
+    },
+    "summary": {
+      "en": "An email to a club needs 40 to 70 words: Sehr geehrte Damen und Herren, full sentences, and Mit freundlichen Grüßen.",
+      "bn": "ক্লাবে ইমেইলে ৪০ থেকে ৭০টি শব্দ লাগে: Sehr geehrte Damen und Herren, পূর্ণ বাক্য, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

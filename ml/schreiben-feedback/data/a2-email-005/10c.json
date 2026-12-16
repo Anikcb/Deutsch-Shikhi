@@ -1,0 +1,129 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Jan,\nherzlichen Glückwunsch zur Hochzeit! Ich freue mich sehr für euch! Ich komme sehr gern, weil ich habe im Juni sowieso Urlaub. Was wünschst du dir zur Hochzeit? Geld oder etwas für die Wonung? Und darf ich mitbringen meine Freundin Rima?\nBis dann\nNoman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: congratulations, yes, the gift wish, and bringing your girlfriend.",
+          "bn": "চারটি বিষয়ই আছে: অভিনন্দন, হ্যাঁ, উপহারের ইচ্ছা, আর বান্ধবীকে সাথে আনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly, with useful gift ideas.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ, উপহারের কাজের ধারণাসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: sowieso, Urlaub, sich wünschen.",
+          "bn": "ভালো শব্দ: sowieso, Urlaub, sich wünschen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: the verb at the end after weil, dass, ob and wenn, spelling and the infinitive at the end with modal verbs. The meaning is clear.",
+          "bn": "তিনটি ভুল: weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো, বানান আর মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil ich habe im Juni sowieso Urlaub",
+        "corrected": "weil ich im Juni sowieso Urlaub habe",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb goes to the end of the clause: weil ich im Juni sowieso Urlaub habe.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া বাক্যাংশের একদম শেষে যায়: weil ich im Juni sowieso Urlaub habe।"
+        }
+      },
+      {
+        "original": "Wonung",
+        "corrected": "Wohnung",
+        "type": "spelling",
+        "severity": "error",
+        "explain": {
+          "en": "The spelling is Wohnung (with h, like wohnen).",
+          "bn": "সঠিক বানান Wohnung (wohnen-এর মতো h সহ)।"
+        }
+      },
+      {
+        "original": "darf ich mitbringen meine Freundin Rima",
+        "corrected": "darf ich meine Freundin Rima mitbringen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With a modal verb like darf, the infinitive mitbringen goes to the end: darf ich meine Freundin Rima mitbringen.",
+          "bn": "darf-এর মতো মোডাল ক্রিয়ার সাথে ইনফিনিটিভ mitbringen একদম শেষে যায়: darf ich meine Freundin Rima mitbringen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jan,\nherzlichen Glückwunsch zur Hochzeit! Ich freue mich sehr für euch! Ich komme sehr gern, weil ich im Juni sowieso Urlaub habe. Was wünschst du dir zur Hochzeit? Geld oder etwas für die Wohnung? Und darf ich meine Freundin Rima mitbringen?\nBis dann\nNoman",
+    "praise": {
+      "en": "Ich freue mich sehr für euch! is correct: freuen with mich and für euch.",
+      "bn": "Ich freue mich sehr für euch! ঠিক আছে: mich-সহ freuen আর für euch।"
+    },
+    "summary": {
+      "en": "The content is complete and easy to follow. Next, work on the verb at the end after weil, dass, ob and wenn, spelling and the infinitive at the end with modal verbs.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ আর সহজে বোঝা যায়। এরপর weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো, বানান আর মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো নিয়ে কাজ করুন।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-005/10.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Jonas,\ndanke für die Einladung! Leider kann ich am Samstag nicht kommen. Ich besuche meine Oma in Hamburg. Hast du am Samstag Zeit? Wir können ins Kino gehen.\nLiebe Grüße\nMitu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks and a reason are there. But the new day you suggest is Saturday again, the day you can't come.",
+          "bn": "ধন্যবাদ আর কারণ আছে। কিন্তু যে নতুন দিনের প্রস্তাব দিয়েছেন সেটিও শনিবার, অর্থাৎ যেদিন আপনি আসতে পারবেন না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear message with a good order.",
+          "bn": "সুন্দর ক্রমে একটি পরিষ্কার মেসেজ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good everyday words: Einladung, besuchen, ins Kino gehen.",
+          "bn": "দৈনন্দিন ভালো শব্দ: Einladung, besuchen, ins Kino gehen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word changes the meaning: Jonas will be confused.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ অর্থ বদলে দিয়েছে: Jonas বিভ্রান্ত হবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hast du am Samstag Zeit?",
+        "corrected": "Hast du am Sonntag Zeit?",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "You can't come on Samstag (Saturday), so suggesting Samstag makes no sense. You probably mean Sonntag (Sunday).",
+          "bn": "আপনি Samstag (শনিবার) আসতে পারবেন না, তাই আবার Samstag প্রস্তাব করার মানে হয় না। সম্ভবত আপনি Sonntag (রবিবার) বোঝাতে চেয়েছেন।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas,\ndanke für die Einladung! Leider kann ich am Samstag nicht kommen. Ich besuche meine Oma in Hamburg. Hast du am Sonntag Zeit? Wir können ins Kino gehen.\nLiebe Grüße\nMitu",
+    "praise": {
+      "en": "Ich besuche meine Oma in Hamburg is a clear and correct reason.",
+      "bn": "Ich besuche meine Oma in Hamburg একটি পরিষ্কার ও নির্ভুল কারণ।"
+    },
+    "summary": {
+      "en": "The German is correct, but check the days: Samstag and Sonntag are easy to mix up. Your new day should be a different day.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু দিনগুলো খেয়াল করুন: Samstag আর Sonntag সহজেই গুলিয়ে যায়। নতুন দিনটি অন্য একটি দিন হওয়া উচিত।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

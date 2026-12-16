@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrter Herr Fischer,\nich möchte Sie um Urlaub vom 9. bis 23. Dezember bitten. Meine schwester heiratet in Dhaka, und ich möchte sein unbedingt dabei. Meine Kollegin Frau Weber hat mir schon zugesagt, dass sie übernimmt meine Aufgaben in dieser Zeit.\nMit freundlichen Grüßen\nMohammad Selim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the dates, the reason (your sister's wedding), and who does your work.",
+          "bn": "তিনটি বিষয়ই আছে: তারিখ, কারণ (বোনের বিয়ে), আর কে আপনার কাজ করবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: um Urlaub bitten, zusagen, übernehmen.",
+          "bn": "ভালো শব্দ: um Urlaub bitten, zusagen, übernehmen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: capital letters for nouns, the infinitive at the end with modal verbs and the verb at the end after weil, dass, ob and wenn. The meaning is clear.",
+          "bn": "তিনটি ভুল: বিশেষ্যের বড় হাতের অক্ষর, মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো আর weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "schwester",
+        "corrected": "Schwester",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "In German, nouns and names always start with a capital letter: Schwester.",
+          "bn": "জার্মানে বিশেষ্য আর নাম সবসময় বড় হাতের অক্ষরে শুরু হয়: Schwester।"
+        }
+      },
+      {
+        "original": "möchte sein unbedingt dabei",
+        "corrected": "möchte unbedingt dabei sein",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With a modal verb like möchte, the infinitive sein goes to the end: möchte unbedingt dabei sein.",
+          "bn": "möchte-এর মতো মোডাল ক্রিয়ার সাথে ইনফিনিটিভ sein একদম শেষে যায়: möchte unbedingt dabei sein।"
+        }
+      },
+      {
+        "original": "dass sie übernimmt meine Aufgaben in dieser Zeit",
+        "corrected": "dass sie meine Aufgaben in dieser Zeit übernimmt",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass the conjugated verb goes to the end of the clause: dass sie meine Aufgaben in dieser Zeit übernimmt.",
+          "bn": "dass-এর পরে রূপান্তরিত ক্রিয়া বাক্যাংশের একদম শেষে যায়: dass sie meine Aufgaben in dieser Zeit übernimmt।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Fischer,\nich möchte Sie um Urlaub vom 9. bis 23. Dezember bitten. Meine Schwester heiratet in Dhaka, und ich möchte unbedingt dabei sein. Meine Kollegin Frau Weber hat mir schon zugesagt, dass sie meine Aufgaben in dieser Zeit übernimmt.\nMit freundlichen Grüßen\nMohammad Selim",
+    "praise": {
+      "en": "ich möchte Sie um Urlaub … bitten is the polite, correct phrase for a request.",
+      "bn": "ich möchte Sie um Urlaub … bitten অনুরোধের জন্য ভদ্র ও নির্ভুল বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "The content is complete and easy to follow. Next, work on capital letters for nouns, the infinitive at the end with modal verbs and the verb at the end after weil, dass, ob and wenn.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ আর সহজে বোঝা যায়। এরপর বিশেষ্যের বড় হাতের অক্ষর, মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো আর weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো নিয়ে কাজ করুন।"
+    },
+    "practice": [
+      "modal-verbs",
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-008/07.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

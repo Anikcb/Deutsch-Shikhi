@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Hoffmann,\nich mache am Freitag ab 20 Uhr eine kleine Party. Entschuldigung für die Ruhe! Wir sind um 24 Uhr fertig. Haben Sie Lust zu kommen?\nViele Grüße\nMarzia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The party and the invitation are there; the apology names the wrong thing, so it is partly done.",
+          "bn": "পার্টি আর নিমন্ত্রণ আছে; দুঃখপ্রকাশে ভুল জিনিসের নাম, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a useful end time.",
+          "bn": "পরিষ্কার, সঙ্গে শেষ হওয়ার কাজের সময়।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One word says the opposite.",
+          "bn": "একটি শব্দ উল্টো অর্থ দেয়।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "die Ruhe means the quiet, so the apology makes no sense.",
+          "bn": "die Ruhe মানে নীরবতা, তাই দুঃখপ্রকাশটা অর্থহীন হয়ে যায়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die Ruhe",
+        "corrected": "den Lärm",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "die Ruhe is quiet; noise is der Lärm. Entschuldigung für den Lärm!",
+          "bn": "die Ruhe মানে নীরবতা; শব্দ বা হইচই হলো der Lärm। Entschuldigung für den Lärm!"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Hoffmann,\nich mache am Freitag ab 20 Uhr eine kleine Party. Entschuldigung für den Lärm! Wir sind um 24 Uhr fertig. Haben Sie Lust zu kommen?\nViele Grüße\nMarzia",
+    "praise": {
+      "en": "Haben Sie Lust zu kommen? is a natural invitation with zu.",
+      "bn": "Haben Sie Lust zu kommen? zu-সহ একটি স্বাভাবিক নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "A friendly message. Learn the pair Ruhe and Lärm; your neighbour wants Ruhe and is bothered by Lärm.",
+      "bn": "একটি আন্তরিক মেসেজ। Ruhe আর Lärm জোড়া হিসেবে শিখুন; প্রতিবেশী চান Ruhe, আর বিরক্ত হন Lärm-এ।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

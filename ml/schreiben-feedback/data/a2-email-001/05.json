@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich bin seit drei Monaten in Deutschland und möchte besser Deutsch sprechen. Wann hört der neue Kurs auf? Wie viel muss ich bezahlen? Ich arbeite in einer Küche bis 16 Uhr, deshalb brauche ich einen Kurs am Abend. Gibt es so einen Kurs?\nMit freundlichen Grüßen\nAnis",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The price and the evening course are there; the first question asks when the course ends, not when it starts.",
+          "bn": "দাম আর সন্ধ্যার কোর্সের কথা আছে; প্রথম প্রশ্নটি কোর্স কখন শেষ হবে জিজ্ঞেস করছে, কখন শুরু হবে নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with seit and deshalb.",
+          "bn": "পরিষ্কার, seit আর deshalb-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One verb asks the wrong question.",
+          "bn": "একটি ক্রিয়া ভুল প্রশ্ন করছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "aufhören means to end, so the school will tell you the wrong date.",
+          "bn": "aufhören মানে শেষ হওয়া, তাই প্রতিষ্ঠানটি আপনাকে ভুল তারিখ জানাবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "hört der neue Kurs auf",
+        "corrected": "fängt der neue Kurs an",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "aufhören means to stop; to start is anfangen (or beginnen).",
+          "bn": "aufhören মানে থামা; শুরু করা হলো anfangen (বা beginnen)।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich bin seit drei Monaten in Deutschland und möchte besser Deutsch sprechen. Wann fängt der neue Kurs an? Wie viel muss ich bezahlen? Ich arbeite in einer Küche bis 16 Uhr, deshalb brauche ich einen Kurs am Abend. Gibt es so einen Kurs?\nMit freundlichen Grüßen\nAnis",
+    "praise": {
+      "en": "seit drei Monaten and deshalb brauche ich: both correct A2 structures.",
+      "bn": "seit drei Monaten আর deshalb brauche ich: দুটোই সঠিক A2 গঠন।"
+    },
+    "summary": {
+      "en": "A good email. Learn anfangen/aufhören as a pair, like beginnen/enden.",
+      "bn": "একটি ভালো ইমেইল। anfangen/aufhören জোড়া হিসেবে শিখুন, beginnen/enden-এর মতো।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

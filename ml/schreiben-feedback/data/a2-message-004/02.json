@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Hoffmann,\nam Freitag mache ich eine Party mit Freunden. Ich entschuldige für den Lärm. Wenn du Lust hast, komm gern vorbei! Es gibt Essen aus Bangladesch.\nMit freundlichen Grüßen\nSadman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and the food from Bangladesh is a nice invitation.",
+          "bn": "পরিষ্কার, আর বাংলাদেশের খাবারের কথা একটি সুন্দর নিমন্ত্রণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Lärm, Lust haben, vorbeikommen.",
+          "bn": "ভালো শব্দ: Lärm, Lust haben, vorbeikommen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A missing reflexive pronoun and a du/Sie mix-up.",
+          "bn": "একটি reflexive সর্বনাম বাদ পড়েছে, আর du/Sie গুলিয়ে গেছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich entschuldige für",
+        "corrected": "Ich entschuldige mich für",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "sich entschuldigen is reflexive: ich entschuldige mich für den Lärm.",
+          "bn": "sich entschuldigen একটি reflexive ক্রিয়া, তাই mich লাগে: ich entschuldige mich für den Lärm।"
+        }
+      },
+      {
+        "original": "Wenn du Lust hast, komm gern vorbei",
+        "corrected": "Wenn Sie Lust haben, kommen Sie gern vorbei",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You opened with Sehr geehrte Frau Hoffmann, so keep to Sie, including the imperative: kommen Sie.",
+          "bn": "Sehr geehrte Frau Hoffmann দিয়ে শুরু করেছেন, তাই Sie রাখুন, আদেশবাচক রূপেও: kommen Sie।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Hoffmann,\nam Freitag mache ich eine Party mit Freunden. Ich entschuldige mich für den Lärm. Wenn Sie Lust haben, kommen Sie gern vorbei! Es gibt Essen aus Bangladesch.\nMit freundlichen Grüßen\nSadman",
+    "praise": {
+      "en": "Es gibt Essen aus Bangladesch: a warm, correct detail.",
+      "bn": "Es gibt Essen aus Bangladesch: একটি আন্তরিক ও সঠিক তথ্য।"
+    },
+    "summary": {
+      "en": "A kind invitation. First, keep Sie all the way through; then learn reflexive verbs like sich entschuldigen and sich freuen.",
+      "bn": "একটি দয়ালু নিমন্ত্রণ। প্রথমে পুরো লেখায় Sie রাখুন; তারপর sich entschuldigen আর sich freuen-এর মতো reflexive ক্রিয়া শিখুন।"
+    },
+    "practice": [
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

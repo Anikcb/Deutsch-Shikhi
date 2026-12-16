@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Nina,\nich habe eine Idee: Wir fahren im Sommer nach Wien! Ich finde Wien schön, weil die Stadt hat viele Museen und Cafés. Ich habe im August frei, aber im Juli ich muss arbeiten. Fahren wir lieber mit dem Zug oder mit dem Auto? Der Zug ist bequemer, finde ich.\nBis bald\nTanvir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and lively, with weil and aber.",
+          "bn": "পরিষ্কার ও প্রাণবন্ত, weil আর aber-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Museen, bequemer, frei haben.",
+          "bn": "ভালো শব্দ: Museen, bequemer, frei haben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two verbs in the wrong place; the meaning is clear.",
+          "bn": "দুটি ক্রিয়া ভুল জায়গায়; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil die Stadt hat viele Museen und Cafés",
+        "corrected": "weil die Stadt viele Museen und Cafés hat",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the verb goes to the end.",
+          "bn": "weil-এর পরে ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "im Juli ich muss",
+        "corrected": "im Juli muss ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After aber im Juli the verb comes second: im Juli muss ich.",
+          "bn": "aber im Juli-এর পরে ক্রিয়া দ্বিতীয় স্থানে: im Juli muss ich।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Nina,\nich habe eine Idee: Wir fahren im Sommer nach Wien! Ich finde Wien schön, weil die Stadt viele Museen und Cafés hat. Ich habe im August frei, aber im Juli muss ich arbeiten. Fahren wir lieber mit dem Zug oder mit dem Auto? Der Zug ist bequemer, finde ich.\nBis bald\nTanvir",
+    "praise": {
+      "en": "Der Zug ist bequemer, finde ich: a correct comparison and a natural opinion.",
+      "bn": "Der Zug ist bequemer, finde ich: সঠিক তুলনা আর স্বাভাবিক মতামত।"
+    },
+    "summary": {
+      "en": "A good email. Two word-order rules to practise: weil sends the verb to the end; after a time phrase the verb comes second.",
+      "bn": "একটি ভালো ইমেইল। শব্দক্রমের দুটি নিয়ম অনুশীলন করুন: weil ক্রিয়াকে শেষে পাঠায়; সময়বাচক অংশের পরে ক্রিয়া দ্বিতীয় স্থানে।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

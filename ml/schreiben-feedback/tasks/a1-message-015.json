@@ -1,0 +1,27 @@
+{
+  "id": "a1-message-015",
+  "level": "A1",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+    "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+    "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Fragen Sie nach den Öffnungszeiten.",
+      "en": "Ask about the opening hours.",
+      "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Fragen Sie, was ein Monat kostet.",
+      "en": "Ask what a month costs.",
+      "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

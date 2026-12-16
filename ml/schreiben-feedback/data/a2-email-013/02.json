@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\nich feiere am liebsten Durga Puja. Das Fest ist im Herbst, meistens im Oktober. Wir tragen neue Kleider und gehen mit Freunde zu den Pandals. Die Pandals sind groß Zelte mit Statuen von der Göttin Durga. Am liebsten esse ich Luchi und Süßigkeiten.\nViele Grüße\nDebashis",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and you explain what a Pandal is.",
+          "bn": "পরিষ্কার, আর Pandal কী তা বুঝিয়েছেন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Kleider, Zelte, Statuen, Göttin.",
+          "bn": "ভালো শব্দ: Kleider, Zelte, Statuen, Göttin।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A Dativ plural and an adjective ending; the meaning is clear.",
+          "bn": "একটি Dativ বহুবচন আর একটি বিশেষণের শেষাংশ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mit Freunde",
+        "corrected": "mit Freunden",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "mit takes the Dativ, and the Dativ plural adds -n: mit Freunden.",
+          "bn": "mit-এর পরে Dativ, আর Dativ বহুবচনে -n যোগ হয়: mit Freunden।"
+        }
+      },
+      {
+        "original": "groß Zelte",
+        "corrected": "große Zelte",
+        "type": "adjective-ending",
+        "severity": "error",
+        "explain": {
+          "en": "Before a noun the adjective needs an ending: große Zelte.",
+          "bn": "বিশেষ্যের আগে বিশেষণের শেষাংশ লাগে: große Zelte।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\nich feiere am liebsten Durga Puja. Das Fest ist im Herbst, meistens im Oktober. Wir tragen neue Kleider und gehen mit Freunden zu den Pandals. Die Pandals sind große Zelte mit Statuen von der Göttin Durga. Am liebsten esse ich Luchi und Süßigkeiten.\nViele Grüße\nDebashis",
+    "praise": {
+      "en": "Das Fest ist im Herbst, meistens im Oktober: a precise answer about the date.",
+      "bn": "Das Fest ist im Herbst, meistens im Oktober: সময় নিয়ে একটি নির্দিষ্ট উত্তর।"
+    },
+    "summary": {
+      "en": "A lovely email. Learn the Dativ plural -n: mit Freunden, mit Kindern.",
+      "bn": "একটি সুন্দর ইমেইল। Dativ বহুবচনের -n শিখুন: mit Freunden, mit Kindern।"
+    },
+    "practice": [
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

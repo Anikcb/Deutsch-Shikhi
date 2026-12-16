@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nam Montag habe ich eine Prüfung im Deutschkurs. Kannst du mit mir täuschen? Ich nehme dann deine Schicht am Samstag. Sag mir bitte bis morgen Bescheid.\nViele Grüße\nPuja",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the offer are there; the request uses the wrong verb, so it is partly done.",
+          "bn": "কারণ আর প্রস্তাব আছে; অনুরোধে ভুল ক্রিয়া, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a deadline.",
+          "bn": "পরিষ্কার, সঙ্গে একটি সময়সীমা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bescheid sagen, Schicht.",
+          "bn": "ভালো শব্দ: Bescheid sagen, Schicht।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "täuschen means to deceive, so Felix will be confused.",
+          "bn": "täuschen মানে প্রতারণা করা, তাই ফেলিক্স বিভ্রান্ত হবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "täuschen",
+        "corrected": "tauschen",
+        "type": "spelling",
+        "severity": "meaning",
+        "explain": {
+          "en": "tauschen (swap) has no umlaut. täuschen with ä means to deceive.",
+          "bn": "tauschen (বদল করা)-এ umlaut নেই। ä দিয়ে täuschen মানে প্রতারণা করা।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Felix,\nam Montag habe ich eine Prüfung im Deutschkurs. Kannst du mit mir tauschen? Ich nehme dann deine Schicht am Samstag. Sag mir bitte bis morgen Bescheid.\nViele Grüße\nPuja",
+    "praise": {
+      "en": "Sag mir bitte bis morgen Bescheid is a very natural phrase.",
+      "bn": "Sag mir bitte bis morgen Bescheid একটি খুবই স্বাভাবিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "A good message, but the umlaut changed the meaning. Check umlauts: tauschen/täuschen, schon/schön.",
+      "bn": "একটি ভালো মেসেজ, কিন্তু umlaut অর্থ বদলে দিয়েছে। umlaut মিলিয়ে নিন: tauschen/täuschen, schon/schön।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

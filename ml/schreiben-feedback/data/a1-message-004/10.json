@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Mia,\nich bin noch zu Hause, mein Bus ist nicht gekommen. Ich komme später. Jetzt ich fahre mit der U-Bahn. In 20 Minuten ich bin da. Sorry!\nBis gleich\nShakil",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you'll be later and you'll be there in 20 minutes.",
+          "bn": "দুটি বিষয়ই আছে: দেরি হবে আর ২০ মিনিটে পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear: what happened, what you do now, and when you'll arrive.",
+          "bn": "পরিষ্কার: কী হয়েছে, এখন কী করছেন, আর কখন পৌঁছাবেন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: zu Hause, U-Bahn, Bis gleich.",
+          "bn": "ভালো শব্দ: zu Hause, U-Bahn, Bis gleich।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes with the place of the verb. The meaning is clear.",
+          "bn": "ক্রিয়ার জায়গা নিয়ে দুটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Jetzt ich fahre",
+        "corrected": "Jetzt fahre ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "The verb is in second place. When the sentence starts with Jetzt, the verb comes next and then ich.",
+          "bn": "ক্রিয়া দ্বিতীয় স্থানে বসে। বাক্য Jetzt দিয়ে শুরু হলে তার পরেই ক্রিয়া, তারপর ich।"
+        }
+      },
+      {
+        "original": "In 20 Minuten ich bin",
+        "corrected": "In 20 Minuten bin ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In 20 Minuten is the first part of the sentence, so the verb bin must come right after it.",
+          "bn": "In 20 Minuten বাক্যের প্রথম অংশ, তাই ক্রিয়া bin ঠিক তার পরেই বসবে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Mia,\nich bin noch zu Hause, mein Bus ist nicht gekommen. Ich komme später. Jetzt fahre ich mit der U-Bahn. In 20 Minuten bin ich da. Sorry!\nBis gleich\nShakil",
+    "praise": {
+      "en": "mein Bus ist nicht gekommen and mit der U-Bahn are both correct.",
+      "bn": "mein Bus ist nicht gekommen আর mit der U-Bahn দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "A clear message. The one thing to practise: when a sentence starts with a time word, the verb comes next.",
+      "bn": "একটি পরিষ্কার মেসেজ। একটি জিনিস অনুশীলন করুন: বাক্য সময়বাচক শব্দ দিয়ে শুরু হলে তার পরেই ক্রিয়া।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

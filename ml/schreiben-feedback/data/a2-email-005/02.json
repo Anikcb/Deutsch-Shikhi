@@ -1,0 +1,119 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nich gratuliere dich und Anna zur Hochzeit! Danke für die Einladung, ich komme sehr gern. Was wünscht ihr euch? Ich möchte euch etwas Schönes schenken. Kann ich mein Freund mitbringen? Er heißt Rahim und ist sehr nett.\nViele Grüße\nSohel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Friendly and complete.",
+          "bn": "আন্তরিক ও সম্পূর্ণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: gratulieren, sich wünschen, etwas Schönes.",
+          "bn": "ভালো শব্দ: gratulieren, sich wünschen, etwas Schönes।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A Dativ and an Akkusativ; the meaning is clear.",
+          "bn": "একটি Dativ আর একটি Akkusativ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gratuliere dich",
+        "corrected": "gratuliere dir",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "gratulieren takes the Dativ: ich gratuliere dir.",
+          "bn": "gratulieren Dativ নেয়: ich gratuliere dir।"
+        }
+      },
+      {
+        "original": "mein Freund mitbringen",
+        "corrected": "meinen Freund mitbringen",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Freund is the object of mitbringen: meinen Freund (Akkusativ).",
+          "bn": "Freund এখানে mitbringen-এর কর্ম: meinen Freund (Akkusativ)।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nich gratuliere dir und Anna zur Hochzeit! Danke für die Einladung, ich komme sehr gern. Was wünscht ihr euch? Ich möchte euch etwas Schönes schenken. Kann ich meinen Freund mitbringen? Er heißt Rahim und ist sehr nett.\nViele Grüße\nSohel",
+    "praise": {
+      "en": "Was wünscht ihr euch?: reflexive euch with ihr, perfect.",
+      "bn": "Was wünscht ihr euch?: ihr-এর সঙ্গে reflexive euch, নিখুঁত।"
+    },
+    "summary": {
+      "en": "A warm email. Learn the Dativ verbs gratulieren, helfen, danken, and einen/meinen for masculine objects.",
+      "bn": "একটি আন্তরিক ইমেইল। Dativ নেয় এমন ক্রিয়া gratulieren, helfen, danken শিখুন, আর পুংলিঙ্গ কর্মের জন্য einen/meinen।"
+    },
+    "practice": [
+      "dative",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

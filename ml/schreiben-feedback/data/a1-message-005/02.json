@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a1-message-005",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Sie können nicht kommen. Schreiben Sie der Praxis eine Nachricht.",
+      "en": "You have an appointment with Dr Schulz on Thursday at 10 am. You can't come. Write a message to the practice.",
+      "bn": "বৃহস্পতিবার সকাল ১০টায় ডা. শুলৎসের কাছে আপনার অ্যাপয়েন্টমেন্ট আছে। আপনি যেতে পারবেন না। চেম্বারে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie den Termin ab.",
+        "en": "Cancel the appointment.",
+        "bn": "অ্যাপয়েন্টমেন্টটি বাতিল করুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen neuen Termin.",
+        "en": "Ask for a new appointment.",
+        "bn": "নতুন একটি অ্যাপয়েন্টমেন্ট চান।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo,\nich kann am Donnerstag nicht zu meinem Termin kommen. Mein Kind ist krank. Hast du nächste Woche einen Termin für mich?\nTschüss\nRubel Hossain",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear order, but Hallo and Tschüss are too casual for a doctor's practice.",
+          "bn": "ক্রম পরিষ্কার, কিন্তু ডাক্তারের চেম্বারের জন্য Hallo আর Tschüss বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Termin, krank, nächste Woche.",
+          "bn": "মানানসই শব্দ: Termin, krank, nächste Woche।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes (du and Tschüss); the grammar is otherwise correct.",
+          "bn": "দুটি register-এর ভুল (du আর Tschüss); এছাড়া ব্যাকরণ ঠিক।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "Hast du",
+        "corrected": "Haben Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "To a doctor's practice you write Sie: Haben Sie …?",
+          "bn": "ডাক্তারের চেম্বারে Sie লিখতে হয়: Haben Sie …?"
+        }
+      },
+      {
+        "original": "Tschüss",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Tschüss is for friends. A formal message ends with Mit freundlichen Grüßen.",
+          "bn": "Tschüss বন্ধুদের জন্য। আনুষ্ঠানিক মেসেজ শেষ হয় Mit freundlichen Grüßen দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich kann am Donnerstag nicht zu meinem Termin kommen. Mein Kind ist krank. Haben Sie nächste Woche einen Termin für mich?\nMit freundlichen Grüßen\nRubel Hossain",
+    "praise": {
+      "en": "zu meinem Termin is correct: zu takes the Dativ.",
+      "bn": "zu meinem Termin ঠিক আছে: zu-এর পরে Dativ।"
+    },
+    "summary": {
+      "en": "The content is complete and correct. First, learn the formal frame: Guten Tag or Sehr geehrte Damen und Herren, Sie, and Mit freundlichen Grüßen.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ ও সঠিক। প্রথমে আনুষ্ঠানিক কাঠামো শিখুন: Guten Tag বা Sehr geehrte Damen und Herren, Sie, আর Mit freundlichen Grüßen।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

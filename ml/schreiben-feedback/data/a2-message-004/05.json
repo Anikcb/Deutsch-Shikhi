@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Hoffmann,\nam Freitag ich habe Geburtstag, deshalb ich mache eine Party. Vielleicht wird es laut, das tut mir leid. Möchten Sie mit uns feiern? Wir freuen uns auf Sie!\nHerzliche Grüße\nTuli",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well connected.",
+          "bn": "আন্তরিক ও সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: feiern, sich freuen auf.",
+          "bn": "ভালো শব্দ: feiern, sich freuen auf।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two word-order mistakes; the meaning is clear.",
+          "bn": "শব্দক্রমের দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Freitag ich habe",
+        "corrected": "am Freitag habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After am Freitag the verb comes second: habe ich.",
+          "bn": "am Freitag-এর পরে ক্রিয়া দ্বিতীয় স্থানে: habe ich।"
+        }
+      },
+      {
+        "original": "deshalb ich mache",
+        "corrected": "deshalb mache ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "deshalb takes first place in its clause, so the verb comes right after it.",
+          "bn": "deshalb তার অংশে প্রথম স্থান নেয়, তাই ঠিক পরেই ক্রিয়া।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Hoffmann,\nam Freitag habe ich Geburtstag, deshalb mache ich eine Party. Vielleicht wird es laut, das tut mir leid. Möchten Sie mit uns feiern? Wir freuen uns auf Sie!\nHerzliche Grüße\nTuli",
+    "praise": {
+      "en": "Vielleicht wird es laut: here the verb is right in second place.",
+      "bn": "Vielleicht wird es laut: এখানে ক্রিয়া একদম ঠিক দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A warm invitation. You did it after Vielleicht; do the same after am Freitag and deshalb.",
+      "bn": "একটি আন্তরিক নিমন্ত্রণ। Vielleicht-এর পরে ঠিকই করেছেন; am Freitag আর deshalb-এর পরেও তাই করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-006",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+      "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+      "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo die Party ist.",
+        "en": "Say when and where the party is.",
+        "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob sie kommt.",
+        "en": "Ask whether she is coming.",
+        "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was sie mitbringen kann.",
+        "en": "Say what she can bring.",
+        "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hi Sara,\nam Samstag habe ich Geburtstag und ich mache eine Party. Sie beginnt um 19 Uhr. Kommst du? Du kannst gern Kuchen mitbringen. Ich backe nicht gut!\nKuss\nNipa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say when (Saturday, 19:00) but not where. The question and what to bring are there.",
+          "bn": "কখন (শনিবার, ১৯টা) বলেছেন, কিন্তু কোথায় তা বলেননি। প্রশ্ন আর কী আনবে তা আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a funny reason at the end.",
+          "bn": "পরিষ্কার, শেষে একটি মজার কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: beginnen, mitbringen, backen.",
+          "bn": "ভালো শব্দ: beginnen, mitbringen, backen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hi Sara,\nam Samstag habe ich Geburtstag und ich mache eine Party. Sie beginnt um 19 Uhr. Kommst du? Du kannst gern Kuchen mitbringen. Ich backe nicht gut!\nKuss\nNipa",
+    "praise": {
+      "en": "Ich backe nicht gut! is a natural, correct sentence that makes the message personal.",
+      "bn": "Ich backe nicht gut! একটি স্বাভাবিক, নির্ভুল বাক্য, যা মেসেজটিকে ব্যক্তিগত করে।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add where the party is, for example bei mir zu Hause.",
+      "bn": "সবকিছু ঠিক আছে। পার্টি কোথায় তা যোগ করুন, যেমন bei mir zu Hause।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

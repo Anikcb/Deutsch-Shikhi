@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\nheute war ein Postbote hier. Er hat mir Ihr paket gegeben. Sie können abholen es morgen ab 9 Uhr. Ich wohne im Erdgeschoss links.\nMit freundlichen Grüßen\nDipu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you have his parcel, and he can collect it tomorrow from 9:00.",
+          "bn": "দুটি বিষয়ই আছে: তার পার্সেল আপনার কাছে, আর কাল ৯টা থেকে নিতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and saying where you live is helpful.",
+          "bn": "পরিষ্কার, আর কোথায় থাকেন তা বলা কাজের।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Postbote, abholen, Erdgeschoss.",
+          "bn": "ভালো শব্দ: Postbote, abholen, Erdgeschoss।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a capital letter and the order of the words after können. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি বড় হাতের অক্ষর আর können-এর পরে শব্দের ক্রম। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihr paket",
+        "corrected": "Ihr Paket",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Paket is a noun, and every German noun starts with a capital letter.",
+          "bn": "Paket একটি বিশেষ্য, আর জার্মানে প্রতিটি বিশেষ্য বড় হাতের অক্ষরে শুরু হয়।"
+        }
+      },
+      {
+        "original": "Sie können abholen es morgen ab 9 Uhr",
+        "corrected": "Sie können es morgen ab 9 Uhr abholen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With können, the second verb (abholen) goes to the very end; es and the time come before it.",
+          "bn": "können-এর সাথে দ্বিতীয় ক্রিয়া (abholen) একদম শেষে যায়; es আর সময় তার আগে বসে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\nheute war ein Postbote hier. Er hat mir Ihr Paket gegeben. Sie können es morgen ab 9 Uhr abholen. Ich wohne im Erdgeschoss links.\nMit freundlichen Grüßen\nDipu",
+    "praise": {
+      "en": "Er hat mir Ihr Paket gegeben uses the dative mir correctly.",
+      "bn": "Er hat mir Ihr Paket gegeben-এ ডেটিভ mir ঠিকভাবে ব্যবহৃত।"
+    },
+    "summary": {
+      "en": "A complete and polite message. With können, put the infinitive at the end.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। können-এর সাথে ইনফিনিটিভ শেষে বসান।"
+    },
+    "practice": [
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nin Leipzig geht es mir gut. Meine Wohnung ist alt, aber schön und nicht teuer. Jeden Tag gehe ich in den Deutschkurs, denn ich will bekommen Lehrer in Deutschland. Hast du im Juni Zeit? Dann besuch mich!\nLG\nPoly",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well connected with aber, denn and dann.",
+          "bn": "পরিষ্কার, aber, denn আর dann দিয়ে সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word changes the meaning of your goal.",
+          "bn": "একটি ভুল শব্দে আপনার লক্ষ্যের অর্থই বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "ich will bekommen Lehrer says you want to receive a teacher, not become one.",
+          "bn": "ich will bekommen Lehrer মানে আপনি একজন শিক্ষক পেতে চান, শিক্ষক হতে নয়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ich will bekommen Lehrer",
+        "corrected": "ich will Lehrer werden",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "bekommen means to get or receive, not to become; become is werden. With will the infinitive goes to the end: ich will Lehrer werden.",
+          "bn": "bekommen মানে পাওয়া, হওয়া নয়; হওয়া হলো werden। will-এর সঙ্গে infinitive শেষে যায়: ich will Lehrer werden।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nin Leipzig geht es mir gut. Meine Wohnung ist alt, aber schön und nicht teuer. Jeden Tag gehe ich in den Deutschkurs, denn ich will Lehrer werden in Deutschland. Hast du im Juni Zeit? Dann besuch mich!\nLG\nPoly",
+    "praise": {
+      "en": "Jeden Tag gehe ich in den Deutschkurs: word order and Akkusativ both correct.",
+      "bn": "Jeden Tag gehe ich in den Deutschkurs: শব্দক্রম আর Akkusativ দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A strong reply. Watch the false friend bekommen (to get, not to become), and put the infinitive at the end after will, kann and muss.",
+      "bn": "একটি জোরালো উত্তর। ভুয়া বন্ধু bekommen (পাওয়া, হওয়া নয়) থেকে সাবধান, আর will, kann, muss-এর পরে infinitive শেষে বসান।"
+    },
+    "practice": [
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

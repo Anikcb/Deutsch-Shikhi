@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe bei Ihnen eine schwarze Lederjacke bestellt. Heute habe ich die Jacke bekommen, aber sie passt mir nicht. Sie ist zu eng und die Ärmel sind zu kurz. Ich bin sehr enttäuscht, weil ich die Jacke für meinen Urlaub brauche.\nMit freundlichen Grüßen\nTushar",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The order and the problem are described well, but you don't ask to exchange it.",
+          "bn": "অর্ডার আর সমস্যা ভালোভাবে বর্ণনা করেছেন, কিন্তু বদলানোর অনুরোধ নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well joined.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: passen, eng, Ärmel, enttäuscht.",
+          "bn": "শক্ত শব্দ: passen, eng, Ärmel, enttäuscht।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe bei Ihnen eine schwarze Lederjacke bestellt. Heute habe ich die Jacke bekommen, aber sie passt mir nicht. Sie ist zu eng und die Ärmel sind zu kurz. Ich bin sehr enttäuscht, weil ich die Jacke für meinen Urlaub brauche.\nMit freundlichen Grüßen\nTushar",
+    "praise": {
+      "en": "sie passt mir nicht: passen with the Dativ mir, exactly right.",
+      "bn": "sie passt mir nicht: Dativ mir-সহ passen, একদম ঠিক।"
+    },
+    "summary": {
+      "en": "Excellent German. Say what you want: Kann ich die Jacke gegen eine größere umtauschen?",
+      "bn": "চমৎকার জার্মান। আপনি কী চান বলুন: Kann ich die Jacke gegen eine größere umtauschen?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nam 3. März habe ich bei Ihnen eine blaue Winterjacke in Größe M bestellt (Bestellnummer 48213). Leider ist die Jacke zu klein, besonders an den Armen. Kann ich sie gegen Größe L umtauschen? Bitte teilen Sie mir mit, wie ich sie zurückschicken soll.\nMit freundlichen Grüßen\nKhadija Begum",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points, with the order number.",
+          "bn": "তিনটি বিষয়ই আছে, অর্ডার নম্বরসহ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model complaint: facts, problem, request.",
+          "bn": "একটি আদর্শ অভিযোগ: তথ্য, সমস্যা, অনুরোধ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Precise words: Bestellnummer, umtauschen gegen, mitteilen.",
+          "bn": "নির্ভুল শব্দ: Bestellnummer, umtauschen gegen, mitteilen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nam 3. März habe ich bei Ihnen eine blaue Winterjacke in Größe M bestellt (Bestellnummer 48213). Leider ist die Jacke zu klein, besonders an den Armen. Kann ich sie gegen Größe L umtauschen? Bitte teilen Sie mir mit, wie ich sie zurückschicken soll.\nMit freundlichen Grüßen\nKhadija Begum",
+    "praise": {
+      "en": "Bitte teilen Sie mir mit, wie …: a polite request with an indirect question.",
+      "bn": "Bitte teilen Sie mir mit, wie …: পরোক্ষ প্রশ্নসহ একটি ভদ্র অনুরোধ।"
+    },
+    "summary": {
+      "en": "A perfect email: customer service has everything it needs.",
+      "bn": "একটি নিখুঁত ইমেইল: কাস্টমার সার্ভিসের যা দরকার সবই আছে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

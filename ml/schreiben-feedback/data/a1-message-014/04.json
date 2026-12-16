@@ -1,0 +1,107 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nwann bist du in Berlin? Ich habe ein Plan: Am Montag besuchen wir den Zoo, am Dienstag fahren wir mit dem Schiff. Ich kaufe zwei Ticket für ein Konzert!\nLG\nRuma",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: when he arrives, and a plan for the week.",
+          "bn": "দুটি বিষয়ই আছে: কখন পৌঁছাবে, আর সপ্তাহের পরিকল্পনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well organised: a plan day by day.",
+          "bn": "সুন্দরভাবে সাজানো: দিন ধরে ধরে পরিকল্পনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Zoo, Schiff, Konzert.",
+          "bn": "ভালো শব্দ: Zoo, Schiff, Konzert।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "An Akkusativ and a plural; the meaning is clear.",
+          "bn": "একটি Akkusativ আর একটি বহুবচন; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein Plan",
+        "corrected": "einen Plan",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Plan is masculine and the object of haben: einen Plan.",
+          "bn": "Plan পুংলিঙ্গ আর haben-এর কর্ম: einen Plan।"
+        }
+      },
+      {
+        "original": "zwei Ticket",
+        "corrected": "zwei Tickets",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "After zwei you need the plural: das Ticket, die Tickets.",
+          "bn": "zwei-এর পরে বহুবচন: das Ticket, die Tickets।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nwann bist du in Berlin? Ich habe einen Plan: Am Montag besuchen wir den Zoo, am Dienstag fahren wir mit dem Schiff. Ich kaufe zwei Tickets für ein Konzert!\nLG\nRuma",
+    "praise": {
+      "en": "Am Montag besuchen wir den Zoo: correct word order and Akkusativ.",
+      "bn": "Am Montag besuchen wir den Zoo: শব্দক্রম আর Akkusativ দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A fun plan. First, einen with masculine objects (einen Plan, like den Zoo); then plurals after numbers.",
+      "bn": "একটি মজার পরিকল্পনা। প্রথমে পুংলিঙ্গ কর্মের সঙ্গে einen (einen Plan, den Zoo-এর মতো); তারপর সংখ্যার পরে বহুবচন।"
+    },
+    "practice": [
+      "accusative",
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

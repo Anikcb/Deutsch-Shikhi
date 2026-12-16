@@ -1,0 +1,132 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nim August ich möchte nach München fahren. Ich brauche ein zimmer für drei Nächte. Haben Sie ein Zimmer frei? Wie viel es kostet mit Frühstück? Wie ich komme vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nNoyon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Correct frame, but a list of short sentences.",
+          "bn": "কাঠামো ঠিক, কিন্তু ছোট ছোট বাক্যের তালিকা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Four mistakes, three with the verb's place; the meaning is clear.",
+          "bn": "চারটি ভুল, যার তিনটি ক্রিয়ার জায়গা নিয়ে; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "im August ich möchte",
+        "corrected": "im August möchte ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After im August the verb comes second.",
+          "bn": "im August-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "ein zimmer",
+        "corrected": "ein Zimmer",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Zimmer is a noun: capital Z.",
+          "bn": "Zimmer বিশেষ্য: বড় হাতের Z।"
+        }
+      },
+      {
+        "original": "Wie viel es kostet",
+        "corrected": "Wie viel kostet es",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a W-question the verb comes straight after the question word.",
+          "bn": "W-প্রশ্নে প্রশ্নবোধক শব্দের ঠিক পরেই ক্রিয়া।"
+        }
+      },
+      {
+        "original": "Wie ich komme",
+        "corrected": "Wie komme ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Same rule: Wie komme ich …?",
+          "bn": "একই নিয়ম: Wie komme ich …?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nim August möchte ich nach München fahren. Ich brauche ein Zimmer für drei Nächte. Haben Sie ein Zimmer frei? Wie viel kostet es mit Frühstück? Wie komme ich vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nNoyon",
+    "praise": {
+      "en": "Haben Sie ein Zimmer frei?: a correct yes/no question.",
+      "bn": "Haben Sie ein Zimmer frei?: একটি সঠিক হ্যাঁ/না প্রশ্ন।"
+    },
+    "summary": {
+      "en": "The email does its job. The one thing to practise: questions with W-words put the verb second (Wie viel kostet es?).",
+      "bn": "ইমেইলটি তার কাজ করেছে। একটি জিনিস অনুশীলন করুন: W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে (Wie viel kostet es?)।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

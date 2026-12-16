@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nseit Montag letzter Woche habe ich kein Internet. Auf meinem Laptop steht immer: keine Verbindung. Ich habe schon versucht, den Router auszuziehen und nach fünf Minuten wieder einzustecken. Bitte schicken Sie mir einen Techniker. Muss ich für diese Woche weniger bezahlen?\nMit freundlichen Grüßen\nZahid Hasan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The problem, the technician and the price are there. But what you tried is unclear: ausziehen is the wrong verb.",
+          "bn": "সমস্যা, টেকনিশিয়ান আর দাম আছে। কিন্তু কী চেষ্টা করেছেন তা অস্পষ্ট: ausziehen ভুল ক্রিয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Verbindung, einstecken.",
+          "bn": "ভালো শব্দ: Verbindung, einstecken।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb means something else.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়ার অর্থ অন্য।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "auszuziehen",
+        "corrected": "auszustecken",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "ausziehen means to take off clothes or to move out. To unplug a device is ausstecken.",
+          "bn": "ausziehen মানে জামা খোলা বা বাসা ছেড়ে যাওয়া। কোনো যন্ত্রের প্লাগ খোলা হলো ausstecken।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nseit Montag letzter Woche habe ich kein Internet. Auf meinem Laptop steht immer: keine Verbindung. Ich habe schon versucht, den Router auszustecken und nach fünf Minuten wieder einzustecken. Bitte schicken Sie mir einen Techniker. Muss ich für diese Woche weniger bezahlen?\nMit freundlichen Grüßen\nZahid Hasan",
+    "praise": {
+      "en": "wieder einzustecken is correct: zu goes between ein and stecken.",
+      "bn": "wieder einzustecken ঠিক আছে: zu বসে ein আর stecken-এর মাঝে।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair einstecken (plug in) and ausstecken (unplug).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু einstecken (প্লাগ লাগানো) আর ausstecken (প্লাগ খোলা) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

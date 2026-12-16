@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\nmeine heizung ist kaputt. Das Zimmer ist kalt. Die Küche ist kalt. Das Bad ist kalt. Bitte helfen Sie mir.\nMit freundlichen Grüßen\nShanto",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The problem and the request are there, but not when you are at home.",
+          "bn": "সমস্যা আর অনুরোধ আছে, কিন্তু কখন বাড়িতে থাকেন তা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Correct frame, but a list of the same sentence three times.",
+          "bn": "কাঠামো ঠিক, কিন্তু একই বাক্য তিনবার তালিকার মতো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Repetition: ist kalt three times.",
+          "bn": "পুনরাবৃত্তি: তিনবার ist kalt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One capital letter is missing.",
+          "bn": "একটি বড় হাতের অক্ষর বাদ পড়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "meine heizung",
+        "corrected": "meine Heizung",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Heizung is a noun: capital H.",
+          "bn": "Heizung একটি বিশেষ্য: বড় হাতের H।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Braun,\nmeine Heizung ist kaputt. Das Zimmer ist kalt. Die Küche ist kalt. Das Bad ist kalt. Bitte helfen Sie mir.\nMit freundlichen Grüßen\nShanto",
+    "praise": {
+      "en": "Bitte helfen Sie mir is a correct, polite request.",
+      "bn": "Bitte helfen Sie mir একটি সঠিক ও ভদ্র অনুরোধ।"
+    },
+    "summary": {
+      "en": "Join the cold rooms in one sentence: Das Zimmer, die Küche und das Bad sind kalt. And add when you are at home.",
+      "bn": "ঠান্ডা ঘরগুলো এক বাক্যে বলুন: Das Zimmer, die Küche und das Bad sind kalt। আর কখন বাড়িতে থাকেন, যোগ করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

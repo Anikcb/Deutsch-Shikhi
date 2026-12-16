@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\nleider ist mir mein Schlüssel aus der Tasche gefallen, als ich Fahrrad gefahren bin. Wissen Sie, ob es einen Ersatzschlüssel gibt? Ich kann Sie heute um 18 Uhr treffen.\nMit freundlichen Grüßen\nSonia Haque",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what happened, the spare key, and meeting today at 18:00.",
+          "bn": "তিনটি বিষয়ই আছে: কী হয়েছে, বাড়তি চাবি, আর আজ ১৮টায় দেখা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with als and ob linking the ideas.",
+          "bn": "পরিষ্কার, als আর ob দিয়ে ভাবনাগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: aus der Tasche fallen, Ersatzschlüssel.",
+          "bn": "ভালো শব্দ: aus der Tasche fallen, Ersatzschlüssel।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After als and ob the verbs (bin, gibt) are correctly at the end.",
+          "bn": "কোনো ভুল নেই। als আর ob-এর পরে ক্রিয়া (bin, gibt) ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Krüger,\nleider ist mir mein Schlüssel aus der Tasche gefallen, als ich Fahrrad gefahren bin. Wissen Sie, ob es einen Ersatzschlüssel gibt? Ich kann Sie heute um 18 Uhr treffen.\nMit freundlichen Grüßen\nSonia Haque",
+    "praise": {
+      "en": "als ich Fahrrad gefahren bin and ob es einen Ersatzschlüssel gibt are both correct: the verb goes to the end.",
+      "bn": "als ich Fahrrad gefahren bin আর ob es einen Ersatzschlüssel gibt দুটিই ঠিক: ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "A correct message with two subordinate clauses. Nothing to correct.",
+      "bn": "দুটি অধীন বাক্যসহ একটি নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

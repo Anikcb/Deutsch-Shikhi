@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich möchte bei Ihnen trainieren. Wann öffnen Sie morgens und wann schließen Sie abends? Was kostet eine Minute?\nMit freundlichen Grüßen\nKawsar",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The opening hours are asked very clearly; the price question asks about a minute, not a month.",
+          "bn": "খোলার সময় খুব পরিষ্কারভাবে জিজ্ঞেস করেছেন; দামের প্রশ্নটি মাস নয়, মিনিট নিয়ে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and well built.",
+          "bn": "ভদ্র ও সুন্দরভাবে গড়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word changes the question.",
+          "bn": "একটি ভুল শব্দে প্রশ্নটাই বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "eine Minute asks the price of one minute, which the gym won't understand.",
+          "bn": "eine Minute মানে এক মিনিটের দাম, যা জিম বুঝবে না।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "eine Minute",
+        "corrected": "ein Monat",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "der Monat is a month; die Minute is a minute.",
+          "bn": "der Monat মানে মাস; die Minute মানে মিনিট।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich möchte bei Ihnen trainieren. Wann öffnen Sie morgens und wann schließen Sie abends? Was kostet ein Monat?\nMit freundlichen Grüßen\nKawsar",
+    "praise": {
+      "en": "Wann öffnen Sie morgens und wann schließen Sie abends? is precise and correct.",
+      "bn": "Wann öffnen Sie morgens und wann schließen Sie abends? নির্ভুল ও যথাযথ।"
+    },
+    "summary": {
+      "en": "A polite enquiry. Check time words before sending: Minute, Stunde, Tag, Woche, Monat.",
+      "bn": "একটি ভদ্র জিজ্ঞাসা। পাঠানোর আগে সময়ের শব্দগুলো মিলিয়ে নিন: Minute, Stunde, Tag, Woche, Monat।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Daniel,\nich umziehe am Samstag in eine neue Wohnung. Hilfst du mir? Wir anfangen um 10 Uhr. Danach essen wir Biryani, ich koche!\nViele Grüße\nSohel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words; the Biryani is a nice touch.",
+          "bn": "মানানসই শব্দ; বিরিয়ানির কথা সুন্দর সংযোজন।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two separable-verb mistakes; the meaning is clear.",
+          "bn": "বিচ্ছেদযোগ্য ক্রিয়ার দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ich umziehe am Samstag in eine neue Wohnung",
+        "corrected": "ich ziehe am Samstag in eine neue Wohnung um",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "umziehen is separable: ziehe goes second and um goes to the very end.",
+          "bn": "umziehen বিচ্ছেদযোগ্য: ziehe দ্বিতীয় স্থানে, আর um একদম শেষে।"
+        }
+      },
+      {
+        "original": "Wir anfangen um 10 Uhr",
+        "corrected": "Wir fangen um 10 Uhr an",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "anfangen is separable too: Wir fangen … an.",
+          "bn": "anfangen-ও বিচ্ছেদযোগ্য: Wir fangen … an।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Daniel,\nich ziehe am Samstag in eine neue Wohnung um. Hilfst du mir? Wir fangen um 10 Uhr an. Danach essen wir Biryani, ich koche!\nViele Grüße\nSohel",
+    "praise": {
+      "en": "Danach essen wir: the verb is right in second place after Danach.",
+      "bn": "Danach essen wir: Danach-এর পরে ক্রিয়া একদম ঠিক দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A friendly, complete message. Practise separable verbs: the prefix (um, an, mit, ein) goes to the end.",
+      "bn": "একটি আন্তরিক ও সম্পূর্ণ মেসেজ। বিচ্ছেদযোগ্য ক্রিয়া অনুশীলন করুন: prefix (um, an, mit, ein) শেষে যায়।"
+    },
+    "practice": [
+      "separable-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

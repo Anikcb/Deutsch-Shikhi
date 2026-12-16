@@ -1,0 +1,129 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nseit dem 10. Mai habe ich nach Hause nicht Internet. Die Lampe am Router blinkt die ganze Zeit rot. Ich habe den Router neu gestartet und ein anderes Kabel ausprobiert, leider ohne Erfolg. Bitte schicken Sie mir ein Techniker. Muss ich für diese Woche weniger bezahlen?\nMit freundlichen Grüßen\nShahin Alam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the problem, what you tried, a technician, and the price for this week.",
+          "bn": "চারটি বিষয়ই আছে: সমস্যা, কী চেষ্টা করেছেন, টেকনিশিয়ান, আর এই সপ্তাহের দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal, with useful detail about the red light.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক, লাল আলো নিয়ে কাজের তথ্যসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: blinken, ausprobieren, ohne Erfolg.",
+          "bn": "ভালো শব্দ: blinken, ausprobieren, ohne Erfolg।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: zu Hause and nach Hause, kein instead of nicht before nouns and the accusative (einen). The meaning is clear.",
+          "bn": "তিনটি ভুল: zu Hause আর nach Hause, বিশেষ্যের আগে nicht-এর বদলে kein আর অ্যাকুজেটিভ (einen)। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "nach Hause",
+        "corrected": "zu Hause",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "zu Hause means at home (where?); nach Hause is for going home (where to?): zu Hause.",
+          "bn": "zu Hause মানে বাড়িতে (কোথায়?); nach Hause হলো বাড়ি যাওয়া (কোথায় যাচ্ছেন?): zu Hause।"
+        }
+      },
+      {
+        "original": "nicht Internet",
+        "corrected": "kein Internet",
+        "type": "negation",
+        "severity": "error",
+        "explain": {
+          "en": "Before a noun, German says no with kein, not nicht: kein Internet.",
+          "bn": "বিশেষ্যের আগে না বোঝাতে জার্মানে nicht নয়, kein ব্যবহার হয়: kein Internet।"
+        }
+      },
+      {
+        "original": "ein Techniker",
+        "corrected": "einen Techniker",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Techniker is masculine, and in the accusative ein becomes einen: einen Techniker.",
+          "bn": "Techniker পুংলিঙ্গ, আর অ্যাকুজেটিভে ein হয়ে যায় einen: einen Techniker।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nseit dem 10. Mai habe ich zu Hause kein Internet. Die Lampe am Router blinkt die ganze Zeit rot. Ich habe den Router neu gestartet und ein anderes Kabel ausprobiert, leider ohne Erfolg. Bitte schicken Sie mir einen Techniker. Muss ich für diese Woche weniger bezahlen?\nMit freundlichen Grüßen\nShahin Alam",
+    "praise": {
+      "en": "leider ohne Erfolg is a short, elegant way to say it didn't help.",
+      "bn": "leider ohne Erfolg কাজ হয়নি বলার একটি ছোট, সুন্দর উপায়।"
+    },
+    "summary": {
+      "en": "A complete text that does what the task asks. Practise zu Hause and nach Hause, kein instead of nicht before nouns and the accusative (einen).",
+      "bn": "একটি সম্পূর্ণ লেখা, কাজে যা চাওয়া হয়েছে তা করেছে। zu Hause আর nach Hause, বিশেষ্যের আগে nicht-এর বদলে kein আর অ্যাকুজেটিভ (einen) অনুশীলন করুন।"
+    },
+    "practice": [
+      "articles-ein-kein",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-012/07.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

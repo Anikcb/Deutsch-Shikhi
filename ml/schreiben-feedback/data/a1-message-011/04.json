@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\nseit gestern Abend funktioniert die Heizung nicht mehr. Ich habe den Hausmeister angerufen, aber er hat nicht gekommen. Bitte schicken Sie jemanden. Ich bin am Wochenende den ganzen Tag hier.\nMit freundlichen Grüßen\nLaila Ahmed",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the problem, a request, and the weekend.",
+          "bn": "তিনটি বিষয়ই আছে: সমস্যা, অনুরোধ, আর সপ্তাহান্ত।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well connected with aber, and you explain what you already tried.",
+          "bn": "aber দিয়ে সুন্দরভাবে যুক্ত, আর আগে কী চেষ্টা করেছেন তা-ও জানিয়েছেন।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: nicht mehr, Hausmeister, jemanden.",
+          "bn": "ভালো শব্দ: nicht mehr, Hausmeister, jemanden।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Perfekt with the wrong helping verb.",
+          "bn": "ভুল সাহায্যকারী ক্রিয়াসহ একটি Perfekt।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "hat nicht gekommen",
+        "corrected": "ist nicht gekommen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "kommen takes sein in the Perfekt: er ist nicht gekommen.",
+          "bn": "Perfekt-এ kommen-এর সঙ্গে sein: er ist nicht gekommen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Braun,\nseit gestern Abend funktioniert die Heizung nicht mehr. Ich habe den Hausmeister angerufen, aber er ist nicht gekommen. Bitte schicken Sie jemanden. Ich bin am Wochenende den ganzen Tag hier.\nMit freundlichen Grüßen\nLaila Ahmed",
+    "praise": {
+      "en": "Ich habe den Hausmeister angerufen: a correct Perfekt of a separable verb.",
+      "bn": "Ich habe den Hausmeister angerufen: বিচ্ছেদযোগ্য ক্রিয়ার একটি সঠিক Perfekt।"
+    },
+    "summary": {
+      "en": "A strong message. Learn the sein verbs in the Perfekt: kommen, gehen, fahren, bleiben.",
+      "bn": "একটি জোরালো মেসেজ। Perfekt-এ যেসব ক্রিয়া sein নেয়, শিখে নিন: kommen, gehen, fahren, bleiben।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nes geht mir gut. Ich wohne jetzt in einer WG mit drei Studenten. Mein Zimmer ist klein, aber billig. Ich gehe jeden Tag in die Sprachschule und nachmittags arbeite ich in einem Café. Und wie geht es Ihnen?\nViele Grüße\nSaif",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Flat and daily life are there, but you don't invite Tom.",
+          "bn": "ফ্ল্যাট আর দৈনন্দিন জীবনের কথা আছে, কিন্তু টমকে নিমন্ত্রণ করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well connected with aber and und.",
+          "bn": "aber আর und দিয়ে সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: WG, Sprachschule, nachmittags.",
+          "bn": "ভালো শব্দ: WG, Sprachschule, nachmittags।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie to a friend; the rest is correct.",
+          "bn": "বন্ধুকে একবার Sie বলা; বাকি সব ঠিক।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wie geht es Ihnen",
+        "corrected": "wie geht es dir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Tom is a friend: wie geht es dir?",
+          "bn": "টম বন্ধু: wie geht es dir?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nes geht mir gut. Ich wohne jetzt in einer WG mit drei Studenten. Mein Zimmer ist klein, aber billig. Ich gehe jeden Tag in die Sprachschule und nachmittags arbeite ich in einem Café. Und wie geht es dir?\nViele Grüße\nSaif",
+    "praise": {
+      "en": "in einer WG, in einem Café: both correct Dativ after in.",
+      "bn": "in einer WG, in einem Café: in-এর পরে দুটোই সঠিক Dativ।"
+    },
+    "summary": {
+      "en": "Very good German. Remember all the points: add an invitation like Besuch mich doch mal! And use dir, not Ihnen, with friends.",
+      "bn": "খুব ভালো জার্মান। সব বিষয় মনে রাখুন: Besuch mich doch mal!-এর মতো একটি নিমন্ত্রণ যোগ করুন। আর বন্ধুদের সঙ্গে Ihnen নয়, dir।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

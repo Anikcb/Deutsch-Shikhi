@@ -1,0 +1,32 @@
+{
+  "id": "a2-email-001",
+  "level": "A2",
+  "kind": "email",
+  "register": "formal",
+  "situation": {
+    "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+    "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+    "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Fragen Sie, wann der Kurs beginnt.",
+      "en": "Ask when the course starts.",
+      "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Fragen Sie nach dem Preis.",
+      "en": "Ask about the price.",
+      "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+      "en": "Ask whether there is also an evening course.",
+      "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

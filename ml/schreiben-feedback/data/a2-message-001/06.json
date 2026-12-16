@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Julia,\ngute Besserung! Wenn du brauchst etwas, ruf mich an. Ich habe viel Zeit in die Woche. Ich kann auch zwei Buch für dich aus der Bibliothek holen. Kann ich dich besuchen?\nTschüss\nAsif",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and kind.",
+          "bn": "পরিষ্কার ও দয়ালু।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anrufen, Bibliothek, holen.",
+          "bn": "ভালো শব্দ: anrufen, Bibliothek, holen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes; the meaning is always clear.",
+          "bn": "তিনটি ভুল; অর্থ সবসময় পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wenn du brauchst etwas",
+        "corrected": "Wenn du etwas brauchst",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "wenn works like weil and dass: the verb goes to the end.",
+          "bn": "wenn-ও weil আর dass-এর মতো: ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "in die Woche",
+        "corrected": "in der Woche",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "in for a time takes the Dativ: in der Woche.",
+          "bn": "সময় বোঝাতে in-এর পরে Dativ: in der Woche।"
+        }
+      },
+      {
+        "original": "zwei Buch",
+        "corrected": "zwei Bücher",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "das Buch, die Bücher: with an umlaut and -er.",
+          "bn": "das Buch, die Bücher: umlaut আর -er দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Julia,\ngute Besserung! Wenn du etwas brauchst, ruf mich an. Ich habe viel Zeit in der Woche. Ich kann auch zwei Bücher für dich aus der Bibliothek holen. Kann ich dich besuchen?\nTschüss\nAsif",
+    "praise": {
+      "en": "ruf mich an: a correct du imperative of a separable verb.",
+      "bn": "ruf mich an: বিচ্ছেদযোগ্য ক্রিয়ার সঠিক du-আদেশবাচক রূপ।"
+    },
+    "summary": {
+      "en": "A helpful message. First, the verb at the end after wenn, weil and dass.",
+      "bn": "একটি উপকারী মেসেজ। প্রথমে wenn, weil আর dass-এর পরে ক্রিয়া শেষে বসান।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

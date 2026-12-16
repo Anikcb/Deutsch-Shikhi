@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\ndanke für deine Frage! Meine Wohnung in Leipzig ist klein, aber gemütlich. Jeden Tag gehe ich zum Deutschkurs und danach koche ich. Besuchst du mich im Mai?\nViele Grüße\nShimul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your flat (small but cosy), your day (course, cooking) and an invitation for May.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার ফ্ল্যাট (ছোট কিন্তু আরামদায়ক), দিনের কাজ (কোর্স, রান্না) আর মে মাসের নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order, linked with aber, und and danach.",
+          "bn": "পরিষ্কার ক্রম, aber, und আর danach দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: gemütlich, Deutschkurs, besuchen.",
+          "bn": "ভালো শব্দ: gemütlich, Deutschkurs, besuchen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Tom,\ndanke für deine Frage! Meine Wohnung in Leipzig ist klein, aber gemütlich. Jeden Tag gehe ich zum Deutschkurs und danach koche ich. Besuchst du mich im Mai?\nViele Grüße\nShimul",
+    "praise": {
+      "en": "Jeden Tag gehe ich and danach koche ich: the verb is correctly second both times.",
+      "bn": "Jeden Tag gehe ich আর danach koche ich: দুবারই ক্রিয়া ঠিকভাবে দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A complete and correct message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

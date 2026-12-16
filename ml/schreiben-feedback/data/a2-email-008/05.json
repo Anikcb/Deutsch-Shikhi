@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrter Herr Fischer,\nich möchte Sie um Urlaub bitten, vom 18. Dezember bis 2. Januar. Ich möchte nach Bangladesch fliegen, weil meine Großmutter 90 Jahre alt wird. In dieser Zeit kann mich Frau Klein verraten, sie kennt meine Projekte gut.\nMit freundlichen Grüßen\nSaima",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The dates and the reason are there; who covers your work uses the wrong verb.",
+          "bn": "তারিখ আর কারণ আছে; আপনার কাজ কে করবে তা ভুল ক্রিয়ায় বলা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and well built.",
+          "bn": "ভদ্র ও সুন্দরভাবে গড়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong verb with an alarming meaning.",
+          "bn": "ভীতিকর অর্থসহ একটি ভুল ক্রিয়া।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "verraten means to betray, so your boss will be confused or worried.",
+          "bn": "verraten মানে বিশ্বাসঘাতকতা করা, তাই আপনার বস বিভ্রান্ত বা চিন্তিত হবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "verraten",
+        "corrected": "vertreten",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "vertreten means to stand in for someone; verraten means to betray.",
+          "bn": "vertreten মানে কারও হয়ে কাজ করা; verraten মানে বিশ্বাসঘাতকতা করা।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Fischer,\nich möchte Sie um Urlaub bitten, vom 18. Dezember bis 2. Januar. Ich möchte nach Bangladesch fliegen, weil meine Großmutter 90 Jahre alt wird. In dieser Zeit kann mich Frau Klein vertreten, sie kennt meine Projekte gut.\nMit freundlichen Grüßen\nSaima",
+    "praise": {
+      "en": "weil meine Großmutter 90 Jahre alt wird: verb at the end and the right use of werden.",
+      "bn": "weil meine Großmutter 90 Jahre alt wird: ক্রিয়া শেষে আর werden-এর সঠিক ব্যবহার।"
+    },
+    "summary": {
+      "en": "A strong email. Learn vertreten (stand in) carefully; it is a key word at work.",
+      "bn": "একটি জোরালো ইমেইল। vertreten (কারও হয়ে কাজ করা) শব্দটি ভালো করে শিখুন; কর্মক্ষেত্রে এটি গুরুত্বপূর্ণ।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

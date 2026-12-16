@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe eine gute Nachricht: Ich arbeite jetzt in ein großes Hotel an der Rezeption. Am Samstag mache ich eine kleine Party. Kommst du?\nLiebe Grüße\nRoni",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The job and the invitation are there, but not why you are happy.",
+          "bn": "চাকরি আর নিমন্ত্রণ আছে, কিন্তু কেন খুশি তা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Nachricht, Rezeption.",
+          "bn": "ভালো শব্দ: Nachricht, Rezeption।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Dativ with an adjective; the meaning is clear.",
+          "bn": "বিশেষণসহ একটি Dativ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in ein großes Hotel",
+        "corrected": "in einem großen Hotel",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "in for where you work takes the Dativ: in einem großen Hotel (the adjective ends in -en).",
+          "bn": "কোথায় কাজ করেন বোঝাতে in-এর পরে Dativ: in einem großen Hotel (বিশেষণের শেষে -en)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich habe eine gute Nachricht: Ich arbeite jetzt in einem großen Hotel an der Rezeption. Am Samstag mache ich eine kleine Party. Kommst du?\nLiebe Grüße\nRoni",
+    "praise": {
+      "en": "Ich habe eine gute Nachricht is a great way to start.",
+      "bn": "Ich habe eine gute Nachricht শুরু করার দারুণ উপায়।"
+    },
+    "summary": {
+      "en": "Add why you are happy (…, weil die Arbeit Spaß macht), and practise in + Dativ for places.",
+      "bn": "কেন খুশি তা যোগ করুন (…, weil die Arbeit Spaß macht), আর জায়গার জন্য in + Dativ অনুশীলন করুন।"
+    },
+    "practice": [
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

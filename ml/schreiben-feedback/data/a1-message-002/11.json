@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Becker, ich bin krank. Morgen komme ich nicht. Viele Grüße, Robin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Too short: 13 words, the task asks for at least 20. You don't ask for the homework.",
+          "bn": "খুব ছোট: ১৩টি শব্দ, কাজটি অন্তত ২০টি চায়। হোমওয়ার্ক চাননি।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Opening and closing are right, but there is very little to connect.",
+          "bn": "শুরু আর শেষ ঠিক আছে, কিন্তু যুক্ত করার মতো খুব কমই আছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Correct but very basic words; there is little to judge.",
+          "bn": "সঠিক কিন্তু খুবই সাধারণ শব্দ; মূল্যায়ন করার মতো কম আছে।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. Morgen komme ich has the verb correctly in second place.",
+          "bn": "কোনো ভুল নেই। Morgen komme ich-এ ক্রিয়া ঠিকভাবেই দ্বিতীয় স্থানে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Frau Becker, ich bin krank. Morgen komme ich nicht. Viele Grüße, Robin",
+    "praise": {
+      "en": "Morgen komme ich nicht is correct word order.",
+      "bn": "Morgen komme ich nicht বাক্যক্রম ঠিক।"
+    },
+    "summary": {
+      "en": "What you wrote is correct, but too little. Add a sentence like Können Sie mir bitte die Hausaufgaben schicken?",
+      "bn": "যা লিখেছেন তা ঠিক, কিন্তু খুব কম। Können Sie mir bitte die Hausaufgaben schicken?-এর মতো একটি বাক্য যোগ করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

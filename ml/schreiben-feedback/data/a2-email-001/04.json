@@ -1,0 +1,132 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo,\nich habe deine Anzeige gelesen. Ich will Deutsch lernen, weil ich in Deutschland eine Arbeit suche. Wann beginnt die Kurs? Was kostet er? Gibt es auch Abendkurse? Ich habe nur am Abend Zeit.\nTschüss\nRumon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but Hallo and Tschüss don't fit an email to a school.",
+          "bn": "পরিষ্কার, কিন্তু কোনো প্রতিষ্ঠানে ইমেইলে Hallo আর Tschüss মানায় না।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Anzeige, Abendkurse.",
+          "bn": "ভালো শব্দ: Anzeige, Abendkurse।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Register and one article; the meaning is clear.",
+          "bn": "register আর একটি আর্টিকেল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "deine Anzeige",
+        "corrected": "Ihre Anzeige",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "A school gets Sie: Ihre Anzeige.",
+          "bn": "প্রতিষ্ঠানকে Sie: Ihre Anzeige।"
+        }
+      },
+      {
+        "original": "die Kurs",
+        "corrected": "der Kurs",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Kurs is masculine: der Kurs (and later you correctly write er).",
+          "bn": "Kurs পুংলিঙ্গ: der Kurs (পরে আপনি ঠিকই er লিখেছেন)।"
+        }
+      },
+      {
+        "original": "Tschüss",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "A formal email ends with Mit freundlichen Grüßen.",
+          "bn": "আনুষ্ঠানিক ইমেইল শেষ হয় Mit freundlichen Grüßen দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige gelesen. Ich will Deutsch lernen, weil ich in Deutschland eine Arbeit suche. Wann beginnt der Kurs? Was kostet er? Gibt es auch Abendkurse? Ich habe nur am Abend Zeit.\nMit freundlichen Grüßen\nRumon",
+    "praise": {
+      "en": "weil ich in Deutschland eine Arbeit suche: verb at the end, correct.",
+      "bn": "weil ich in Deutschland eine Arbeit suche: ক্রিয়া শেষে, সঠিক।"
+    },
+    "summary": {
+      "en": "The content is complete. First, use the formal frame: Sehr geehrte Damen und Herren, Ihre, Mit freundlichen Grüßen.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ। প্রথমে আনুষ্ঠানিক কাঠামো ব্যবহার করুন: Sehr geehrte Damen und Herren, Ihre, Mit freundlichen Grüßen।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

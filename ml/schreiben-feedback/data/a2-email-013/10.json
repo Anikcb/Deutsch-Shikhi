@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\nmein Lieblingsfest ist Eid al-Fitr. Man feiert es am Ende des Ramadans. Am Morgen ziehen wir neue Kleider an und gehen zum Gebet. Dann besuchen wir unsere Verwandte. Meine Mutter hat zwei Tage lang gekocht und gebackt. Am liebsten esse ich Shemai mit Nüssen.\nLiebe Grüße\nRony",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Eid and when, what you do, and your favourite food.",
+          "bn": "তিনটি বিষয়ই আছে: ঈদ আর কখন, কী করেন, আর প্রিয় খাবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anziehen, Gebet, Nüsse.",
+          "bn": "ভালো শব্দ: anziehen, Gebet, Nüsse।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a plural ending and a past participle. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি বহুবচনের শেষাংশ আর একটি পার্টিসিপল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "unsere Verwandte",
+        "corrected": "unsere Verwandten",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "After unsere in the plural, Verwandte ends in -n: unsere Verwandten.",
+          "bn": "বহুবচনে unsere-এর পরে Verwandte-এর শেষে -n: unsere Verwandten।"
+        }
+      },
+      {
+        "original": "gebackt",
+        "corrected": "gebacken",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "backen is irregular in the Perfekt: gebacken, not gebackt.",
+          "bn": "Perfekt-এ backen অনিয়মিত: gebacken, gebackt নয়।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\nmein Lieblingsfest ist Eid al-Fitr. Man feiert es am Ende des Ramadans. Am Morgen ziehen wir neue Kleider an und gehen zum Gebet. Dann besuchen wir unsere Verwandten. Meine Mutter hat zwei Tage lang gekocht und gebacken. Am liebsten esse ich Shemai mit Nüssen.\nLiebe Grüße\nRony",
+    "praise": {
+      "en": "Am Morgen ziehen wir neue Kleider an is correct: the verb second and an at the end.",
+      "bn": "Am Morgen ziehen wir neue Kleider an ঠিক আছে: ক্রিয়া দ্বিতীয় স্থানে আর an শেষে।"
+    },
+    "summary": {
+      "en": "A complete email. Learn gebacken and the -n in unsere Verwandten.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। gebacken আর unsere Verwandten-এর -n শিখুন।"
+    },
+    "practice": [
+      "perfect-tense",
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

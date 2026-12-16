@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Jan,\ndas ist eine tolle Nachricht! Herzlichen Glückwunsch! Ich komme natürlich zu eurer Hochzeit. Ich freue mich schon sehr auf das Fest und auf das Essen. Wo genau ist die Feier?\nLiebe Grüße\nMaya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Congratulations and yes are there, but nothing about a present or bringing someone.",
+          "bn": "অভিনন্দন আর সম্মতি আছে, কিন্তু উপহার বা কাউকে নিয়ে আসার কথা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and natural.",
+          "bn": "আন্তরিক ও স্বাভাবিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Nachricht, Fest, Feier.",
+          "bn": "ভালো শব্দ: Nachricht, Fest, Feier।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Jan,\ndas ist eine tolle Nachricht! Herzlichen Glückwunsch! Ich komme natürlich zu eurer Hochzeit. Ich freue mich schon sehr auf das Fest und auf das Essen. Wo genau ist die Feier?\nLiebe Grüße\nMaya",
+    "praise": {
+      "en": "Ich freue mich schon sehr auf das Fest: sich freuen auf for something to come, correct.",
+      "bn": "Ich freue mich schon sehr auf das Fest: আসন্ন কিছুর জন্য sich freuen auf, সঠিক।"
+    },
+    "summary": {
+      "en": "Excellent German, but two points are missing: ask what they would like (Was wünscht ihr euch?) and whether you can bring someone.",
+      "bn": "চমৎকার জার্মান, কিন্তু দুটি বিষয় বাদ পড়েছে: তারা কী চায় জিজ্ঞেস করুন (Was wünscht ihr euch?) আর কাউকে আনতে পারবেন কি না।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

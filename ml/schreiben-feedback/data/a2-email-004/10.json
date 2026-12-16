@@ -1,0 +1,118 @@
+{
+  "task": {
+    "id": "a2-email-004",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+      "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+      "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie sich vor.",
+        "en": "Introduce yourself.",
+        "bn": "নিজের পরিচয় দিন।"
+      },
+      {
+        "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+        "en": "Say what experience you have.",
+        "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie arbeiten können.",
+        "en": "Say when you can work.",
+        "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Lohn.",
+        "en": "Ask about the pay.",
+        "bn": "বেতন কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Lang,\nich bin Rupa Saha und komme aus Bangladesch. Ich wohne seit zwei Jahren in Dresden. Ich bin schon in einem Supermarkt gearbeitet. Ich kann gut mit Menschen sprechen. Ich kann in Wochenende von 9 bis 18 Uhr arbeiten. Wie viel ist der Lohn?\nMit freundlichen Grüßen\nRupa Saha",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: who you are, supermarket experience, weekend hours, and the pay.",
+          "bn": "চারটি বিষয়ই আছে: আপনি কে, সুপারমার্কেটের অভিজ্ঞতা, সপ্তাহান্তের সময়, আর বেতন।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but many short sentences start with Ich; linking words would help.",
+          "bn": "পরিষ্কার, কিন্তু অনেক ছোট বাক্য Ich দিয়ে শুরু; সংযোগকারী শব্দ সাহায্য করত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Supermarkt, mit Menschen sprechen, Lohn.",
+          "bn": "ভালো শব্দ: Supermarkt, mit Menschen sprechen, Lohn।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the helping verb in the Perfekt and a preposition. The meaning is clear.",
+          "bn": "দুটি ভুল: Perfekt-এর সহায়ক ক্রিয়া আর একটি অব্যয়। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich bin schon in einem Supermarkt gearbeitet",
+        "corrected": "Ich habe schon in einem Supermarkt gearbeitet",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "arbeiten is not a verb of movement, so the Perfekt uses haben: ich habe gearbeitet.",
+          "bn": "arbeiten গতিবাচক ক্রিয়া নয়, তাই Perfekt-এ haben: ich habe gearbeitet।"
+        }
+      },
+      {
+        "original": "in Wochenende",
+        "corrected": "am Wochenende",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "With Wochenende German uses an: am Wochenende.",
+          "bn": "Wochenende-এর সাথে জার্মানে an ব্যবহার হয়: am Wochenende।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Lang,\nich bin Rupa Saha und komme aus Bangladesch. Ich wohne seit zwei Jahren in Dresden. Ich habe schon in einem Supermarkt gearbeitet. Ich kann gut mit Menschen sprechen. Ich kann am Wochenende von 9 bis 18 Uhr arbeiten. Wie viel ist der Lohn?\nMit freundlichen Grüßen\nRupa Saha",
+    "praise": {
+      "en": "Ich wohne seit zwei Jahren in Dresden is correct: seit with the dative plural -en.",
+      "bn": "Ich wohne seit zwei Jahren in Dresden ঠিক আছে: seit-এর সাথে ডেটিভ বহুবচন -en।"
+    },
+    "summary": {
+      "en": "A complete application. Use haben with arbeiten, and say am Wochenende.",
+      "bn": "একটি সম্পূর্ণ আবেদন। arbeiten-এর সাথে haben ব্যবহার করুন, আর বলুন am Wochenende।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

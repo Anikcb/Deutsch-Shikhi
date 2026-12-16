@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich habe eine neue Stelle! Ab nächstem Monat arbeite ich als Elektriker bei einer Firma. Ich freue mich, weil ich endlich in meinem Beruf arbeiten kann. Feierst du am Samstag mit mir?\nDein Rasel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the job (electrician), why you are happy, and an invitation to celebrate.",
+          "bn": "তিনটি বিষয়ই আছে: চাকরি (ইলেকট্রিশিয়ান), কেন খুশি, আর উদযাপনের নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and happy, linked with weil.",
+          "bn": "পরিষ্কার ও আনন্দময়, weil দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Stelle, Beruf, feiern.",
+          "bn": "ভালো শব্দ: Stelle, Beruf, feiern।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After weil the modal kann is correctly at the very end.",
+          "bn": "কোনো ভুল নেই। weil-এর পরে মোডাল kann ঠিকভাবেই একদম শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Ali,\nich habe eine neue Stelle! Ab nächstem Monat arbeite ich als Elektriker bei einer Firma. Ich freue mich, weil ich endlich in meinem Beruf arbeiten kann. Feierst du am Samstag mit mir?\nDein Rasel",
+    "praise": {
+      "en": "weil ich endlich in meinem Beruf arbeiten kann is correct: arbeiten, then kann last.",
+      "bn": "weil ich endlich in meinem Beruf arbeiten kann ঠিক আছে: arbeiten, তারপর সবার শেষে kann।"
+    },
+    "summary": {
+      "en": "A complete, correct and happy message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও আনন্দময় মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

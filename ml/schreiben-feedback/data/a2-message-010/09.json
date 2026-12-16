@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Meier,\nvielen Dank für Ihre Absage. Am Dienstag habe ich leider eine Prüfung im Deutschkurs. Können wir uns am Freitagvormittag treffen?\nMit freundlichen Grüßen\nKhadija Begum",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and a new time are there. But you thank her for a cancellation, not for the invitation.",
+          "bn": "কারণ আর নতুন সময় আছে। কিন্তু আপনি তাঁকে বাতিলের জন্য ধন্যবাদ দিচ্ছেন, নিমন্ত্রণের জন্য নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Prüfung, sich treffen, Freitagvormittag.",
+          "bn": "ভালো শব্দ: Prüfung, sich treffen, Freitagvormittag।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word changes the meaning.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihre Absage",
+        "corrected": "Ihre Einladung",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "eine Absage is a cancellation or a refusal. Frau Meier invited you: Einladung.",
+          "bn": "eine Absage মানে বাতিল বা প্রত্যাখ্যান। Frau Meier আপনাকে আমন্ত্রণ জানিয়েছেন: Einladung।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Meier,\nvielen Dank für Ihre Einladung. Am Dienstag habe ich leider eine Prüfung im Deutschkurs. Können wir uns am Freitagvormittag treffen?\nMit freundlichen Grüßen\nKhadija Begum",
+    "praise": {
+      "en": "Können wir uns am Freitagvormittag treffen? is correct, with uns.",
+      "bn": "Können wir uns am Freitagvormittag treffen? ঠিক আছে, uns-সহ।"
+    },
+    "summary": {
+      "en": "Correct German, but Absage and Einladung are almost opposites.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু Absage আর Einladung প্রায় বিপরীত শব্দ।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

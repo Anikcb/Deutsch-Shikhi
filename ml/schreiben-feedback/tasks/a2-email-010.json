@@ -1,0 +1,32 @@
+{
+  "id": "a2-email-010",
+  "level": "A2",
+  "kind": "email",
+  "register": "formal",
+  "situation": {
+    "de": "Sie sind neu in Bremen und müssen sich anmelden. Schreiben Sie dem Bürgeramt eine E-Mail.",
+    "en": "You are new in Bremen and need to register your address. Write an email to the citizens' office.",
+    "bn": "আপনি ব্রেমেনে নতুন এসেছেন, ঠিকানা নিবন্ধন (Anmeldung) করতে হবে। নাগরিক অফিসে (Bürgeramt) একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Bitten Sie um einen Termin.",
+      "en": "Ask for an appointment.",
+      "bn": "একটি অ্যাপয়েন্টমেন্ট চান।"
+    },
+    {
+      "de": "Fragen Sie, welche Dokumente Sie brauchen.",
+      "en": "Ask which documents you need.",
+      "bn": "কোন কোন কাগজপত্র লাগবে, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Schreiben Sie, wann Sie Zeit haben.",
+      "en": "Say when you are free.",
+      "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

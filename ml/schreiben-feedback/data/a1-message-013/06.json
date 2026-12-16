@@ -1,0 +1,120 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Zug spät. Komme 10 Uhr. Sorry.",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (6 words). Late and the reason are there; Sorry is not the right apology for a boss.",
+          "bn": "অনেক বেশি ছোট (৬টি শব্দ)। দেরি আর কারণ আছে; বসের কাছে Sorry সঠিক দুঃখপ্রকাশ নয়।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "No greeting or closing, and only notes.",
+          "bn": "কোনো সম্ভাষণ বা সমাপ্তি নেই, শুধু নোট।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Too few words.",
+          "bn": "শব্দ খুবই কম।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Three mistakes in six words.",
+          "bn": "ছয়টি শব্দে তিনটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Zug spät",
+        "corrected": "Mein Zug ist spät",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A sentence needs a subject and a verb: Mein Zug ist spät (better: hat Verspätung).",
+          "bn": "বাক্যে কর্তা আর ক্রিয়া লাগে: Mein Zug ist spät (আরও ভালো: hat Verspätung)।"
+        }
+      },
+      {
+        "original": "Komme 10 Uhr",
+        "corrected": "Ich komme um 10 Uhr",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "German needs ich, and times take um: Ich komme um 10 Uhr.",
+          "bn": "জার্মানে ich লাগে, আর সময়ের আগে um: Ich komme um 10 Uhr।"
+        }
+      },
+      {
+        "original": "Sorry.",
+        "corrected": "Es tut mir leid.",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Sorry is for friends; to your boss write Es tut mir leid.",
+          "bn": "Sorry বন্ধুদের জন্য; বসকে লিখুন Es tut mir leid।"
+        }
+      }
+    ],
+    "correctedText": "Mein Zug ist spät. Ich komme um 10 Uhr. Es tut mir leid.",
+    "praise": {
+      "en": "Your boss knows at once what is happening.",
+      "bn": "আপনার বস সঙ্গে সঙ্গে বুঝবেন কী হচ্ছে।"
+    },
+    "summary": {
+      "en": "Write a short formal message: Sehr geehrte Frau Schneider, full sentences, Es tut mir leid, and Mit freundlichen Grüßen.",
+      "bn": "একটি ছোট আনুষ্ঠানিক মেসেজ লিখুন: Sehr geehrte Frau Schneider, পূর্ণ বাক্য, Es tut mir leid, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

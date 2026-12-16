@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter heißt Lamia, sie ist elf Jahre alt. Sie spielt jeden Tag mit ihrem Bruder Fußball im Park. Können Sie mir sagen, wann ist das Training? Ich möchte auch wissen, wie viel kostet die Mitgliedschaft im Monat.\nMit freundlichen Grüßen\nSohel Rana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Mitgliedschaft, im Monat.",
+          "bn": "ভালো শব্দ: Mitgliedschaft, im Monat।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two indirect questions with the verb in the wrong place.",
+          "bn": "দুটি পরোক্ষ প্রশ্নে ক্রিয়ার জায়গা ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wann ist das Training",
+        "corrected": "wann das Training ist",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Können Sie mir sagen, the question is a side clause: the verb goes to the end.",
+          "bn": "Können Sie mir sagen-এর পরে প্রশ্নটি উপবাক্য: ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "wie viel kostet die Mitgliedschaft im Monat",
+        "corrected": "wie viel die Mitgliedschaft im Monat kostet",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Ich möchte wissen too: … im Monat kostet.",
+          "bn": "Ich möchte wissen-এর পরেও: … im Monat kostet।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter heißt Lamia, sie ist elf Jahre alt. Sie spielt jeden Tag mit ihrem Bruder Fußball im Park. Können Sie mir sagen, wann das Training ist? Ich möchte auch wissen, wie viel die Mitgliedschaft im Monat kostet.\nMit freundlichen Grüßen\nSohel Rana",
+    "praise": {
+      "en": "mit ihrem Bruder: correct Dativ after mit.",
+      "bn": "mit ihrem Bruder: mit-এর পরে সঠিক Dativ।"
+    },
+    "summary": {
+      "en": "A complete email. Practise indirect questions: after Können Sie mir sagen the verb goes last.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। পরোক্ষ প্রশ্ন অনুশীলন করুন: Können Sie mir sagen-এর পরে ক্রিয়া শেষে।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

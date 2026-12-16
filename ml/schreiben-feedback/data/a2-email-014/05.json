@@ -1,0 +1,132 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo TSV Grün,\nmeine Tochter Puja ist 12 und sie liebt Fußball. Sie spielt in der Schule mit die Jungen. Sie möchte jetzt in einem richtigen Verein spielen. Wann habt ihr Training für Mädchen? Und was kostet es pro Monat? Danke!\nViele Grüße\nBiplob",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but too casual for a club you don't know.",
+          "bn": "পরিষ্কার, কিন্তু অচেনা ক্লাবের জন্য বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: richtiger Verein, pro Monat.",
+          "bn": "মানানসই শব্দ: richtiger Verein, pro Monat।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A Dativ article and three register mistakes.",
+          "bn": "একটি Dativ আর্টিকেল আর register-এর তিনটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo TSV Grün,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "For a club you don't know: Sehr geehrte Damen und Herren.",
+          "bn": "অচেনা ক্লাবের জন্য: Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "mit die Jungen",
+        "corrected": "mit den Jungen",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "mit takes the Dativ: mit den Jungen.",
+          "bn": "mit-এর পরে Dativ: mit den Jungen।"
+        }
+      },
+      {
+        "original": "habt ihr",
+        "corrected": "haben Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Use Sie: Wann haben Sie Training für Mädchen?",
+          "bn": "Sie ব্যবহার করুন: Wann haben Sie Training für Mädchen?"
+        }
+      },
+      {
+        "original": "Viele Grüße",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Viele Grüße is not wrong, but Mit freundlichen Grüßen is the usual closing for a club you don't know.",
+          "bn": "Viele Grüße ভুল নয়, তবে অচেনা ক্লাবের জন্য সাধারণ সমাপ্তি হলো Mit freundlichen Grüßen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Puja ist 12 und sie liebt Fußball. Sie spielt in der Schule mit den Jungen. Sie möchte jetzt in einem richtigen Verein spielen. Wann haben Sie Training für Mädchen? Und was kostet es pro Monat? Danke!\nMit freundlichen Grüßen\nBiplob",
+    "praise": {
+      "en": "in einem richtigen Verein: a correct Dativ adjective ending.",
+      "bn": "in einem richtigen Verein: Dativ-এ বিশেষণের সঠিক শেষাংশ।"
+    },
+    "summary": {
+      "en": "The content is complete. First, the formal frame with Sie; then mit + Dativ (mit den Jungen).",
+      "bn": "বিষয়বস্তু সম্পূর্ণ। প্রথমে Sie-সহ আনুষ্ঠানিক কাঠামো; তারপর mit + Dativ (mit den Jungen)।"
+    },
+    "practice": [
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Nina,\nich möchte mit dir nach Berlin fahren. Die Stadt ist groß und spannend, wir können viele Museen besuchen und abends in eine Bar gehen. Ich habe Zeit in August, die ersten zwei Wochen. Fahren wir mit der Zug oder mit dem Auto? Ich mag lange Autofahrten nicht so.\nLiebe Grüße\nMitu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Berlin and why, your free weeks, and train or car.",
+          "bn": "তিনটি বিষয়ই আছে: বার্লিন আর কেন, আপনার খালি সপ্তাহ, আর ট্রেন না গাড়ি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and lively.",
+          "bn": "পরিষ্কার ও প্রাণবন্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: spannend, Museen, Autofahrten.",
+          "bn": "ভালো শব্দ: spannend, Museen, Autofahrten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two small mistakes with articles. The meaning is clear.",
+          "bn": "আর্টিকেল নিয়ে দুটি ছোট ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in August",
+        "corrected": "im August",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "With months you say im (in dem): im August, im Juli.",
+          "bn": "মাসের সাথে বলা হয় im (in dem): im August, im Juli।"
+        }
+      },
+      {
+        "original": "mit der Zug",
+        "corrected": "mit dem Zug",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Zug is masculine (der Zug), and after mit comes the dative: mit dem Zug.",
+          "bn": "Zug পুংলিঙ্গ (der Zug), আর mit-এর পরে ডেটিভ: mit dem Zug।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Nina,\nich möchte mit dir nach Berlin fahren. Die Stadt ist groß und spannend, wir können viele Museen besuchen und abends in eine Bar gehen. Ich habe Zeit im August, die ersten zwei Wochen. Fahren wir mit dem Zug oder mit dem Auto? Ich mag lange Autofahrten nicht so.\nLiebe Grüße\nMitu",
+    "praise": {
+      "en": "abends in eine Bar gehen is correct: in with the accusative for a direction.",
+      "bn": "abends in eine Bar gehen ঠিক আছে: দিক বোঝাতে in-এর সাথে অ্যাকুজেটিভ।"
+    },
+    "summary": {
+      "en": "A complete email. Learn im with months and the dative after mit.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। মাসের সাথে im আর mit-এর পরে ডেটিভ শিখুন।"
+    },
+    "practice": [
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Samir,\nmein Kurs ist in der Volkshochschule in der Goethestraße, dreimal pro Woche am Abend. Der Kurs gefällt mir sehr. Ich vergesse fast alles, was die Lehrerin sagt, weil sie langsam spricht. Nicht so gut ist, dass der Raum sehr warm ist. Mein Tipp: Schau deutsche Filme mit Untertiteln!\nLG\nSujon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well organised, with a clear good and bad side.",
+          "bn": "সুন্দরভাবে সাজানো, ভালো আর খারাপ দিক পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong verb makes your praise sound like a complaint.",
+          "bn": "একটি ভুল ক্রিয়ায় আপনার প্রশংসা অভিযোগের মতো শোনায়।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "vergessen means to forget, so Samir will think the course doesn't work.",
+          "bn": "vergessen মানে ভুলে যাওয়া, তাই সামির ভাববে কোর্সটি কাজের নয়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "vergesse",
+        "corrected": "verstehe",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "vergessen is to forget; to understand is verstehen.",
+          "bn": "vergessen মানে ভুলে যাওয়া; বোঝা হলো verstehen।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Samir,\nmein Kurs ist in der Volkshochschule in der Goethestraße, dreimal pro Woche am Abend. Der Kurs gefällt mir sehr. Ich verstehe fast alles, was die Lehrerin sagt, weil sie langsam spricht. Nicht so gut ist, dass der Raum sehr warm ist. Mein Tipp: Schau deutsche Filme mit Untertiteln!\nLG\nSujon",
+    "praise": {
+      "en": "Nicht so gut ist, dass …: a clever way to start a sentence about a downside.",
+      "bn": "Nicht so gut ist, dass …: খারাপ দিক নিয়ে বাক্য শুরু করার চমৎকার উপায়।"
+    },
+    "summary": {
+      "en": "A strong email. Learn the ver- verbs carefully: verstehen, vergessen, verlieren, verdienen.",
+      "bn": "একটি জোরালো ইমেইল। ver- দিয়ে শুরু হওয়া ক্রিয়াগুলো সাবধানে শিখুন: verstehen, vergessen, verlieren, verdienen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

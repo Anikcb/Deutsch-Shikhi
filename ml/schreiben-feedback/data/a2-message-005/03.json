@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nich habe am Montag einen Termin beim Ausländeramt. Den Termin kann ich nicht verschieben. Kannst du vielleicht meine Schicht übernehmen? Das wäre super!\nLiebe Grüße\nMahi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the request are there, but you don't offer a day in return.",
+          "bn": "কারণ আর অনুরোধ আছে, কিন্তু বদলে কোনো দিন দেওয়ার প্রস্তাব নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good A2 words: verschieben, übernehmen, wäre.",
+          "bn": "A2-এর ভালো শব্দ: verschieben, übernehmen, wäre।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Felix,\nich habe am Montag einen Termin beim Ausländeramt. Den Termin kann ich nicht verschieben. Kannst du vielleicht meine Schicht übernehmen? Das wäre super!\nLiebe Grüße\nMahi",
+    "praise": {
+      "en": "Den Termin kann ich nicht verschieben: starting with the object and keeping the verb second is advanced.",
+      "bn": "Den Termin kann ich nicht verschieben: কর্ম দিয়ে শুরু করে ক্রিয়া দ্বিতীয় স্থানে রাখা উন্নত মানের।"
+    },
+    "summary": {
+      "en": "Excellent German. Make the swap fair: Ich übernehme dafür deine Schicht am Freitag.",
+      "bn": "চমৎকার জার্মান। বদলটা ন্যায্য করুন: Ich übernehme dafür deine Schicht am Freitag।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

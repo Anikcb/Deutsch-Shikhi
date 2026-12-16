@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nherzlichen Glückwunsch zu eurer Hochzeit! Ich freue mich riesig für euch beide. Natürlich komme ich gern im Juni. Habt ihr einen besonderen Wunsch für ein Geschenk? Und darf ich meine Freundin Tania mitbringen? Sie würde euch gern kennenlernen.\nViele liebe Grüße\nRezwan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: congratulations, yes to the invitation, a gift wish, and bringing someone.",
+          "bn": "চারটি বিষয়ই আছে: অভিনন্দন, নিমন্ত্রণে হ্যাঁ, উপহারের ইচ্ছা, আর কাউকে সাথে আনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well ordered.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: riesig, Wunsch, kennenlernen.",
+          "bn": "ভালো শব্দ: riesig, Wunsch, kennenlernen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Lieber Jan,\nherzlichen Glückwunsch zu eurer Hochzeit! Ich freue mich riesig für euch beide. Natürlich komme ich gern im Juni. Habt ihr einen besonderen Wunsch für ein Geschenk? Und darf ich meine Freundin Tania mitbringen? Sie würde euch gern kennenlernen.\nViele liebe Grüße\nRezwan",
+    "praise": {
+      "en": "Und darf ich meine Freundin Tania mitbringen? is correct: the infinitive mitbringen is at the end.",
+      "bn": "Und darf ich meine Freundin Tania mitbringen? ঠিক আছে: ইনফিনিটিভ mitbringen শেষে।"
+    },
+    "summary": {
+      "en": "A complete, correct and warm email. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও আন্তরিক ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

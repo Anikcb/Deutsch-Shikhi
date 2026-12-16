@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Frau Becker,\nich kann morgen leider nicht zum Kurs kommen, weil ich krank bin. Ich habe eine Erkältung. Welche Hausaufgaben haben wir? Ich mache sie zu Hause.\nViele Grüße\nJui",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: sick, not coming tomorrow, and a question about the homework.",
+          "bn": "তিনটি বিষয়ই আছে: অসুস্থ, কাল আসবেন না, আর হোমওয়ার্ক নিয়ে প্রশ্ন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well linked with weil, and the last sentence follows on nicely.",
+          "bn": "weil দিয়ে ভালোভাবে যুক্ত, আর শেষ বাক্যটি সুন্দরভাবে মিলে গেছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Erkältung, Hausaufgaben, zu Hause.",
+          "bn": "ভালো শব্দ: Erkältung, Hausaufgaben, zu Hause।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Frau Becker",
+        "corrected": "Liebe Frau Becker",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but to a teacher Liebe Frau Becker sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে শিক্ষিকাকে Liebe Frau Becker বেশি ভদ্র শোনায়।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Becker,\nich kann morgen leider nicht zum Kurs kommen, weil ich krank bin. Ich habe eine Erkältung. Welche Hausaufgaben haben wir? Ich mache sie zu Hause.\nViele Grüße\nJui",
+    "praise": {
+      "en": "weil ich krank bin is correct: the verb bin is at the end after weil.",
+      "bn": "weil ich krank bin ঠিক আছে: weil-এর পরে ক্রিয়া bin শেষে।"
+    },
+    "summary": {
+      "en": "A correct and complete message. Only the greeting could be a little more polite.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ মেসেজ। শুধু সম্বোধনটি আরেকটু ভদ্র হতে পারত।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

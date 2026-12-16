@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Frau Schneider,\nsorry, mein Zug hat eine Stunde Verspätung. Ich komme um 10 Uhr. Kannst du bitte die Besprechung ohne mich anfangen? Vielen Dank!\nViele Grüße\nTushar",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: you'll come at 10:00, why (the train), and an apology.",
+          "bn": "তিনটি বিষয়ই আছে: ১০টায় আসবেন, কেন (ট্রেন), আর দুঃখপ্রকাশ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and practical.",
+          "bn": "পরিষ্কার ও কাজের।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Verspätung, Besprechung, anfangen.",
+          "bn": "ভালো শব্দ: Verspätung, Besprechung, anfangen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: to your boss you write Sie and a polite apology.",
+          "bn": "দুটি সম্বোধনের ভুল: বসকে Sie আর ভদ্রভাবে দুঃখপ্রকাশ করে লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Frau Schneider",
+        "corrected": "Liebe Frau Schneider",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Liebe Frau Schneider sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Liebe Frau Schneider বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "sorry",
+        "corrected": "entschuldigen Sie bitte",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "sorry is for friends. To your boss write entschuldigen Sie bitte.",
+          "bn": "sorry বন্ধুদের জন্য। বসকে লিখুন entschuldigen Sie bitte।"
+        }
+      },
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Frau Schneider is your boss, so use Sie: Können Sie.",
+          "bn": "Frau Schneider আপনার বস, তাই Sie ব্যবহার করুন: Können Sie।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Schneider,\nentschuldigen Sie bitte, mein Zug hat eine Stunde Verspätung. Ich komme um 10 Uhr. Können Sie bitte die Besprechung ohne mich anfangen? Vielen Dank!\nViele Grüße\nTushar",
+    "praise": {
+      "en": "die Besprechung ohne mich anfangen is correct: ohne takes mich.",
+      "bn": "die Besprechung ohne mich anfangen ঠিক আছে: ohne-এর সাথে mich।"
+    },
+    "summary": {
+      "en": "A complete and useful message. Write to your boss with Sie, including the apology.",
+      "bn": "একটি সম্পূর্ণ ও কাজের মেসেজ। দুঃখপ্রকাশসহ বসকে Sie দিয়ে লিখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

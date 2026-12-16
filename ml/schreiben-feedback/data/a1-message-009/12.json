@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nArif ist krank und kann diese Woche nicht in den Kindergarten kommen. Er hat die Windpocken. Er kommt nächsten Montag wieder, wenn er gesund ist.\nViele Grüße\nLopa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: Arif is sick (chickenpox) and comes back next Monday.",
+          "bn": "দুটি বিষয়ই আছে: Arif অসুস্থ (জলবসন্ত) আর পরের সোমবার ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a condition joined by wenn.",
+          "bn": "পরিষ্কার, wenn দিয়ে একটি শর্ত যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Kindergarten, Windpocken, gesund.",
+          "bn": "ভালো শব্দ: Kindergarten, Windpocken, gesund।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wenn er gesund ist",
+        "corrected": "wenn er wieder gesund ist",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct; adding wieder (again) makes it clear that he is getting better.",
+          "bn": "সঠিক; wieder (আবার) যোগ করলে বোঝা যায় যে সে সুস্থ হয়ে উঠছে।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif ist krank und kann diese Woche nicht in den Kindergarten kommen. Er hat die Windpocken. Er kommt nächsten Montag wieder, wenn er wieder gesund ist.\nViele Grüße\nLopa",
+    "praise": {
+      "en": "wenn er gesund ist is correct: after wenn the verb goes to the end.",
+      "bn": "wenn er gesund ist ঠিক আছে: wenn-এর পরে ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "A correct and complete message. The only note is one small, natural word.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ মেসেজ। মন্তব্য শুধু একটি ছোট, স্বাভাবিক শব্দ নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

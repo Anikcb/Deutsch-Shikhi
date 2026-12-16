@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\ntoll, dass du kommst! Wann kommst du in Berlin an? Ich hole dich ab. Wir gehen zusammen zum Brandenburger Tor und essen am Abend bei meinen Freunden.\nBis bald\nRafiq",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you ask when he arrives and say what you'll do together.",
+          "bn": "দুটি বিষয়ই আছে: কখন পৌঁছাবে জিজ্ঞেস করেছেন আর একসাথে কী করবেন তা বলেছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and warm.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ankommen, abholen, zusammen.",
+          "bn": "ভালো শব্দ: ankommen, abholen, zusammen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Karim,\ntoll, dass du kommst! Wann kommst du in Berlin an? Ich hole dich ab. Wir gehen zusammen zum Brandenburger Tor und essen am Abend bei meinen Freunden.\nBis bald\nRafiq",
+    "praise": {
+      "en": "bei meinen Freunden is correct: bei takes the dative, and the plural adds -n.",
+      "bn": "bei meinen Freunden ঠিক আছে: bei-এর পরে ডেটিভ, আর বহুবচনে -n যোগ হয়।"
+    },
+    "summary": {
+      "en": "A complete and correct message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

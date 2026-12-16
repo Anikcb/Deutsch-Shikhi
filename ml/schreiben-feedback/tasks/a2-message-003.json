@@ -1,0 +1,32 @@
+{
+  "id": "a2-message-003",
+  "level": "A2",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+    "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+    "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, was Sie gemacht haben.",
+      "en": "Say what you did.",
+      "bn": "কী কী করেছেন, তা লিখুন।"
+    },
+    {
+      "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+      "en": "Say what you liked best.",
+      "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+    },
+    {
+      "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+      "en": "Suggest going there together next time.",
+      "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

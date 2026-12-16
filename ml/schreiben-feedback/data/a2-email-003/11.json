@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe ein Problem mit meiner Bestellung. Die Jacke ist leider zu klein, ich kann die Arme nicht richtig bewegen. Kann ich sie umtauschen? Oder bekomme ich mein Geld zurück?\nMit freundlichen Grüßen\nAshik",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The problem and the exchange are there, but you give no details of what you ordered (colour, size, order number). The email is also a little short.",
+          "bn": "সমস্যা আর বদলের কথা আছে, কিন্তু কী অর্ডার করেছেন তার কোনো বিবরণ নেই (রং, সাইজ, অর্ডার নম্বর)। ইমেইলটি একটু ছোটও।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bestellung, bewegen, umtauschen.",
+          "bn": "ভালো শব্দ: Bestellung, bewegen, umtauschen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe ein Problem mit meiner Bestellung. Die Jacke ist leider zu klein, ich kann die Arme nicht richtig bewegen. Kann ich sie umtauschen? Oder bekomme ich mein Geld zurück?\nMit freundlichen Grüßen\nAshik",
+    "praise": {
+      "en": "ich kann die Arme nicht richtig bewegen describes the problem clearly and correctly.",
+      "bn": "ich kann die Arme nicht richtig bewegen সমস্যাটি পরিষ্কার ও নির্ভুলভাবে বর্ণনা করে।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add what you ordered, for example Ich habe am 5. Mai eine graue Jacke in Größe M bestellt.",
+      "bn": "সবকিছু ঠিক আছে। কী অর্ডার করেছেন তা যোগ করুন, যেমন Ich habe am 5. Mai eine graue Jacke in Größe M bestellt।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

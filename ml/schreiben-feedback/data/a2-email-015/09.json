@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-015",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Frühling eine A2-Prüfung machen. Schreiben Sie Ihrer Kursleiterin, Frau Werner, eine E-Mail.",
+      "en": "You want to take an A2 exam in spring. Write an email to your course teacher, Frau Werner.",
+      "bn": "আপনি বসন্তে একটি A2 পরীক্ষা দিতে চান। আপনার কোর্সের শিক্ষিকা ফ্রাউ ভের্নারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie die Prüfung machen möchten.",
+        "en": "Say why you want to take the exam.",
+        "bn": "কেন পরীক্ষাটি দিতে চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Ihr Deutsch schon gut genug ist.",
+        "en": "Ask whether your German is good enough yet.",
+        "bn": "আপনার জার্মান যথেষ্ট ভালো হয়েছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bitten Sie um Tipps zum Üben.",
+        "en": "Ask for tips on practising.",
+        "bn": "অনুশীলনের জন্য পরামর্শ চান।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen. Meine Firma bezahlt mir danach einen Deutschkurs für den Beruf. Was meinen Sie: Ist mein Deutsch schon schlecht genug für die Prüfung? Können Sie mir auch sagen, was ich jeden Tag üben soll?\nMit freundlichen Grüßen\nMamun",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the tips are there. But you ask whether your German is bad enough, not good enough.",
+          "bn": "কারণ আর পরামর্শ আছে। কিন্তু আপনি জিজ্ঞেস করেছেন আপনার জার্মান যথেষ্ট খারাপ কি না, ভালো কি না নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Firma, Beruf, üben.",
+          "bn": "ভালো শব্দ: Firma, Beruf, üben।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one adjective says the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি বিশেষণ উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "schlecht genug",
+        "corrected": "gut genug",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "schlecht means bad. You want to know if your German is good enough: gut genug.",
+          "bn": "schlecht মানে খারাপ। আপনি জানতে চান আপনার জার্মান যথেষ্ট ভালো কি না: gut genug।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen. Meine Firma bezahlt mir danach einen Deutschkurs für den Beruf. Was meinen Sie: Ist mein Deutsch schon gut genug für die Prüfung? Können Sie mir auch sagen, was ich jeden Tag üben soll?\nMit freundlichen Grüßen\nMamun",
+    "praise": {
+      "en": "was ich jeden Tag üben soll is a correct indirect question: soll at the end.",
+      "bn": "was ich jeden Tag üben soll একটি নির্ভুল পরোক্ষ প্রশ্ন: soll শেষে।"
+    },
+    "summary": {
+      "en": "Correct German, but check gut and schlecht: the question means the opposite.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু gut আর schlecht মিলিয়ে নিন: প্রশ্নটার অর্থ উল্টো হয়ে গেছে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

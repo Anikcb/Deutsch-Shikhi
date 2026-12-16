@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\ndanke für deine Nachricht. Meine Wohnung ist schön und groß. Jeden Tag ich gehe zur Arbeit. Am Abend ich koche und ich sehe fern. Kommst du mich besuchen?\nLiebe Grüße\nRaju",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A friendly reply in a sensible order.",
+          "bn": "যুক্তিসংগত ক্রমে একটি আন্তরিক উত্তর।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good everyday words: fernsehen, zur Arbeit.",
+          "bn": "দৈনন্দিন ভালো শব্দ: fernsehen, zur Arbeit।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two word-order mistakes; the meaning is clear.",
+          "bn": "শব্দক্রমের দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Jeden Tag ich gehe",
+        "corrected": "Jeden Tag gehe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Jeden Tag is in first place, so the verb gehe comes second.",
+          "bn": "Jeden Tag প্রথম স্থানে, তাই ক্রিয়া gehe দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "Am Abend ich koche",
+        "corrected": "Am Abend koche ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Same rule: after Am Abend comes the verb, then ich.",
+          "bn": "একই নিয়ম: Am Abend-এর পরে ক্রিয়া, তারপর ich।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\ndanke für deine Nachricht. Meine Wohnung ist schön und groß. Jeden Tag gehe ich zur Arbeit. Am Abend koche ich und ich sehe fern. Kommst du mich besuchen?\nLiebe Grüße\nRaju",
+    "praise": {
+      "en": "ich sehe fern: the separable verb fernsehen is split correctly.",
+      "bn": "ich sehe fern: বিচ্ছেদযোগ্য ক্রিয়া fernsehen ঠিকভাবে আলাদা করা।"
+    },
+    "summary": {
+      "en": "A friendly reply. One rule to practise: when a sentence starts with a time (Jeden Tag, Am Abend), the verb comes next.",
+      "bn": "একটি আন্তরিক উত্তর। একটি নিয়ম অনুশীলন করুন: বাক্য সময় দিয়ে শুরু হলে (Jeden Tag, Am Abend) তার পরেই ক্রিয়া।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

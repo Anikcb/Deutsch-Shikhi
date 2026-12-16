@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nleider funktioniert mein Internet seit einer Woche nicht mehr. Das WLAN-Signal ist da, aber keine Webseite öffnet sich. Ich habe alle Kabel geprüft und den Router neu gestartet. Können Sie bitte einen Techniker zu mir schicken? Ich bin jeden Vormittag zu Hause.\nMit freundlichen Grüßen\nShapla Das",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Three of four points: the problem, what you tried and a technician, but you don't ask about paying less.",
+          "bn": "চারটির মধ্যে তিনটি বিষয় আছে: সমস্যা, কী চেষ্টা করেছেন আর টেকনিশিয়ান, কিন্তু কম টাকা দেওয়ার কথা জিজ্ঞেস করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: WLAN-Signal, sich öffnen, prüfen.",
+          "bn": "ভালো শব্দ: WLAN-Signal, sich öffnen, prüfen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nleider funktioniert mein Internet seit einer Woche nicht mehr. Das WLAN-Signal ist da, aber keine Webseite öffnet sich. Ich habe alle Kabel geprüft und den Router neu gestartet. Können Sie bitte einen Techniker zu mir schicken? Ich bin jeden Vormittag zu Hause.\nMit freundlichen Grüßen\nShapla Das",
+    "praise": {
+      "en": "Das WLAN-Signal ist da, aber keine Webseite öffnet sich describes the problem exactly.",
+      "bn": "Das WLAN-Signal ist da, aber keine Webseite öffnet sich সমস্যাটি একদম ঠিকভাবে বর্ণনা করে।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add the last question, for example Muss ich für diese Woche weniger bezahlen?",
+      "bn": "সবকিছু ঠিক আছে। শেষ প্রশ্নটি যোগ করুন, যেমন Muss ich für diese Woche weniger bezahlen?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

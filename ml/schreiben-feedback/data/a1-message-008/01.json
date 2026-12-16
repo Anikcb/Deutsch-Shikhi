@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nmir geht es gut in Leipzig! Meine Wohnung ist klein, aber hell und ruhig. Jeden Morgen fahre ich mit der Straßenbahn zur Arbeit, und abends lerne ich Deutsch. Besuch mich doch im Mai!\nViele Grüße\nDipu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the flat, your day, and an invitation for May.",
+          "bn": "তিনটি বিষয়ই আছে: ফ্ল্যাট, আপনার দিন, আর মে মাসের নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and well connected with aber and und.",
+          "bn": "প্রাণবন্ত, aber আর und দিয়ে সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich for A1: hell, ruhig, Straßenbahn, abends.",
+          "bn": "A1-এর জন্য সমৃদ্ধ: hell, ruhig, Straßenbahn, abends।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Tom,\nmir geht es gut in Leipzig! Meine Wohnung ist klein, aber hell und ruhig. Jeden Morgen fahre ich mit der Straßenbahn zur Arbeit, und abends lerne ich Deutsch. Besuch mich doch im Mai!\nViele Grüße\nDipu",
+    "praise": {
+      "en": "Jeden Morgen fahre ich … and abends lerne ich: the verb stays second every time.",
+      "bn": "Jeden Morgen fahre ich … আর abends lerne ich: প্রতিবার ক্রিয়া দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "An excellent reply. Besuch mich doch! sounds very natural; you are ready for A2 topics.",
+      "bn": "চমৎকার উত্তর। Besuch mich doch! খুব স্বাভাবিক শোনায়; আপনি A2-এর বিষয়গুলোর জন্য প্রস্তুত।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

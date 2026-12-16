@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-006",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+      "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+      "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo die Party ist.",
+        "en": "Say when and where the party is.",
+        "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob sie kommt.",
+        "en": "Ask whether she is coming.",
+        "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was sie mitbringen kann.",
+        "en": "Say what she can bring.",
+        "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Sara,\nich lade dich zu meiner Geburtstagsparty ein! Sie ist am Samstag um 19 Uhr am Abend in meiner Wohnung. Kommst du? Bring bitte deine Gitarre mit.\nLiebe Grüße\nRupa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Saturday at 19:00 in your flat, the question, and the guitar.",
+          "bn": "তিনটি বিষয়ই আছে: শনিবার ১৯টায় আপনার ফ্ল্যাটে, প্রশ্নটি, আর গিটার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: einladen, Geburtstagsparty, Gitarre.",
+          "bn": "ভালো শব্দ: einladen, Geburtstagsparty, Gitarre।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "um 19 Uhr am Abend",
+        "corrected": "um 19 Uhr",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but 19 Uhr is already evening, so am Abend is not needed.",
+          "bn": "সঠিক, তবে 19 Uhr এমনিতেই সন্ধ্যা, তাই am Abend লাগে না।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sara,\nich lade dich zu meiner Geburtstagsparty ein! Sie ist am Samstag um 19 Uhr in meiner Wohnung. Kommst du? Bring bitte deine Gitarre mit.\nLiebe Grüße\nRupa",
+    "praise": {
+      "en": "in meiner Wohnung is correct: in with the dative for a place.",
+      "bn": "in meiner Wohnung ঠিক আছে: জায়গা বোঝাতে in-এর পরে ডেটিভ।"
+    },
+    "summary": {
+      "en": "A correct and complete invitation. The only note is a few extra words.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ নিমন্ত্রণ। মন্তব্য শুধু কয়েকটি বাড়তি শব্দ নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

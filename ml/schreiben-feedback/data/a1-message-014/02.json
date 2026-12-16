@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nwann ankommst du in Berlin? Ich abhole dich vom Flughafen. Wir besuchen zusammen das Museum und wir essen Döner. Das wird toll!\nDeine Schwester\nNipa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points are there.",
+          "bn": "দুটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and cheerful.",
+          "bn": "পরিষ্কার ও প্রফুল্ল।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Flughafen, Museum, Das wird toll!",
+          "bn": "ভালো শব্দ: Flughafen, Museum, Das wird toll!"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two separable-verb mistakes; the meaning is clear.",
+          "bn": "বিচ্ছেদযোগ্য ক্রিয়ার দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wann ankommst du in Berlin?",
+        "corrected": "wann kommst du in Berlin an?",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "ankommen is separable: kommst comes after wann, and an goes to the end.",
+          "bn": "ankommen বিচ্ছেদযোগ্য: wann-এর পরে kommst, আর an যায় শেষে।"
+        }
+      },
+      {
+        "original": "Ich abhole dich vom Flughafen",
+        "corrected": "Ich hole dich vom Flughafen ab",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "abholen is separable too: Ich hole dich … ab.",
+          "bn": "abholen-ও বিচ্ছেদযোগ্য: Ich hole dich … ab।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nwann kommst du in Berlin an? Ich hole dich vom Flughafen ab. Wir besuchen zusammen das Museum und wir essen Döner. Das wird toll!\nDeine Schwester\nNipa",
+    "praise": {
+      "en": "Das wird toll! is a natural, happy ending.",
+      "bn": "Das wird toll! একটি স্বাভাবিক ও আনন্দের সমাপ্তি।"
+    },
+    "summary": {
+      "en": "A warm message. Practise separable verbs: ankommen, abholen, mitkommen; the prefix goes to the end.",
+      "bn": "একটি আন্তরিক মেসেজ। বিচ্ছেদযোগ্য ক্রিয়া অনুশীলন করুন: ankommen, abholen, mitkommen; prefix শেষে যায়।"
+    },
+    "practice": [
+      "separable-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

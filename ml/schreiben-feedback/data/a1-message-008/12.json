@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nmeine Wohnung ist alt, aber groß. Ich aufstehe jeden Tag um 7 Uhr. Dann ich frühstücke und gehe zum Kurs. Du kannst gern im Juni kommen!\nLiebe Grüße\nKeya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your flat, your day and an invitation for June.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার ফ্ল্যাট, দিনের কাজ আর জুন মাসের নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order through the day.",
+          "bn": "দিনের ক্রম অনুযায়ী পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: aufstehen, frühstücken, Kurs.",
+          "bn": "ভালো শব্দ: aufstehen, frühstücken, Kurs।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a separable verb and the verb position after Dann. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি বিচ্ছেদযোগ্য ক্রিয়া আর Dann-এর পরে ক্রিয়ার জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich aufstehe jeden Tag um 7 Uhr",
+        "corrected": "Ich stehe jeden Tag um 7 Uhr auf",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "aufstehen is a separable verb: stehe goes in second place and auf goes to the end.",
+          "bn": "aufstehen একটি বিচ্ছেদযোগ্য ক্রিয়া: stehe বসে দ্বিতীয় স্থানে, আর auf যায় শেষে।"
+        }
+      },
+      {
+        "original": "Dann ich frühstücke",
+        "corrected": "Dann frühstücke ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Dann comes the verb, then the subject: Dann frühstücke ich. frühstücken is not separable.",
+          "bn": "Dann-এর পরে ক্রিয়া, তারপর কর্তা: Dann frühstücke ich। frühstücken বিচ্ছেদযোগ্য নয়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nmeine Wohnung ist alt, aber groß. Ich stehe jeden Tag um 7 Uhr auf. Dann frühstücke ich und gehe zum Kurs. Du kannst gern im Juni kommen!\nLiebe Grüße\nKeya",
+    "praise": {
+      "en": "Du kannst gern im Juni kommen! is a correct and friendly invitation.",
+      "bn": "Du kannst gern im Juni kommen! একটি নির্ভুল ও বন্ধুসুলভ নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "A complete message. Practise separable verbs like aufstehen and the verb in second place.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। aufstehen-এর মতো বিচ্ছেদযোগ্য ক্রিয়া আর দ্বিতীয় স্থানে ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "separable-verbs",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

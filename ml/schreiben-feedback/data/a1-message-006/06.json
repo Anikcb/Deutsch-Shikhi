@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-006",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+      "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+      "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo die Party ist.",
+        "en": "Say when and where the party is.",
+        "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob sie kommt.",
+        "en": "Ask whether she is coming.",
+        "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was sie mitbringen kann.",
+        "en": "Say what she can bring.",
+        "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sara, Party Samstag bei mir. Kommst du?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). The day and place are there but no time, and nothing about what to bring.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। দিন আর জায়গা আছে, কিন্তু সময় নেই, আর কী আনতে হবে তা-ও নেই।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "No greeting or closing, and the first sentence is only notes.",
+          "bn": "কোনো সম্ভাষণ বা সমাপ্তি নেই, আর প্রথম বাক্যটি শুধু নোটের মতো।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Too few words to say much.",
+          "bn": "কিছু বলার জন্য শব্দ খুবই কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One missing word; the meaning is clear.",
+          "bn": "একটি শব্দ বাদ পড়েছে; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Party Samstag",
+        "corrected": "Party am Samstag",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "Days need am: am Samstag. A full sentence would be: Ich mache am Samstag eine Party.",
+          "bn": "দিনের আগে am লাগে: am Samstag। পুরো বাক্যটি হবে: Ich mache am Samstag eine Party।"
+        }
+      }
+    ],
+    "correctedText": "Sara, Party am Samstag bei mir. Kommst du?",
+    "praise": {
+      "en": "Kommst du? is a correct question.",
+      "bn": "Kommst du? একটি সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in full sentences: Hallo Sara, a time (um 19 Uhr), what she can bring, and Viele Grüße.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Hallo Sara, একটি সময় (um 19 Uhr), সে কী আনতে পারে, আর Viele Grüße।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

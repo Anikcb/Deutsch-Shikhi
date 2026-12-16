@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nich arbeite jetzt als Busfahrer bei der BVG. Ich freue mir, weil die Arbeit sicher ist und ich gut verdiene. Wir feiern am Samstag in mein Wohnung. Kommst du?\nGruß\nShipon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the job (bus driver), why you are happy, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: চাকরি (বাসচালক), কেন খুশি, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with two reasons after weil.",
+          "bn": "পরিষ্কার, weil-এর পরে দুটি কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Busfahrer, sicher, verdienen.",
+          "bn": "ভালো শব্দ: Busfahrer, sicher, verdienen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a reflexive pronoun and a two-way preposition. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি আত্মবাচক সর্বনাম আর একটি দ্বিমুখী অব্যয়। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich freue mir",
+        "corrected": "Ich freue mich",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "sich freuen takes the accusative: ich freue mich.",
+          "bn": "sich freuen-এর সাথে অ্যাকুজেটিভ: ich freue mich।"
+        }
+      },
+      {
+        "original": "in mein Wohnung",
+        "corrected": "in meiner Wohnung",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "We celebrate in the flat (where?), so in takes the dative: in meiner Wohnung.",
+          "bn": "আমরা ফ্ল্যাটের ভেতরে উদযাপন করি (কোথায়?), তাই in-এর পরে ডেটিভ: in meiner Wohnung।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\nich arbeite jetzt als Busfahrer bei der BVG. Ich freue mich, weil die Arbeit sicher ist und ich gut verdiene. Wir feiern am Samstag in meiner Wohnung. Kommst du?\nGruß\nShipon",
+    "praise": {
+      "en": "weil die Arbeit sicher ist und ich gut verdiene: both verbs are correctly at the end.",
+      "bn": "weil die Arbeit sicher ist und ich gut verdiene: দুটি ক্রিয়াই ঠিকভাবে শেষে।"
+    },
+    "summary": {
+      "en": "A complete message. Learn ich freue mich, and the dative for places after in.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। ich freue mich শিখুন, আর জায়গা বোঝাতে in-এর পরে ডেটিভ।"
+    },
+    "practice": [
+      "reflexive-verbs",
+      "two-way-prepositions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

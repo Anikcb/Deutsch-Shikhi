@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Pause. Deshalb komme ich später zur Arbeit, ungefähr um 9:45 Uhr. Entschuldigung!\nMit freundlichen Grüßen\nAlamgir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say you are late and apologise; the reason uses the wrong word, so it is partly done.",
+          "bn": "দেরির কথা আর দুঃখপ্রকাশ আছে; কারণটি ভুল শব্দে বলা, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and joined with deshalb.",
+          "bn": "পরিষ্কার, deshalb দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word makes the reason unclear.",
+          "bn": "একটি ভুল শব্দে কারণটা অস্পষ্ট হয়ে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "eine Stunde Pause sounds like the train is taking a break, so the reason is unclear.",
+          "bn": "eine Stunde Pause শুনে মনে হয় ট্রেন বিরতি নিচ্ছে, তাই কারণটা অস্পষ্ট।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Pause",
+        "corrected": "Verspätung",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "eine Pause is a break. A late train hat Verspätung.",
+          "bn": "eine Pause মানে বিরতি। দেরিতে চলা ট্রেন hat Verspätung।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Verspätung. Deshalb komme ich später zur Arbeit, ungefähr um 9:45 Uhr. Entschuldigung!\nMit freundlichen Grüßen\nAlamgir",
+    "praise": {
+      "en": "Deshalb komme ich später: after deshalb the verb comes next, exactly right.",
+      "bn": "Deshalb komme ich später: deshalb-এর পরে সঙ্গে সঙ্গে ক্রিয়া, একদম ঠিক।"
+    },
+    "summary": {
+      "en": "Good structure. Learn the travel phrase der Zug hat Verspätung; you will need it often in Germany.",
+      "bn": "ভালো গঠন। ভ্রমণের বাক্যাংশ der Zug hat Verspätung শিখে নিন; জার্মানিতে প্রায়ই লাগবে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

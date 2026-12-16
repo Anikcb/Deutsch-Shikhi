@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter Mehrin ist sieben und hat in der Schule mit Fußball angefangen. Jetzt möchte sie unbedingt in Ihrem Verein spielen. Könnten Sie mir bitte sagen, wann das Training für ihre Altersgruppe stattfindet und wie viel die Mitgliedschaft kostet? Ich würde auch gern wissen, ob sie zuerst ein Probetraining machen kann.\nMit freundlichen Grüßen\nRezaul Karim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your daughter, the training time, and the cost, plus a trial session.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার মেয়ে, অনুশীলনের সময়, আর খরচ, সাথে একটি ট্রায়াল সেশন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Very clear and polite.",
+          "bn": "খুব পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anfangen, Altersgruppe, Probetraining.",
+          "bn": "ভালো শব্দ: anfangen, Altersgruppe, Probetraining।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. In the wann, wie viel and ob clauses the verbs (stattfindet, kostet, kann) are correctly at the end.",
+          "bn": "কোনো ভুল নেই। wann, wie viel আর ob-বাক্যে ক্রিয়া (stattfindet, kostet, kann) ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Mehrin ist sieben und hat in der Schule mit Fußball angefangen. Jetzt möchte sie unbedingt in Ihrem Verein spielen. Könnten Sie mir bitte sagen, wann das Training für ihre Altersgruppe stattfindet und wie viel die Mitgliedschaft kostet? Ich würde auch gern wissen, ob sie zuerst ein Probetraining machen kann.\nMit freundlichen Grüßen\nRezaul Karim",
+    "praise": {
+      "en": "wann das Training für ihre Altersgruppe stattfindet: the separable verb stays together at the end.",
+      "bn": "wann das Training für ihre Altersgruppe stattfindet: বিভাজ্য ক্রিয়া শেষে একসাথে থাকে।"
+    },
+    "summary": {
+      "en": "An excellent email with three correct indirect questions. Nothing to correct.",
+      "bn": "তিনটি নির্ভুল পরোক্ষ প্রশ্নসহ একটি চমৎকার ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

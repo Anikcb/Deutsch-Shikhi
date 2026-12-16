@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich muss nächste Woche mit meiner Familie nach München fahren. Deshalb ich kann das Buch nicht zurückbringen. Darf ich behalten es zwei Wochen länger? Kostet das etwas?\nViele Grüße\nSadia Afrin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason (a trip), keeping it longer, and the cost.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ (ভ্রমণ), বেশি দিন রাখা, আর খরচ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with Deshalb linking the reason.",
+          "bn": "পরিষ্কার, Deshalb দিয়ে কারণ যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: zurückbringen, behalten.",
+          "bn": "ভালো শব্দ: zurückbringen, behalten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes with the word order. The meaning is clear.",
+          "bn": "শব্দক্রম নিয়ে দুটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Deshalb ich kann",
+        "corrected": "Deshalb kann ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Deshalb takes the first place, so the verb comes right after it, then ich.",
+          "bn": "Deshalb প্রথম স্থান নেয়, তাই তার ঠিক পরেই ক্রিয়া, তারপর ich।"
+        }
+      },
+      {
+        "original": "Darf ich behalten es zwei Wochen länger?",
+        "corrected": "Darf ich es zwei Wochen länger behalten?",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With darf, the second verb (behalten) goes to the very end; es and the time come before it.",
+          "bn": "darf-এর সাথে দ্বিতীয় ক্রিয়া (behalten) একদম শেষে যায়; es আর সময় তার আগে বসে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich muss nächste Woche mit meiner Familie nach München fahren. Deshalb kann ich das Buch nicht zurückbringen. Darf ich es zwei Wochen länger behalten? Kostet das etwas?\nViele Grüße\nSadia Afrin",
+    "praise": {
+      "en": "mit meiner Familie is correct: mit with the dative.",
+      "bn": "mit meiner Familie ঠিক আছে: mit-এর সাথে ডেটিভ।"
+    },
+    "summary": {
+      "en": "A complete message. Practise the verb after Deshalb and the infinitive at the end.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। Deshalb-এর পরে ক্রিয়া আর শেষে ইনফিনিটিভ অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

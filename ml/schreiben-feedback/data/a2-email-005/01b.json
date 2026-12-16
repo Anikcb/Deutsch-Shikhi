@@ -1,0 +1,129 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nherzlichen Glückwunsch zur Hochzeit! Ich freue mich sehr für euch beide. Natürlich ich komme gern im Juni. Habt ihr einen besonderen Wunsch für ein Geschank? Und darf ich mitbringen meine Frau? Sie möchte euch auch gern kennenlernen.\nBis bald und liebe Grüße\nTanvir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: congratulations, yes, a present, and bringing your wife.",
+          "bn": "চারটি বিষয়ই আছে: অভিনন্দন, সম্মতি, উপহার, আর স্ত্রীকে নিয়ে আসা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well ordered.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Natural phrases: Glückwunsch zur Hochzeit, für euch beide, kennenlernen.",
+          "bn": "স্বাভাবিক বাক্যাংশ: Glückwunsch zur Hochzeit, für euch beide, kennenlernen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: the verb in second place, spelling and the infinitive at the end with modal verbs. The meaning is clear.",
+          "bn": "তিনটি ভুল: ক্রিয়া দ্বিতীয় স্থানে রাখা, বানান আর মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Natürlich ich komme",
+        "corrected": "Natürlich komme ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a main clause the conjugated verb comes second. After Natürlich comes the verb, then the subject: Natürlich komme ich.",
+          "bn": "মূল বাক্যে রূপান্তরিত ক্রিয়া দ্বিতীয় স্থানে বসে। Natürlich-এর পরে আগে ক্রিয়া, তারপর কর্তা: Natürlich komme ich।"
+        }
+      },
+      {
+        "original": "Geschank",
+        "corrected": "Geschenk",
+        "type": "spelling",
+        "severity": "error",
+        "explain": {
+          "en": "The spelling is Geschenk (Geschenk, like schenken).",
+          "bn": "সঠিক বানান Geschenk (schenken-এর মতো Geschenk)।"
+        }
+      },
+      {
+        "original": "darf ich mitbringen meine Frau",
+        "corrected": "darf ich meine Frau mitbringen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With a modal verb like darf, the infinitive mitbringen goes to the end: darf ich meine Frau mitbringen.",
+          "bn": "darf-এর মতো মোডাল ক্রিয়ার সাথে ইনফিনিটিভ mitbringen একদম শেষে যায়: darf ich meine Frau mitbringen।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nherzlichen Glückwunsch zur Hochzeit! Ich freue mich sehr für euch beide. Natürlich komme ich gern im Juni. Habt ihr einen besonderen Wunsch für ein Geschenk? Und darf ich meine Frau mitbringen? Sie möchte euch auch gern kennenlernen.\nBis bald und liebe Grüße\nTanvir",
+    "praise": {
+      "en": "Ich freue mich sehr für euch beide: sich freuen für, exactly the right phrase.",
+      "bn": "Ich freue mich sehr für euch beide: sich freuen für, একদম সঠিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "A complete text that does what the task asks. Practise the verb in second place, spelling and the infinitive at the end with modal verbs.",
+      "bn": "একটি সম্পূর্ণ লেখা, কাজে যা চাওয়া হয়েছে তা করেছে। ক্রিয়া দ্বিতীয় স্থানে রাখা, বানান আর মোডাল ক্রিয়ার সাথে ইনফিনিটিভ শেষে বসানো অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-005/01.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

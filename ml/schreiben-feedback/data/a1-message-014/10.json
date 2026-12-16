@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nwann du kommst an? Mit dem Zug oder mit dem Bus? Wir können zusammen Fahrrad fahren und am Abend mit meine Freunde Fußball spielen.\nLiebe Grüße\nSajib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: when he arrives, and cycling and football together.",
+          "bn": "দুটি বিষয়ই আছে: কখন পৌঁছাবে, আর একসাথে সাইকেল চালানো ও ফুটবল।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Fahrrad fahren, Fußball spielen.",
+          "bn": "ভালো শব্দ: Fahrrad fahren, Fußball spielen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the word order in a question and the dative after mit. The meaning is clear.",
+          "bn": "দুটি ভুল: প্রশ্নের শব্দক্রম আর mit-এর পরে ডেটিভ। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wann du kommst an",
+        "corrected": "wann kommst du an",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a W-question the verb comes right after the question word, then the subject: Wann kommst du an?",
+          "bn": "W-প্রশ্নে প্রশ্নবোধক শব্দের ঠিক পরে ক্রিয়া, তারপর কর্তা: Wann kommst du an?"
+        }
+      },
+      {
+        "original": "mit meine Freunde",
+        "corrected": "mit meinen Freunden",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "mit takes the dative. In the dative plural it is meinen, and the noun adds -n: mit meinen Freunden.",
+          "bn": "mit-এর পরে ডেটিভ। ডেটিভ বহুবচনে meinen হয়, আর বিশেষ্যে -n যোগ হয়: mit meinen Freunden।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nwann kommst du an? Mit dem Zug oder mit dem Bus? Wir können zusammen Fahrrad fahren und am Abend mit meinen Freunden Fußball spielen.\nLiebe Grüße\nSajib",
+    "praise": {
+      "en": "Mit dem Zug oder mit dem Bus? is correct: here you used the dative well.",
+      "bn": "Mit dem Zug oder mit dem Bus? ঠিক আছে: এখানে ডেটিভ ভালোভাবে ব্যবহার করেছেন।"
+    },
+    "summary": {
+      "en": "A complete message. Put the verb right after wann, and use the dative after mit, as you did with dem Zug.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। wann-এর ঠিক পরে ক্রিয়া বসান, আর mit-এর পরে ডেটিভ ব্যবহার করুন, যেমন dem Zug-এ করেছেন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

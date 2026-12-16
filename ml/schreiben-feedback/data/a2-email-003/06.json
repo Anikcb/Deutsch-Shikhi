@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe vor zwei Woche eine Jacke für mein Sohn bestellt. Die Jacke ist zu klein, er kann sie nicht anziehen. Kann ich die Jacke umtauschen oder bekomme ich mein Geld zurück?\nMit freundlichen Grüßen\nAzad",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with a sensible alternative.",
+          "bn": "পরিষ্কার ও ভদ্র, সঙ্গে একটি যুক্তিসংগত বিকল্প।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anziehen, Geld zurückbekommen.",
+          "bn": "ভালো শব্দ: anziehen, Geld zurückbekommen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A plural and an Akkusativ; the meaning is clear.",
+          "bn": "একটি বহুবচন আর একটি Akkusativ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "vor zwei Woche",
+        "corrected": "vor zwei Wochen",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "After zwei you need the plural: die Woche, die Wochen.",
+          "bn": "zwei-এর পরে বহুবচন: die Woche, die Wochen।"
+        }
+      },
+      {
+        "original": "für mein Sohn",
+        "corrected": "für meinen Sohn",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "für always takes the Akkusativ: für meinen Sohn.",
+          "bn": "für-এর পরে সবসময় Akkusativ: für meinen Sohn।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe vor zwei Wochen eine Jacke für meinen Sohn bestellt. Die Jacke ist zu klein, er kann sie nicht anziehen. Kann ich die Jacke umtauschen oder bekomme ich mein Geld zurück?\nMit freundlichen Grüßen\nAzad",
+    "praise": {
+      "en": "bekomme ich mein Geld zurück: a natural, correct question.",
+      "bn": "bekomme ich mein Geld zurück: একটি স্বাভাবিক ও সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A clear email. Learn für + Akkusativ (für meinen Sohn) and plurals after numbers.",
+      "bn": "একটি পরিষ্কার ইমেইল। für + Akkusativ (für meinen Sohn) আর সংখ্যার পরে বহুবচন শিখুন।"
+    },
+    "practice": [
+      "accusative",
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

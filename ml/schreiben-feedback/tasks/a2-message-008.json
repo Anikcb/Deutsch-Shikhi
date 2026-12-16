@@ -1,0 +1,32 @@
+{
+  "id": "a2-message-008",
+  "level": "A2",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+    "en": "You can't return a book to the city library on time. Write a message to the library.",
+    "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+      "en": "Say why you can't bring the book back.",
+      "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+    },
+    {
+      "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+      "en": "Ask whether you may keep it longer.",
+      "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+      "en": "Ask whether you have to pay anything.",
+      "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

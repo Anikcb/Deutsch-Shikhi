@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Becker,\nich bin krank und habe Halsschmerzen. Ich kann morgen nicht in den Kurs kommen. Bitte schicken Sie mir die Hausarbeit. Ich lerne zu Hause.\nViele Grüße\nPoly",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say you are sick and won't come. You ask for something, but Hausarbeit is not the homework.",
+          "bn": "আপনি অসুস্থ আর আসবেন না, তা লিখেছেন। কিছু একটা চেয়েছেন, কিন্তু Hausarbeit মানে হোমওয়ার্ক নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Good words like Halsschmerzen, but one important word is wrong.",
+          "bn": "Halsschmerzen-এর মতো ভালো শব্দ আছে, কিন্তু একটি গুরুত্বপূর্ণ শব্দ ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word changes the meaning.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die Hausarbeit",
+        "corrected": "die Hausaufgaben",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Hausarbeit means housework (cleaning, washing). Homework for a class is Hausaufgaben.",
+          "bn": "Hausarbeit মানে ঘরের কাজ (পরিষ্কার করা, ধোয়া)। ক্লাসের হোমওয়ার্ক হলো Hausaufgaben।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Becker,\nich bin krank und habe Halsschmerzen. Ich kann morgen nicht in den Kurs kommen. Bitte schicken Sie mir die Hausaufgaben. Ich lerne zu Hause.\nViele Grüße\nPoly",
+    "praise": {
+      "en": "Ich kann morgen nicht in den Kurs kommen is correct: in den Kurs with the accusative.",
+      "bn": "Ich kann morgen nicht in den Kurs kommen ঠিক আছে: in den Kurs, অ্যাকুজেটিভে।"
+    },
+    "summary": {
+      "en": "A correct message, but Frau Becker would think you want housework. Learn the pair Hausarbeit and Hausaufgaben.",
+      "bn": "নির্ভুল মেসেজ, কিন্তু Frau Becker ভাববেন আপনি ঘরের কাজ চাইছেন। Hausarbeit আর Hausaufgaben জোড়াটি শিখে নিন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

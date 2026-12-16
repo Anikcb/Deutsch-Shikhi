@@ -1,0 +1,120 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Herr Krüger,\nich habe heute meinen Schlüssel gefunden und kann nicht in meine Wohnung. Hast du einen Ersatzschlüssel? Ich warte vor dem Haus.\nDanke\nMizan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The request and where you wait are there; what happened says the opposite, so it is partly done.",
+          "bn": "অনুরোধ আর কোথায় অপেক্ষা করছেন আছে; কী হয়েছে তা উল্টো বলা, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Short and clear about the urgent situation.",
+          "bn": "জরুরি পরিস্থিতি নিয়ে সংক্ষিপ্ত ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One word says the opposite.",
+          "bn": "একটি শব্দ উল্টো অর্থ দেয়।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "gefunden means found, so the message contradicts itself; there is also a du to the caretaker.",
+          "bn": "gefunden মানে খুঁজে পাওয়া, তাই মেসেজটি নিজের সঙ্গেই সাংঘর্ষিক; কেয়ারটেকারকে du-ও বলা হয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Herr Krüger",
+        "corrected": "Sehr geehrter Herr Krüger",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Sehr geehrter Herr Krüger sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Sehr geehrter Herr Krüger বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "gefunden",
+        "corrected": "verloren",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "gefunden means found; you lost it: verloren.",
+          "bn": "gefunden মানে খুঁজে পাওয়া; আপনি হারিয়েছেন: verloren।"
+        }
+      },
+      {
+        "original": "Hast du",
+        "corrected": "Haben Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Herr Krüger gets Sie: Haben Sie einen Ersatzschlüssel?",
+          "bn": "হের ক্রুগারকে Sie: Haben Sie einen Ersatzschlüssel?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Krüger,\nich habe heute meinen Schlüssel verloren und kann nicht in meine Wohnung. Haben Sie einen Ersatzschlüssel? Ich warte vor dem Haus.\nDanke\nMizan",
+    "praise": {
+      "en": "Ich warte vor dem Haus: a correct Dativ, and helpful information.",
+      "bn": "Ich warte vor dem Haus: সঠিক Dativ, আর কাজের তথ্য।"
+    },
+    "summary": {
+      "en": "Learn the pair verlieren/finden (verloren/gefunden), and use Sie with the caretaker.",
+      "bn": "verlieren/finden (verloren/gefunden) জোড়া শিখুন, আর কেয়ারটেকারকে Sie বলুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

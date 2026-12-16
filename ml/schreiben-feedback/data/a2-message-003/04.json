@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nam Samstag ich fahre mit dem Zug nach Hamburg. Ich besuche den Hafen und ich esse Fisch. Das Wetter war schön. Am besten gefällt mir der Hafen. Fahren wir zusammen im Sommer?\nViele Grüße\nNiloy",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there in content.",
+          "bn": "বিষয়বস্তু হিসেবে তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "The order is fine, but the tenses jump between present and past.",
+          "bn": "ক্রম ঠিক আছে, কিন্তু কাল বর্তমান আর অতীতের মধ্যে লাফাচ্ছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The trip is told in the present, so Max may think it is still to come.",
+          "bn": "ভ্রমণের কথা বর্তমান কালে বলা, তাই মাক্স ভাবতে পারে যাত্রাটি এখনো বাকি।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Samstag ich fahre mit dem Zug nach Hamburg",
+        "corrected": "am Samstag bin ich mit dem Zug nach Hamburg gefahren",
+        "type": "perfect",
+        "severity": "meaning",
+        "explain": {
+          "en": "In the present, am Samstag sounds like next Saturday. For the past: bin … gefahren (and the verb second).",
+          "bn": "বর্তমান কালে am Samstag শুনতে আগামী শনিবারের মতো। অতীতের জন্য: bin … gefahren (আর ক্রিয়া দ্বিতীয় স্থানে)।"
+        }
+      },
+      {
+        "original": "Ich besuche den Hafen und ich esse Fisch",
+        "corrected": "Ich habe den Hafen besucht und Fisch gegessen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "Tell the weekend in the Perfekt: habe … besucht, gegessen.",
+          "bn": "সপ্তাহান্তের কথা Perfekt-এ বলুন: habe … besucht, gegessen।"
+        }
+      },
+      {
+        "original": "Am besten gefällt mir der Hafen",
+        "corrected": "Am besten hat mir der Hafen gefallen",
+        "type": "perfect",
+        "severity": "style",
+        "explain": {
+          "en": "gefällt is not wrong, but when telling about a trip, Germans say hat mir gefallen.",
+          "bn": "gefällt ভুল নয়, তবে ভ্রমণের গল্প বলতে জার্মানরা বলে hat mir gefallen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Max,\nam Samstag bin ich mit dem Zug nach Hamburg gefahren. Ich habe den Hafen besucht und Fisch gegessen. Das Wetter war schön. Am besten hat mir der Hafen gefallen. Fahren wir zusammen im Sommer?\nViele Grüße\nNiloy",
+    "praise": {
+      "en": "Das Wetter war schön: the right past form of sein.",
+      "bn": "Das Wetter war schön: sein-এর সঠিক অতীতরূপ।"
+    },
+    "summary": {
+      "en": "You can tell a story; now tell it in the past. Use the Perfekt for what you did (bin gefahren, habe besucht) and war for how it was.",
+      "bn": "আপনি গল্প বলতে পারেন; এবার অতীতে বলুন। কী করেছেন তার জন্য Perfekt (bin gefahren, habe besucht), আর কেমন ছিল তার জন্য war।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

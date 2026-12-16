@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Jonas,\nvielen Dank für Ihre Einladung zur Party. Leider kann ich am Samstag nicht kommen. Haben Sie am Sonntag Zeit? Dann trinken wir zusammen Tee.\nViele Grüße\nFarhan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: you thank Jonas and suggest Sunday, but you don't say why you can't come.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: ধন্যবাদ দিয়েছেন আর রবিবারের প্রস্তাব দিয়েছেন, কিন্তু কেন আসতে পারবেন না তা লেখেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear order, and Dann links the suggestion nicely.",
+          "bn": "পরিষ্কার ক্রম, আর Dann প্রস্তাবটিকে সুন্দরভাবে যুক্ত করেছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Einladung, Party, zusammen.",
+          "bn": "ভালো শব্দ: Einladung, Party, zusammen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: Jonas is a friend, so you write du, not Sie.",
+          "bn": "দুটি সম্বোধনের ভুল: Jonas বন্ধু, তাই Sie নয়, du লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihre Einladung",
+        "corrected": "deine Einladung",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Jonas is your friend, so use du and its possessive dein, not the formal Ihr.",
+          "bn": "Jonas আপনার বন্ধু, তাই du আর তার অধিকারবাচক dein ব্যবহার করুন, আনুষ্ঠানিক Ihr নয়।"
+        }
+      },
+      {
+        "original": "Haben Sie",
+        "corrected": "Hast du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With a friend use du; the verb then has the du ending: hast.",
+          "bn": "বন্ধুর সাথে du ব্যবহার করুন; তখন ক্রিয়ার du-রূপ হয়: hast।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jonas,\nvielen Dank für deine Einladung zur Party. Leider kann ich am Samstag nicht kommen. Hast du am Sonntag Zeit? Dann trinken wir zusammen Tee.\nViele Grüße\nFarhan",
+    "praise": {
+      "en": "Leider kann ich am Samstag nicht kommen is correct and polite.",
+      "bn": "Leider kann ich am Samstag nicht kommen ঠিক ও ভদ্র।"
+    },
+    "summary": {
+      "en": "Add a reason, for example Ich muss arbeiten, and write to a friend with du.",
+      "bn": "একটি কারণ যোগ করুন, যেমন Ich muss arbeiten, আর বন্ধুকে du দিয়ে লিখুন।"
+    },
+    "practice": [
+      "possessive-articles"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

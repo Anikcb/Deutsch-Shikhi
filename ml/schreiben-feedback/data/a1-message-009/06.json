@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Klein,\nArif ist erkältet und hat Fieber. Der Arzt sagt, er muss drei Tage zu Hause bleiben. Er kommt nach drei Tagen wieder in die Kindergarten.\nMit freundlichen Grüßen\nRumana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: Arif has a cold and will be back in three days.",
+          "bn": "দুটি বিষয়ই আছে: আরিফের সর্দি, আর তিন দিন পরে ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and the doctor's advice explains why.",
+          "bn": "পরিষ্কার, আর ডাক্তারের পরামর্শ কারণটা বুঝিয়ে দেয়।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: erkältet, Der Arzt sagt.",
+          "bn": "ভালো শব্দ: erkältet, Der Arzt sagt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two small mistakes: a preposition and an article.",
+          "bn": "দুটি ছোট ভুল: একটি preposition আর একটি আর্টিকেল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "nach drei Tagen",
+        "corrected": "in drei Tagen",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "For a time from now into the future, German uses in: in drei Tagen. nach drei Tagen tells a story about the past.",
+          "bn": "এখন থেকে ভবিষ্যতের সময় বোঝাতে জার্মানে in: in drei Tagen। nach drei Tagen অতীতের ঘটনা বলতে ব্যবহার হয়।"
+        }
+      },
+      {
+        "original": "in die Kindergarten",
+        "corrected": "in den Kindergarten",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Kindergarten is masculine (der Kindergarten); going there takes the Akkusativ: in den Kindergarten.",
+          "bn": "Kindergarten পুংলিঙ্গ (der Kindergarten); সেখানে যাওয়া বোঝাতে Akkusativ: in den Kindergarten।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif ist erkältet und hat Fieber. Der Arzt sagt, er muss drei Tage zu Hause bleiben. Er kommt in drei Tagen wieder in den Kindergarten.\nMit freundlichen Grüßen\nRumana",
+    "praise": {
+      "en": "Der Arzt sagt, er muss … bleiben: correct reported speech for A1.",
+      "bn": "Der Arzt sagt, er muss … bleiben: A1-এর জন্য সঠিকভাবে অন্যের কথা বলা।"
+    },
+    "summary": {
+      "en": "A clear message. Learn in + time for the future (in drei Tagen) and der Kindergarten with its article.",
+      "bn": "একটি পরিষ্কার মেসেজ। ভবিষ্যতের জন্য in + সময় শিখুন (in drei Tagen), আর der Kindergarten আর্টিকেলসহ।"
+    },
+    "practice": [
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

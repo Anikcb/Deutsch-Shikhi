@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Herr Krüger,\nich habe meinen Schlüssel verloren, wahrscheinlich beim Einkaufen. Hast du einen Ersatzschlüssel? Ich bin den ganzen Nachmittag da. Ruf mich einfach an!\nDanke\nImon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what happened, the spare key, and that you are there all afternoon.",
+          "bn": "তিনটি বিষয়ই আছে: কী হয়েছে, বাড়তি চাবি, আর সারা বিকেল আছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: wahrscheinlich, Ersatzschlüssel.",
+          "bn": "ভালো শব্দ: wahrscheinlich, Ersatzschlüssel।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: to the caretaker you write Sie.",
+          "bn": "দুটি সম্বোধনের ভুল: কেয়ারটেকারকে Sie দিয়ে লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hast du",
+        "corrected": "Haben Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You call him Herr Krüger, so use Sie: Haben Sie …?",
+          "bn": "আপনি তাঁকে Herr Krüger বলছেন, তাই Sie ব্যবহার করুন: Haben Sie …?"
+        }
+      },
+      {
+        "original": "Ruf mich einfach an!",
+        "corrected": "Rufen Sie mich einfach an!",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "The Sie form of the request is Rufen Sie … an.",
+          "bn": "অনুরোধের Sie-রূপ হলো Rufen Sie … an।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Herr Krüger,\nich habe meinen Schlüssel verloren, wahrscheinlich beim Einkaufen. Haben Sie einen Ersatzschlüssel? Ich bin den ganzen Nachmittag da. Rufen Sie mich einfach an!\nDanke\nImon",
+    "praise": {
+      "en": "wahrscheinlich beim Einkaufen is a natural way to give the place.",
+      "bn": "wahrscheinlich beim Einkaufen জায়গা বলার একটি স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "A complete message. Use Sie with Herr Krüger, also in requests: Rufen Sie mich an.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। Herr Krüger-এর সাথে Sie ব্যবহার করুন, অনুরোধেও: Rufen Sie mich an।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

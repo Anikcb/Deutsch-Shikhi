@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Jonas, danke für die Einladung. Ich kann nicht kommen, ich bin krank. Ich habe Fieber. Vielleicht wir sehen uns nächste Woche? Gute Besserung für deine Party!\nGrüße\nArnob",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks and the reason are there; 'next week' is only a vague new day, so that point is partly done.",
+          "bn": "ধন্যবাদ আর কারণ আছে; 'আগামী সপ্তাহ' খুবই অস্পষ্ট, তাই নতুন দিনের বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear order: thanks, reason, a new plan, a wish.",
+          "bn": "পরিষ্কার ক্রম: ধন্যবাদ, কারণ, নতুন পরিকল্পনা, শুভেচ্ছা।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong phrase changes the meaning: Gute Besserung is for someone who is ill.",
+          "bn": "একটি ভুল বাক্যাংশে অর্থ বদলে গেছে: Gute Besserung বলা হয় অসুস্থ মানুষকে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "A wrong phrase would confuse Jonas, and there is a word-order mistake.",
+          "bn": "একটি ভুল বাক্যাংশ ইয়োনাসকে বিভ্রান্ত করবে, আর একটি শব্দক্রমের ভুল আছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Vielleicht wir sehen",
+        "corrected": "Vielleicht sehen wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Vielleicht is in first place, so the verb (sehen) comes second, before wir.",
+          "bn": "Vielleicht প্রথম স্থানে আছে, তাই ক্রিয়া (sehen) দ্বিতীয় স্থানে, wir-এর আগে।"
+        }
+      },
+      {
+        "original": "Gute Besserung für deine Party",
+        "corrected": "Viel Spaß auf deiner Party",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Gute Besserung means 'get well soon', so Jonas would be puzzled. For a party, wish Viel Spaß.",
+          "bn": "Gute Besserung মানে 'তাড়াতাড়ি সুস্থ হয়ে ওঠো', তাই ইয়োনাস অবাক হবে। পার্টির জন্য বলুন Viel Spaß।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas, danke für die Einladung. Ich kann nicht kommen, ich bin krank. Ich habe Fieber. Vielleicht sehen wir uns nächste Woche? Viel Spaß auf deiner Party!\nGrüße\nArnob",
+    "praise": {
+      "en": "Ich kann nicht kommen, ich bin krank. Ich habe Fieber. These are clear and correct.",
+      "bn": "Ich kann nicht kommen, ich bin krank. Ich habe Fieber. বাক্যগুলো পরিষ্কার ও নির্ভুল।"
+    },
+    "summary": {
+      "en": "A clear message, but learn fixed wishes as whole phrases: Gute Besserung for illness, Viel Spaß for fun. Also name a real day, for example Hast du am Montag Zeit?",
+      "bn": "পরিষ্কার মেসেজ, তবে শুভেচ্ছার বাঁধা বাক্যগুলো পুরোটা মুখস্থ করুন: অসুখে Gute Besserung, আনন্দে Viel Spaß। আর নির্দিষ্ট একটি দিন বলুন, যেমন Hast du am Montag Zeit?"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

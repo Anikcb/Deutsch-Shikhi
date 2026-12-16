@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nich empfehle dir das Restaurant Mumbai, weil es teuer und lecker ist. Für Studenten ist es perfekt! Es ist am Hauptbahnhof. Möchtest du, dass ich mitkomme?\nViele Grüße\nRiad",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The place and the offer are there. But your reason (expensive) doesn't fit perfect for students.",
+          "bn": "জায়গা আর প্রস্তাব আছে। কিন্তু আপনার কারণ (দামি) ছাত্রদের জন্য উপযুক্ত, এই কথার সাথে মেলে না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: empfehlen, perfekt, Hauptbahnhof.",
+          "bn": "ভালো শব্দ: empfehlen, perfekt, Hauptbahnhof।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word says the opposite of what you mean.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ আপনি যা বোঝাতে চান তার উল্টো বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "teuer",
+        "corrected": "günstig",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "teuer means expensive, which is a reason not to go. Good for students is günstig (cheap).",
+          "bn": "teuer মানে দামি, যা না যাওয়ার কারণ। ছাত্রদের জন্য ভালো মানে günstig (সস্তা)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Emma,\nich empfehle dir das Restaurant Mumbai, weil es günstig und lecker ist. Für Studenten ist es perfekt! Es ist am Hauptbahnhof. Möchtest du, dass ich mitkomme?\nViele Grüße\nRiad",
+    "praise": {
+      "en": "Möchtest du, dass ich mitkomme? is correct: after dass the verb goes to the end.",
+      "bn": "Möchtest du, dass ich mitkomme? ঠিক আছে: dass-এর পরে ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair teuer (expensive) and günstig (cheap).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু teuer (দামি) আর günstig (সস্তা) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Daniel,\nich ziehe am Samstag nach Köln-Ehrenfeld um. Können Sie mir beim Umzug helfen? Ich brauche starke Hände! Wir starten um 9 Uhr bei meiner alten Wohnung.\nViele Grüße\nNoman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Help and the time are there, but nothing about food.",
+          "bn": "সাহায্য আর সময়ের কথা আছে, কিন্তু খাবারের কথা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a funny line (starke Hände).",
+          "bn": "পরিষ্কার, সঙ্গে একটি মজার লাইন (starke Hände)।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: beim Umzug, starke Hände.",
+          "bn": "ভালো শব্দ: beim Umzug, starke Hände।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie to a friend; the rest is correct.",
+          "bn": "বন্ধুকে একবার Sie বলা; বাকি সব ঠিক।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Können Sie",
+        "corrected": "Kannst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Lieber Daniel is a friend: Kannst du mir helfen?",
+          "bn": "Lieber Daniel বন্ধু: Kannst du mir helfen?"
+        }
+      }
+    ],
+    "correctedText": "Lieber Daniel,\nich ziehe am Samstag nach Köln-Ehrenfeld um. Kannst du mir beim Umzug helfen? Ich brauche starke Hände! Wir starten um 9 Uhr bei meiner alten Wohnung.\nViele Grüße\nNoman",
+    "praise": {
+      "en": "ich ziehe … um and beim Umzug: you know this topic's words well.",
+      "bn": "ich ziehe … um আর beim Umzug: এই বিষয়ের শব্দগুলো আপনি ভালোই জানেন।"
+    },
+    "summary": {
+      "en": "Very good German. Answer every point (Mittags gibt es Pizza!), and use du with friends.",
+      "bn": "খুব ভালো জার্মান। প্রতিটি বিষয়ের উত্তর দিন (Mittags gibt es Pizza!), আর বন্ধুদের du বলুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

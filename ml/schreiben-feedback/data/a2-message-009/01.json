@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\nrate mal: Ich habe eine neue Stelle! Ich arbeite ab Juli als Krankenpfleger im Klinikum. Ich freue mich sehr, weil die Kollegen nett sind und ich mehr verdiene. Feiern wir am Samstag zusammen?\nBis bald\nMehedi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the job, why you are happy, and a celebration.",
+          "bn": "তিনটি বিষয়ই আছে: চাকরি, কেন খুশি, আর উদযাপন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and well joined with weil.",
+          "bn": "প্রাণবন্ত, weil দিয়ে সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: Stelle, Krankenpfleger, verdienen.",
+          "bn": "সমৃদ্ধ শব্দ: Stelle, Krankenpfleger, verdienen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Ali,\nrate mal: Ich habe eine neue Stelle! Ich arbeite ab Juli als Krankenpfleger im Klinikum. Ich freue mich sehr, weil die Kollegen nett sind und ich mehr verdiene. Feiern wir am Samstag zusammen?\nBis bald\nMehedi",
+    "praise": {
+      "en": "weil die Kollegen nett sind und ich mehr verdiene: both verbs at the end, perfect.",
+      "bn": "weil die Kollegen nett sind und ich mehr verdiene: দুটি ক্রিয়াই শেষে, নিখুঁত।"
+    },
+    "summary": {
+      "en": "An excellent message. rate mal is a fun, natural way to start good news.",
+      "bn": "চমৎকার মেসেজ। ভালো খবর শুরু করার মজার ও স্বাভাবিক উপায় rate mal।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

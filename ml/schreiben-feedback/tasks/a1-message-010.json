@@ -1,0 +1,32 @@
+{
+  "id": "a1-message-010",
+  "level": "A1",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+    "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+    "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Fragen Sie, ob er Ihnen hilft.",
+      "en": "Ask whether he will help you.",
+      "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Schreiben Sie, wann Sie anfangen.",
+      "en": "Say what time you are starting.",
+      "bn": "কখন শুরু করবেন, তা লিখুন।"
+    },
+    {
+      "de": "Schreiben Sie, was es zu essen gibt.",
+      "en": "Say what there will be to eat.",
+      "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

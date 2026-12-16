@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Nina,\nich schlage vor, dass wir im Sommer nach Amsterdam fahren. Dort können wir überall Fahrrad fahren und abends an den Grachten sitzen. Ich habe vom 5. bis 19. August frei. Was meinst du: Fahren wir mit dem Zug oder mit dem Auto? Mit dem Zug sind wir in sechs Stunden da.\nLiebe Grüße\nMoumita",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Amsterdam and why, your free dates, and train or car.",
+          "bn": "তিনটি বিষয়ই আছে: আমস্টারডাম আর কেন, আপনার ছুটির তারিখ, আর ট্রেন না গাড়ি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly, with a reason for each idea.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ, প্রতিটি ভাবনার সাথে কারণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: vorschlagen, Grachten, frei haben.",
+          "bn": "ভালো শব্দ: vorschlagen, Grachten, frei haben।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After dass the verb fahren is correctly at the end.",
+          "bn": "কোনো ভুল নেই। dass-এর পরে ক্রিয়া fahren ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Nina,\nich schlage vor, dass wir im Sommer nach Amsterdam fahren. Dort können wir überall Fahrrad fahren und abends an den Grachten sitzen. Ich habe vom 5. bis 19. August frei. Was meinst du: Fahren wir mit dem Zug oder mit dem Auto? Mit dem Zug sind wir in sechs Stunden da.\nLiebe Grüße\nMoumita",
+    "praise": {
+      "en": "ich schlage vor, dass wir … fahren is a correct and natural way to suggest something.",
+      "bn": "ich schlage vor, dass wir … fahren কিছু প্রস্তাব করার একটি নির্ভুল ও স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "A complete, correct and lively email. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ, নির্ভুল ও প্রাণবন্ত ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Meier,\ndanke für Ihre Einladung. Am Dienstag muss ich mit mein Mann zu der Ausländerbehörde gehen. Ist am Donnerstag ein anderer Termin möglich?\nMit freundlichen Grüßen\nRebeka",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Ausländerbehörde, möglich.",
+          "bn": "ভালো শব্দ: Ausländerbehörde, möglich।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Dativ ending; the meaning is clear.",
+          "bn": "একটি Dativ শেষাংশ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mit mein Mann",
+        "corrected": "mit meinem Mann",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "mit takes the Dativ: mit meinem Mann.",
+          "bn": "mit-এর পরে Dativ: mit meinem Mann।"
+        }
+      },
+      {
+        "original": "zu der Ausländerbehörde",
+        "corrected": "zur Ausländerbehörde",
+        "type": "preposition",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but zu der is almost always shortened: zur.",
+          "bn": "সঠিক, তবে zu der প্রায় সবসময় সংক্ষেপে zur হয়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Meier,\ndanke für Ihre Einladung. Am Dienstag muss ich mit meinem Mann zur Ausländerbehörde gehen. Ist am Donnerstag ein anderer Termin möglich?\nMit freundlichen Grüßen\nRebeka",
+    "praise": {
+      "en": "Ist am Donnerstag ein anderer Termin möglich? is a polite, correct question.",
+      "bn": "Ist am Donnerstag ein anderer Termin möglich? একটি ভদ্র ও সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A clear message. Practise mit + Dativ, and use the short forms zur, zum, im, am.",
+      "bn": "একটি পরিষ্কার মেসেজ। mit + Dativ অনুশীলন করুন, আর সংক্ষিপ্ত রূপ zur, zum, im, am ব্যবহার করুন।"
+    },
+    "practice": [
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

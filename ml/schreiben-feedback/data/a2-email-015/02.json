@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a2-email-015",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Frühling eine A2-Prüfung machen. Schreiben Sie Ihrer Kursleiterin, Frau Werner, eine E-Mail.",
+      "en": "You want to take an A2 exam in spring. Write an email to your course teacher, Frau Werner.",
+      "bn": "আপনি বসন্তে একটি A2 পরীক্ষা দিতে চান। আপনার কোর্সের শিক্ষিকা ফ্রাউ ভের্নারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie die Prüfung machen möchten.",
+        "en": "Say why you want to take the exam.",
+        "bn": "কেন পরীক্ষাটি দিতে চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Ihr Deutsch schon gut genug ist.",
+        "en": "Ask whether your German is good enough yet.",
+        "bn": "আপনার জার্মান যথেষ্ট ভালো হয়েছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bitten Sie um Tipps zum Üben.",
+        "en": "Ask for tips on practising.",
+        "bn": "অনুশীলনের জন্য পরামর্শ চান।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Werner,\nich will im März die A2-Prüfung machen, weil ich möchte später eine Ausbildung machen. Denken Sie, dass mein Deutsch ist schon gut genug? Mein Hören ist gut, aber Schreiben ist schwer für mich. Welche Bücher oder Webseiten können Sie mir empfehlen?\nMit freundlichen Grüßen\nRatul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with your strong and weak skills.",
+          "bn": "পরিষ্কার, আপনার শক্তি আর দুর্বলতাসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Ausbildung, empfehlen, Webseiten.",
+          "bn": "ভালো শব্দ: Ausbildung, empfehlen, Webseiten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two side clauses with the verb in the wrong place.",
+          "bn": "দুটি উপবাক্যে ক্রিয়ার জায়গা ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ich will",
+        "corrected": "ich möchte",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but ich möchte sounds more polite to a teacher.",
+          "bn": "সঠিক, তবে শিক্ষকের কাছে ich möchte বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "weil ich möchte später eine Ausbildung machen",
+        "corrected": "weil ich später eine Ausbildung machen möchte",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the modal (möchte) goes to the very end.",
+          "bn": "weil-এর পরে Modalverb (möchte) একদম শেষে যায়।"
+        }
+      },
+      {
+        "original": "dass mein Deutsch ist schon gut genug",
+        "corrected": "dass mein Deutsch schon gut genug ist",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass the verb goes to the end too.",
+          "bn": "dass-এর পরেও ক্রিয়া শেষে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Werner,\nich möchte im März die A2-Prüfung machen, weil ich später eine Ausbildung machen möchte. Denken Sie, dass mein Deutsch schon gut genug ist? Mein Hören ist gut, aber Schreiben ist schwer für mich. Welche Bücher oder Webseiten können Sie mir empfehlen?\nMit freundlichen Grüßen\nRatul",
+    "praise": {
+      "en": "Welche Bücher oder Webseiten können Sie mir empfehlen?: a precise request for tips.",
+      "bn": "Welche Bücher oder Webseiten können Sie mir empfehlen?: পরামর্শের জন্য একটি নির্দিষ্ট অনুরোধ।"
+    },
+    "summary": {
+      "en": "A complete email. The one rule to practise: weil and dass send the verb to the end.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। একটি নিয়ম অনুশীলন করুন: weil আর dass ক্রিয়াকে শেষে পাঠায়।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

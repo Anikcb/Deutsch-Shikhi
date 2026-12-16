@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nwow, du heiratest! Herzlichen Glückwunsch! Ich komme natürlich zu deiner Hochzeit. Was soll ich euch schenken? Habt ihr Wünsche? Und noch eine Frage: Darf ich meine Schwester Lamia mitnehmen? Sie ist im Juni bei mir in Berlin.\nLiebe Grüße\nSumon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: congratulations, yes, the gift question, and bringing your sister.",
+          "bn": "চারটি বিষয়ই আছে: অভিনন্দন, হ্যাঁ, উপহারের প্রশ্ন, আর বোনকে সাথে আনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and clear.",
+          "bn": "প্রাণবন্ত ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: heiraten, schenken, Wünsche.",
+          "bn": "ভালো শব্দ: heiraten, schenken, Wünsche।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mitnehmen",
+        "corrected": "mitbringen",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Understandable, but when you bring a guest to someone's party Germans say mitbringen.",
+          "bn": "বোঝা যায়, তবে কারও অনুষ্ঠানে অতিথি নিয়ে গেলে জার্মানরা বলে mitbringen।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nwow, du heiratest! Herzlichen Glückwunsch! Ich komme natürlich zu deiner Hochzeit. Was soll ich euch schenken? Habt ihr Wünsche? Und noch eine Frage: Darf ich meine Schwester Lamia mitbringen? Sie ist im Juni bei mir in Berlin.\nLiebe Grüße\nSumon",
+    "praise": {
+      "en": "Was soll ich euch schenken? is a correct question with the dative euch.",
+      "bn": "Was soll ich euch schenken? ডেটিভ euch-সহ একটি নির্ভুল প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A correct and complete email. The only note is mitbringen for guests.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ ইমেইল। মন্তব্য শুধু অতিথির জন্য mitbringen নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Nina,\nletztes Jahr ich bin mit meiner Familie in Prag gewesen, und es hat mir sehr gefallen. Die Altstadt ist wunderschön und die Essen ist günstig. Wollen wir zusammen dahin fahren? Ich habe im Juni und Juli Zeit. Mit dem Auto sind wir schneller, aber mit dem Zug können wir schlafen. Was meinst du?\nTschüss\nSadia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Convincing: your own experience as the reason.",
+          "bn": "বিশ্বাসযোগ্য: কারণ হিসেবে নিজের অভিজ্ঞতা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Altstadt, günstig, dahin.",
+          "bn": "ভালো শব্দ: Altstadt, günstig, dahin।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One verb in the wrong place and one wrong article.",
+          "bn": "একটি ক্রিয়া ভুল জায়গায় আর একটি ভুল আর্টিকেল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "letztes Jahr ich bin",
+        "corrected": "letztes Jahr bin ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After letztes Jahr the verb comes second.",
+          "bn": "letztes Jahr-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "die Essen",
+        "corrected": "das Essen",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Essen is neuter: das Essen.",
+          "bn": "Essen ক্লীবলিঙ্গ: das Essen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Nina,\nletztes Jahr bin ich mit meiner Familie in Prag gewesen, und es hat mir sehr gefallen. Die Altstadt ist wunderschön und das Essen ist günstig. Wollen wir zusammen dahin fahren? Ich habe im Juni und Juli Zeit. Mit dem Auto sind wir schneller, aber mit dem Zug können wir schlafen. Was meinst du?\nTschüss\nSadia",
+    "praise": {
+      "en": "Mit dem Auto sind wir schneller, aber mit dem Zug können wir schlafen: a clever comparison of both options.",
+      "bn": "Mit dem Auto sind wir schneller, aber mit dem Zug können wir schlafen: দুই বিকল্পের চমৎকার তুলনা।"
+    },
+    "summary": {
+      "en": "A convincing email. Practise the verb in second place after time phrases like letztes Jahr.",
+      "bn": "একটি বিশ্বাসযোগ্য ইমেইল। letztes Jahr-এর মতো সময়বাচক অংশের পরে দ্বিতীয় স্থানে ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nmein Kurs ist in der Stadtbibliothek, immer samstags. Er kostet 80 Euro im Monat. Ich finde den Kurs gut, aber er ist teurer als die Volkshochschule. Mein Tipp für Sie: Sprechen Sie viel mit Nachbarn und Kollegen!\nViele Grüße\nPinky",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a comparison as the downside.",
+          "bn": "পরিষ্কার, খারাপ দিক হিসেবে একটি তুলনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: teurer als, Nachbarn, Kollegen.",
+          "bn": "ভালো শব্দ: teurer als, Nachbarn, Kollegen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "The tip switches to Sie for a friend.",
+          "bn": "পরামর্শে বন্ধুর জন্য Sie-তে চলে গেছেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "für Sie",
+        "corrected": "für dich",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Samir is a friend: für dich.",
+          "bn": "সামির বন্ধু: für dich।"
+        }
+      },
+      {
+        "original": "Sprechen Sie viel",
+        "corrected": "Sprich viel",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "The du imperative of sprechen is sprich: Sprich viel mit Nachbarn!",
+          "bn": "sprechen-এর du-আদেশবাচক রূপ sprich: Sprich viel mit Nachbarn!"
+        }
+      }
+    ],
+    "correctedText": "Hallo Samir,\nmein Kurs ist in der Stadtbibliothek, immer samstags. Er kostet 80 Euro im Monat. Ich finde den Kurs gut, aber er ist teurer als die Volkshochschule. Mein Tipp für dich: Sprich viel mit Nachbarn und Kollegen!\nViele Grüße\nPinky",
+    "praise": {
+      "en": "teurer als die Volkshochschule: a correct comparison.",
+      "bn": "teurer als die Volkshochschule: একটি সঠিক তুলনা।"
+    },
+    "summary": {
+      "en": "A useful email. Keep du with friends, including imperatives: sprich, hör, lern.",
+      "bn": "একটি কাজের ইমেইল। বন্ধুদের সঙ্গে du রাখুন, আদেশবাচক রূপেও: sprich, hör, lern।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

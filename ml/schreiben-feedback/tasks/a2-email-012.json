@@ -1,0 +1,37 @@
+{
+  "id": "a2-email-012",
+  "level": "A2",
+  "kind": "email",
+  "register": "formal",
+  "situation": {
+    "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+    "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+    "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Beschreiben Sie das Problem.",
+      "en": "Describe the problem.",
+      "bn": "সমস্যাটি বর্ণনা করুন।"
+    },
+    {
+      "de": "Schreiben Sie, was Sie schon versucht haben.",
+      "en": "Say what you have already tried.",
+      "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+    },
+    {
+      "de": "Bitten Sie um einen Techniker.",
+      "en": "Ask for a technician.",
+      "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+    },
+    {
+      "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+      "en": "Ask whether you will pay less for this week.",
+      "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

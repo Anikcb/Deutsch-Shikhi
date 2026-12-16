@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hi Tom, alles gut. Wohnung ok. Komm!",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). The flat is only 'ok', your daily life is missing; the invitation is there.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। ফ্ল্যাট শুধু 'ok', দৈনন্দিন জীবনের কথা নেই; নিমন্ত্রণটি আছে।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes rather than a message, and no closing.",
+          "bn": "মেসেজ নয়, নোটের মতো, আর কোনো সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words to tell Tom anything.",
+          "bn": "টমকে কিছু জানানোর জন্য শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hi Tom, alles gut. Wohnung ok. Komm!",
+    "praise": {
+      "en": "Komm! is a correct du imperative.",
+      "bn": "Komm! একটি সঠিক du-আদেশবাচক রূপ।"
+    },
+    "summary": {
+      "en": "Tom wants to hear about your life. Write 20 to 40 words: what your flat is like (klein, hell), what you do every day, and Viele Grüße.",
+      "bn": "টম আপনার জীবনের কথা শুনতে চায়। ২০ থেকে ৪০টি শব্দ লিখুন: ফ্ল্যাট কেমন (klein, hell), প্রতিদিন কী করেন, আর Viele Grüße।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

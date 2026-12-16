@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Daniel,\nich ziehe am Samstag um. Hilfst du mich? Wir fangen um 9 Uhr an. Am Mittag gibt es Pizza und ein Salat. Ich freue mich!\nDein Kiron",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: help, the start at 9:00, and pizza and salad at lunchtime.",
+          "bn": "তিনটি বিষয়ই আছে: সাহায্য, ৯টায় শুরু, আর দুপুরে পিৎজা ও সালাদ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: umziehen, anfangen, Salat.",
+          "bn": "ভালো শব্দ: umziehen, anfangen, Salat।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes with cases: a pronoun and an article. The meaning is clear.",
+          "bn": "কারক নিয়ে দুটি ভুল: একটি সর্বনাম আর একটি আর্টিকেল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hilfst du mich?",
+        "corrected": "Hilfst du mir?",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "helfen always takes the dative: mir, not mich.",
+          "bn": "helfen-এর সাথে সবসময় ডেটিভ: mir, mich নয়।"
+        }
+      },
+      {
+        "original": "und ein Salat",
+        "corrected": "und einen Salat",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "After es gibt comes the accusative. Salat is masculine (der Salat), so: einen Salat.",
+          "bn": "es gibt-এর পরে অ্যাকুজেটিভ আসে। Salat পুংলিঙ্গ (der Salat), তাই: einen Salat।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Daniel,\nich ziehe am Samstag um. Hilfst du mir? Wir fangen um 9 Uhr an. Am Mittag gibt es Pizza und einen Salat. Ich freue mich!\nDein Kiron",
+    "praise": {
+      "en": "Wir fangen um 9 Uhr an is correct: the separable verb anfangen is split properly.",
+      "bn": "Wir fangen um 9 Uhr an ঠিক আছে: বিচ্ছেদযোগ্য ক্রিয়া anfangen ঠিকভাবে আলাদা হয়েছে।"
+    },
+    "summary": {
+      "en": "A complete message. Remember helfen + mir, and es gibt + accusative (einen Salat).",
+      "bn": "একটি সম্পূর্ণ মেসেজ। মনে রাখুন helfen + mir, আর es gibt + অ্যাকুজেটিভ (einen Salat)।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

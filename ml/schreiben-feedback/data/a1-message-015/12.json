@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich bin Student und suche ein Fitnessstudio. Von wann bis wann ist FitPlus geöffnet? Was kostet ein Monat? Gibt es einen Rabatt für Studenten?\nViele Grüße\nTahmid Rahman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: the opening hours and the price for a month, plus a good extra question.",
+          "bn": "দুটি বিষয়ই আছে: খোলার সময় আর এক মাসের দাম, সাথে একটি ভালো বাড়তি প্রশ্ন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Fitnessstudio, Von wann bis wann, Rabatt.",
+          "bn": "ভালো শব্দ: Fitnessstudio, Von wann bis wann, Rabatt।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich bin Student und suche ein Fitnessstudio. Von wann bis wann ist FitPlus geöffnet? Was kostet ein Monat? Gibt es einen Rabatt für Studenten?\nViele Grüße\nTahmid Rahman",
+    "praise": {
+      "en": "Von wann bis wann ist FitPlus geöffnet? is a natural and correct question.",
+      "bn": "Von wann bis wann ist FitPlus geöffnet? একটি স্বাভাবিক ও নির্ভুল প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A complete and correct message. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

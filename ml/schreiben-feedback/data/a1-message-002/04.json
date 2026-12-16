@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Becker,\nleider bin ich krank und kann morgen nicht zum Deutschkurs kommen. Ich war heute schon beim Arzt. Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken?\nVielen Dank und freundliche Grüße\nRahim Uddin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points, clearly.",
+          "bn": "তিনটি বিষয়ই পরিষ্কারভাবে আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model formal message: polite frame, clear order, ideas joined with und.",
+          "bn": "আদর্শ আনুষ্ঠানিক মেসেজ: ভদ্র কাঠামো, পরিষ্কার ক্রম, und দিয়ে যুক্ত ভাবনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich for A1: beim Arzt, per E-Mail, Könnten Sie.",
+          "bn": "A1-এর জন্য সমৃদ্ধ শব্দভান্ডার: beim Arzt, per E-Mail, Könnten Sie।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Becker,\nleider bin ich krank und kann morgen nicht zum Deutschkurs kommen. Ich war heute schon beim Arzt. Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken?\nVielen Dank und freundliche Grüße\nRahim Uddin",
+    "praise": {
+      "en": "Leider bin ich krank: the verb is right in second place after leider.",
+      "bn": "Leider bin ich krank: leider-এর পরে ক্রিয়া একদম ঠিক দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "An excellent, correct message. You are ready to write the same message with a reason joined by weil.",
+      "bn": "চমৎকার ও নির্ভুল একটি মেসেজ। এখন আপনি weil দিয়ে কারণ জুড়ে একই মেসেজ লিখতে পারেন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

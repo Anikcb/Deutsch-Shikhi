@@ -1,0 +1,120 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo,\nich kann das buch nicht pünktlich bringen, ich bin im Urlaub in Spanien. Kann ich es länger behalten? Muss ich etwas bezahlen? Bitte schreib mir.\nGruß\nNaser",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but Hallo and du are too casual for a library.",
+          "bn": "পরিষ্কার, কিন্তু লাইব্রেরির জন্য Hallo আর du বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: pünktlich, behalten.",
+          "bn": "ভালো শব্দ: pünktlich, behalten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A small letter and a du imperative; the meaning is clear.",
+          "bn": "একটি ছোট হাতের অক্ষর আর একটি du-আদেশবাচক রূপ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "das buch",
+        "corrected": "das Buch",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Buch is a noun: capital B.",
+          "bn": "Buch বিশেষ্য: বড় হাতের B।"
+        }
+      },
+      {
+        "original": "Bitte schreib mir",
+        "corrected": "Bitte schreiben Sie mir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "To a library: Bitte schreiben Sie mir.",
+          "bn": "লাইব্রেরিকে: Bitte schreiben Sie mir।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich kann das Buch nicht pünktlich bringen, ich bin im Urlaub in Spanien. Kann ich es länger behalten? Muss ich etwas bezahlen? Bitte schreiben Sie mir.\nGruß\nNaser",
+    "praise": {
+      "en": "Kann ich es länger behalten? uses the exact verb.",
+      "bn": "Kann ich es länger behalten?-এ একদম সঠিক ক্রিয়া।"
+    },
+    "summary": {
+      "en": "A complete message. Use the formal frame for offices and libraries: Sehr geehrte Damen und Herren, Sie, Mit freundlichen Grüßen.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। অফিস আর লাইব্রেরির জন্য আনুষ্ঠানিক কাঠামো: Sehr geehrte Damen und Herren, Sie, Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Schneider,\nentschuldige bitte, mein Zug kommt eine Stunde zu spät. Es gibt ein Problem mit dem Zug. Ich bin um 10 Uhr bei der Arbeit.\nViele Grüße\nPinky",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the apology, the late train and the reason.",
+          "bn": "তিনটি বিষয়ই আছে: দুঃখপ্রকাশ, দেরির ট্রেন আর কারণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Zug twice; the problem could be named more exactly.",
+          "bn": "দুবার Zug; সমস্যাটি আরও নির্দিষ্ট করে বলা যেত।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One du form to your boss.",
+          "bn": "বসকে একবার du-রূপ।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "entschuldige bitte",
+        "corrected": "entschuldigen Sie bitte",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "entschuldige is the du form. To your boss: entschuldigen Sie bitte.",
+          "bn": "entschuldige হলো du-রূপ। বসকে বলুন: entschuldigen Sie bitte।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Schneider,\nentschuldigen Sie bitte, mein Zug kommt eine Stunde zu spät. Es gibt ein Problem mit dem Zug. Ich bin um 10 Uhr bei der Arbeit.\nViele Grüße\nPinky",
+    "praise": {
+      "en": "bei der Arbeit and mit dem Zug: both correct Dativ.",
+      "bn": "bei der Arbeit আর mit dem Zug: দুটোই সঠিক Dativ।"
+    },
+    "summary": {
+      "en": "A complete message. Watch the imperative with Sie: entschuldigen Sie, kommen Sie, warten Sie.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। Sie-এর সঙ্গে আদেশবাচক রূপ খেয়াল রাখুন: entschuldigen Sie, kommen Sie, warten Sie।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

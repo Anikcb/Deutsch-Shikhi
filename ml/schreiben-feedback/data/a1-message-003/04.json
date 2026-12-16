@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-003",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie gehen heute einkaufen. Schreiben Sie Ihrem Mitbewohner Lukas eine Nachricht.",
+      "en": "You are going shopping today. Write a message to your flatmate Lukas.",
+      "bn": "আপনি আজ বাজার করতে যাচ্ছেন। আপনার ফ্ল্যাটমেট লুকাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie einkaufen gehen.",
+        "en": "Say when you are going shopping.",
+        "bn": "কখন বাজারে যাচ্ছেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, was er braucht.",
+        "en": "Ask what he needs.",
+        "bn": "তার কী লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er am Abend mit Ihnen kocht.",
+        "en": "Ask whether he will cook with you in the evening.",
+        "bn": "সন্ধ্যায় আপনার সঙ্গে রান্না করবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lukas,\nich gehe um 6 Uhr einkaufen. Brauchen Sie etwas? Ich kann für Sie Brot und Käse mitbringen. Ich koche heute Nudeln.\nViele Grüße\nMahmud",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Time and his needs are there; you say you are cooking, but you don't ask him to cook with you, so that point is partly done.",
+          "bn": "সময় আর তার কী লাগবে তা আছে; আপনি রান্না করছেন বলেছেন, কিন্তু একসঙ্গে রান্নার কথা জিজ্ঞেস করেননি, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear, sensible order.",
+          "bn": "পরিষ্কার ও যুক্তিসংগত ক্রম।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: einkaufen, mitbringen, Nudeln.",
+          "bn": "মানানসই শব্দ: einkaufen, mitbringen, Nudeln।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes, both Sie to a flatmate. The meaning is clear.",
+          "bn": "দুটি ভুল, দুটোই ফ্ল্যাটমেটকে Sie বলা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Brauchen Sie",
+        "corrected": "Brauchst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Lukas is your flatmate and you start with Hallo Lukas, so use du: Brauchst du …?",
+          "bn": "লুকাস আপনার ফ্ল্যাটমেট, আর আপনি Hallo Lukas দিয়ে শুরু করেছেন, তাই du: Brauchst du …?"
+        }
+      },
+      {
+        "original": "für Sie",
+        "corrected": "für dich",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With du, für Sie becomes für dich.",
+          "bn": "du বললে für Sie হয়ে যায় für dich।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lukas,\nich gehe um 6 Uhr einkaufen. Brauchst du etwas? Ich kann für dich Brot und Käse mitbringen. Ich koche heute Nudeln.\nViele Grüße\nMahmud",
+    "praise": {
+      "en": "Ich kann … mitbringen: the modal verb and the infinitive at the end are right.",
+      "bn": "Ich kann … mitbringen: Modalverb আর শেষে infinitive, দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A clear message. First, use du with friends and flatmates. Then answer every point: ask Kochst du mit mir?",
+      "bn": "পরিষ্কার মেসেজ। প্রথমে বন্ধু আর ফ্ল্যাটমেটদের du বলুন। তারপর প্রতিটি বিষয়ের উত্তর দিন: জিজ্ঞেস করুন Kochst du mit mir?"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

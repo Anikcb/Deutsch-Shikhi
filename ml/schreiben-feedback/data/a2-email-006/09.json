@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich komme im August für drei Nächte nach München, vom 3. bis 6. August. Ist bei Ihnen noch ein Zimmer frei? Was kostet das Zimmer mit Frühstück? Ich komme mit dem Zug. Wie komme ich vom Hotel zum Bahnhof?\nMit freundlichen Grüßen\nFaisal Ahmed",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "A free room and the price are there. But you ask the way from the hotel to the station, not from the station to the hotel.",
+          "bn": "খালি ঘর আর দাম আছে। কিন্তু আপনি হোটেল থেকে স্টেশনের পথ জিজ্ঞেস করেছেন, স্টেশন থেকে হোটেলের পথ নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Nächte, Frühstück, Zug.",
+          "bn": "ভালো শব্দ: Nächte, Frühstück, Zug।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but the direction is the wrong way round.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু দিকটা উল্টো।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "vom Hotel zum Bahnhof",
+        "corrected": "vom Bahnhof zum Hotel",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "You arrive by train, so you need the way from the station to the hotel: vom Bahnhof zum Hotel.",
+          "bn": "আপনি ট্রেনে আসবেন, তাই আপনার দরকার স্টেশন থেকে হোটেলের পথ: vom Bahnhof zum Hotel।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich komme im August für drei Nächte nach München, vom 3. bis 6. August. Ist bei Ihnen noch ein Zimmer frei? Was kostet das Zimmer mit Frühstück? Ich komme mit dem Zug. Wie komme ich vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nFaisal Ahmed",
+    "praise": {
+      "en": "Ist bei Ihnen noch ein Zimmer frei? is a natural and correct question.",
+      "bn": "Ist bei Ihnen noch ein Zimmer frei? একটি স্বাভাবিক ও নির্ভুল প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Correct German, but check the order: von (from) comes first, zu (to) second.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু ক্রমটা খেয়াল করুন: von (থেকে) আগে, zu (পর্যন্ত) পরে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

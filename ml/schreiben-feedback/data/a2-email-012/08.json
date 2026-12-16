@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil mein Internet seit einer Woche sehr langsam ist und oft ganz ausfällt. Ich habe schon versucht, den Router zurückzusetzen, aber das Problem ist geblieben. Könnten Sie bitte einen Techniker vorbeischicken? Außerdem möchte ich wissen, ob ich für diese Woche weniger bezahlen muss.\nMit freundlichen Grüßen\nNipa Roy",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the problem, what you tried, a technician, and the price.",
+          "bn": "চারটি বিষয়ই আছে: সমস্যা, কী চেষ্টা করেছেন, টেকনিশিয়ান, আর দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Very clear and polite.",
+          "bn": "খুব পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ausfallen, zurücksetzen, vorbeischicken.",
+          "bn": "ভালো শব্দ: ausfallen, zurücksetzen, vorbeischicken।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After weil the separable verb ausfällt and after ob the modal muss are correctly at the end.",
+          "bn": "কোনো ভুল নেই। weil-এর পরে বিভাজ্য ক্রিয়া ausfällt আর ob-এর পরে মোডাল muss ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil mein Internet seit einer Woche sehr langsam ist und oft ganz ausfällt. Ich habe schon versucht, den Router zurückzusetzen, aber das Problem ist geblieben. Könnten Sie bitte einen Techniker vorbeischicken? Außerdem möchte ich wissen, ob ich für diese Woche weniger bezahlen muss.\nMit freundlichen Grüßen\nNipa Roy",
+    "praise": {
+      "en": "den Router zurückzusetzen is correct: with a separable verb, zu goes between the parts.",
+      "bn": "den Router zurückzusetzen ঠিক আছে: বিভাজ্য ক্রিয়ায় zu দুই অংশের মাঝে বসে।"
+    },
+    "summary": {
+      "en": "A polished, correct email. Nothing to correct.",
+      "bn": "একটি গোছানো, নির্ভুল ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

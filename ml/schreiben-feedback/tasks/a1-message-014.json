@@ -1,0 +1,27 @@
+{
+  "id": "a1-message-014",
+  "level": "A1",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+    "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+    "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Fragen Sie, wann er ankommt.",
+      "en": "Ask when he arrives.",
+      "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Schreiben Sie, was Sie zusammen machen.",
+      "en": "Say what you will do together.",
+      "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

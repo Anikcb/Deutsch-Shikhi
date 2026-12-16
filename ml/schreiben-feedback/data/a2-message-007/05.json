@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nich empfehle dir das Restaurant Rosengarten. Das Essen ist frisch und die Portionen sind groß. Es ist in der Nähe vom Hauptbahnhof. Ich habe einen Gutschein als Gift für dich! Soll ich mitkommen?\nViele Grüße\nNafisa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and generous.",
+          "bn": "পরিষ্কার ও উদার।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One false friend from English.",
+          "bn": "ইংরেজি থেকে আসা একটি ভুয়া বন্ধু শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Gift means poison in German, so Emma will be alarmed.",
+          "bn": "জার্মানে Gift মানে বিষ, তাই এমা ভয় পেয়ে যাবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "als Gift",
+        "corrected": "als Geschenk",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "das Gift is poison; a present is das Geschenk.",
+          "bn": "das Gift মানে বিষ; উপহার হলো das Geschenk।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Emma,\nich empfehle dir das Restaurant Rosengarten. Das Essen ist frisch und die Portionen sind groß. Es ist in der Nähe vom Hauptbahnhof. Ich habe einen Gutschein als Geschenk für dich! Soll ich mitkommen?\nViele Grüße\nNafisa",
+    "praise": {
+      "en": "in der Nähe vom Hauptbahnhof: a natural way to describe a place.",
+      "bn": "in der Nähe vom Hauptbahnhof: জায়গা বোঝানোর একটি স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "A lovely tip. Watch English false friends: Gift (poison), bekommen (get), Chef (boss).",
+      "bn": "একটি সুন্দর পরামর্শ। ইংরেজির ভুয়া বন্ধু শব্দ থেকে সাবধান: Gift (বিষ), bekommen (পাওয়া), Chef (বস)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Jonas,\ndanke für die Einladung zu deiner Party! Ich kann am Samstag nicht kommen. Ich ziehe um und habe viel Arbeit. Wie ist es am nächsten Freitag? Ich koche für dich.\nDein Sabbir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: thanks, the reason (you are moving) and next Friday.",
+          "bn": "তিনটি বিষয়ই আছে: ধন্যবাদ, কারণ (বাসা বদলাচ্ছেন) আর পরের শুক্রবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order, with und joining the reasons.",
+          "bn": "পরিষ্কার ক্রম, und দিয়ে কারণগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Einladung, umziehen, kochen.",
+          "bn": "ভালো শব্দ: Einladung, umziehen, kochen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich kann am Samstag nicht kommen",
+        "corrected": "Ich kann am Samstag leider nicht kommen",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct; adding leider (unfortunately) makes the refusal sound friendlier.",
+          "bn": "সঠিক; leider (দুঃখজনকভাবে) যোগ করলে না বলাটা আরও বন্ধুসুলভ শোনায়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas,\ndanke für die Einladung zu deiner Party! Ich kann am Samstag leider nicht kommen. Ich ziehe um und habe viel Arbeit. Wie ist es am nächsten Freitag? Ich koche für dich.\nDein Sabbir",
+    "praise": {
+      "en": "Ich ziehe um: the separable verb umziehen is split correctly.",
+      "bn": "Ich ziehe um: বিচ্ছেদযোগ্য ক্রিয়া umziehen ঠিকভাবে আলাদা হয়েছে।"
+    },
+    "summary": {
+      "en": "A correct and warm message. The only note is a small word that sounds friendlier.",
+      "bn": "একটি নির্ভুল ও আন্তরিক মেসেজ। মন্তব্য শুধু একটি ছোট শব্দ নিয়ে, যা আরও বন্ধুসুলভ শোনায়।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

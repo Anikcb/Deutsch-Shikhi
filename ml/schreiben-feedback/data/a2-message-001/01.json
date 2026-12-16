@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Julia,\ngute Besserung! Ich hoffe, dass es dir bald besser geht. Soll ich für dich einkaufen oder zur Apotheke gehen? Darf ich dich morgen besuchen? Ich bringe Suppe mit!\nLiebe Grüße\nMaliha",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the wish, an offer of help, and a request to visit.",
+          "bn": "তিনটি বিষয়ই আছে: শুভকামনা, সাহায্যের প্রস্তাব, আর দেখতে যাওয়ার অনুমতি চাওয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well built: wish, offer, question, with a dass clause.",
+          "bn": "আন্তরিক ও সুন্দরভাবে গড়া: শুভকামনা, প্রস্তাব, প্রশ্ন, সঙ্গে একটি dass-বাক্য।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good A2 range: Apotheke, einkaufen, Soll ich …?",
+          "bn": "A2-এর জন্য ভালো শব্দভান্ডার: Apotheke, einkaufen, Soll ich …?"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Julia,\ngute Besserung! Ich hoffe, dass es dir bald besser geht. Soll ich für dich einkaufen oder zur Apotheke gehen? Darf ich dich morgen besuchen? Ich bringe Suppe mit!\nLiebe Grüße\nMaliha",
+    "praise": {
+      "en": "dass es dir bald besser geht: verb at the end and dir in the Dativ, both right.",
+      "bn": "dass es dir bald besser geht: ক্রিয়া শেষে আর Dativ-এ dir, দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A perfect, caring message. Soll ich …? is the natural way to offer help.",
+      "bn": "একটি নিখুঁত ও যত্নশীল মেসেজ। সাহায্যের প্রস্তাব দিতে Soll ich …? সবচেয়ে স্বাভাবিক।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

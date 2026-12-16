@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\nvielen Dank für die schöne Woche bei dir! Am besten hat mir der Abend am Rhein gefallen, als wir Eis gegessen haben. Die Rückfahrt war leider anstrengend, weil der Zug zwei Stunden Verspätung hatte. Komm mich doch im Herbst in Hamburg besuchen, dann zeige ich dir meine Stadt!\nLiebe Grüße\nRupa",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: thanks, the best moment, the journey and an invitation.",
+          "bn": "চারটি বিষয়ই আছে: ধন্যবাদ, সেরা মুহূর্ত, যাত্রা আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well joined with als, weil and dann.",
+          "bn": "আন্তরিক, als, weil আর dann দিয়ে সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: Rückfahrt, anstrengend, Verspätung.",
+          "bn": "সমৃদ্ধ শব্দ: Rückfahrt, anstrengend, Verspätung।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Sophie,\nvielen Dank für die schöne Woche bei dir! Am besten hat mir der Abend am Rhein gefallen, als wir Eis gegessen haben. Die Rückfahrt war leider anstrengend, weil der Zug zwei Stunden Verspätung hatte. Komm mich doch im Herbst in Hamburg besuchen, dann zeige ich dir meine Stadt!\nLiebe Grüße\nRupa",
+    "praise": {
+      "en": "als wir Eis gegessen haben: a past side clause with als, very good.",
+      "bn": "als wir Eis gegessen haben: als দিয়ে অতীতের উপবাক্য, খুব ভালো।"
+    },
+    "summary": {
+      "en": "A lovely, perfect email.",
+      "bn": "একটি সুন্দর ও নিখুঁত ইমেইল।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

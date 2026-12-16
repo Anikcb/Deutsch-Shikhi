@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-014",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+      "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+      "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie Ihre Tochter kurz vor.",
+        "en": "Briefly introduce your daughter.",
+        "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+      },
+      {
+        "de": "Fragen Sie, wann das Training ist.",
+        "en": "Ask when training is.",
+        "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+        "en": "Ask what membership costs.",
+        "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Tochter Rima ist acht Jahre alt. Sie ist sehr sportlich und möchte gern in Ihrem Verein Fußball spielen. Was kostet die Mitgliedschaft für ein Kind? Gibt es einen Rabatt für Familien? Ihr Bruder möchte vielleicht auch mitmachen.\nMit freundlichen Grüßen\nKamal Hossain",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Your daughter and the cost are there, but you don't ask when training is.",
+          "bn": "আপনার মেয়ে আর খরচের কথা আছে, কিন্তু অনুশীলন কখন তা জিজ্ঞেস করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a sensible extra question.",
+          "bn": "পরিষ্কার, একটি যুক্তিসংগত বাড়তি প্রশ্নসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: sportlich, Rabatt, mitmachen.",
+          "bn": "শক্ত শব্দ: sportlich, Rabatt, mitmachen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Tochter Rima ist acht Jahre alt. Sie ist sehr sportlich und möchte gern in Ihrem Verein Fußball spielen. Was kostet die Mitgliedschaft für ein Kind? Gibt es einen Rabatt für Familien? Ihr Bruder möchte vielleicht auch mitmachen.\nMit freundlichen Grüßen\nKamal Hossain",
+    "praise": {
+      "en": "Gibt es einen Rabatt für Familien?: a smart, correct question.",
+      "bn": "Gibt es einen Rabatt für Familien?: একটি বুদ্ধিদীপ্ত ও সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Excellent German. Add the missing question: Wann ist das Training für Kinder?",
+      "bn": "চমৎকার জার্মান। বাদ পড়া প্রশ্নটি যোগ করুন: Wann ist das Training für Kinder?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

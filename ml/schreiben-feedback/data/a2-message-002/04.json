@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-002",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie waren gestern nicht im Deutschkurs. Schreiben Sie Ihrem Lehrer, Herrn Yilmaz, eine Nachricht.",
+      "en": "You weren't at your German class yesterday. Write a message to your teacher, Herr Yilmaz.",
+      "bn": "গতকাল আপনি জার্মান ক্লাসে ছিলেন না। আপনার শিক্ষক হের ইলমাজকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Entschuldigen Sie sich und nennen Sie den Grund.",
+        "en": "Apologise and give the reason.",
+        "bn": "দুঃখ প্রকাশ করে কারণটি জানান।"
+      },
+      {
+        "de": "Fragen Sie, was der Kurs gemacht hat.",
+        "en": "Ask what the class did.",
+        "bn": "ক্লাসে কী করা হয়েছে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es Hausaufgaben gibt.",
+        "en": "Ask whether there is homework.",
+        "bn": "বাড়ির কাজ আছে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Yilmaz,\ngestern war ich beim Bürgeramt, weil ich einen Termin hatte. Was haben Sie im Kurs gemacht? Ich möchte das zu Hause lernen.\nMit freundlichen Grüßen\nTithi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "The reason and the question about the class are there, but no apology and no question about homework.",
+          "bn": "কারণ আর ক্লাস নিয়ে প্রশ্ন আছে, কিন্তু কোনো দুঃখপ্রকাশ নেই, বাড়ির কাজ নিয়েও প্রশ্ন নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite, with weil.",
+          "bn": "পরিষ্কার ও ভদ্র, weil-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bürgeramt, Termin.",
+          "bn": "ভালো শব্দ: Bürgeramt, Termin।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Yilmaz,\ngestern war ich beim Bürgeramt, weil ich einen Termin hatte. Was haben Sie im Kurs gemacht? Ich möchte das zu Hause lernen.\nMit freundlichen Grüßen\nTithi",
+    "praise": {
+      "en": "weil ich einen Termin hatte: verb at the end, in the Präteritum.",
+      "bn": "weil ich einen Termin hatte: ক্রিয়া শেষে, Präteritum-এ।"
+    },
+    "summary": {
+      "en": "Correct German, but two points are incomplete: add Entschuldigung, dass ich nicht da war and Gibt es Hausaufgaben?",
+      "bn": "জার্মান সঠিক, কিন্তু দুটি বিষয় অসম্পূর্ণ: Entschuldigung, dass ich nicht da war আর Gibt es Hausaufgaben? যোগ করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

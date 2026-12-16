@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-015",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Frühling eine A2-Prüfung machen. Schreiben Sie Ihrer Kursleiterin, Frau Werner, eine E-Mail.",
+      "en": "You want to take an A2 exam in spring. Write an email to your course teacher, Frau Werner.",
+      "bn": "আপনি বসন্তে একটি A2 পরীক্ষা দিতে চান। আপনার কোর্সের শিক্ষিকা ফ্রাউ ভের্নারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie die Prüfung machen möchten.",
+        "en": "Say why you want to take the exam.",
+        "bn": "কেন পরীক্ষাটি দিতে চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Ihr Deutsch schon gut genug ist.",
+        "en": "Ask whether your German is good enough yet.",
+        "bn": "আপনার জার্মান যথেষ্ট ভালো হয়েছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bitten Sie um Tipps zum Üben.",
+        "en": "Ask for tips on practising.",
+        "bn": "অনুশীলনের জন্য পরামর্শ চান।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen, denn ich möchte mich um eine Stelle als Verkäuferin bewerben. Ist meine Deutsch schon gut genug? Ich habe Angst vor die Prüfung, besonders vor dem Sprechen. Können Sie mir ein paar Tipps geben?\nMit freundlichen Grüßen\nShilpi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason, whether your German is good enough, and tips.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ, জার্মান যথেষ্ট ভালো কি না, আর পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: sich bewerben um, Verkäuferin, Angst haben vor.",
+          "bn": "ভালো শব্দ: sich bewerben um, Verkäuferin, Angst haben vor।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a possessive article and the case after vor. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি অধিকারবাচক আর্টিকেল আর vor-এর পরের কারক। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "meine Deutsch",
+        "corrected": "mein Deutsch",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Deutsch (the language) is neuter: das Deutsch, so mein Deutsch.",
+          "bn": "Deutsch (ভাষা) ক্লীবলিঙ্গ: das Deutsch, তাই mein Deutsch।"
+        }
+      },
+      {
+        "original": "Angst vor die Prüfung",
+        "corrected": "Angst vor der Prüfung",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Angst haben vor takes the dative: vor der Prüfung, just like your vor dem Sprechen.",
+          "bn": "Angst haben vor-এর পরে ডেটিভ: vor der Prüfung, ঠিক আপনার vor dem Sprechen-এর মতো।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen, denn ich möchte mich um eine Stelle als Verkäuferin bewerben. Ist mein Deutsch schon gut genug? Ich habe Angst vor der Prüfung, besonders vor dem Sprechen. Können Sie mir ein paar Tipps geben?\nMit freundlichen Grüßen\nShilpi",
+    "praise": {
+      "en": "vor dem Sprechen is already correct: the dative after vor.",
+      "bn": "vor dem Sprechen আগে থেকেই ঠিক: vor-এর পরে ডেটিভ।"
+    },
+    "summary": {
+      "en": "A complete email. Learn mein Deutsch and the dative after Angst vor.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। mein Deutsch আর Angst vor-এর পরে ডেটিভ শিখুন।"
+    },
+    "practice": [
+      "possessive-articles",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

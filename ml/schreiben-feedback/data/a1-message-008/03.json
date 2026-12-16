@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nLeipzig ist super! Meine Wohnung hat zwei Zimmer und eine Küche. Die Küche ist klein. Ich arbeite in ein Restaurant und ich habe viele neue Freund. Komm doch am Wochenende!\nTschüss\nAkash",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: flat, work, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: ফ্ল্যাট, কাজ আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and cheerful.",
+          "bn": "পরিষ্কার ও প্রফুল্ল।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Zimmer, Küche, Restaurant.",
+          "bn": "ভালো শব্দ: Zimmer, Küche, Restaurant।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes, a case ending and a plural; the meaning is clear.",
+          "bn": "দুটি ভুল, একটি case-এর শেষাংশ আর একটি বহুবচন; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in ein Restaurant",
+        "corrected": "in einem Restaurant",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "in for where you are takes the Dativ: in einem Restaurant.",
+          "bn": "কোথায় আছেন বোঝাতে in-এর পরে Dativ: in einem Restaurant।"
+        }
+      },
+      {
+        "original": "viele neue Freund",
+        "corrected": "viele neue Freunde",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "viele needs the plural: der Freund, die Freunde.",
+          "bn": "viele-এর পরে বহুবচন লাগে: der Freund, die Freunde।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nLeipzig ist super! Meine Wohnung hat zwei Zimmer und eine Küche. Die Küche ist klein. Ich arbeite in einem Restaurant und ich habe viele neue Freunde. Komm doch am Wochenende!\nTschüss\nAkash",
+    "praise": {
+      "en": "Komm doch am Wochenende! is a natural, friendly invitation.",
+      "bn": "Komm doch am Wochenende! একটি স্বাভাবিক ও আন্তরিক নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "A happy, complete reply. First, practise plurals after viele and numbers (viele Freunde).",
+      "bn": "একটি আনন্দময় ও সম্পূর্ণ উত্তর। প্রথমে viele আর সংখ্যার পরে বহুবচন অনুশীলন করুন (viele Freunde)।"
+    },
+    "practice": [
+      "plural"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

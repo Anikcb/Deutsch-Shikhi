@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nich möchte dich fragen, ob du mit mir die Schicht tauschst. Am Montag brauche ich frei, weil meine Tochter eingeschult wird. Ich könnte am Mittwoch oder Freitag für dich arbeiten.\nViele Grüße\nNadia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason (your daughter's first school day), the swap, and two days in return.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ (মেয়ের স্কুলের প্রথম দিন), অদলবদল, আর বদলে দুটি দিন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with ob and weil linking the ideas.",
+          "bn": "পরিষ্কার, ob আর weil দিয়ে ভাবনাগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Schicht, tauschen, eingeschult werden.",
+          "bn": "ভালো শব্দ: Schicht, tauschen, eingeschult werden।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After ob and weil the verbs (tauschst, wird) are correctly at the end.",
+          "bn": "কোনো ভুল নেই। ob আর weil-এর পরে ক্রিয়া (tauschst, wird) ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Felix,\nich möchte dich fragen, ob du mit mir die Schicht tauschst. Am Montag brauche ich frei, weil meine Tochter eingeschult wird. Ich könnte am Mittwoch oder Freitag für dich arbeiten.\nViele Grüße\nNadia",
+    "praise": {
+      "en": "ob du mit mir die Schicht tauschst and weil meine Tochter eingeschult wird are both correct.",
+      "bn": "ob du mit mir die Schicht tauschst আর weil meine Tochter eingeschult wird দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "A polite, correct request with an offer of two days. Nothing to correct.",
+      "bn": "দুটি দিনের প্রস্তাবসহ একটি ভদ্র, নির্ভুল অনুরোধ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

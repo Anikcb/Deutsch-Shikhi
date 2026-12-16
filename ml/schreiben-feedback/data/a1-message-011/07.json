@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\ndie Heizung in meiner Wohnung ist seit Montag kaputt. Es ist sehr kalt. Können Sie bitte einen Techniker schicken? Ich bin jeden Tag ab 16 Uhr zu Hause.\nMit freundlichen Grüßen\nRezaul Karim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the problem (heating broken since Monday), a request for a technician, and when you are home.",
+          "bn": "তিনটি বিষয়ই আছে: সমস্যা (সোমবার থেকে হিটিং নষ্ট), টেকনিশিয়ানের অনুরোধ, আর কখন বাসায় থাকেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal, one idea per sentence.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক, প্রতি বাক্যে একটি ভাবনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "The right words: Heizung, kaputt, Techniker.",
+          "bn": "সঠিক শব্দ: Heizung, kaputt, Techniker।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Braun,\ndie Heizung in meiner Wohnung ist seit Montag kaputt. Es ist sehr kalt. Können Sie bitte einen Techniker schicken? Ich bin jeden Tag ab 16 Uhr zu Hause.\nMit freundlichen Grüßen\nRezaul Karim",
+    "praise": {
+      "en": "in meiner Wohnung and seit Montag are both correct.",
+      "bn": "in meiner Wohnung আর seit Montag দুটিই ঠিক।"
+    },
+    "summary": {
+      "en": "A complete, correct and polite message to your landlord. Nothing to correct.",
+      "bn": "বাড়িওয়ালাকে লেখা একটি সম্পূর্ণ, নির্ভুল ও ভদ্র মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

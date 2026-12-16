@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\ndie Zug von Hannover ist heute sehr spät. Ich warte schon zwanzig minuten am Bahnhof. Ich komme später ins Büro. Es tut mir leid.\nMit freundlichen Grüßen\nRokeya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but short sentences that never connect.",
+          "bn": "পরিষ্কার, কিন্তু ছোট ছোট বাক্য, কোথাও যুক্ত হয়নি।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: schon, am Bahnhof, ins Büro.",
+          "bn": "ভালো শব্দ: schon, am Bahnhof, ins Büro।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "An article and a capital letter; the meaning is clear.",
+          "bn": "একটি আর্টিকেল আর একটি বড় হাতের অক্ষর; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die Zug",
+        "corrected": "der Zug",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Zug is masculine: der Zug.",
+          "bn": "Zug পুংলিঙ্গ: der Zug।"
+        }
+      },
+      {
+        "original": "zwanzig minuten",
+        "corrected": "zwanzig Minuten",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Minuten is a noun: capital M.",
+          "bn": "Minuten একটি বিশেষ্য: বড় হাতের M।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Schneider,\nder Zug von Hannover ist heute sehr spät. Ich warte schon zwanzig Minuten am Bahnhof. Ich komme später ins Büro. Es tut mir leid.\nMit freundlichen Grüßen\nRokeya",
+    "praise": {
+      "en": "Ich warte schon zwanzig Minuten: schon is a natural way to say 'already'.",
+      "bn": "Ich warte schon zwanzig Minuten: 'ইতিমধ্যে' বোঝাতে schon খুব স্বাভাবিক।"
+    },
+    "summary": {
+      "en": "A complete, polite message. Learn der Zug and der Bus with their articles, and try joining sentences with deshalb.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। der Zug আর der Bus আর্টিকেলসহ শিখুন, আর deshalb দিয়ে বাক্য জুড়ে দেখুন।"
+    },
+    "practice": [
+      "articles-ein-kein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

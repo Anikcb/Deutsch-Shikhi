@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Samir,\nschön, dass du auch Deutsch lernen willst! Mein Kurs ist an der Volkshochschule am Marktplatz, immer montags und mittwochs von 18 bis 20 Uhr. Die Lehrerin erklärt sehr gut und wir sprechen viel. Leider ist die Gruppe ziemlich groß. Mein Tipp: Hör jeden Tag zehn Minuten deutsche Podcasts!\nViele Grüße\nAfsana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where, likes and dislikes, and a tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায়, ভালো-মন্দ, আর একটি পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well organised, with leider for the downside.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো, খারাপ দিকের জন্য leider।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: erklären, ziemlich, Podcasts.",
+          "bn": "সমৃদ্ধ শব্দ: erklären, ziemlich, Podcasts।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Lieber Samir,\nschön, dass du auch Deutsch lernen willst! Mein Kurs ist an der Volkshochschule am Marktplatz, immer montags und mittwochs von 18 bis 20 Uhr. Die Lehrerin erklärt sehr gut und wir sprechen viel. Leider ist die Gruppe ziemlich groß. Mein Tipp: Hör jeden Tag zehn Minuten deutsche Podcasts!\nViele Grüße\nAfsana",
+    "praise": {
+      "en": "Hör jeden Tag zehn Minuten deutsche Podcasts!: a concrete, correct tip.",
+      "bn": "Hör jeden Tag zehn Minuten deutsche Podcasts!: একটি নির্দিষ্ট ও সঠিক পরামর্শ।"
+    },
+    "summary": {
+      "en": "A perfect email; a friend would know exactly what to expect.",
+      "bn": "একটি নিখুঁত ইমেইল; বন্ধু ঠিক বুঝবে কী আশা করতে হবে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

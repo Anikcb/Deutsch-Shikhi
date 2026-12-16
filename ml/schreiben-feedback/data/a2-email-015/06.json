@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-email-015",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Frühling eine A2-Prüfung machen. Schreiben Sie Ihrer Kursleiterin, Frau Werner, eine E-Mail.",
+      "en": "You want to take an A2 exam in spring. Write an email to your course teacher, Frau Werner.",
+      "bn": "আপনি বসন্তে একটি A2 পরীক্ষা দিতে চান। আপনার কোর্সের শিক্ষিকা ফ্রাউ ভের্নারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie die Prüfung machen möchten.",
+        "en": "Say why you want to take the exam.",
+        "bn": "কেন পরীক্ষাটি দিতে চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Ihr Deutsch schon gut genug ist.",
+        "en": "Ask whether your German is good enough yet.",
+        "bn": "আপনার জার্মান যথেষ্ট ভালো হয়েছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bitten Sie um Tipps zum Üben.",
+        "en": "Ask for tips on practising.",
+        "bn": "অনুশীলনের জন্য পরামর্শ চান।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen. Ich brauche das Zertifikat für meine neue Arbeit. Letzte Woche ich habe einen Modelltest gemacht und bekommen 70 Punkte. Ist das schon genug? Was soll ich bis zur Prüfung noch üben? Ich lese jeden Tag Nachrichten auf leichtem Deutsch.\nMit freundlichen Grüßen\nTithi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a concrete test result.",
+          "bn": "পরিষ্কার, একটি নির্দিষ্ট পরীক্ষার ফলসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Modelltest, Punkte, Nachrichten.",
+          "bn": "ভালো শব্দ: Modelltest, Punkte, Nachrichten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two word-order mistakes and a preposition.",
+          "bn": "শব্দক্রমের দুটি ভুল আর একটি preposition।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Letzte Woche ich habe",
+        "corrected": "Letzte Woche habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Letzte Woche the verb comes second.",
+          "bn": "Letzte Woche-এর পরে ক্রিয়া দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "bekommen 70 Punkte",
+        "corrected": "70 Punkte bekommen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In the Perfekt the participle goes to the end: … und 70 Punkte bekommen.",
+          "bn": "Perfekt-এ participle শেষে যায়: … und 70 Punkte bekommen।"
+        }
+      },
+      {
+        "original": "auf leichtem Deutsch",
+        "corrected": "in leichtem Deutsch",
+        "type": "preposition",
+        "severity": "error",
+        "explain": {
+          "en": "A language takes in: in leichtem Deutsch.",
+          "bn": "ভাষার আগে in: in leichtem Deutsch।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Werner,\nich möchte im Frühling die A2-Prüfung machen. Ich brauche das Zertifikat für meine neue Arbeit. Letzte Woche habe ich einen Modelltest gemacht und 70 Punkte bekommen. Ist das schon genug? Was soll ich bis zur Prüfung noch üben? Ich lese jeden Tag Nachrichten in leichtem Deutsch.\nMit freundlichen Grüßen\nTithi",
+    "praise": {
+      "en": "Ist das schon genug?: giving your score makes the question easy to answer.",
+      "bn": "Ist das schon genug?: নম্বর জানানোয় প্রশ্নের উত্তর দেওয়া সহজ।"
+    },
+    "summary": {
+      "en": "A useful email. Practise the Perfekt word order: habe … gemacht, habe … bekommen.",
+      "bn": "একটি কাজের ইমেইল। Perfekt-এর শব্দক্রম অনুশীলন করুন: habe … gemacht, habe … bekommen।"
+    },
+    "practice": [
+      "perfect-tense",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

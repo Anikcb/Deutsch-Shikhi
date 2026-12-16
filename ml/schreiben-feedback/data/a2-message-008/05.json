@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmein Buch muss morgen zurück in die Bibliothek, aber ich bin noch nicht fertig. Ich lese es für meinen Deutschkurs. Kann ich es bis nächsten Freitag verlängern? Muss ich dann etwas verdienen?\nMit freundlichen Grüßen\nSumaiya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the extension are there; the payment question uses the wrong verb.",
+          "bn": "কারণ আর মেয়াদ বাড়ানোর কথা আছে; টাকা দেওয়ার প্রশ্নে ভুল ক্রিয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with aber and a good reason.",
+          "bn": "পরিষ্কার, aber আর একটি ভালো কারণসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One verb with the wrong meaning.",
+          "bn": "একটি ক্রিয়ার অর্থ ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "verdienen means to earn, so the library won't understand the question.",
+          "bn": "verdienen মানে উপার্জন করা, তাই লাইব্রেরি প্রশ্নটি বুঝবে না।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "verdienen",
+        "corrected": "bezahlen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "verdienen is to earn money; to pay is bezahlen.",
+          "bn": "verdienen মানে টাকা উপার্জন করা; টাকা দেওয়া হলো bezahlen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Buch muss morgen zurück in die Bibliothek, aber ich bin noch nicht fertig. Ich lese es für meinen Deutschkurs. Kann ich es bis nächsten Freitag verlängern? Muss ich dann etwas bezahlen?\nMit freundlichen Grüßen\nSumaiya",
+    "praise": {
+      "en": "verlängern is exactly the right word for extending a loan.",
+      "bn": "বইয়ের মেয়াদ বাড়ানোর জন্য verlängern একদম সঠিক শব্দ।"
+    },
+    "summary": {
+      "en": "A strong message with good library words. Learn verdienen/bezahlen as a pair.",
+      "bn": "লাইব্রেরির ভালো শব্দসহ একটি জোরালো মেসেজ। verdienen/bezahlen জোড়া হিসেবে শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

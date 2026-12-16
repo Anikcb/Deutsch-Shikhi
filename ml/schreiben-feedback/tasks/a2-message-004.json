@@ -1,0 +1,32 @@
+{
+  "id": "a2-message-004",
+  "level": "A2",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+    "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+    "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Informieren Sie sie über die Party.",
+      "en": "Tell her about the party.",
+      "bn": "তাঁকে পার্টির কথা জানান।"
+    },
+    {
+      "de": "Entschuldigen Sie sich für den Lärm.",
+      "en": "Apologise for the noise.",
+      "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+    },
+    {
+      "de": "Laden Sie sie ein.",
+      "en": "Invite her.",
+      "bn": "তাঁকে নিমন্ত্রণ করুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

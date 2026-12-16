@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Hoffmann,\nich feiere am Freitag ab 19 Uhr mit Freunden. Es tut mir leid, wenn es laut wird. Ab 23 Uhr sind wir leise. Kommen Sie doch gern vorbei!\nViele Grüße\nAhsan aus dem 2. Stock",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the party (Friday from 19:00), an apology for the noise, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: পার্টি (শুক্রবার ১৯টা থেকে), শব্দের জন্য দুঃখপ্রকাশ, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and considerate, with a promise to be quiet.",
+          "bn": "পরিষ্কার ও বিবেচনাপূর্ণ, চুপ থাকার প্রতিশ্রুতিসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: feiern, leise, vorbeikommen.",
+          "bn": "ভালো শব্দ: feiern, leise, vorbeikommen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After wenn the verb wird is correctly at the end.",
+          "bn": "কোনো ভুল নেই। wenn-এর পরে ক্রিয়া wird ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Hoffmann,\nich feiere am Freitag ab 19 Uhr mit Freunden. Es tut mir leid, wenn es laut wird. Ab 23 Uhr sind wir leise. Kommen Sie doch gern vorbei!\nViele Grüße\nAhsan aus dem 2. Stock",
+    "praise": {
+      "en": "Es tut mir leid, wenn es laut wird is correct and polite.",
+      "bn": "Es tut mir leid, wenn es laut wird ঠিক ও ভদ্র।"
+    },
+    "summary": {
+      "en": "A considerate and correct message. Nothing to correct.",
+      "bn": "একটি বিবেচনাপূর্ণ ও নির্ভুল মেসেজ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

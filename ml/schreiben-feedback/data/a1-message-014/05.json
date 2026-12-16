@@ -1,0 +1,96 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nschön, dass du mich besuchst! Wann gehst du? Ich habe frei und wir machen zusammen eine Stadtrundfahrt. Danach gehen wir in ein bengalisches Restaurant.\nBis bald\nShapla",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Plans are there; the question about his arrival asks when he leaves, so it is partly done.",
+          "bn": "পরিকল্পনা আছে; পৌঁছানোর প্রশ্নটি আসলে কখন চলে যাবে তা জিজ্ঞেস করছে, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm, with a clear plan joined by und and danach.",
+          "bn": "আন্তরিক, und আর danach দিয়ে যুক্ত পরিষ্কার পরিকল্পনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Stadtrundfahrt, frei haben.",
+          "bn": "ভালো শব্দ: Stadtrundfahrt, frei haben।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Wann gehst du? asks when Karim is leaving, not when he arrives.",
+          "bn": "Wann gehst du? মানে করিম কখন চলে যাবে, কখন আসবে তা নয়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wann gehst du?",
+        "corrected": "Wann kommst du an?",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "gehen here means to leave. To ask about arrival: Wann kommst du an?",
+          "bn": "এখানে gehen মানে চলে যাওয়া। পৌঁছানোর কথা জিজ্ঞেস করতে: Wann kommst du an?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nschön, dass du mich besuchst! Wann kommst du an? Ich habe frei und wir machen zusammen eine Stadtrundfahrt. Danach gehen wir in ein bengalisches Restaurant.\nBis bald\nShapla",
+    "praise": {
+      "en": "schön, dass du mich besuchst: a correct dass clause with the verb at the end.",
+      "bn": "schön, dass du mich besuchst: শেষে ক্রিয়াসহ সঠিক dass-বাক্য।"
+    },
+    "summary": {
+      "en": "A lovely message. Learn kommen/ankommen (arrive) and gehen/abfahren (leave) as pairs.",
+      "bn": "একটি সুন্দর মেসেজ। kommen/ankommen (পৌঁছানো) আর gehen/abfahren (চলে যাওয়া) জোড়া হিসেবে শিখুন।"
+    },
+    "practice": [
+      "separable-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

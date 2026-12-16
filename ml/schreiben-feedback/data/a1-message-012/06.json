@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lena,\ndas ist eine super Idee! Ich gehe gern schwimmen. Ich habe am Sonntag ab 13 Uhr Zeit. Treffen wir uns vor dem Badezimmer? Ich freue mich!\nLiebe Grüße\nSraboni",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Yes and a time are there; the meeting place is the wrong word, so it is partly done.",
+          "bn": "হ্যাঁ আর সময় আছে; দেখা করার জায়গার শব্দটি ভুল, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Cheerful and well ordered.",
+          "bn": "প্রফুল্ল ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word changes the place.",
+          "bn": "একটি ভুল শব্দে জায়গাই বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Badezimmer is the bathroom at home, so Lena won't know where to go.",
+          "bn": "Badezimmer হলো বাসার বাথরুম, তাই লেনা বুঝবে না কোথায় যেতে হবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Badezimmer",
+        "corrected": "Schwimmbad",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "das Schwimmbad is the swimming pool; das Badezimmer is the bathroom.",
+          "bn": "das Schwimmbad হলো সুইমিং পুল; das Badezimmer হলো বাথরুম।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lena,\ndas ist eine super Idee! Ich gehe gern schwimmen. Ich habe am Sonntag ab 13 Uhr Zeit. Treffen wir uns vor dem Schwimmbad? Ich freue mich!\nLiebe Grüße\nSraboni",
+    "praise": {
+      "en": "Treffen wir uns …? is a correct suggestion with the verb first.",
+      "bn": "Treffen wir uns …? ক্রিয়া দিয়ে শুরু একটি সঠিক প্রস্তাব।"
+    },
+    "summary": {
+      "en": "A happy, correct reply except for one word. Learn the Bad words together: Schwimmbad, Badezimmer, Badehose.",
+      "bn": "একটি শব্দ ছাড়া আনন্দময় ও নির্ভুল উত্তর। Bad-শব্দগুলো একসঙ্গে শিখুন: Schwimmbad, Badezimmer, Badehose।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

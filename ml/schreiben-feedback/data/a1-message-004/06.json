@@ -1,0 +1,127 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Mia,\nich habe ein problem. Die Bus kommt nicht. Ich nehme jetzt eine Taxi. Ich bin um 19:10 Uhr da. Du wartest bitte?\nGrüße\nMou",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: the bus doesn't come, so you are late, and you will be there at 19:10.",
+          "bn": "দুটি বিষয়ই আছে: বাস আসছে না, তাই দেরি হবে, আর ১৯:১০-এ পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but a list of short sentences that never connect.",
+          "bn": "পরিষ্কার, কিন্তু ছোট ছোট বাক্যের তালিকা, কোথাও যুক্ত হয়নি।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Problem, Taxi, da sein.",
+          "bn": "মানানসই শব্দ: Problem, Taxi, da sein।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Four mistakes in a short text (more than one every 8 words), though the meaning is clear.",
+          "bn": "ছোট লেখায় চারটি ভুল (প্রতি ৮ শব্দে একটির বেশি), যদিও অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein problem",
+        "corrected": "ein Problem",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Problem is a noun: capital letter.",
+          "bn": "Problem একটি বিশেষ্য: বড় হাতের অক্ষর।"
+        }
+      },
+      {
+        "original": "Die Bus",
+        "corrected": "Der Bus",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Bus is masculine: der Bus.",
+          "bn": "Bus পুংলিঙ্গ: der Bus।"
+        }
+      },
+      {
+        "original": "eine Taxi",
+        "corrected": "ein Taxi",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Taxi is neuter (das Taxi), so the article is ein, not eine.",
+          "bn": "Taxi ক্লীবলিঙ্গ (das Taxi), তাই eine নয়, ein।"
+        }
+      },
+      {
+        "original": "Du wartest bitte?",
+        "corrected": "Wartest du bitte?",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "For a yes/no question or request, start with the verb: Wartest du bitte?",
+          "bn": "হ্যাঁ/না প্রশ্ন বা অনুরোধে ক্রিয়া দিয়ে শুরু করুন: Wartest du bitte?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Mia,\nich habe ein Problem. Der Bus kommt nicht. Ich nehme jetzt ein Taxi. Ich bin um 19:10 Uhr da. Wartest du bitte?\nGrüße\nMou",
+    "praise": {
+      "en": "Ich bin um 19:10 Uhr da gives Mia exactly the information she needs.",
+      "bn": "Ich bin um 19:10 Uhr da মিয়াকে ঠিক দরকারি তথ্যটাই দেয়।"
+    },
+    "summary": {
+      "en": "The message works. First, learn every noun with its article (der Bus, das Taxi); then join sentences with und.",
+      "bn": "মেসেজটি কাজ করে। প্রথমে প্রতিটি বিশেষ্য আর্টিকেলসহ শিখুন (der Bus, das Taxi); তারপর und দিয়ে বাক্য জুড়ুন।"
+    },
+    "practice": [
+      "articles-ein-kein",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Becker, ich bin krank. Ich habe Halsschmerzen. Ich komme morgen zum Kurs. Bitte schicken Sie mir die Hausaufgaben. Danke.\nViele Grüße\nJoya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say you are ill and ask for the homework, but the text says you WILL come tomorrow, so that point is only partly done.",
+          "bn": "অসুস্থতার কথা আর বাড়ির কাজ চাওয়া আছে, কিন্তু লেখায় বলা হয়েছে আপনি কাল আসবেন, তাই এই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "A list of short sentences that never connect.",
+          "bn": "ছোট ছোট বাক্যের একটা তালিকা, কোথাও যুক্ত হয়নি।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Halsschmerzen, Kurs, Hausaufgaben.",
+          "bn": "মানানসই শব্দ: Halsschmerzen, Kurs, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "One missing word says the opposite of what you mean.",
+          "bn": "একটি শব্দ বাদ পড়ায় উল্টো অর্থ হয়ে গেছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "komme morgen zum",
+        "corrected": "komme morgen nicht zum",
+        "type": "missing-word",
+        "severity": "meaning",
+        "explain": {
+          "en": "Without nicht, Frau Becker reads that you WILL come tomorrow. Put nicht before zum Kurs.",
+          "bn": "nicht ছাড়া ফ্রাউ বেকার পড়বেন যে আপনি কাল আসবেন। zum Kurs-এর আগে nicht বসান।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Becker, ich bin krank. Ich habe Halsschmerzen. Ich komme morgen nicht zum Kurs. Bitte schicken Sie mir die Hausaufgaben. Danke.\nViele Grüße\nJoya",
+    "praise": {
+      "en": "Bitte schicken Sie mir die Hausaufgaben is a correct, polite request.",
+      "bn": "Bitte schicken Sie mir die Hausaufgaben একটি সঠিক ও ভদ্র অনুরোধ।"
+    },
+    "summary": {
+      "en": "Read your message once more before sending: one missing nicht changed the meaning. Then try to join sentences: Ich bin krank und komme morgen nicht.",
+      "bn": "পাঠানোর আগে মেসেজটি আরেকবার পড়ুন: একটি nicht বাদ পড়ায় অর্থ বদলে গেছে। তারপর বাক্য জুড়ে লিখুন: Ich bin krank und komme morgen nicht।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

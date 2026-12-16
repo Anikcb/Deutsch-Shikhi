@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Guten Tag Herr Wagner,\nich habe Ihr Paket. Ich habe es angenommen, weil Sie nicht zu Hause waren. Sie können es morgen zwischen 8 und 12 Uhr bei mir abholen.\nFreundliche Grüße\nTareq Islam (2. Stock)",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you have his parcel, and he can collect it tomorrow between 8 and 12.",
+          "bn": "দুটি বিষয়ই আছে: তার পার্সেল আপনার কাছে, আর কাল ৮টা থেকে ১২টার মধ্যে নিতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with the reason joined by weil.",
+          "bn": "পরিষ্কার, weil দিয়ে কারণ যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: annehmen, abholen, zwischen 8 und 12 Uhr.",
+          "bn": "ভালো শব্দ: annehmen, abholen, zwischen 8 und 12 Uhr।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. After weil the verb waren is correctly at the end.",
+          "bn": "কোনো ভুল নেই। weil-এর পরে ক্রিয়া waren ঠিকভাবেই শেষে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Guten Tag Herr Wagner,\nich habe Ihr Paket. Ich habe es angenommen, weil Sie nicht zu Hause waren. Sie können es morgen zwischen 8 und 12 Uhr bei mir abholen.\nFreundliche Grüße\nTareq Islam (2. Stock)",
+    "praise": {
+      "en": "weil Sie nicht zu Hause waren is correct: after weil the verb goes to the end.",
+      "bn": "weil Sie nicht zu Hause waren ঠিক আছে: weil-এর পরে ক্রিয়া শেষে যায়।"
+    },
+    "summary": {
+      "en": "Correct and polite, with a clear time window. Nothing to correct.",
+      "bn": "নির্ভুল ও ভদ্র, পরিষ্কার সময়সীমাসহ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

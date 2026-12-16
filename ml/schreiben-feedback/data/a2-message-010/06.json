@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Frau Meier, danke. Dienstag nicht möglich. Mittwoch?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). Thanks without saying what for, no reason, and Wednesday as the new day.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। কীসের জন্য তা না বলে ধন্যবাদ, কোনো কারণ নেই, আর নতুন দিন হিসেবে বুধবার।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes, no proper greeting or closing.",
+          "bn": "নোটের মতো, সঠিক সম্ভাষণ বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words.",
+          "bn": "শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A sentence without a verb.",
+          "bn": "ক্রিয়াহীন একটি বাক্য।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Dienstag nicht möglich",
+        "corrected": "Am Dienstag ist es leider nicht möglich",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "German needs a full sentence: Am Dienstag ist es leider nicht möglich.",
+          "bn": "জার্মানে পূর্ণ বাক্য লাগে: Am Dienstag ist es leider nicht möglich।"
+        }
+      }
+    ],
+    "correctedText": "Frau Meier, danke. Am Dienstag ist es leider nicht möglich. Mittwoch?",
+    "praise": {
+      "en": "Mittwoch? suggests a new day clearly.",
+      "bn": "Mittwoch? পরিষ্কারভাবে নতুন দিনের প্রস্তাব দেয়।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in full sentences: Sehr geehrte Frau Meier, thanks for the invitation, why Tuesday doesn't work, a new day, and Mit freundlichen Grüßen.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Sehr geehrte Frau Meier, নিমন্ত্রণের জন্য ধন্যবাদ, মঙ্গলবার কেন হবে না, একটি নতুন দিন, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

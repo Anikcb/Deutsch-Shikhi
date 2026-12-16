@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-011",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "In Ihrer Wohnung funktioniert die Heizung nicht. Schreiben Sie Ihrem Vermieter, Herrn Braun, eine Nachricht.",
+      "en": "The heating in your flat isn't working. Write a message to your landlord, Herr Braun.",
+      "bn": "আপনার ফ্ল্যাটের হিটিং কাজ করছে না। আপনার বাড়িওয়ালা হের ব্রাউনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was das Problem ist.",
+        "en": "Say what the problem is.",
+        "bn": "সমস্যাটি কী, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um Hilfe.",
+        "en": "Ask for help.",
+        "bn": "সাহায্য চান।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie zu Hause sind.",
+        "en": "Say when you are at home.",
+        "bn": "কখন বাড়িতে থাকবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Braun,\ndie Heizung funktioniert seit Freitag nicht. Ich habe den Hausmeister angerufen, aber er nicht kommt. Bitte helfen Sie mir. Ich bin abends ab 17 Uhr da.\nViele Grüße\nPolash",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the heating problem, a request for help, and when you are home.",
+          "bn": "তিনটি বিষয়ই আছে: হিটিং সমস্যা, সাহায্যের অনুরোধ, আর কখন বাসায় থাকেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with aber showing what went wrong.",
+          "bn": "পরিষ্কার, aber দিয়ে কী সমস্যা হয়েছে তা দেখানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Hausmeister, anrufen, abends.",
+          "bn": "ভালো শব্দ: Hausmeister, anrufen, abends।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake with the word order after aber. The meaning is clear.",
+          "bn": "aber-এর পরে শব্দক্রম নিয়ে একটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "aber er nicht kommt",
+        "corrected": "aber er kommt nicht",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "aber does not change the word order (it is not like weil): the verb stays in second place, and nicht comes after it.",
+          "bn": "aber শব্দক্রম বদলায় না (এটি weil-এর মতো নয়): ক্রিয়া দ্বিতীয় স্থানেই থাকে, আর nicht বসে তার পরে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Braun,\ndie Heizung funktioniert seit Freitag nicht. Ich habe den Hausmeister angerufen, aber er kommt nicht. Bitte helfen Sie mir. Ich bin abends ab 17 Uhr da.\nViele Grüße\nPolash",
+    "praise": {
+      "en": "Ich habe den Hausmeister angerufen is a correct Perfekt of a separable verb.",
+      "bn": "Ich habe den Hausmeister angerufen একটি বিচ্ছেদযোগ্য ক্রিয়ার নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "A complete message. Remember: after weil the verb goes to the end, but after aber and und it stays second.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। মনে রাখুন: weil-এর পরে ক্রিয়া শেষে যায়, কিন্তু aber আর und-এর পরে দ্বিতীয় স্থানেই থাকে।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

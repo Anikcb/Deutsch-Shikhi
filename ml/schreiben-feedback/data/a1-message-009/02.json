@@ -1,0 +1,104 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Frau Klein, Arif krank. Heute nicht kommen.",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). Arif is ill, but you don't say when he will be back.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। আরিফ অসুস্থ, কিন্তু কবে ফিরবে তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "No greeting or closing, and only notes.",
+          "bn": "কোনো সম্ভাষণ বা সমাপ্তি নেই, শুধু নোট।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Very few words.",
+          "bn": "শব্দ খুবই কম।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Both sentences are missing their verb or subject (more than one mistake every 8 words).",
+          "bn": "দুটি বাক্যেই ক্রিয়া বা কর্তা নেই (প্রতি ৮ শব্দে একটির বেশি ভুল)।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Arif krank",
+        "corrected": "Arif ist krank",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A sentence needs a verb: Arif ist krank.",
+          "bn": "বাক্যে ক্রিয়া লাগে: Arif ist krank।"
+        }
+      },
+      {
+        "original": "Heute nicht kommen",
+        "corrected": "Er kann heute nicht kommen",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A sentence needs a subject and a conjugated verb: Er kann heute nicht kommen.",
+          "bn": "বাক্যে কর্তা আর রূপান্তরিত ক্রিয়া লাগে: Er kann heute nicht kommen।"
+        }
+      }
+    ],
+    "correctedText": "Frau Klein, Arif ist krank. Er kann heute nicht kommen.",
+    "praise": {
+      "en": "Frau Klein understands at once that Arif is ill.",
+      "bn": "ফ্রাউ ক্লাইন সঙ্গে সঙ্গে বুঝবেন যে আরিফ অসুস্থ।"
+    },
+    "summary": {
+      "en": "Write full sentences and 20 to 40 words: Liebe Frau Klein, what Arif has, when he will be back, and Viele Grüße.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Liebe Frau Klein, আরিফের কী হয়েছে, কবে ফিরবে, আর Viele Grüße।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmeine Familie und ich möchten im August drei Nächte in München verbringen. Wir sind zwei Erwachsene und ein Kind. Haben Sie für diese Zeit ein Familienzimmer frei? Und wie viel kostet die Nacht inklusive Frühstück? Ich warte auf Ihre Antwort.\nMit freundlichen Grüßen\nFarida Yasmin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The room and the price are asked, but not how to get from the station.",
+          "bn": "রুম আর দাম জিজ্ঞেস করেছেন, কিন্তু স্টেশন থেকে কীভাবে আসবেন তা নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with useful details about the family.",
+          "bn": "পরিষ্কার, পরিবার নিয়ে কাজের তথ্যসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: verbringen, Erwachsene, inklusive.",
+          "bn": "শক্ত শব্দ: verbringen, Erwachsene, inklusive।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich warte auf Ihre Antwort",
+        "corrected": "Ich freue mich auf Ihre Antwort",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but it can sound impatient; emails usually end with Ich freue mich auf Ihre Antwort.",
+          "bn": "সঠিক, তবে অধৈর্য শোনাতে পারে; ইমেইল সাধারণত শেষ হয় Ich freue mich auf Ihre Antwort দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmeine Familie und ich möchten im August drei Nächte in München verbringen. Wir sind zwei Erwachsene und ein Kind. Haben Sie für diese Zeit ein Familienzimmer frei? Und wie viel kostet die Nacht inklusive Frühstück? Ich freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nFarida Yasmin",
+    "praise": {
+      "en": "Wir sind zwei Erwachsene und ein Kind: exactly what a hotel needs to know.",
+      "bn": "Wir sind zwei Erwachsene und ein Kind: হোটেলের ঠিক যা জানা দরকার।"
+    },
+    "summary": {
+      "en": "Excellent German. Add the last point: Wie komme ich vom Bahnhof zu Ihnen?",
+      "bn": "চমৎকার জার্মান। শেষ বিষয়টি যোগ করুন: Wie komme ich vom Bahnhof zu Ihnen?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

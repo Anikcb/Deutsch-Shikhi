@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\ngestern bin ich meinen Schlüssel im Park verloren. Haben Sie einen Ersatzschlüssel? Ich warte bei mein Nachbar im Erdgeschoss. Sie können jederzeit klingeln.\nViele Grüße\nRony Das",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what happened, the spare key, and that he can ring at any time.",
+          "bn": "তিনটি বিষয়ই আছে: কী হয়েছে, বাড়তি চাবি, আর যেকোনো সময় বেল দিতে পারেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Erdgeschoss, jederzeit, klingeln.",
+          "bn": "ভালো শব্দ: Erdgeschoss, jederzeit, klingeln।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the helping verb in the Perfekt and the dative after bei. The meaning is clear.",
+          "bn": "দুটি ভুল: Perfekt-এর সহায়ক ক্রিয়া আর bei-এর পরে ডেটিভ। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "bin ich meinen Schlüssel",
+        "corrected": "habe ich meinen Schlüssel",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "verlieren has an object (meinen Schlüssel), so the Perfekt uses haben: ich habe … verloren.",
+          "bn": "verlieren-এর একটি কর্ম আছে (meinen Schlüssel), তাই Perfekt-এ haben: ich habe … verloren।"
+        }
+      },
+      {
+        "original": "bei mein Nachbar",
+        "corrected": "bei meinem Nachbarn",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "bei always takes the dative: meinem. Nachbar also adds -n in the dative: bei meinem Nachbarn.",
+          "bn": "bei-এর পরে সবসময় ডেটিভ: meinem। ডেটিভে Nachbar-এর শেষেও -n যোগ হয়: bei meinem Nachbarn।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Krüger,\ngestern habe ich meinen Schlüssel im Park verloren. Haben Sie einen Ersatzschlüssel? Ich warte bei meinem Nachbarn im Erdgeschoss. Sie können jederzeit klingeln.\nViele Grüße\nRony Das",
+    "praise": {
+      "en": "Sie können jederzeit klingeln is polite and correct.",
+      "bn": "Sie können jederzeit klingeln ভদ্র ও নির্ভুল।"
+    },
+    "summary": {
+      "en": "A complete message. Use haben with verlieren, and the dative after bei.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। verlieren-এর সাথে haben, আর bei-এর পরে ডেটিভ ব্যবহার করুন।"
+    },
+    "practice": [
+      "perfect-tense",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

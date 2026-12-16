@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-010",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind neu in Bremen und müssen sich anmelden. Schreiben Sie dem Bürgeramt eine E-Mail.",
+      "en": "You are new in Bremen and need to register your address. Write an email to the citizens' office.",
+      "bn": "আপনি ব্রেমেনে নতুন এসেছেন, ঠিকানা নিবন্ধন (Anmeldung) করতে হবে। নাগরিক অফিসে (Bürgeramt) একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bitten Sie um einen Termin.",
+        "en": "Ask for an appointment.",
+        "bn": "একটি অ্যাপয়েন্টমেন্ট চান।"
+      },
+      {
+        "de": "Fragen Sie, welche Dokumente Sie brauchen.",
+        "en": "Ask which documents you need.",
+        "bn": "কোন কোন কাগজপত্র লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich wohne seit dem 1. Dezember in Bremen. Ich möchte einen Termin für die Anmeldung machen. Was muss ich mitnehmen? Brauche ich ein Formular von der Vermieter? Ich kann kommen am Montag oder Dienstag, den ganzen Tag.\nMit freundlichen Grüßen\nOli Ahmed",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: an appointment, the documents, and when you can come.",
+          "bn": "তিনটি বিষয়ই আছে: অ্যাপয়েন্টমেন্ট, কাগজপত্র, আর কখন আসতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Anmeldung, Formular, Vermieter.",
+          "bn": "ভালো শব্দ: Anmeldung, Formular, Vermieter।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the case after von and the place of the infinitive. The meaning is clear.",
+          "bn": "দুটি ভুল: von-এর পরের কারক আর ইনফিনিটিভের জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "von der Vermieter",
+        "corrected": "vom Vermieter",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "von takes the dative, and Vermieter is masculine: von dem Vermieter, shortened to vom Vermieter.",
+          "bn": "von-এর পরে ডেটিভ, আর Vermieter পুংলিঙ্গ: von dem Vermieter, সংক্ষেপে vom Vermieter।"
+        }
+      },
+      {
+        "original": "Ich kann kommen am Montag oder Dienstag",
+        "corrected": "Ich kann am Montag oder Dienstag kommen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With kann, the infinitive kommen goes to the end; the days come before it.",
+          "bn": "kann-এর সাথে ইনফিনিটিভ kommen শেষে যায়; দিনগুলো তার আগে বসে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich wohne seit dem 1. Dezember in Bremen. Ich möchte einen Termin für die Anmeldung machen. Was muss ich mitnehmen? Brauche ich ein Formular vom Vermieter? Ich kann am Montag oder Dienstag kommen, den ganzen Tag.\nMit freundlichen Grüßen\nOli Ahmed",
+    "praise": {
+      "en": "ich wohne seit dem 1. Dezember in Bremen is correct: seit with the dative.",
+      "bn": "ich wohne seit dem 1. Dezember in Bremen ঠিক আছে: seit-এর সাথে ডেটিভ।"
+    },
+    "summary": {
+      "en": "A complete email. Use the dative after von, and the infinitive at the end after können.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। von-এর পরে ডেটিভ, আর können-এর পরে ইনফিনিটিভ শেষে ব্যবহার করুন।"
+    },
+    "practice": [
+      "dative",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

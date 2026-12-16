@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-006",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+      "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+      "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo die Party ist.",
+        "en": "Say when and where the party is.",
+        "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob sie kommt.",
+        "en": "Ask whether she is coming.",
+        "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was sie mitbringen kann.",
+        "en": "Say what she can bring.",
+        "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Sara,\nich habe am Samstag Geburtstag. Die Party ist um 19 Uhr bei dir zu Hause. Kommst du? Kannst du Chips oder Saft mitbringen? Ich freue mich!\nDein Rafi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The time, the question and what to bring are there. But the place says the party is at Sara's home.",
+          "bn": "সময়, প্রশ্ন আর কী আনবে তা আছে। কিন্তু জায়গাটি বলছে পার্টি Sara-র বাসায়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Geburtstag, Chips, Saft, mitbringen.",
+          "bn": "ভালো শব্দ: Geburtstag, Chips, Saft, mitbringen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one small word puts the party in the wrong place.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ছোট শব্দ পার্টিকে ভুল জায়গায় নিয়ে গেছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "bei dir",
+        "corrected": "bei mir",
+        "type": "pronoun",
+        "severity": "meaning",
+        "explain": {
+          "en": "bei dir means at your place, so at Sara's home. It is your party at your home: bei mir.",
+          "bn": "bei dir মানে তোমার বাসায়, অর্থাৎ Sara-র বাসায়। পার্টিটা আপনার, আপনার বাসায়: bei mir।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Sara,\nich habe am Samstag Geburtstag. Die Party ist um 19 Uhr bei mir zu Hause. Kommst du? Kannst du Chips oder Saft mitbringen? Ich freue mich!\nDein Rafi",
+    "praise": {
+      "en": "Kannst du Chips oder Saft mitbringen? is a correct and polite question.",
+      "bn": "Kannst du Chips oder Saft mitbringen? একটি নির্ভুল ও ভদ্র প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Correct German, but check mir and dir: Sara would go to her own home and wait for you.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু mir আর dir খেয়াল করুন: Sara নিজের বাসাতেই আপনার জন্য অপেক্ষা করবে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

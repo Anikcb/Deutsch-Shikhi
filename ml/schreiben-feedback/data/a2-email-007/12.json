@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nmein Kurs ist online, jeden Abend von 20 bis 21:30 Uhr. Das ist wirklich praktisch, weil ich tagsüber arbeite. Mir gefällt die Lehrerin, aber die Internetverbindung ist manchmal schlecht. Mein Tipp: Mach viele Fehler! Nur so kannst du lernen.\nLG\nTanzil",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where (online), what is good and bad, and a tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায় (অনলাইন), কী ভালো আর কী খারাপ, আর একটি পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with weil and aber linking the ideas.",
+          "bn": "পরিষ্কার, weil আর aber দিয়ে ভাবনাগুলো যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: praktisch, tagsüber, Internetverbindung.",
+          "bn": "ভালো শব্দ: praktisch, tagsüber, Internetverbindung।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Mach viele Fehler!",
+        "corrected": "Hab keine Angst vor Fehlern!",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Understandable, but it sounds like advice to make mistakes on purpose. Germans say Hab keine Angst vor Fehlern!",
+          "bn": "বোঝা যায়, কিন্তু শুনে মনে হয় ইচ্ছে করে ভুল করার পরামর্শ। জার্মানরা বলে Hab keine Angst vor Fehlern!"
+        }
+      }
+    ],
+    "correctedText": "Hallo Samir,\nmein Kurs ist online, jeden Abend von 20 bis 21:30 Uhr. Das ist wirklich praktisch, weil ich tagsüber arbeite. Mir gefällt die Lehrerin, aber die Internetverbindung ist manchmal schlecht. Mein Tipp: Hab keine Angst vor Fehlern! Nur so kannst du lernen.\nLG\nTanzil",
+    "praise": {
+      "en": "Nur so kannst du lernen is correct: after Nur so the verb comes next.",
+      "bn": "Nur so kannst du lernen ঠিক আছে: Nur so-এর পরেই ক্রিয়া।"
+    },
+    "summary": {
+      "en": "A correct and complete email. The only note is a clearer way to say your tip.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ ইমেইল। মন্তব্য শুধু পরামর্শটি আরও পরিষ্কারভাবে বলা নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

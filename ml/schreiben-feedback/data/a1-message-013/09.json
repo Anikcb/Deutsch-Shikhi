@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Verspätung. Es gibt ein Problem mit der Lok. Deshalb komme ich später zur Arbeit. Ich entschuldige Sie.\nViele Grüße\nRakib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say you'll be later and why. But the apology says the opposite: that you excuse her.",
+          "bn": "দেরি হবে আর কেন, তা বলেছেন। কিন্তু দুঃখপ্রকাশটি উল্টো কথা বলছে: আপনি তাঁকে ক্ষমা করছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and Deshalb links the cause and the result.",
+          "bn": "পরিষ্কার, আর Deshalb কারণ ও ফলাফলকে যুক্ত করেছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Verspätung, Deshalb, zur Arbeit.",
+          "bn": "ভালো শব্দ: Verspätung, Deshalb, zur Arbeit।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one pronoun changes who apologises.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি সর্বনাম বদলে দিয়েছে কে ক্ষমা চাইছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich entschuldige Sie",
+        "corrected": "Ich entschuldige mich",
+        "type": "pronoun",
+        "severity": "meaning",
+        "explain": {
+          "en": "Ich entschuldige Sie means I excuse you (as if she did something wrong). To apologise say Ich entschuldige mich or Entschuldigen Sie bitte.",
+          "bn": "Ich entschuldige Sie মানে আমি আপনাকে ক্ষমা করছি (যেন তিনি ভুল করেছেন)। ক্ষমা চাইতে বলুন Ich entschuldige mich বা Entschuldigen Sie bitte।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Schneider,\nmein Zug hat eine Stunde Verspätung. Es gibt ein Problem mit der Lok. Deshalb komme ich später zur Arbeit. Ich entschuldige mich.\nViele Grüße\nRakib",
+    "praise": {
+      "en": "Deshalb komme ich später is correct: the verb comes right after Deshalb.",
+      "bn": "Deshalb komme ich später ঠিক আছে: Deshalb-এর ঠিক পরেই ক্রিয়া।"
+    },
+    "summary": {
+      "en": "Correct German, but your boss would be surprised. Use mich to apologise yourself.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু আপনার বস অবাক হবেন। নিজে ক্ষমা চাইতে mich ব্যবহার করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

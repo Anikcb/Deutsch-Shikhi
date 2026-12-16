@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Daniel,\nam Samstag ziehe ich um. Haben Sie Zeit? Können Sie mir helfen? Wir anfangen um 11 Uhr. Danach gibt es Döner für alle.\nViele Grüße\nSujon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: help, the start at 11:00, and döner for everyone.",
+          "bn": "তিনটি বিষয়ই আছে: সাহায্য, ১১টায় শুরু, আর সবার জন্য দোনার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: umziehen, Zeit, Döner.",
+          "bn": "ভালো শব্দ: umziehen, Zeit, Döner।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: Sie to a friend twice, and a separable verb. The meaning is clear.",
+          "bn": "তিনটি ভুল: বন্ধুকে দুবার Sie, আর একটি বিচ্ছেদযোগ্য ক্রিয়া। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Haben Sie",
+        "corrected": "Hast du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Daniel is your friend, so use du: Hast du Zeit?",
+          "bn": "Daniel আপনার বন্ধু, তাই du ব্যবহার করুন: Hast du Zeit?"
+        }
+      },
+      {
+        "original": "Können Sie",
+        "corrected": "Kannst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With a friend use du; the verb then has the du form: kannst.",
+          "bn": "বন্ধুর সাথে du ব্যবহার করুন; তখন ক্রিয়ার du-রূপ হয়: kannst।"
+        }
+      },
+      {
+        "original": "Wir anfangen um 11 Uhr",
+        "corrected": "Wir fangen um 11 Uhr an",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "anfangen is separable: fangen goes in second place and an goes to the end.",
+          "bn": "anfangen বিচ্ছেদযোগ্য: fangen বসে দ্বিতীয় স্থানে, আর an যায় শেষে।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Daniel,\nam Samstag ziehe ich um. Hast du Zeit? Kannst du mir helfen? Wir fangen um 11 Uhr an. Danach gibt es Döner für alle.\nViele Grüße\nSujon",
+    "praise": {
+      "en": "am Samstag ziehe ich um is correct: verb second and the prefix um at the end.",
+      "bn": "am Samstag ziehe ich um ঠিক আছে: ক্রিয়া দ্বিতীয় স্থানে আর উপসর্গ um শেষে।"
+    },
+    "summary": {
+      "en": "A complete message. Use du with friends, and split anfangen like you split umziehen.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। বন্ধুদের সাথে du ব্যবহার করুন, আর umziehen-এর মতোই anfangen আলাদা করুন।"
+    },
+    "practice": [
+      "separable-verbs",
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nam Wochenende habe ich nach Hamburg gefahren. Ich habe den Hafen gesehen und viele Fischbrötchen gegessen. Der Hafen hat mir am besten gefallt. Wir können zusammen fahren, nächstes Mal!\nLG\nTanim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and cheerful.",
+          "bn": "পরিষ্কার ও প্রফুল্ল।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Hafen, Fischbrötchen.",
+          "bn": "ভালো শব্দ: Hafen, Fischbrötchen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two Perfekt mistakes; the meaning is clear.",
+          "bn": "দুটি Perfekt-এর ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "habe ich nach Hamburg gefahren",
+        "corrected": "bin ich nach Hamburg gefahren",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "fahren to a place is movement, so sein: ich bin gefahren.",
+          "bn": "কোনো জায়গায় fahren মানে চলাচল, তাই sein: ich bin gefahren।"
+        }
+      },
+      {
+        "original": "gefallt",
+        "corrected": "gefallen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "The participle of gefallen is gefallen (no ge- added, ending -en).",
+          "bn": "gefallen-এর participle হলো gefallen (ge- যোগ হয় না, শেষে -en)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Max,\nam Wochenende bin ich nach Hamburg gefahren. Ich habe den Hafen gesehen und viele Fischbrötchen gegessen. Der Hafen hat mir am besten gefallen. Wir können zusammen fahren, nächstes Mal!\nLG\nTanim",
+    "praise": {
+      "en": "Ich habe den Hafen gesehen und viele Fischbrötchen gegessen: two irregular participles, both right.",
+      "bn": "Ich habe den Hafen gesehen und viele Fischbrötchen gegessen: দুটি অনিয়মিত participle, দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A good message. First, sein with verbs of movement (gefahren, gegangen); then learn gefallen as a fixed form.",
+      "bn": "একটি ভালো মেসেজ। প্রথমে চলাচলের ক্রিয়ার সঙ্গে sein (gefahren, gegangen); তারপর gefallen বাঁধা রূপ হিসেবে শিখুন।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nin der Zeitung habe ich gelesen, dass Sie Deutschkurse anbieten. Ich möchte gern mein Deutsch verbessern, weil ich bald eine Ausbildung mache. Wann fängt der nächste Kurs an? Und haben Sie auch Kurse in der Abendzeit?\nIch freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nNadia Sultana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The start and the evening course are asked, but not the price.",
+          "bn": "শুরুর সময় আর সন্ধ্যার কোর্স জিজ্ঞেস করেছেন, কিন্তু দাম নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well built, with dass, weil and a polite closing line.",
+          "bn": "সুন্দরভাবে গড়া, dass, weil আর একটি ভদ্র সমাপ্তি বাক্যসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: anbieten, verbessern, Ausbildung.",
+          "bn": "ভালো শব্দ: anbieten, verbessern, Ausbildung।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in der Abendzeit",
+        "corrected": "am Abend",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Understandable, but Germans say am Abend or Abendkurse.",
+          "bn": "বোঝা যায়, তবে জার্মানরা বলে am Abend বা Abendkurse।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nin der Zeitung habe ich gelesen, dass Sie Deutschkurse anbieten. Ich möchte gern mein Deutsch verbessern, weil ich bald eine Ausbildung mache. Wann fängt der nächste Kurs an? Und haben Sie auch Kurse am Abend?\nIch freue mich auf Ihre Antwort.\nMit freundlichen Grüßen\nNadia Sultana",
+    "praise": {
+      "en": "in der Zeitung habe ich gelesen: starting with a place and keeping the verb second, well done.",
+      "bn": "in der Zeitung habe ich gelesen: জায়গা দিয়ে শুরু করে ক্রিয়া দ্বিতীয় স্থানে রাখা, চমৎকার।"
+    },
+    "summary": {
+      "en": "Excellent German. Just answer every point: add Was kostet der Kurs?",
+      "bn": "চমৎকার জার্মান। শুধু প্রতিটি বিষয়ের উত্তর দিন: Was kostet der Kurs? যোগ করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo,\nmein Internet ist seit einer Woche kaputt. Ich habe schon alles probiert: Router aus, Router an, neues Kabel. Nichts hilft! Schickt mir bitte schnell einen Techniker. Und ich will für diese Woche nicht bezahlen, weil ich kein Internet hatte.\nTschüss\nRobin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but the tone is too casual and demanding for a company.",
+          "bn": "পরিষ্কার, কিন্তু কোম্পানির জন্য সুরটি বেশি ঘরোয়া আর দাবির মতো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: kaputt, probieren, Kabel.",
+          "bn": "মানানসই শব্দ: kaputt, probieren, Kabel।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three register mistakes; the grammar itself is correct.",
+          "bn": "register-এর তিনটি ভুল; ব্যাকরণ নিজে সঠিক।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "A company gets the formal greeting: Sehr geehrte Damen und Herren.",
+          "bn": "কোম্পানিকে আনুষ্ঠানিক সম্ভাষণ: Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "Schickt mir",
+        "corrected": "Schicken Sie mir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Use Sie with a company: Schicken Sie mir bitte …",
+          "bn": "কোম্পানির সঙ্গে Sie: Schicken Sie mir bitte …"
+        }
+      },
+      {
+        "original": "ich will",
+        "corrected": "ich möchte",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "ich will sounds demanding; ich möchte is more polite.",
+          "bn": "ich will দাবির মতো শোনায়; ich möchte বেশি ভদ্র।"
+        }
+      },
+      {
+        "original": "Tschüss",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "A formal email ends with Mit freundlichen Grüßen.",
+          "bn": "আনুষ্ঠানিক ইমেইল শেষ হয় Mit freundlichen Grüßen দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Internet ist seit einer Woche kaputt. Ich habe schon alles probiert: Router aus, Router an, neues Kabel. Nichts hilft! Schicken Sie mir bitte schnell einen Techniker. Und ich möchte für diese Woche nicht bezahlen, weil ich kein Internet hatte.\nMit freundlichen Grüßen\nRobin",
+    "praise": {
+      "en": "weil ich kein Internet hatte: verb at the end and a correct Präteritum.",
+      "bn": "weil ich kein Internet hatte: ক্রিয়া শেষে আর সঠিক Präteritum।"
+    },
+    "summary": {
+      "en": "The content is complete. For companies, use the formal frame and Sie; a polite request gets a faster answer.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ। কোম্পানির জন্য আনুষ্ঠানিক কাঠামো আর Sie ব্যবহার করুন; ভদ্র অনুরোধে উত্তর তাড়াতাড়ি আসে।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

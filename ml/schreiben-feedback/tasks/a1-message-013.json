@@ -1,0 +1,32 @@
+{
+  "id": "a1-message-013",
+  "level": "A1",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+    "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+    "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, dass Sie später kommen.",
+      "en": "Say that you will be late.",
+      "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+    },
+    {
+      "de": "Schreiben Sie, warum.",
+      "en": "Say why.",
+      "bn": "কেন, তা লিখুন।"
+    },
+    {
+      "de": "Entschuldigen Sie sich.",
+      "en": "Apologise.",
+      "bn": "দুঃখ প্রকাশ করুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

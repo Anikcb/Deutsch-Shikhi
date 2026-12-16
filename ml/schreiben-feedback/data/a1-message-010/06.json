@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Daniel, Samstag Umzug. Hilfe bitte! Pizza.",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "partly",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (6 words). Help, the day and the food are hinted at, but nothing is said clearly and there is no time.",
+          "bn": "অনেক বেশি ছোট (৬টি শব্দ)। সাহায্য, দিন আর খাবারের ইঙ্গিত আছে, কিন্তু কিছুই পরিষ্কার বলা নেই, আর সময়ও নেই।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Single words rather than sentences; no greeting or closing.",
+          "bn": "বাক্য নয়, আলাদা আলাদা শব্দ; কোনো সম্ভাষণ বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Too few words.",
+          "bn": "শব্দ খুবই কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Notes without verbs; the meaning can be guessed.",
+          "bn": "ক্রিয়াহীন নোট; অর্থ অনুমান করা যায়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Samstag Umzug",
+        "corrected": "Am Samstag ist mein Umzug",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "German needs full sentences with a verb: Am Samstag ist mein Umzug.",
+          "bn": "জার্মানে ক্রিয়াসহ পূর্ণ বাক্য লাগে: Am Samstag ist mein Umzug।"
+        }
+      }
+    ],
+    "correctedText": "Daniel, Am Samstag ist mein Umzug. Hilfe bitte! Pizza.",
+    "praise": {
+      "en": "Hilfe bitte! makes the main wish clear.",
+      "bn": "Hilfe bitte! মূল ইচ্ছাটা পরিষ্কার করে দেয়।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in full sentences: Kannst du mir helfen?, a start time (um 9 Uhr), and what there is to eat.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Kannst du mir helfen?, শুরুর সময় (um 9 Uhr), আর খাওয়ার জন্য কী থাকবে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

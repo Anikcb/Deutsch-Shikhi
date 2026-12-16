@@ -1,0 +1,108 @@
+{
+  "task": {
+    "id": "a2-email-004",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+      "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+      "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie sich vor.",
+        "en": "Introduce yourself.",
+        "bn": "নিজের পরিচয় দিন।"
+      },
+      {
+        "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+        "en": "Say what experience you have.",
+        "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie arbeiten können.",
+        "en": "Say when you can work.",
+        "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Lohn.",
+        "en": "Ask about the pay.",
+        "bn": "বেতন কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Lang,\nmein Name ist Riad Hasan und ich bin 22 Jahre alt. Ich habe schon in einem Restaurant als Kellner gearbeit. Ich bin auch ein Jahr in einer Bäckerei gewesen. Ich habe am Samstag und am Sonntag Zeit. Was verdient man pro Stunde?\nMit freundlichen Grüßen\nRiad Hasan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Kellner, Bäckerei, verdienen.",
+          "bn": "ভালো শব্দ: Kellner, Bäckerei, verdienen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One participle is wrong.",
+          "bn": "একটি participle ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gearbeit",
+        "corrected": "gearbeitet",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "Verbs ending in -ten need -et: arbeiten, gearbeitet.",
+          "bn": "-ten দিয়ে শেষ হওয়া ক্রিয়ায় -et লাগে: arbeiten, gearbeitet।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Lang,\nmein Name ist Riad Hasan und ich bin 22 Jahre alt. Ich habe schon in einem Restaurant als Kellner gearbeitet. Ich bin auch ein Jahr in einer Bäckerei gewesen. Ich habe am Samstag und am Sonntag Zeit. Was verdient man pro Stunde?\nMit freundlichen Grüßen\nRiad Hasan",
+    "praise": {
+      "en": "Ich bin … gewesen: the Perfekt of sein, with sein, correct.",
+      "bn": "Ich bin … gewesen: sein-এর Perfekt, sein দিয়েই, সঠিক।"
+    },
+    "summary": {
+      "en": "A complete application. Watch participles of verbs ending in -ten: gearbeitet, gewartet.",
+      "bn": "একটি সম্পূর্ণ আবেদন। -ten দিয়ে শেষ হওয়া ক্রিয়ার participle খেয়াল রাখুন: gearbeitet, gewartet।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

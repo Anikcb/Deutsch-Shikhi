@@ -1,0 +1,116 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Leute,\nich will bei euch trainieren. Wann habt ihr auf? Ich kann nur am Abend oder am Wochenende. Danke!\nViele Grüße\nRony",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "One of two points: you ask about the opening hours, but not about the price.",
+          "bn": "দুটির মধ্যে একটি বিষয় আছে: খোলার সময় জিজ্ঞেস করেছেন, কিন্তু দাম নয়।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear and short, but Hallo Leute is too casual for a business.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত, কিন্তু প্রতিষ্ঠানের জন্য Hallo Leute বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Simple words, and some are too casual for a business.",
+          "bn": "সহজ শব্দ, আর কিছু শব্দ একটি প্রতিষ্ঠানের জন্য বেশি অনানুষ্ঠানিক।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three register mistakes: to a gym you don't know, write formally with Sie.",
+          "bn": "তিনটি সম্বোধনের ভুল: অচেনা জিমকে আনুষ্ঠানিকভাবে Sie দিয়ে লিখুন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Leute",
+        "corrected": "Sehr geehrte Damen und Herren",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo Leute is for friends. To a business write Sehr geehrte Damen und Herren.",
+          "bn": "Hallo Leute বন্ধুদের জন্য। প্রতিষ্ঠানকে লিখুন Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "bei euch",
+        "corrected": "bei Ihnen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "euch is the informal plural. To a business use the polite Ihnen.",
+          "bn": "euch অনানুষ্ঠানিক বহুবচন। প্রতিষ্ঠানকে ভদ্র Ihnen ব্যবহার করুন।"
+        }
+      },
+      {
+        "original": "Wann habt ihr auf?",
+        "corrected": "Wann haben Sie geöffnet?",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "habt ihr auf is casual spoken German. In a formal message: Wann haben Sie geöffnet?",
+          "bn": "habt ihr auf অনানুষ্ঠানিক কথ্য জার্মান। আনুষ্ঠানিক মেসেজে: Wann haben Sie geöffnet?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich will bei Ihnen trainieren. Wann haben Sie geöffnet? Ich kann nur am Abend oder am Wochenende. Danke!\nViele Grüße\nRony",
+    "praise": {
+      "en": "Ich kann nur am Abend oder am Wochenende is clear, useful information.",
+      "bn": "Ich kann nur am Abend oder am Wochenende পরিষ্কার ও কাজের তথ্য।"
+    },
+    "summary": {
+      "en": "Ask about the monthly price too, and write to a business with Sie.",
+      "bn": "মাসিক দামও জিজ্ঞেস করুন, আর প্রতিষ্ঠানকে Sie দিয়ে লিখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

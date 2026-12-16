@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-005",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Sie können nicht kommen. Schreiben Sie der Praxis eine Nachricht.",
+      "en": "You have an appointment with Dr Schulz on Thursday at 10 am. You can't come. Write a message to the practice.",
+      "bn": "বৃহস্পতিবার সকাল ১০টায় ডা. শুলৎসের কাছে আপনার অ্যাপয়েন্টমেন্ট আছে। আপনি যেতে পারবেন না। চেম্বারে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie den Termin ab.",
+        "en": "Cancel the appointment.",
+        "bn": "অ্যাপয়েন্টমেন্টটি বাতিল করুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen neuen Termin.",
+        "en": "Ask for a new appointment.",
+        "bn": "নতুন একটি অ্যাপয়েন্টমেন্ট চান।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nleider kann ich am Donnerstag nicht kommen. Ich habe gestern mein Fuß gebrochen. Ich bin im Krankenhaus. Haben Sie in zwei Wochen einen Termin für mich?\nViele Grüße\nJamal",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: you can't come on Thursday, give the reason (a broken foot) and ask for a new appointment.",
+          "bn": "তিনটি বিষয়ই আছে: বৃহস্পতিবার আসতে পারবেন না, কারণ দিয়েছেন (পা ভেঙেছে) আর নতুন অ্যাপয়েন্টমেন্ট চেয়েছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: gebrochen, Krankenhaus, in zwei Wochen.",
+          "bn": "ভালো শব্দ: gebrochen, Krankenhaus, in zwei Wochen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake with the accusative. The meaning is clear.",
+          "bn": "অ্যাকুজেটিভ নিয়ে একটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mein Fuß",
+        "corrected": "meinen Fuß",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Fuß is masculine (der Fuß) and is the object of gebrochen, so it is accusative: meinen Fuß.",
+          "bn": "Fuß পুংলিঙ্গ (der Fuß) আর gebrochen-এর কর্ম, তাই অ্যাকুজেটিভ: meinen Fuß।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nleider kann ich am Donnerstag nicht kommen. Ich habe gestern meinen Fuß gebrochen. Ich bin im Krankenhaus. Haben Sie in zwei Wochen einen Termin für mich?\nViele Grüße\nJamal",
+    "praise": {
+      "en": "Ich habe gestern … gebrochen is a correct Perfekt.",
+      "bn": "Ich habe gestern … gebrochen একটি নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "A complete message with a correct Perfekt. Check the accusative of masculine nouns: meinen, einen, keinen.",
+      "bn": "নির্ভুল Perfekt-সহ একটি সম্পূর্ণ মেসেজ। পুংলিঙ্গ বিশেষ্যের অ্যাকুজেটিভ মিলিয়ে নিন: meinen, einen, keinen।"
+    },
+    "practice": [
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

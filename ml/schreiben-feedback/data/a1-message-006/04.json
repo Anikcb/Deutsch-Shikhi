@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-006",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+      "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+      "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo die Party ist.",
+        "en": "Say when and where the party is.",
+        "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob sie kommt.",
+        "en": "Ask whether she is coming.",
+        "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was sie mitbringen kann.",
+        "en": "Say what she can bring.",
+        "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Sara,\nam Samstag ich mache eine Party, weil ich Geburtstag habe. Sie beginnt um 18 Uhr bei mir. Können Sie kommen? Bitte bring Chips oder Saft mit!\nLiebe Grüße\nShimul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: Saturday at 6 pm at your place, the question, and chips or juice.",
+          "bn": "তিনটি বিষয়ই আছে: শনিবার সন্ধ্যা ৬টায় আপনার বাসায়, প্রশ্নটি, আর চিপস বা জুস।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with the reason given by weil.",
+          "bn": "পরিষ্কার, weil দিয়ে কারণ দেওয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words for a party.",
+          "bn": "পার্টির জন্য মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: word order and Sie to a friend. The meaning is clear.",
+          "bn": "দুটি ভুল: শব্দক্রম আর বন্ধুকে Sie বলা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Samstag ich mache",
+        "corrected": "am Samstag mache ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "am Samstag is in first place, so the verb mache comes second.",
+          "bn": "am Samstag প্রথম স্থানে, তাই ক্রিয়া mache দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "Können Sie",
+        "corrected": "Kannst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Sara is a friend: Kannst du kommen? (Sie beginnt is correct, because sie there means the party.)",
+          "bn": "সারা বন্ধু: Kannst du kommen? (Sie beginnt ঠিক আছে, কারণ সেখানে sie মানে পার্টি।)"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sara,\nam Samstag mache ich eine Party, weil ich Geburtstag habe. Sie beginnt um 18 Uhr bei mir. Kannst du kommen? Bitte bring Chips oder Saft mit!\nLiebe Grüße\nShimul",
+    "praise": {
+      "en": "weil ich Geburtstag habe is perfect: the verb is at the end.",
+      "bn": "weil ich Geburtstag habe একদম ঠিক: ক্রিয়া শেষে।"
+    },
+    "summary": {
+      "en": "A complete invitation with a correct weil clause. First, use du for friends all the way; then keep the verb second after am Samstag.",
+      "bn": "সঠিক weil-বাক্যসহ একটি সম্পূর্ণ নিমন্ত্রণ। প্রথমে বন্ধুদের পুরো লেখায় du বলুন; তারপর am Samstag-এর পরে ক্রিয়া দ্বিতীয় স্থানে রাখুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

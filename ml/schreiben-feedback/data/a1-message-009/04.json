@@ -1,0 +1,117 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Klein,\nheute Arif kann nicht in Kindergarten kommen. Er ist krank und hat Kopfschmerzen. Vielleicht er kommt am Freitag wieder.\nMit freundlichen Grüßen\nMasud Rana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: Arif is ill, and maybe back on Friday.",
+          "bn": "দুটি বিষয়ই আছে: আরিফ অসুস্থ, আর হয়তো শুক্রবার ফিরবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Kindergarten, Kopfschmerzen.",
+          "bn": "মানানসই শব্দ: Kindergarten, Kopfschmerzen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes, two with word order; the meaning is clear.",
+          "bn": "তিনটি ভুল, যার দুটি শব্দক্রমের; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "heute Arif kann",
+        "corrected": "heute kann Arif",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "heute is in first place, so the verb kann comes second.",
+          "bn": "heute প্রথম স্থানে, তাই ক্রিয়া kann দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "in Kindergarten",
+        "corrected": "in den Kindergarten",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Going somewhere with in needs the article in the Akkusativ: in den Kindergarten.",
+          "bn": "in দিয়ে কোথাও যাওয়া বোঝাতে Akkusativ-এ আর্টিকেল লাগে: in den Kindergarten।"
+        }
+      },
+      {
+        "original": "Vielleicht er kommt",
+        "corrected": "Vielleicht kommt er",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Vielleicht the verb comes next: Vielleicht kommt er.",
+          "bn": "Vielleicht-এর পরে ক্রিয়া: Vielleicht kommt er।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Klein,\nheute kann Arif nicht in den Kindergarten kommen. Er ist krank und hat Kopfschmerzen. Vielleicht kommt er am Freitag wieder.\nMit freundlichen Grüßen\nMasud Rana",
+    "praise": {
+      "en": "Er ist krank und hat Kopfschmerzen: correct and well joined.",
+      "bn": "Er ist krank und hat Kopfschmerzen: সঠিক ও সুন্দরভাবে যুক্ত।"
+    },
+    "summary": {
+      "en": "A complete, polite message. First, practise the verb in second place after heute and vielleicht.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। প্রথমে heute আর vielleicht-এর পরে দ্বিতীয় স্থানে ক্রিয়া বসানো অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

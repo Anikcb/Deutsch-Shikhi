@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-005",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben am Donnerstag um 10 Uhr einen Termin bei Dr. Schulz. Sie können nicht kommen. Schreiben Sie der Praxis eine Nachricht.",
+      "en": "You have an appointment with Dr Schulz on Thursday at 10 am. You can't come. Write a message to the practice.",
+      "bn": "বৃহস্পতিবার সকাল ১০টায় ডা. শুলৎসের কাছে আপনার অ্যাপয়েন্টমেন্ট আছে। আপনি যেতে পারবেন না। চেম্বারে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie den Termin ab.",
+        "en": "Cancel the appointment.",
+        "bn": "অ্যাপয়েন্টমেন্টটি বাতিল করুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen neuen Termin.",
+        "en": "Ask for a new appointment.",
+        "bn": "নতুন একটি অ্যাপয়েন্টমেন্ট চান।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Guten Tag,\nich möchte meinen Termin am Donnerstag ansagen. Ich bin krank und muss im Bett bleiben. Wann haben Sie wieder einen Termin frei?\nMit freundlichen Grüßen\nHabib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the new appointment are there; the cancellation uses the wrong verb, so it is only partly done.",
+          "bn": "কারণ আর নতুন অ্যাপয়েন্টমেন্টের কথা আছে; বাতিলের জন্য ভুল ক্রিয়া, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and clear, joined with und.",
+          "bn": "ভদ্র ও পরিষ্কার, und দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong verb that changes the meaning.",
+          "bn": "একটি ভুল ক্রিয়ায় অর্থ বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "ansagen does not mean cancel, so the practice may not understand.",
+          "bn": "ansagen মানে বাতিল নয়, তাই চেম্বার হয়তো বুঝবে না।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ansagen",
+        "corrected": "absagen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "absagen means to cancel. ansagen means to announce, so the message is unclear.",
+          "bn": "absagen মানে বাতিল করা। ansagen মানে ঘোষণা করা, তাই মেসেজটি অস্পষ্ট হয়ে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Guten Tag,\nich möchte meinen Termin am Donnerstag absagen. Ich bin krank und muss im Bett bleiben. Wann haben Sie wieder einen Termin frei?\nMit freundlichen Grüßen\nHabib",
+    "praise": {
+      "en": "Wann haben Sie wieder einen Termin frei? is a natural, correct question.",
+      "bn": "Wann haben Sie wieder einen Termin frei? একটি স্বাভাবিক ও সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A good formal message. Learn absagen (cancel) as a fixed pair with Termin: einen Termin absagen; the prefix changes the meaning.",
+      "bn": "একটি ভালো আনুষ্ঠানিক মেসেজ। Termin-এর সঙ্গে absagen (বাতিল) একসঙ্গে শিখুন: einen Termin absagen; prefix বদলালে অর্থ বদলে যায়।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\nich bin wieder zu Hause und denke oft an unsere Woche in Köln. Vielen Dank, dass ich bei dir wohnen durfte! Das Beste war der Ausflug nach Bonn. Nächstes Mal besuchst du mich, ja? Mein Gästezimmer ist schon bereit.\nLiebe Grüße\nTisha",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks, the best moment and the invitation are there, but nothing about the journey home.",
+          "bn": "ধন্যবাদ, সেরা মুহূর্ত আর নিমন্ত্রণ আছে, কিন্তু বাড়ি ফেরার পথের কথা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and natural.",
+          "bn": "আন্তরিক ও স্বাভাবিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: denken an, Ausflug, Gästezimmer.",
+          "bn": "শক্ত শব্দ: denken an, Ausflug, Gästezimmer।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Sophie,\nich bin wieder zu Hause und denke oft an unsere Woche in Köln. Vielen Dank, dass ich bei dir wohnen durfte! Das Beste war der Ausflug nach Bonn. Nächstes Mal besuchst du mich, ja? Mein Gästezimmer ist schon bereit.\nLiebe Grüße\nTisha",
+    "praise": {
+      "en": "dass ich bei dir wohnen durfte: Präteritum of dürfen at the end, impressive.",
+      "bn": "dass ich bei dir wohnen durfte: শেষে dürfen-এর Präteritum, প্রশংসনীয়।"
+    },
+    "summary": {
+      "en": "Excellent German. Add one sentence about the journey home, for example Die Fahrt war lang, aber bequem.",
+      "bn": "চমৎকার জার্মান। বাড়ি ফেরার পথ নিয়ে একটি বাক্য যোগ করুন, যেমন Die Fahrt war lang, aber bequem।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

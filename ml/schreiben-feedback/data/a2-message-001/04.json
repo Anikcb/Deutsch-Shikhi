@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Julia,\nMaria hat mir gesagt, du bist krank. Gute Reise! Ich habe gestern Suppe gekocht. Soll ich sie dir bringen? Kann ich dich am Samstag besuchen?\nLG\nSumon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Help and the visit are there; the wish is the wrong one, so it is partly done.",
+          "bn": "সাহায্য আর দেখতে যাওয়ার কথা আছে; শুভকামনাটি ভুল, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order and a natural offer.",
+          "bn": "পরিষ্কার ক্রম আর স্বাভাবিক প্রস্তাব।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One fixed wish is wrong.",
+          "bn": "একটি বাঁধা শুভকামনা ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Gute Reise! wishes Julia a good trip, which makes no sense for someone ill.",
+          "bn": "Gute Reise! মানে ইউলিয়াকে শুভ যাত্রা জানানো, যা অসুস্থ মানুষের জন্য অর্থহীন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Gute Reise!",
+        "corrected": "Gute Besserung!",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Gute Reise is for a journey; for illness it is Gute Besserung.",
+          "bn": "Gute Reise যাত্রার জন্য; অসুখে বলা হয় Gute Besserung।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Julia,\nMaria hat mir gesagt, du bist krank. Gute Besserung! Ich habe gestern Suppe gekocht. Soll ich sie dir bringen? Kann ich dich am Samstag besuchen?\nLG\nSumon",
+    "praise": {
+      "en": "Soll ich sie dir bringen? has both pronouns in the right order.",
+      "bn": "Soll ich sie dir bringen?-এ দুটি সর্বনামই সঠিক ক্রমে।"
+    },
+    "summary": {
+      "en": "A kind message with a wrong wish. Learn the fixed wishes: Gute Besserung, Gute Reise, Viel Erfolg, Viel Spaß.",
+      "bn": "একটি দয়ালু মেসেজ, কিন্তু শুভকামনা ভুল। বাঁধা শুভকামনাগুলো শিখুন: Gute Besserung, Gute Reise, Viel Erfolg, Viel Spaß।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

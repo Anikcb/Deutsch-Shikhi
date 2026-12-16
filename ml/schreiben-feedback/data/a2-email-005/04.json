@@ -1,0 +1,108 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nherzlichen Glückwunsch! Ich komme sehr gern zu Ihrer Hochzeit im Juni. Was möchtet ihr als Geschenk haben? Darf ich meine Schwester mitbringen? Sie ist gerade bei mir zu Besuch.\nViele Grüße\nRokeya",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: als Geschenk, zu Besuch.",
+          "bn": "ভালো শব্দ: als Geschenk, zu Besuch।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie form to a friend.",
+          "bn": "বন্ধুকে একবার Sie-রূপ।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihrer Hochzeit",
+        "corrected": "eurer Hochzeit",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Jan and his partner are friends, so ihr: eurer Hochzeit (as in your next sentence, möchtet ihr).",
+          "bn": "ইয়ান আর তার সঙ্গী বন্ধু, তাই ihr: eurer Hochzeit (আপনার পরের বাক্যের möchtet ihr-এর মতো)।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nherzlichen Glückwunsch! Ich komme sehr gern zu eurer Hochzeit im Juni. Was möchtet ihr als Geschenk haben? Darf ich meine Schwester mitbringen? Sie ist gerade bei mir zu Besuch.\nViele Grüße\nRokeya",
+    "praise": {
+      "en": "Sie ist gerade bei mir zu Besuch: a very natural phrase.",
+      "bn": "Sie ist gerade bei mir zu Besuch: খুবই স্বাভাবিক বাক্যাংশ।"
+    },
+    "summary": {
+      "en": "A complete reply. For a couple you know, it's ihr and euer all the way.",
+      "bn": "একটি সম্পূর্ণ উত্তর। পরিচিত দম্পতির জন্য পুরো লেখায় ihr আর euer।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

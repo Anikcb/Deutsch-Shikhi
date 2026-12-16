@@ -39,6 +39,15 @@ jobs:
       - run: npx nx run-many -t lint test build
         env:
           NX_NO_CLOUD: true
+      - run: npx playwright install --with-deps chromium
+      - run: npx nx e2e learner-e2e
+        env:
+          NX_NO_CLOUD: true
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: web/dist/.playwright/apps/learner-e2e
 
   content:
     name: Content samples
@@ -48,9 +57,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Test the Wiktionary scraper's parser
         working-directory: tools/vocab-scraper
         run: python3 -m unittest -v
+      - name: Test the Schreiben feedback checker and examples
+        working-directory: ml/schreiben-feedback
+        run: |
+          python3 -m pip install -r requirements.txt
+          python3 -m unittest -v
       - name: Validate vocabulary files against the schema
         run: >
           npx --yes ajv-cli@5 validate --spec=draft2020 --all-errors

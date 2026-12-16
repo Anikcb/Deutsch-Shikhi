@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihre Anzeige gelesen. Könnten Sie mir bitte mitteilen, wann der Kurs beginnt und was er kostet? Außerdem möchte ich wissen, ob Sie auch Abendkurse anbieten, denn ich habe tagsüber Kinder zu betreuen.\nVielen Dank im Voraus.\nMit freundlichen Grüßen\nSalma Khatun",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the start, the price and evening courses, all as polite indirect questions.",
+          "bn": "তিনটি বিষয়ই আছে: শুরু, দাম আর সন্ধ্যার কোর্স, সবই ভদ্র পরোক্ষ প্রশ্ন হিসেবে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Very well linked with Außerdem and denn.",
+          "bn": "Außerdem আর denn দিয়ে খুব ভালোভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: mit großem Interesse, mitteilen, anbieten, betreuen.",
+          "bn": "সমৃদ্ধ শব্দ: mit großem Interesse, mitteilen, anbieten, betreuen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes. In the wann, was and ob clauses the verb is correctly at the end; after denn it stays second.",
+          "bn": "কোনো ভুল নেই। wann, was আর ob-বাক্যে ক্রিয়া ঠিকভাবেই শেষে; denn-এর পরে দ্বিতীয় স্থানে থাকে।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmit großem Interesse habe ich Ihre Anzeige gelesen. Könnten Sie mir bitte mitteilen, wann der Kurs beginnt und was er kostet? Außerdem möchte ich wissen, ob Sie auch Abendkurse anbieten, denn ich habe tagsüber Kinder zu betreuen.\nVielen Dank im Voraus.\nMit freundlichen Grüßen\nSalma Khatun",
+    "praise": {
+      "en": "wann der Kurs beginnt und was er kostet, ob Sie auch Abendkurse anbieten: three correct indirect questions.",
+      "bn": "wann der Kurs beginnt und was er kostet, ob Sie auch Abendkurse anbieten: তিনটি নির্ভুল পরোক্ষ প্রশ্ন।"
+    },
+    "summary": {
+      "en": "An excellent, very polite email above A2 level. Nothing to correct.",
+      "bn": "A2-এর চেয়েও এগিয়ে থাকা একটি চমৎকার, খুব ভদ্র ইমেইল। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

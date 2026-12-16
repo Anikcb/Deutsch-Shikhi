@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nkannst du am Montag mit mir tauschen? Ich brauche frei, weil ich muss zum Bürgeramt gehen. Ich kann am Dienstag für dir arbeiten. Danke!\nGruß\nMahfuz",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the reason (Bürgeramt), the swap, and Tuesday in return.",
+          "bn": "তিনটি বিষয়ই আছে: কারণ (Bürgeramt), অদলবদল, আর বদলে মঙ্গলবার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: tauschen, Bürgeramt.",
+          "bn": "ভালো শব্দ: tauschen, Bürgeramt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the verb after weil and the case after für. The meaning is clear.",
+          "bn": "দুটি ভুল: weil-এর পরের ক্রিয়া আর für-এর পরের কারক। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil ich muss zum Bürgeramt gehen",
+        "corrected": "weil ich zum Bürgeramt gehen muss",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb (muss) goes to the very end, after the infinitive.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া (muss) একদম শেষে যায়, ইনফিনিটিভের পরে।"
+        }
+      },
+      {
+        "original": "für dir",
+        "corrected": "für dich",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "für always takes the accusative: für dich, not für dir.",
+          "bn": "für-এর পরে সবসময় অ্যাকুজেটিভ: für dich, für dir নয়।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Felix,\nkannst du am Montag mit mir tauschen? Ich brauche frei, weil ich zum Bürgeramt gehen muss. Ich kann am Dienstag für dich arbeiten. Danke!\nGruß\nMahfuz",
+    "praise": {
+      "en": "kannst du am Montag mit mir tauschen? is correct: mit takes the dative mir.",
+      "bn": "kannst du am Montag mit mir tauschen? ঠিক আছে: mit-এর সাথে ডেটিভ mir।"
+    },
+    "summary": {
+      "en": "A complete request. Remember: mit mir (dative), but für dich (accusative).",
+      "bn": "একটি সম্পূর্ণ অনুরোধ। মনে রাখুন: mit mir (ডেটিভ), কিন্তু für dich (অ্যাকুজেটিভ)।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

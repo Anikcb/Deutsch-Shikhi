@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Internet kaputt seit Woche. Techniker bitte! Weniger zahlen? Danke, Mithu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (10 words). The problem and the technician are there; nothing on what you tried, and the price is two words.",
+          "bn": "অনেক বেশি ছোট (১০টি শব্দ)। সমস্যা আর টেকনিশিয়ান আছে; কী চেষ্টা করেছেন তা নেই, আর দামের কথা মাত্র দুই শব্দে।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes, not an email.",
+          "bn": "ইমেইল নয়, নোট।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words for A2.",
+          "bn": "A2-এর জন্য শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A sentence without a verb or articles.",
+          "bn": "ক্রিয়া বা আর্টিকেল ছাড়া একটি বাক্য।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Internet kaputt seit Woche.",
+        "corrected": "Mein Internet ist seit einer Woche kaputt.",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A full sentence needs a verb and articles: Mein Internet ist seit einer Woche kaputt.",
+          "bn": "পূর্ণ বাক্যে ক্রিয়া আর আর্টিকেল লাগে: Mein Internet ist seit einer Woche kaputt।"
+        }
+      }
+    ],
+    "correctedText": "Mein Internet ist seit einer Woche kaputt. Techniker bitte! Weniger zahlen? Danke, Mithu",
+    "praise": {
+      "en": "Weniger zahlen? shows you know the word weniger.",
+      "bn": "Weniger zahlen? দেখায় যে আপনি weniger শব্দটি জানেন।"
+    },
+    "summary": {
+      "en": "A complaint needs 40 to 70 words: a formal greeting, full sentences for each point, and Mit freundlichen Grüßen.",
+      "bn": "অভিযোগের ইমেইলে ৪০ থেকে ৭০টি শব্দ লাগে: আনুষ্ঠানিক সম্ভাষণ, প্রতিটি বিষয়ের জন্য পূর্ণ বাক্য, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

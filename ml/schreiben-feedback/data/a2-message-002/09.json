@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-002",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie waren gestern nicht im Deutschkurs. Schreiben Sie Ihrem Lehrer, Herrn Yilmaz, eine Nachricht.",
+      "en": "You weren't at your German class yesterday. Write a message to your teacher, Herr Yilmaz.",
+      "bn": "গতকাল আপনি জার্মান ক্লাসে ছিলেন না। আপনার শিক্ষক হের ইলমাজকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Entschuldigen Sie sich und nennen Sie den Grund.",
+        "en": "Apologise and give the reason.",
+        "bn": "দুঃখ প্রকাশ করে কারণটি জানান।"
+      },
+      {
+        "de": "Fragen Sie, was der Kurs gemacht hat.",
+        "en": "Ask what the class did.",
+        "bn": "ক্লাসে কী করা হয়েছে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es Hausaufgaben gibt.",
+        "en": "Ask whether there is homework.",
+        "bn": "বাড়ির কাজ আছে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Lieber Herr Yilmaz,\nes tut mir leid, ich habe den Kurs gestern vermisst. Ich musste meine Mutter ins Krankenhaus bringen. Was haben wir gelernt? Gibt es Hausaufgaben?\nViele Grüße\nShahin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: an apology with a reason, what you learned, and the homework.",
+          "bn": "তিনটি বিষয়ই আছে: কারণসহ দুঃখপ্রকাশ, কী শেখা হয়েছে, আর হোমওয়ার্ক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Good words like Krankenhaus, but one verb is the wrong one.",
+          "bn": "Krankenhaus-এর মতো ভালো শব্দ আছে, কিন্তু একটি ক্রিয়া ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb means something else.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়ার অর্থ অন্য কিছু।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "vermisst",
+        "corrected": "verpasst",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "vermissen means to miss someone you long for. To miss a class or a bus is verpassen.",
+          "bn": "vermissen মানে কারও অভাব বোধ করা। ক্লাস বা বাস মিস করা হলো verpassen।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Herr Yilmaz,\nes tut mir leid, ich habe den Kurs gestern verpasst. Ich musste meine Mutter ins Krankenhaus bringen. Was haben wir gelernt? Gibt es Hausaufgaben?\nViele Grüße\nShahin",
+    "praise": {
+      "en": "Ich musste meine Mutter ins Krankenhaus bringen is correct: musste second, bringen at the end.",
+      "bn": "Ich musste meine Mutter ins Krankenhaus bringen ঠিক আছে: musste দ্বিতীয় স্থানে, bringen শেষে।"
+    },
+    "summary": {
+      "en": "Correct German, but English miss has two German verbs: vermissen (a person) and verpassen (a class, a bus).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু ইংরেজি miss-এর দুটি জার্মান ক্রিয়া: vermissen (মানুষ) আর verpassen (ক্লাস, বাস)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

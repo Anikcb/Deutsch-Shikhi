@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nich freue mich sehr auf deinen Besuch! Wann kommst du an? Und wie lange bleibst du? Schreib mir bitte bald.\nDein Mahin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "One of two points: you ask when he arrives, but you don't say what you'll do together.",
+          "bn": "দুটির মধ্যে একটি বিষয় আছে: কখন পৌঁছাবে জিজ্ঞেস করেছেন, কিন্তু একসাথে কী করবেন তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and warm.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: sich freuen auf, Besuch, wie lange.",
+          "bn": "ভালো শব্দ: sich freuen auf, Besuch, wie lange।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Karim,\nich freue mich sehr auf deinen Besuch! Wann kommst du an? Und wie lange bleibst du? Schreib mir bitte bald.\nDein Mahin",
+    "praise": {
+      "en": "ich freue mich sehr auf deinen Besuch is correct: auf with the accusative.",
+      "bn": "ich freue mich sehr auf deinen Besuch ঠিক আছে: auf-এর সাথে অ্যাকুজেটিভ।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add a plan, for example Wir gehen zusammen in den Zoo.",
+      "bn": "সবকিছু ঠিক আছে। একটি পরিকল্পনা যোগ করুন, যেমন Wir gehen zusammen in den Zoo।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

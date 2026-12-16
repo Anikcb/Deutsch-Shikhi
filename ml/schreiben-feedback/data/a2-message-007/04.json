@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nich finde das Restaurant Taj sehr gut, weil es gibt dort indisches Essen und die Leute sind freundlich. Ich gehe oft dorthin. Soll ich mit dir kommen?\nViele Grüße\nTarek",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "A tip with reasons and the question, but you don't say where it is.",
+          "bn": "কারণসহ পরামর্শ আর প্রশ্ন আছে, কিন্তু রেস্তোরাঁটি কোথায় তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and joined with weil.",
+          "bn": "পরিষ্কার, weil দিয়ে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: indisches Essen, dorthin.",
+          "bn": "ভালো শব্দ: indisches Essen, dorthin।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Word order after weil; the meaning is clear.",
+          "bn": "weil-এর পরে শব্দক্রম; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil es gibt dort indisches Essen und die Leute sind freundlich",
+        "corrected": "weil es dort indisches Essen gibt und die Leute freundlich sind",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil, each verb goes to the end of its part: … Essen gibt und … freundlich sind.",
+          "bn": "weil-এর পরে প্রতিটি অংশের ক্রিয়া সেই অংশের শেষে: … Essen gibt und … freundlich sind।"
+        }
+      },
+      {
+        "original": "mit dir kommen",
+        "corrected": "mitkommen",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "mit dir kommen is understandable; Soll ich mitkommen? is the natural phrase.",
+          "bn": "mit dir kommen বোঝা যায়; স্বাভাবিক বাক্যাংশ হলো Soll ich mitkommen?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Emma,\nich finde das Restaurant Taj sehr gut, weil es dort indisches Essen gibt und die Leute freundlich sind. Ich gehe oft dorthin. Soll ich mitkommen?\nViele Grüße\nTarek",
+    "praise": {
+      "en": "Ich gehe oft dorthin: dorthin (to there) is a sophisticated word for A2.",
+      "bn": "Ich gehe oft dorthin: dorthin (সেখানে) A2-এর জন্য উন্নত শব্দ।"
+    },
+    "summary": {
+      "en": "A friendly tip. Say where the restaurant is, and put the verb at the end after weil, even when there are two parts.",
+      "bn": "একটি আন্তরিক পরামর্শ। রেস্তোরাঁটি কোথায় বলুন, আর weil-এর পরে ক্রিয়া শেষে বসান, দুটি অংশ থাকলেও।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

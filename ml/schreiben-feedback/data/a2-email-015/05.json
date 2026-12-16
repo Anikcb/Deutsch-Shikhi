@@ -1,0 +1,132 @@
+{
+  "task": {
+    "id": "a2-email-015",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Frühling eine A2-Prüfung machen. Schreiben Sie Ihrer Kursleiterin, Frau Werner, eine E-Mail.",
+      "en": "You want to take an A2 exam in spring. Write an email to your course teacher, Frau Werner.",
+      "bn": "আপনি বসন্তে একটি A2 পরীক্ষা দিতে চান। আপনার কোর্সের শিক্ষিকা ফ্রাউ ভের্নারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie die Prüfung machen möchten.",
+        "en": "Say why you want to take the exam.",
+        "bn": "কেন পরীক্ষাটি দিতে চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Ihr Deutsch schon gut genug ist.",
+        "en": "Ask whether your German is good enough yet.",
+        "bn": "আপনার জার্মান যথেষ্ট ভালো হয়েছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bitten Sie um Tipps zum Üben.",
+        "en": "Ask for tips on practising.",
+        "bn": "অনুশীলনের জন্য পরামর্শ চান।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Frau Werner,\nich möchte im Mai die A2-Prüfung machen. Ich brauche sie für das Jobcenter. Ist mein Deutsch gut genug, was denkst du? Kannst du mir sagen, wie ich besser lernen kann? Ich habe nur am Wochenende Zeit für Hausaufgaben.\nLG\nMilon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, but LG is too casual for a teacher.",
+          "bn": "পরিষ্কার, কিন্তু শিক্ষকের জন্য LG বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Jobcenter, Hausaufgaben.",
+          "bn": "মানানসই শব্দ: Jobcenter, Hausaufgaben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "du for your teacher, twice, and a casual closing.",
+          "bn": "শিক্ষককে দুবার du, আর ঘরোয়া সমাপ্তি।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Frau Werner",
+        "corrected": "Liebe Frau Werner",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Liebe Frau Werner sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Liebe Frau Werner বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "was denkst du",
+        "corrected": "was denken Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Frau Werner gets Sie: was denken Sie?",
+          "bn": "Frau Werner-কে Sie: was denken Sie?"
+        }
+      },
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With Sie: Können Sie mir sagen …?",
+          "bn": "Sie-এর সঙ্গে: Können Sie mir sagen …?"
+        }
+      },
+      {
+        "original": "LG",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "LG is only for friends; write Mit freundlichen Grüßen.",
+          "bn": "LG শুধু বন্ধুদের জন্য; লিখুন Mit freundlichen Grüßen।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Werner,\nich möchte im Mai die A2-Prüfung machen. Ich brauche sie für das Jobcenter. Ist mein Deutsch gut genug, was denken Sie? Können Sie mir sagen, wie ich besser lernen kann? Ich habe nur am Wochenende Zeit für Hausaufgaben.\nMit freundlichen Grüßen\nMilon",
+    "praise": {
+      "en": "wie ich besser lernen kann: the modal at the end, correct.",
+      "bn": "wie ich besser lernen kann: Modalverb শেষে, সঠিক।"
+    },
+    "summary": {
+      "en": "The content is complete. Frau + surname always means Sie.",
+      "bn": "বিষয়বস্তু সম্পূর্ণ। Frau + পদবি মানেই সবসময় Sie।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\nleider habe ich meinen Schlüssel verloren. Ich glaube, er ist im Park. Haben Sie einen anderen Schlüssel für meine Wohnung? Ich bin morgen den ganzen Tag zu Hause, Sie können jederzeit klingeln.\nMit freundlichen Grüßen\nNaim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: leider, jederzeit, klingeln.",
+          "bn": "ভালো শব্দ: leider, jederzeit, klingeln।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the notes are only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যগুলো শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "einen anderen Schlüssel",
+        "corrected": "einen Ersatzschlüssel",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but the usual word for a spare key is Ersatzschlüssel.",
+          "bn": "সঠিক, তবে অতিরিক্ত চাবির প্রচলিত শব্দ হলো Ersatzschlüssel।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Krüger,\nleider habe ich meinen Schlüssel verloren. Ich glaube, er ist im Park. Haben Sie einen Ersatzschlüssel für meine Wohnung? Ich bin morgen den ganzen Tag zu Hause, Sie können jederzeit klingeln.\nMit freundlichen Grüßen\nNaim",
+    "praise": {
+      "en": "leider habe ich …: the verb is right in second place after leider.",
+      "bn": "leider habe ich …: leider-এর পরে ক্রিয়া একদম ঠিক দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "Correct and complete. One word to learn: Ersatzschlüssel (also Ersatzteil, Ersatzbus).",
+      "bn": "সঠিক ও সম্পূর্ণ। একটি শব্দ শিখে নিন: Ersatzschlüssel (আরও আছে Ersatzteil, Ersatzbus)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

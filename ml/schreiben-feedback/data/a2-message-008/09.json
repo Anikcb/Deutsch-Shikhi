@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-008",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie können ein Buch nicht pünktlich zur Stadtbibliothek zurückbringen. Schreiben Sie der Bibliothek eine Nachricht.",
+      "en": "You can't return a book to the city library on time. Write a message to the library.",
+      "bn": "আপনি সময়মতো শহরের লাইব্রেরিতে একটি বই ফেরত দিতে পারছেন না। লাইব্রেরিতে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie das Buch nicht bringen können.",
+        "en": "Say why you can't bring the book back.",
+        "bn": "কেন বইটি ফেরত দিতে পারছেন না, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie es länger behalten dürfen.",
+        "en": "Ask whether you may keep it longer.",
+        "bn": "বইটি আরও কিছুদিন রাখতে পারবেন কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie etwas bezahlen müssen.",
+        "en": "Ask whether you have to pay anything.",
+        "bn": "কোনো টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe noch Ihr Buch über Berlin. Ich bin zurzeit im Krankenhaus. Können Sie bitte die Leihfrist verkürzen? Muss ich eine Gebühr bezahlen?\nMit freundlichen Grüßen\nOmar Faruk",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The reason and the fee question are there. But you ask to shorten the loan, not to keep the book longer.",
+          "bn": "কারণ আর ফি-এর প্রশ্ন আছে। কিন্তু আপনি মেয়াদ কমাতে বলছেন, বইটি বেশি দিন রাখতে নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: zurzeit, Leihfrist, Gebühr.",
+          "bn": "ভালো শব্দ: zurzeit, Leihfrist, Gebühr।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb asks for the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া উল্টো জিনিস চাইছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "verkürzen",
+        "corrected": "verlängern",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "verkürzen means to shorten. To keep the book longer you need verlängern (extend).",
+          "bn": "verkürzen মানে কমানো। বইটি বেশি দিন রাখতে দরকার verlängern (বাড়ানো)।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe noch Ihr Buch über Berlin. Ich bin zurzeit im Krankenhaus. Können Sie bitte die Leihfrist verlängern? Muss ich eine Gebühr bezahlen?\nMit freundlichen Grüßen\nOmar Faruk",
+    "praise": {
+      "en": "Ich bin zurzeit im Krankenhaus is a clear and correct reason.",
+      "bn": "Ich bin zurzeit im Krankenhaus একটি পরিষ্কার ও নির্ভুল কারণ।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair verlängern (longer) and verkürzen (shorter).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু verlängern (বাড়ানো) আর verkürzen (কমানো) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

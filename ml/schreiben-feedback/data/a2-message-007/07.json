@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-007",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Emma besucht Ihre Stadt und fragt nach einem guten Restaurant. Antworten Sie ihr.",
+      "en": "Your friend Emma is visiting your town and asks for a good restaurant. Reply to her.",
+      "bn": "আপনার বান্ধবী এমা আপনার শহরে বেড়াতে আসছে, আর একটি ভালো রেস্তোরাঁর খোঁজ চাইছে। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Empfehlen Sie ein Restaurant und sagen Sie, warum.",
+        "en": "Recommend a restaurant and say why.",
+        "bn": "একটি রেস্তোরাঁর নাম বলুন আর কেন ভালো, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wo es ist.",
+        "en": "Say where it is.",
+        "bn": "সেটি কোথায়, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mitkommen sollen.",
+        "en": "Ask whether she would like you to come too.",
+        "bn": "আপনিও সঙ্গে যাবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Emma,\nich empfehle dir das Café Lotus. Dort gibt es leckere vietnamesische Suppen und die Preise sind fair. Es liegt direkt am Marktplatz. Soll ich mitkommen?\nLiebe Grüße\nBristi",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: a recommendation with reasons, where it is, and the offer to come along.",
+          "bn": "তিনটি বিষয়ই আছে: কারণসহ সুপারিশ, কোথায়, আর সাথে যাওয়ার প্রস্তাব।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: empfehlen, vietnamesisch, liegen.",
+          "bn": "ভালো শব্দ: empfehlen, vietnamesisch, liegen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Emma,\nich empfehle dir das Café Lotus. Dort gibt es leckere vietnamesische Suppen und die Preise sind fair. Es liegt direkt am Marktplatz. Soll ich mitkommen?\nLiebe Grüße\nBristi",
+    "praise": {
+      "en": "leckere vietnamesische Suppen: both adjective endings are right.",
+      "bn": "leckere vietnamesische Suppen: দুটি বিশেষণের শেষাংশই ঠিক।"
+    },
+    "summary": {
+      "en": "A complete and correct tip. Nothing to correct.",
+      "bn": "একটি সম্পূর্ণ ও নির্ভুল পরামর্শ। সংশোধনের কিছু নেই।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nseit dem 3. März funktioniert mein Internet nicht mehr. Ich habe den Router schon zweimal ausgeschaltet und wieder eingeschaltet, aber das hat nicht geholfen. Bitte schicken Sie mir so schnell wie möglich einen Techniker. Muss ich für diese Woche trotzdem den vollen Preis bezahlen?\nMit freundlichen Grüßen\nMahmud Hasan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the problem, what you tried, a technician and the price.",
+          "bn": "চারটি বিষয়ই আছে: সমস্যা, কী চেষ্টা করেছেন, টেকনিশিয়ান আর দাম।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model complaint: facts first, then clear requests.",
+          "bn": "একটি আদর্শ অভিযোগ: আগে তথ্য, তারপর পরিষ্কার অনুরোধ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Precise words: ausschalten, einschalten, den vollen Preis.",
+          "bn": "নির্ভুল শব্দ: ausschalten, einschalten, den vollen Preis।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nseit dem 3. März funktioniert mein Internet nicht mehr. Ich habe den Router schon zweimal ausgeschaltet und wieder eingeschaltet, aber das hat nicht geholfen. Bitte schicken Sie mir so schnell wie möglich einen Techniker. Muss ich für diese Woche trotzdem den vollen Preis bezahlen?\nMit freundlichen Grüßen\nMahmud Hasan",
+    "praise": {
+      "en": "Muss ich … trotzdem den vollen Preis bezahlen?: polite but firm.",
+      "bn": "Muss ich … trotzdem den vollen Preis bezahlen?: ভদ্র কিন্তু দৃঢ়।"
+    },
+    "summary": {
+      "en": "A perfect complaint email.",
+      "bn": "একটি নিখুঁত অভিযোগের ইমেইল।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

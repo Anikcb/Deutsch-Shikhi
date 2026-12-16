@@ -1,0 +1,129 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe ein Problem mit meinen Internet. Seit sieben Tagen funktioniert es nicht. Ich habe den Router ausgemacht und wieder angemacht, aber nichts hat passiert. Ich brauche einen Techniker, weil ich kann ohne Internet nicht arbeiten. Bekomme ich für diese Woche Geld zurück?\nMit freundlichen Grüßen\nRanjit",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and in a logical order.",
+          "bn": "পরিষ্কার ও যৌক্তিক ক্রমে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: ausmachen, anmachen, Geld zurück.",
+          "bn": "মানানসই শব্দ: ausmachen, anmachen, Geld zurück।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: the dative after mit, bei, von, aus, nach and seit, the Perfekt with sein and the verb at the end after weil, dass, ob and wenn. The meaning is clear.",
+          "bn": "তিনটি ভুল: mit, bei, von, aus, nach আর seit-এর পরে ডেটিভ, sein দিয়ে Perfekt আর weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mit meinen Internet",
+        "corrected": "mit meinem Internet",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "mit always takes the dative: mit meinem Internet.",
+          "bn": "mit-এর পরে সবসময় ডেটিভ: mit meinem Internet।"
+        }
+      },
+      {
+        "original": "hat passiert",
+        "corrected": "ist passiert",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "passieren forms its Perfekt with sein, not haben: ist passiert.",
+          "bn": "passieren-এর Perfekt হয় sein দিয়ে, haben দিয়ে নয়: ist passiert।"
+        }
+      },
+      {
+        "original": "weil ich kann ohne Internet nicht arbeiten",
+        "corrected": "weil ich ohne Internet nicht arbeiten kann",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb goes to the end of the clause: weil ich ohne Internet nicht arbeiten kann.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া বাক্যাংশের একদম শেষে যায়: weil ich ohne Internet nicht arbeiten kann।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe ein Problem mit meinem Internet. Seit sieben Tagen funktioniert es nicht. Ich habe den Router ausgemacht und wieder angemacht, aber nichts ist passiert. Ich brauche einen Techniker, weil ich ohne Internet nicht arbeiten kann. Bekomme ich für diese Woche Geld zurück?\nMit freundlichen Grüßen\nRanjit",
+    "praise": {
+      "en": "Bekomme ich für diese Woche Geld zurück?: a direct, correct question.",
+      "bn": "Bekomme ich für diese Woche Geld zurück?: একটি সরাসরি ও সঠিক প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A clear text that covers the task. Practise the dative after mit, bei, von, aus, nach and seit, the Perfekt with sein and the verb at the end after weil, dass, ob and wenn.",
+      "bn": "একটি পরিষ্কার লেখা, কাজের সব বিষয় আছে। mit, bei, von, aus, nach আর seit-এর পরে ডেটিভ, sein দিয়ে Perfekt আর weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো অনুশীলন করুন।"
+    },
+    "practice": [
+      "dative",
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-012/03.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

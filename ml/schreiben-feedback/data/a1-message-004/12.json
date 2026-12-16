@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-004",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie treffen Ihre Freundin Mia um 19 Uhr vor dem Kino. Ihr Bus hat Verspätung. Schreiben Sie Mia eine Nachricht.",
+      "en": "You are meeting your friend Mia at 7 pm outside the cinema. Your bus is late. Write Mia a message.",
+      "bn": "সন্ধ্যা ৭টায় সিনেমা হলের সামনে আপনার বান্ধবী মিয়ার সঙ্গে দেখা করার কথা। আপনার বাস দেরি করছে। মিয়াকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie da sind.",
+        "en": "Say when you will be there.",
+        "bn": "কখন পৌঁছাবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Mia,\nentschuldigen Sie bitte, mein Bus ist zu spät. Ich komme ungefähr um 19:20 Uhr. Können Sie bitte vor dem Kino warten? Ich beeile mich!\nLiebe Grüße\nNoor",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you'll be later and you'll arrive at about 19:20.",
+          "bn": "দুটি বিষয়ই আছে: দেরি হবে আর প্রায় ১৯:২০-এ পৌঁছাবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: ungefähr, vor dem Kino, sich beeilen.",
+          "bn": "ভালো শব্দ: ungefähr, vor dem Kino, sich beeilen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: Mia is a friend, so you write du, not Sie.",
+          "bn": "দুটি সম্বোধনের ভুল: Mia বন্ধু, তাই Sie নয়, du লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "entschuldigen Sie bitte",
+        "corrected": "entschuldige bitte",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Mia is your friend, so use the du form: entschuldige.",
+          "bn": "Mia আপনার বন্ধু, তাই du-রূপ ব্যবহার করুন: entschuldige।"
+        }
+      },
+      {
+        "original": "Können Sie",
+        "corrected": "Kannst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With a friend use du; the verb then has the du form: kannst.",
+          "bn": "বন্ধুর সাথে du ব্যবহার করুন; তখন ক্রিয়ার du-রূপ হয়: kannst।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Mia,\nentschuldige bitte, mein Bus ist zu spät. Ich komme ungefähr um 19:20 Uhr. Kannst du bitte vor dem Kino warten? Ich beeile mich!\nLiebe Grüße\nNoor",
+    "praise": {
+      "en": "Ich beeile mich is a correct reflexive verb.",
+      "bn": "Ich beeile mich একটি নির্ভুল আত্মবাচক ক্রিয়া।"
+    },
+    "summary": {
+      "en": "Complete and clear. Write to friends with du everywhere, not only in the greeting.",
+      "bn": "সম্পূর্ণ ও পরিষ্কার। বন্ধুদের সবখানে du দিয়ে লিখুন, শুধু সম্বোধনে নয়।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

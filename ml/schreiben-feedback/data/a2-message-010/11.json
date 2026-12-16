@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Meier,\nam Dienstag bin ich leider auf einer Fortbildung in Leipzig. Ich möchte aber gern mit Ihnen sprechen. Ist ein Termin am Montag oder Mittwoch möglich?\nMit freundlichen Grüßen\nMasum Billah",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "missing",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: the reason and a new time, but you don't thank her for the invitation.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: কারণ আর নতুন সময়, কিন্তু নিমন্ত্রণের জন্য ধন্যবাদ দেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Fortbildung, möglich.",
+          "bn": "ভালো শব্দ: Fortbildung, möglich।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Meier,\nam Dienstag bin ich leider auf einer Fortbildung in Leipzig. Ich möchte aber gern mit Ihnen sprechen. Ist ein Termin am Montag oder Mittwoch möglich?\nMit freundlichen Grüßen\nMasum Billah",
+    "praise": {
+      "en": "Ich möchte aber gern mit Ihnen sprechen is correct and shows you care.",
+      "bn": "Ich möchte aber gern mit Ihnen sprechen ঠিক আছে, আর আপনার আগ্রহ দেখায়।"
+    },
+    "summary": {
+      "en": "Everything is correct. Start with a thank you, for example Vielen Dank für die Einladung.",
+      "bn": "সবকিছু ঠিক আছে। ধন্যবাদ দিয়ে শুরু করুন, যেমন Vielen Dank für die Einladung।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

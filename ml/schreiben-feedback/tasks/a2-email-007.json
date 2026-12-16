@@ -1,0 +1,32 @@
+{
+  "id": "a2-email-007",
+  "level": "A2",
+  "kind": "email",
+  "register": "informal",
+  "situation": {
+    "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+    "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+    "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, wann und wo der Kurs ist.",
+      "en": "Say when and where the course is.",
+      "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+    },
+    {
+      "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+      "en": "Say what you like and what you don't.",
+      "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+    },
+    {
+      "de": "Geben Sie ihm einen Tipp zum Lernen.",
+      "en": "Give him a tip for learning.",
+      "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

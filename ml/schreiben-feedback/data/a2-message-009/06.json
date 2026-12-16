@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\ngestern habe ich mein Vorstellungsgespräch gehabt und heute die Firma hat angerufen: Ich habe die Stelle! Ich bin Lagerarbeiter bei DHL. Ich bin froh, weil die Arbeit sicher ist. Komm am Samstag, wir feiern!\nTschüss\nSaiful",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear little story with weil.",
+          "bn": "weil-সহ একটি পরিষ্কার ছোট গল্প।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Vorstellungsgespräch, Lagerarbeiter, sicher.",
+          "bn": "ভালো শব্দ: Vorstellungsgespräch, Lagerarbeiter, sicher।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One word-order mistake.",
+          "bn": "শব্দক্রমের একটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "heute die Firma hat angerufen",
+        "corrected": "heute hat die Firma angerufen",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After heute the verb comes second: heute hat die Firma angerufen.",
+          "bn": "heute-এর পরে ক্রিয়া দ্বিতীয় স্থানে: heute hat die Firma angerufen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Ali,\ngestern habe ich mein Vorstellungsgespräch gehabt und heute hat die Firma angerufen: Ich habe die Stelle! Ich bin Lagerarbeiter bei DHL. Ich bin froh, weil die Arbeit sicher ist. Komm am Samstag, wir feiern!\nTschüss\nSaiful",
+    "praise": {
+      "en": "gestern habe ich … gehabt: here the word order is right.",
+      "bn": "gestern habe ich … gehabt: এখানে শব্দক্রম ঠিক।"
+    },
+    "summary": {
+      "en": "A good message. You did it after gestern; do the same after heute.",
+      "bn": "একটি ভালো মেসেজ। gestern-এর পরে ঠিকই করেছেন; heute-এর পরেও তাই করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

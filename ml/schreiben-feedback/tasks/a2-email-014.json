@@ -1,0 +1,32 @@
+{
+  "id": "a2-email-014",
+  "level": "A2",
+  "kind": "email",
+  "register": "formal",
+  "situation": {
+    "de": "Ihre Tochter möchte im Sportverein TSV Grün Fußball spielen. Schreiben Sie dem Verein eine E-Mail.",
+    "en": "Your daughter wants to play football at the TSV Grün sports club. Write an email to the club.",
+    "bn": "আপনার মেয়ে TSV Grün স্পোর্টস ক্লাবে ফুটবল খেলতে চায়। ক্লাবে একটি ইমেইল লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Stellen Sie Ihre Tochter kurz vor.",
+      "en": "Briefly introduce your daughter.",
+      "bn": "আপনার মেয়ের সংক্ষিপ্ত পরিচয় দিন।"
+    },
+    {
+      "de": "Fragen Sie, wann das Training ist.",
+      "en": "Ask when training is.",
+      "bn": "অনুশীলন কখন হয়, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Fragen Sie, was die Mitgliedschaft kostet.",
+      "en": "Ask what membership costs.",
+      "bn": "সদস্য হতে কত খরচ, জিজ্ঞেস করুন।"
+    }
+  ],
+  "words": {
+    "min": 40,
+    "max": 70
+  }
+}

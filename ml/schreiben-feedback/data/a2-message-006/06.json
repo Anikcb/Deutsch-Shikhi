@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Herr Krüger, Schlüssel weg! Ersatzschlüssel? Heute Abend?",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "Much too short (7 words). The lost key is clear; the request and the time are only single words.",
+          "bn": "অনেক বেশি ছোট (৭টি শব্দ)। চাবি হারানোর কথা পরিষ্কার; অনুরোধ আর সময় শুধু একটি করে শব্দ।"
+        }
+      },
+      "coherence": {
+        "score": 1,
+        "reason": {
+          "en": "Notes, no greeting or closing.",
+          "bn": "নোটের মতো, কোনো সম্ভাষণ বা সমাপ্তি নেই।"
+        }
+      },
+      "vocabulary": {
+        "score": 1,
+        "reason": {
+          "en": "Far too few words for A2.",
+          "bn": "A2-এর জন্য শব্দ অনেক কম।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Notes without verbs.",
+          "bn": "ক্রিয়াহীন নোট।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Schlüssel weg!",
+        "corrected": "Mein Schlüssel ist weg!",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "A sentence needs a subject and a verb: Mein Schlüssel ist weg!",
+          "bn": "বাক্যে কর্তা আর ক্রিয়া লাগে: Mein Schlüssel ist weg!"
+        }
+      }
+    ],
+    "correctedText": "Herr Krüger, Mein Schlüssel ist weg! Ersatzschlüssel? Heute Abend?",
+    "praise": {
+      "en": "Ersatzschlüssel is exactly the right word.",
+      "bn": "Ersatzschlüssel একদম সঠিক শব্দ।"
+    },
+    "summary": {
+      "en": "Write 20 to 40 words in full sentences: Sehr geehrter Herr Krüger, what happened, Haben Sie einen Ersatzschlüssel?, a time, and Mit freundlichen Grüßen.",
+      "bn": "পূর্ণ বাক্যে ২০ থেকে ৪০টি শব্দ লিখুন: Sehr geehrter Herr Krüger, কী হয়েছে, Haben Sie einen Ersatzschlüssel?, একটি সময়, আর Mit freundlichen Grüßen।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

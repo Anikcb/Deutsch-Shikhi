@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-004",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+      "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+      "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie sich vor.",
+        "en": "Introduce yourself.",
+        "bn": "নিজের পরিচয় দিন।"
+      },
+      {
+        "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+        "en": "Say what experience you have.",
+        "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie arbeiten können.",
+        "en": "Say when you can work.",
+        "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Lohn.",
+        "en": "Ask about the pay.",
+        "bn": "বেতন কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Lang,\nich heiße Joy Sarkar und komme aus Bangladesch. Seit einem Jahr wohne ich in Köln. Ich habe ein Jahr in einer Pizzeria gearbeitet. Am Wochenende habe ich immer Zeit. Wie viel kostet die Arbeit pro Stunde?\nMit freundlichen Grüßen\nJoy Sarkar",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Three points are clear; the pay question asks what the work costs, so it is partly done.",
+          "bn": "তিনটি বিষয় পরিষ্কার; বেতনের প্রশ্নটি কাজের দাম জিজ্ঞেস করছে, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong verb in the key question.",
+          "bn": "মূল প্রশ্নে একটি ভুল ক্রিয়া।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "kosten asks what you must pay, not what you earn, so the question is unclear.",
+          "bn": "kosten মানে আপনাকে কত দিতে হবে, কত পাবেন তা নয়, তাই প্রশ্নটি অস্পষ্ট।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wie viel kostet die Arbeit pro Stunde?",
+        "corrected": "Wie viel verdient man pro Stunde?",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "kosten is what you pay; verdienen is what you earn. Or: Wie hoch ist der Stundenlohn?",
+          "bn": "kosten মানে আপনি কত দেবেন; verdienen মানে আপনি কত আয় করবেন। অথবা: Wie hoch ist der Stundenlohn?"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Lang,\nich heiße Joy Sarkar und komme aus Bangladesch. Seit einem Jahr wohne ich in Köln. Ich habe ein Jahr in einer Pizzeria gearbeitet. Am Wochenende habe ich immer Zeit. Wie viel verdient man pro Stunde?\nMit freundlichen Grüßen\nJoy Sarkar",
+    "praise": {
+      "en": "Seit einem Jahr wohne ich in Köln: seit with the Dativ and the verb second, both right.",
+      "bn": "Seit einem Jahr wohne ich in Köln: Dativ-সহ seit আর ক্রিয়া দ্বিতীয় স্থানে, দুটোই ঠিক।"
+    },
+    "summary": {
+      "en": "A good application. Learn kosten/bezahlen (pay) and verdienen (earn).",
+      "bn": "একটি ভালো আবেদন। kosten/bezahlen (দেওয়া) আর verdienen (আয় করা) শিখে নিন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

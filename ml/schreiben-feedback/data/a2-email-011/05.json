@@ -1,0 +1,122 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Nina,\nich möchte im Sommer mit Ihnen nach Italien fahren, weil ich das Meer liebe. Ich habe frei von 1. bis 15. Juli. Möchten Sie lieber mit dem Zug oder mit dem Auto fahren? Der Zug ist teuer, aber das Auto ist auch nicht billig.\nViele Grüße\nPolash",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with a reason and a comparison of both options.",
+          "bn": "পরিষ্কার, কারণসহ আর দুই বিকল্পের তুলনা।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: das Meer, teuer, billig.",
+          "bn": "মানানসই শব্দ: das Meer, teuer, billig।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Sie for a friend, twice, and one missing article.",
+          "bn": "বন্ধুর জন্য দুবার Sie, আর একটি বাদ পড়া আর্টিকেল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "mit Ihnen",
+        "corrected": "mit dir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Nina is a friend: mit dir.",
+          "bn": "নিনা বন্ধু: mit dir।"
+        }
+      },
+      {
+        "original": "von 1. bis 15. Juli",
+        "corrected": "vom 1. bis 15. Juli",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Dates need the article: von dem 1. → vom 1. Juli.",
+          "bn": "তারিখের আগে আর্টিকেল লাগে: von dem 1. → vom 1. Juli।"
+        }
+      },
+      {
+        "original": "Möchten Sie",
+        "corrected": "Möchtest du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "With du: Möchtest du lieber …?",
+          "bn": "du-এর সঙ্গে: Möchtest du lieber …?"
+        }
+      }
+    ],
+    "correctedText": "Liebe Nina,\nich möchte im Sommer mit dir nach Italien fahren, weil ich das Meer liebe. Ich habe frei vom 1. bis 15. Juli. Möchtest du lieber mit dem Zug oder mit dem Auto fahren? Der Zug ist teuer, aber das Auto ist auch nicht billig.\nViele Grüße\nPolash",
+    "praise": {
+      "en": "weil ich das Meer liebe: verb at the end, correct.",
+      "bn": "weil ich das Meer liebe: ক্রিয়া শেষে, সঠিক।"
+    },
+    "summary": {
+      "en": "A good email. Keep du with friends from start to finish.",
+      "bn": "একটি ভালো ইমেইল। বন্ধুদের সঙ্গে শুরু থেকে শেষ পর্যন্ত du রাখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

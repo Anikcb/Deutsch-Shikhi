@@ -1,0 +1,116 @@
+{
+  "task": {
+    "id": "a1-message-009",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Sohn Arif ist krank und kann heute nicht in den Kindergarten kommen. Schreiben Sie der Erzieherin, Frau Klein, eine Nachricht.",
+      "en": "Your son Arif is ill and can't go to nursery today. Write a message to his nursery teacher, Frau Klein.",
+      "bn": "আপনার ছেলে আরিফ অসুস্থ, আজ কিন্ডারগার্টেনে যেতে পারবে না। তার শিক্ষিকা ফ্রাউ ক্লাইনকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Arif krank ist.",
+        "en": "Say that Arif is ill.",
+        "bn": "লিখুন যে আরিফ অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, wann er wieder kommt.",
+        "en": "Say when he will be back.",
+        "bn": "সে কবে আবার আসবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Frau Klein,\nArif ist heute krank, er hat Husten. Er kann nicht kommen. Kannst du bitte seiner Freundin Lea Bescheid sagen? Danke!\nTschüss\nRubel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "One of two points: Arif is sick, but you don't say when he comes back.",
+          "bn": "দুটির মধ্যে একটি বিষয় আছে: Arif অসুস্থ, কিন্তু কবে ফিরবে তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear and short, but Tschüss is too casual for the nursery teacher.",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত, কিন্তু নার্সারির শিক্ষিকার জন্য Tschüss বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Husten, Bescheid sagen.",
+          "bn": "ভালো শব্দ: Husten, Bescheid sagen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two register mistakes: to the teacher you write Sie and a formal closing.",
+          "bn": "দুটি সম্বোধনের ভুল: শিক্ষিকাকে Sie আর আনুষ্ঠানিক সমাপ্তি দিয়ে লিখবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Frau Klein",
+        "corrected": "Liebe Frau Klein",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Liebe Frau Klein sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Liebe Frau Klein বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "Kannst du",
+        "corrected": "Können Sie",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Frau Klein is the kindergarten teacher, so use the polite Sie: Können Sie.",
+          "bn": "Frau Klein কিন্ডারগার্টেনের শিক্ষিকা, তাই ভদ্র Sie ব্যবহার করুন: Können Sie।"
+        }
+      },
+      {
+        "original": "Tschüss",
+        "corrected": "Viele Grüße",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Tschüss is for friends. In a polite message end with Viele Grüße.",
+          "bn": "Tschüss বন্ধুদের জন্য। ভদ্র মেসেজ শেষ করুন Viele Grüße দিয়ে।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Klein,\nArif ist heute krank, er hat Husten. Er kann nicht kommen. Können Sie bitte seiner Freundin Lea Bescheid sagen? Danke!\nViele Grüße\nRubel",
+    "praise": {
+      "en": "seiner Freundin Lea Bescheid sagen uses the dative correctly.",
+      "bn": "seiner Freundin Lea Bescheid sagen-এ ডেটিভ ঠিকভাবে ব্যবহৃত।"
+    },
+    "summary": {
+      "en": "Say when Arif comes back, and write to the teacher with Sie.",
+      "bn": "Arif কবে ফিরবে তা লিখুন, আর শিক্ষিকাকে Sie দিয়ে লিখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

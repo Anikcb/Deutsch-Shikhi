@@ -1,0 +1,32 @@
+{
+  "id": "a1-message-006",
+  "level": "A1",
+  "kind": "message",
+  "register": "informal",
+  "situation": {
+    "de": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Sara eine Einladung.",
+    "en": "It is your birthday on Saturday and you are having a party. Write an invitation to your friend Sara.",
+    "bn": "শনিবার আপনার জন্মদিন, আর আপনি একটি পার্টি দিচ্ছেন। আপনার বান্ধবী সারাকে একটি নিমন্ত্রণ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, wann und wo die Party ist.",
+      "en": "Say when and where the party is.",
+      "bn": "পার্টি কবে আর কোথায়, তা লিখুন।"
+    },
+    {
+      "de": "Fragen Sie, ob sie kommt.",
+      "en": "Ask whether she is coming.",
+      "bn": "সে আসবে কি না, জিজ্ঞেস করুন।"
+    },
+    {
+      "de": "Schreiben Sie, was sie mitbringen kann.",
+      "en": "Say what she can bring.",
+      "bn": "সে কী নিয়ে আসতে পারে, তা লিখুন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

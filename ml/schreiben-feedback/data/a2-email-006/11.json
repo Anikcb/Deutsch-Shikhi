@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich besuche im August eine Messe in München und suche ein ruhiges Zimmer für drei Nächte, vom 25. bis 28. August. Haben Sie noch etwas frei? Bitte nennen Sie mir auch den Preis pro Nacht mit Frühstück.\nMit freundlichen Grüßen\nTowhid Alam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: a free room and the price, but you don't ask how to get from the station to the hotel.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: খালি ঘর আর দাম, কিন্তু স্টেশন থেকে হোটেলে কীভাবে যাবেন তা জিজ্ঞেস করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Messe, ruhig, nennen.",
+          "bn": "ভালো শব্দ: Messe, ruhig, nennen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich besuche im August eine Messe in München und suche ein ruhiges Zimmer für drei Nächte, vom 25. bis 28. August. Haben Sie noch etwas frei? Bitte nennen Sie mir auch den Preis pro Nacht mit Frühstück.\nMit freundlichen Grüßen\nTowhid Alam",
+    "praise": {
+      "en": "ein ruhiges Zimmer has the right adjective ending.",
+      "bn": "ein ruhiges Zimmer-এ বিশেষণের শেষাংশ ঠিক।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add the last question, for example Wie komme ich vom Hauptbahnhof zu Ihnen?",
+      "bn": "সবকিছু ঠিক আছে। শেষ প্রশ্নটি যোগ করুন, যেমন Wie komme ich vom Hauptbahnhof zu Ihnen?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

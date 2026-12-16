@@ -1,0 +1,107 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\ngestern der Postbote hat ein Paket für Sie gebracht. Ich habe es für Sie genehmt. Sie können es heute Abend abholen. Ich bin ab 18 Uhr da.\nViele Grüße\nIqbal",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you took his parcel, and he can collect it this evening from 18:00.",
+          "bn": "দুটি বিষয়ই আছে: তার পার্সেল নিয়েছেন, আর আজ সন্ধ্যা ১৮টা থেকে নিতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Postbote, Paket, abholen.",
+          "bn": "ভালো শব্দ: Postbote, Paket, abholen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: the verb position and a past participle. The meaning is clear.",
+          "bn": "দুটি ভুল: ক্রিয়ার জায়গা আর একটি পাস্ট পার্টিসিপল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gestern der Postbote hat",
+        "corrected": "gestern hat der Postbote",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "The verb is in second place. After gestern comes the verb hat, then the subject der Postbote.",
+          "bn": "ক্রিয়া দ্বিতীয় স্থানে বসে। gestern-এর পরে ক্রিয়া hat, তারপর কর্তা der Postbote।"
+        }
+      },
+      {
+        "original": "genehmt",
+        "corrected": "angenommen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "To accept a parcel for someone is annehmen. It is irregular and separable: angenommen.",
+          "bn": "কারও জন্য পার্সেল রেখে দেওয়া হলো annehmen। এটি অনিয়মিত আর আলাদা-হওয়া ক্রিয়া: angenommen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\ngestern hat der Postbote ein Paket für Sie gebracht. Ich habe es für Sie angenommen. Sie können es heute Abend abholen. Ich bin ab 18 Uhr da.\nViele Grüße\nIqbal",
+    "praise": {
+      "en": "Sie können es heute Abend abholen is correct: the infinitive abholen is at the end.",
+      "bn": "Sie können es heute Abend abholen ঠিক আছে: ইনফিনিটিভ abholen শেষে।"
+    },
+    "summary": {
+      "en": "A complete and polite message. Learn irregular participles like angenommen, and keep the verb second after gestern.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র মেসেজ। angenommen-এর মতো অনিয়মিত পার্টিসিপল শিখুন, আর gestern-এর পরে ক্রিয়া দ্বিতীয় স্থানে রাখুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

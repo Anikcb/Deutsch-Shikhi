@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo Samir,\nmein Deutschkurs ist jeden Dienstag und Donnerstag in der Sprachschule Lingua. Mir gefällt der Kurs, weil der Lehrer ist sehr nett. Aber ich finde, dass die Hausaufgaben sind zu viel. Mein Tipp: Lern jeden Tag neue Wörter mit einer App.\nLiebe Grüße\nTamim",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with weil, aber and dass.",
+          "bn": "পরিষ্কার, weil, aber আর dass-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Sprachschule, Hausaufgaben, App.",
+          "bn": "ভালো শব্দ: Sprachschule, Hausaufgaben, App।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two side clauses with the verb in the wrong place; the meaning is clear.",
+          "bn": "দুটি উপবাক্যে ক্রিয়ার জায়গা ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil der Lehrer ist sehr nett",
+        "corrected": "weil der Lehrer sehr nett ist",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the verb goes to the end.",
+          "bn": "weil-এর পরে ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "dass die Hausaufgaben sind zu viel",
+        "corrected": "dass die Hausaufgaben zu viel sind",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass too: … zu viel sind.",
+          "bn": "dass-এর পরেও: … zu viel sind।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Samir,\nmein Deutschkurs ist jeden Dienstag und Donnerstag in der Sprachschule Lingua. Mir gefällt der Kurs, weil der Lehrer sehr nett ist. Aber ich finde, dass die Hausaufgaben zu viel sind. Mein Tipp: Lern jeden Tag neue Wörter mit einer App.\nLiebe Grüße\nTamim",
+    "praise": {
+      "en": "Mir gefällt der Kurs: gefallen with the Dativ mir, correct.",
+      "bn": "Mir gefällt der Kurs: Dativ mir-সহ gefallen, সঠিক।"
+    },
+    "summary": {
+      "en": "A helpful email. The one rule to work on: weil and dass send the verb to the end.",
+      "bn": "একটি উপকারী ইমেইল। একটি নিয়ম নিয়ে কাজ করুন: weil আর dass ক্রিয়াকে শেষে পাঠিয়ে দেয়।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

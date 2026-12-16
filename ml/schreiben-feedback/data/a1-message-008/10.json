@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nLeipzig ist toll! Meine Wohnung hat zwei Zimmer und ein Balkon. Am Morgen ich fahre mit dem Fahrrad zur Arbeit. Am Abend lese ich. Willst du mich besuchen?\nGruß\nSohel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your flat, your day and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার ফ্ল্যাট, দিনের কাজ আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order: morning, evening, then the invitation.",
+          "bn": "পরিষ্কার ক্রম: সকাল, সন্ধ্যা, তারপর নিমন্ত্রণ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Zimmer, Balkon, Fahrrad.",
+          "bn": "ভালো শব্দ: Zimmer, Balkon, Fahrrad।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: an article and the verb position. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি আর্টিকেল আর ক্রিয়ার জায়গা। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein Balkon",
+        "corrected": "einen Balkon",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Balkon is masculine (der Balkon). After haben it is in the accusative: einen Balkon.",
+          "bn": "Balkon পুংলিঙ্গ (der Balkon)। haben-এর পরে এটি অ্যাকুজেটিভে: einen Balkon।"
+        }
+      },
+      {
+        "original": "Am Morgen ich fahre",
+        "corrected": "Am Morgen fahre ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "The verb is in second place. After Am Morgen comes the verb fahre, then ich.",
+          "bn": "ক্রিয়া দ্বিতীয় স্থানে বসে। Am Morgen-এর পরে ক্রিয়া fahre, তারপর ich।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nLeipzig ist toll! Meine Wohnung hat zwei Zimmer und einen Balkon. Am Morgen fahre ich mit dem Fahrrad zur Arbeit. Am Abend lese ich. Willst du mich besuchen?\nGruß\nSohel",
+    "praise": {
+      "en": "Am Abend lese ich is correct, and mit dem Fahrrad uses the dative correctly.",
+      "bn": "Am Abend lese ich ঠিক আছে, আর mit dem Fahrrad-এ ডেটিভ ঠিকভাবে ব্যবহৃত।"
+    },
+    "summary": {
+      "en": "A complete message. You already write Am Abend lese ich correctly; do the same in the sentence before.",
+      "bn": "একটি সম্পূর্ণ মেসেজ। Am Abend lese ich আপনি ঠিকই লিখেছেন; আগের বাক্যেও একই নিয়ম মানুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

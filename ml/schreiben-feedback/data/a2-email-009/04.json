@@ -1,0 +1,118 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\nich möchte Ihnen danke sagen für die tolle Zeit in Köln. Am meisten hat mir der Karneval gefallen, das war so lustig! Die Fahrt nach Hause war ruhig, ich habe die ganze Zeit geschlafen. Wann kommst du zu mir?\nGanz liebe Grüße\nMitu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points are there.",
+          "bn": "চারটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Lively and clear.",
+          "bn": "প্রাণবন্ত ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: am meisten, lustig, die ganze Zeit.",
+          "bn": "ভালো শব্দ: am meisten, lustig, die ganze Zeit।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie to a friend, plus a more natural word order.",
+          "bn": "বন্ধুকে একবার Sie, সঙ্গে আরও স্বাভাবিক শব্দক্রম।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ihnen",
+        "corrected": "dir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Sophie is a friend: dir.",
+          "bn": "সোফি বন্ধু: dir।"
+        }
+      },
+      {
+        "original": "danke sagen für die tolle Zeit in Köln",
+        "corrected": "für die tolle Zeit in Köln danken",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Understandable; in writing Germans say für … danken, with the verb at the end.",
+          "bn": "বোঝা যায়; লেখায় জার্মানরা বলে für … danken, ক্রিয়া শেষে।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sophie,\nich möchte dir für die tolle Zeit in Köln danken. Am meisten hat mir der Karneval gefallen, das war so lustig! Die Fahrt nach Hause war ruhig, ich habe die ganze Zeit geschlafen. Wann kommst du zu mir?\nGanz liebe Grüße\nMitu",
+    "praise": {
+      "en": "ich habe die ganze Zeit geschlafen: a correct Perfekt.",
+      "bn": "ich habe die ganze Zeit geschlafen: একটি সঠিক Perfekt।"
+    },
+    "summary": {
+      "en": "A fun email. Keep du with friends from the first line.",
+      "bn": "একটি মজার ইমেইল। প্রথম লাইন থেকেই বন্ধুদের সঙ্গে du রাখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-008",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie wohnen seit einem Monat in Leipzig. Ihr Freund Tom fragt, wie es Ihnen dort geht. Antworten Sie ihm.",
+      "en": "You have been living in Leipzig for a month. Your friend Tom asks how you are getting on. Reply to him.",
+      "bn": "আপনি এক মাস ধরে লাইপজিগে থাকছেন। আপনার বন্ধু টম জানতে চায় সেখানে আপনি কেমন আছেন। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wie Ihre Wohnung ist.",
+        "en": "Say what your flat is like.",
+        "bn": "আপনার ফ্ল্যাট কেমন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie jeden Tag machen.",
+        "en": "Say what you do every day.",
+        "bn": "প্রতিদিন কী করেন, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie Tom ein.",
+        "en": "Invite Tom to visit.",
+        "bn": "টমকে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Tom,\nmeine Wohnung ist schön und nicht teuer. Jeden Tag lerne ich Deutsch und gehe spazieren. Aber am Abend bin ich langweilig. Kommst du mich besuchen?\nLiebe Grüße\nRatul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: your flat, your day and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: আপনার ফ্ল্যাট, দিনের কাজ আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and Aber shows the contrast well.",
+          "bn": "পরিষ্কার, আর Aber বৈপরীত্য ভালোভাবে দেখিয়েছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: teuer, spazieren gehen, besuchen.",
+          "bn": "ভালো শব্দ: teuer, spazieren gehen, besuchen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one sentence says something you don't mean.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি বাক্য এমন কিছু বলছে যা আপনি বোঝাতে চাননি।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "bin ich langweilig",
+        "corrected": "ist mir langweilig",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "ich bin langweilig means I am boring. To say you are bored, Germans say mir ist langweilig.",
+          "bn": "ich bin langweilig মানে আমি একঘেয়ে মানুষ। আপনার একঘেয়ে লাগছে বোঝাতে জার্মানরা বলে mir ist langweilig।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Tom,\nmeine Wohnung ist schön und nicht teuer. Jeden Tag lerne ich Deutsch und gehe spazieren. Aber am Abend ist mir langweilig. Kommst du mich besuchen?\nLiebe Grüße\nRatul",
+    "praise": {
+      "en": "Jeden Tag lerne ich Deutsch: the verb is correctly in second place.",
+      "bn": "Jeden Tag lerne ich Deutsch: ক্রিয়া ঠিকভাবেই দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "A complete message, but Tom would laugh: you called yourself boring. Use mir ist langweilig for being bored.",
+      "bn": "একটি সম্পূর্ণ মেসেজ, কিন্তু Tom হাসবে: আপনি নিজেকে একঘেয়ে বলেছেন। একঘেয়ে লাগা বোঝাতে mir ist langweilig ব্যবহার করুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Julia,\ngute Besserung! Ich mache Sorgen um dich. Kann ich dir helfen? Ich könnte für dich einkaufen. Darf ich dich morgen nach der Arbeit besuchen?\nDein Arman",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: wishes, an offer to shop, and asking to visit tomorrow.",
+          "bn": "তিনটি বিষয়ই আছে: শুভেচ্ছা, বাজার করে দেওয়ার প্রস্তাব, আর কাল দেখতে আসার অনুমতি চাওয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and caring.",
+          "bn": "পরিষ্কার ও যত্নশীল।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Sorgen, könnte, nach der Arbeit.",
+          "bn": "ভালো শব্দ: Sorgen, könnte, nach der Arbeit।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One mistake: a missing reflexive pronoun. The meaning is clear.",
+          "bn": "একটি ভুল: একটি আত্মবাচক সর্বনাম বাদ পড়েছে। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Ich mache Sorgen um dich",
+        "corrected": "Ich mache mir Sorgen um dich",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "The expression is sich Sorgen machen, so with ich you need mir: Ich mache mir Sorgen.",
+          "bn": "অভিব্যক্তিটি হলো sich Sorgen machen, তাই ich-এর সাথে mir লাগবে: Ich mache mir Sorgen।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Julia,\ngute Besserung! Ich mache mir Sorgen um dich. Kann ich dir helfen? Ich könnte für dich einkaufen. Darf ich dich morgen nach der Arbeit besuchen?\nDein Arman",
+    "praise": {
+      "en": "Ich könnte für dich einkaufen is a polite offer with könnte.",
+      "bn": "Ich könnte für dich einkaufen, könnte দিয়ে একটি ভদ্র প্রস্তাব।"
+    },
+    "summary": {
+      "en": "A complete and caring message. Learn sich Sorgen machen with its pronoun.",
+      "bn": "একটি সম্পূর্ণ ও যত্নশীল মেসেজ। sich Sorgen machen তার সর্বনামসহ শিখুন।"
+    },
+    "practice": [
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

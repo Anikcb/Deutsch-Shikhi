@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a2-email-006",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im August drei Nächte in München bleiben. Schreiben Sie dem Hotel Sonne eine E-Mail.",
+      "en": "You want to stay three nights in Munich in August. Write an email to the Hotel Sonne.",
+      "bn": "আপনি আগস্টে মিউনিখে তিন রাত থাকতে চান। হোটেল সোনেকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob ein Zimmer frei ist.",
+        "en": "Ask whether a room is free.",
+        "bn": "কোনো রুম খালি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis mit Frühstück.",
+        "en": "Ask the price with breakfast.",
+        "bn": "নাশতাসহ দাম কত, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen.",
+        "en": "Ask how to get from the station to the hotel.",
+        "bn": "স্টেশন থেকে হোটেলে কীভাবে যাবেন, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich plane eine Reise nach München im August. Ich möchte drei Nächte in Ihrem Hotel bleiben. Ist ein Zimmer frei vom 5. bis 8. August? Bitte sagen Sie mir, wie viel kostet ein Zimmer mit Frühstück. Wie komme ich von dem Bahnhof zu dem Hotel?\nMit freundlichen Grüßen\nSultana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: eine Reise planen, Frühstück.",
+          "bn": "ভালো শব্দ: eine Reise planen, Frühstück।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One indirect question with the verb in the wrong place; the meaning is clear.",
+          "bn": "একটি পরোক্ষ প্রশ্নে ক্রিয়ার জায়গা ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "wie viel kostet ein Zimmer mit Frühstück",
+        "corrected": "wie viel ein Zimmer mit Frühstück kostet",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Bitte sagen Sie mir, the question is a side clause: the verb goes to the end.",
+          "bn": "Bitte sagen Sie mir-এর পরে প্রশ্নটি উপবাক্য: ক্রিয়া শেষে যায়।"
+        }
+      },
+      {
+        "original": "von dem Bahnhof zu dem Hotel",
+        "corrected": "vom Bahnhof zum Hotel",
+        "type": "preposition",
+        "severity": "style",
+        "explain": {
+          "en": "Correct, but Germans almost always shorten: vom, zum.",
+          "bn": "সঠিক, তবে জার্মানরা প্রায় সবসময় সংক্ষেপ করে: vom, zum।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich plane eine Reise nach München im August. Ich möchte drei Nächte in Ihrem Hotel bleiben. Ist ein Zimmer frei vom 5. bis 8. August? Bitte sagen Sie mir, wie viel ein Zimmer mit Frühstück kostet. Wie komme ich vom Bahnhof zum Hotel?\nMit freundlichen Grüßen\nSultana",
+    "praise": {
+      "en": "Wie komme ich …?: a correct direct question.",
+      "bn": "Wie komme ich …?: একটি সঠিক সরাসরি প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A complete enquiry. Practise indirect questions after Bitte sagen Sie mir, and use the short forms vom, zum, im.",
+      "bn": "একটি সম্পূর্ণ জিজ্ঞাসা। Bitte sagen Sie mir-এর পরে পরোক্ষ প্রশ্ন অনুশীলন করুন, আর সংক্ষিপ্ত রূপ vom, zum, im ব্যবহার করুন।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lena,\nja, ich komme mit! Am sonntag ich habe Zeit. Wir gehen um zehn Uhr? Und wo wir treffen uns?\nTschüss\nRuhul",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words for the situation.",
+          "bn": "পরিস্থিতির জন্য মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two word-order mistakes and a small letter; the meaning is clear.",
+          "bn": "শব্দক্রমের দুটি ভুল আর একটি ছোট হাতের অক্ষর; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Am sonntag ich habe",
+        "corrected": "Am Sonntag habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Two things: Sonntag is a noun (capital S), and after Am Sonntag the verb habe comes second.",
+          "bn": "দুটি জিনিস: Sonntag বিশেষ্য (বড় হাতের S), আর Am Sonntag-এর পরে ক্রিয়া habe দ্বিতীয় স্থানে।"
+        }
+      },
+      {
+        "original": "wo wir treffen uns",
+        "corrected": "wo treffen wir uns",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a question with wo, the verb comes right after it: wo treffen wir uns?",
+          "bn": "wo দিয়ে প্রশ্নে তার ঠিক পরেই ক্রিয়া: wo treffen wir uns?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lena,\nja, ich komme mit! Am Sonntag habe ich Zeit. Wir gehen um zehn Uhr? Und wo treffen wir uns?\nTschüss\nRuhul",
+    "praise": {
+      "en": "ja, ich komme mit! is a correct, happy answer.",
+      "bn": "ja, ich komme mit! একটি সঠিক ও খুশির উত্তর।"
+    },
+    "summary": {
+      "en": "A complete reply. Practise the verb in second place after time words and question words.",
+      "bn": "একটি সম্পূর্ণ উত্তর। সময়বাচক আর প্রশ্নবোধক শব্দের পরে দ্বিতীয় স্থানে ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

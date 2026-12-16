@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-message-009",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine neue Arbeitsstelle gefunden. Schreiben Sie Ihrem Freund Ali eine Nachricht.",
+      "en": "You have found a new job. Write a message to your friend Ali.",
+      "bn": "আপনি একটি নতুন চাকরি পেয়েছেন। আপনার বন্ধু আলীকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was für eine Arbeit es ist.",
+        "en": "Say what kind of job it is.",
+        "bn": "কী ধরনের কাজ, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie sich freuen.",
+        "en": "Say why you are happy about it.",
+        "bn": "কেন আপনি খুশি, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie ihn zum Feiern ein.",
+        "en": "Invite him to celebrate.",
+        "bn": "উদযাপন করতে তাকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Ali,\ngute Nachrichten: Ich habe den Job im Krankenhaus bekommen! Ich arbeite dort als Pflegehelferin. Ich freue mich sehr, denn ich wollte immer mit Menschen arbeiten.\nLiebe Grüße\nFarzana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: the job and why you are happy, but you don't invite Ali to celebrate.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: চাকরি আর কেন খুশি, কিন্তু Ali-কে উদযাপনে নিমন্ত্রণ করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, and denn gives the reason well.",
+          "bn": "পরিষ্কার, আর denn কারণটি ভালোভাবে দিয়েছে।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Pflegehelferin, mit Menschen arbeiten.",
+          "bn": "ভালো শব্দ: Pflegehelferin, mit Menschen arbeiten।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Ali,\ngute Nachrichten: Ich habe den Job im Krankenhaus bekommen! Ich arbeite dort als Pflegehelferin. Ich freue mich sehr, denn ich wollte immer mit Menschen arbeiten.\nLiebe Grüße\nFarzana",
+    "praise": {
+      "en": "denn ich wollte immer … arbeiten is correct: after denn the verb stays in second place (unlike weil).",
+      "bn": "denn ich wollte immer … arbeiten ঠিক আছে: denn-এর পরে ক্রিয়া দ্বিতীয় স্থানেই থাকে (weil-এর মতো নয়)।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add the invitation, for example Lass uns am Samstag feiern!",
+      "bn": "সবকিছু ঠিক আছে। নিমন্ত্রণটি যোগ করুন, যেমন Lass uns am Samstag feiern!"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

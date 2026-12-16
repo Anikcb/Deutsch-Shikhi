@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Becker,\nich bin krank und mein Kopf tut weh. Ich bleibe zwei Tag im Bett, also ich komme morgen nicht. Haben Sie bitte die Hausaufgaben für mich? Danke!\nIhre Farzana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Well joined with und and also, and a warm closing for a teacher you know.",
+          "bn": "und আর also দিয়ে সুন্দরভাবে যুক্ত, আর পরিচিত শিক্ষিকার জন্য আন্তরিক সমাপ্তি।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Natural words: mein Kopf tut weh, im Bett bleiben.",
+          "bn": "স্বাভাবিক শব্দ: mein Kopf tut weh, im Bett bleiben।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes, a plural and word order after also. The meaning is clear.",
+          "bn": "দুটি ভুল, একটি বহুবচন আর also-এর পরে শব্দক্রম। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "zwei Tag",
+        "corrected": "zwei Tage",
+        "type": "plural",
+        "severity": "error",
+        "explain": {
+          "en": "After a number above one, German needs the plural: der Tag, die Tage.",
+          "bn": "একের বেশি সংখ্যার পরে জার্মানে বহুবচন লাগে: der Tag, die Tage।"
+        }
+      },
+      {
+        "original": "also ich komme",
+        "corrected": "also komme ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "also (so) takes first place in its sentence, so the verb komme comes next, then ich.",
+          "bn": "also (তাই) বাক্যের প্রথম স্থান নেয়, তাই এরপর ক্রিয়া komme, তারপর ich।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Becker,\nich bin krank und mein Kopf tut weh. Ich bleibe zwei Tage im Bett, also komme ich morgen nicht. Haben Sie bitte die Hausaufgaben für mich? Danke!\nIhre Farzana",
+    "praise": {
+      "en": "Mein Kopf tut weh is exactly how Germans say it.",
+      "bn": "Mein Kopf tut weh, জার্মানরা ঠিক এভাবেই বলে।"
+    },
+    "summary": {
+      "en": "A complete and friendly message. First, use the plural after numbers (zwei Tage); then watch the verb after words like also and dann.",
+      "bn": "একটি সম্পূর্ণ ও আন্তরিক মেসেজ। প্রথমে সংখ্যার পরে বহুবচন ব্যবহার করুন (zwei Tage); তারপর also বা dann-এর পরে ক্রিয়ার জায়গা খেয়াল রাখুন।"
+    },
+    "practice": [
+      "plural",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

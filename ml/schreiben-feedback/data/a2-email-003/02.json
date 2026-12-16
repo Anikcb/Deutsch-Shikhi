@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nletzte Woche ich habe eine Jacke in Ihrem Online-Shop bestellt. Gestern ist das Paket gekommen. Die Jacke ist schön, aber sie ist zu klein. Ich habe Größe S bestellt, aber ich brauche M. Kann ich die Jacke umtauschen?\nMit freundlichen Grüßen\nOli",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with aber.",
+          "bn": "পরিষ্কার, aber-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Online-Shop, Größe, umtauschen.",
+          "bn": "ভালো শব্দ: Online-Shop, Größe, umtauschen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One word-order mistake.",
+          "bn": "শব্দক্রমের একটি ভুল।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "letzte Woche ich habe",
+        "corrected": "letzte Woche habe ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After letzte Woche the verb comes second: letzte Woche habe ich.",
+          "bn": "letzte Woche-এর পরে ক্রিয়া দ্বিতীয় স্থানে: letzte Woche habe ich।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nletzte Woche habe ich eine Jacke in Ihrem Online-Shop bestellt. Gestern ist das Paket gekommen. Die Jacke ist schön, aber sie ist zu klein. Ich habe Größe S bestellt, aber ich brauche M. Kann ich die Jacke umtauschen?\nMit freundlichen Grüßen\nOli",
+    "praise": {
+      "en": "Gestern ist das Paket gekommen: Perfekt with sein, and the verb second. Correct.",
+      "bn": "Gestern ist das Paket gekommen: sein-সহ Perfekt, ক্রিয়া দ্বিতীয় স্থানে। সঠিক।"
+    },
+    "summary": {
+      "en": "A clear email. You did it after Gestern; do the same after letzte Woche.",
+      "bn": "একটি পরিষ্কার ইমেইল। Gestern-এর পরে ঠিকই করেছেন; letzte Woche-এর পরেও তাই করুন।"
+    },
+    "practice": [
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

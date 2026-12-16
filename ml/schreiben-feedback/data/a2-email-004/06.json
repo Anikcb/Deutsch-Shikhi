@@ -1,0 +1,118 @@
+{
+  "task": {
+    "id": "a2-email-004",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ein Café sucht eine Aushilfe für das Wochenende. Schreiben Sie eine E-Mail an die Chefin, Frau Lang.",
+      "en": "A café is looking for weekend help. Write an email to the manager, Frau Lang.",
+      "bn": "একটি ক্যাফে সপ্তাহান্তে কাজের জন্য সহকারী খুঁজছে। ম্যানেজার ফ্রাউ লাংকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Stellen Sie sich vor.",
+        "en": "Introduce yourself.",
+        "bn": "নিজের পরিচয় দিন।"
+      },
+      {
+        "de": "Schreiben Sie, welche Erfahrung Sie haben.",
+        "en": "Say what experience you have.",
+        "bn": "আপনার কী অভিজ্ঞতা আছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie arbeiten können.",
+        "en": "Say when you can work.",
+        "bn": "কখন কাজ করতে পারবেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Lohn.",
+        "en": "Ask about the pay.",
+        "bn": "বেতন কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Frau Lang,\nich möchte bei Ihnen arbeiten. Ich heiße Polash, ich bin 19 Jahre. Ich können am Wochenende arbeiten.\nMit freundlichen Grüßen\nPolash",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 1,
+        "reason": {
+          "en": "You introduce yourself and say when you can work, but nothing about experience or pay.",
+          "bn": "পরিচয় আর কখন কাজ করতে পারবেন বলেছেন, কিন্তু অভিজ্ঞতা বা বেতন নিয়ে কিছু নেই।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Correct frame, but only three short sentences.",
+          "bn": "কাঠামো ঠিক, কিন্তু মাত্র তিনটি ছোট বাক্য।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "Very basic for an A2 email.",
+          "bn": "A2 ইমেইলের জন্য খুবই সাধারণ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A missing word and a verb form; the meaning is clear.",
+          "bn": "একটি শব্দ বাদ আর একটি ক্রিয়ারূপ; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ich bin 19 Jahre",
+        "corrected": "ich bin 19 Jahre alt",
+        "type": "missing-word",
+        "severity": "error",
+        "explain": {
+          "en": "Age needs alt: ich bin 19 Jahre alt.",
+          "bn": "বয়স বলতে alt লাগে: ich bin 19 Jahre alt।"
+        }
+      },
+      {
+        "original": "Ich können",
+        "corrected": "Ich kann",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "können with ich is kann: ich kann, du kannst, er kann.",
+          "bn": "ich-এর সঙ্গে können হয় kann: ich kann, du kannst, er kann।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Lang,\nich möchte bei Ihnen arbeiten. Ich heiße Polash, ich bin 19 Jahre alt. Ich kann am Wochenende arbeiten.\nMit freundlichen Grüßen\nPolash",
+    "praise": {
+      "en": "The formal opening and closing are right.",
+      "bn": "আনুষ্ঠানিক শুরু আর শেষ ঠিক আছে।"
+    },
+    "summary": {
+      "en": "A start, but too short (25 words) for an email. Add your experience and ask about pay, and learn the forms of können.",
+      "bn": "শুরুটা ভালো, কিন্তু ইমেইলের জন্য খুব ছোট (২৫টি শব্দ)। অভিজ্ঞতা যোগ করুন আর বেতন জিজ্ঞেস করুন, আর können-এর রূপগুলো শিখুন।"
+    },
+    "practice": [
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

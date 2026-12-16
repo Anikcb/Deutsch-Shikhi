@@ -1,0 +1,118 @@
+{
+  "task": {
+    "id": "a2-email-009",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie haben eine Woche bei Ihrer Freundin Sophie in Köln gewohnt. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihr eine E-Mail.",
+      "en": "You stayed with your friend Sophie in Cologne for a week. Now you are back home. Write her an email.",
+      "bn": "আপনি এক সপ্তাহ কোলনে আপনার বান্ধবী সোফির বাসায় ছিলেন। এখন আপনি বাড়ি ফিরেছেন। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich.",
+        "en": "Thank her.",
+        "bn": "তাকে ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wie die Reise nach Hause war.",
+        "en": "Say how the journey home was.",
+        "bn": "বাড়ি ফেরার পথ কেমন ছিল, তা লিখুন।"
+      },
+      {
+        "de": "Laden Sie sie zu sich ein.",
+        "en": "Invite her to stay with you.",
+        "bn": "তাকে আপনার কাছে বেড়াতে আসতে বলুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Sophie,\ndanke für die schöne Zeit in Köln! Am besten hat mir der Karneval gefallen, die bunte Kostüme waren super. Die Fahrt nach Hause war lang, weil es hat stark geschneit. Ich bin erst um Mitternacht angekommen. Komm bald zu mir nach Dresden!\nViele Grüße\nRaihan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: thanks, the carnival, the long trip home, and an invitation.",
+          "bn": "চারটি বিষয়ই আছে: ধন্যবাদ, কার্নিভাল, দীর্ঘ বাড়ি ফেরা, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and lively.",
+          "bn": "পরিষ্কার ও প্রাণবন্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Karneval, Kostüme, schneien.",
+          "bn": "ভালো শব্দ: Karneval, Kostüme, schneien।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: an adjective ending and the verb after weil. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি বিশেষণের শেষাংশ আর weil-এর পরের ক্রিয়া। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "die bunte Kostüme",
+        "corrected": "die bunten Kostüme",
+        "type": "adjective-ending",
+        "severity": "error",
+        "explain": {
+          "en": "After die in the plural the adjective ends in -en: die bunten Kostüme.",
+          "bn": "বহুবচনে die-এর পরে বিশেষণের শেষে -en: die bunten Kostüme।"
+        }
+      },
+      {
+        "original": "weil es hat stark geschneit",
+        "corrected": "weil es stark geschneit hat",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil the conjugated verb goes to the end. In the Perfekt, hat comes after the participle.",
+          "bn": "weil-এর পরে রূপান্তরিত ক্রিয়া শেষে যায়। Perfekt-এ hat বসে পার্টিসিপলের পরে।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Sophie,\ndanke für die schöne Zeit in Köln! Am besten hat mir der Karneval gefallen, die bunten Kostüme waren super. Die Fahrt nach Hause war lang, weil es stark geschneit hat. Ich bin erst um Mitternacht angekommen. Komm bald zu mir nach Dresden!\nViele Grüße\nRaihan",
+    "praise": {
+      "en": "Ich bin erst um Mitternacht angekommen is a correct Perfekt with sein.",
+      "bn": "Ich bin erst um Mitternacht angekommen, sein-সহ একটি নির্ভুল Perfekt।"
+    },
+    "summary": {
+      "en": "A complete and lively email. Practise -en after die in the plural, and the verb at the end after weil.",
+      "bn": "একটি সম্পূর্ণ ও প্রাণবন্ত ইমেইল। বহুবচনে die-এর পরে -en, আর weil-এর পরে ক্রিয়া শেষে অনুশীলন করুন।"
+    },
+    "practice": [
+      "weil-and-dass"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

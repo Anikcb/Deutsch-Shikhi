@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\nich habe heute ein Paket für Sie bekommen. Die Paket ist bei mir in Wohnung 7. Sie können es morgen ab 9 Uhr bei mir abgeben.\nMit freundlichen Grüßen\nRima",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You have the parcel, and you give a time, but abgeben says the wrong thing, so the second point is partly done.",
+          "bn": "পার্সেল আপনার কাছে আছে, সময়ও দিয়েছেন, কিন্তু abgeben ভুল কথা বলে, তাই দ্বিতীয় বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear order and a correct formal frame.",
+          "bn": "পরিষ্কার ক্রম আর সঠিক আনুষ্ঠানিক কাঠামো।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One verb with the wrong meaning.",
+          "bn": "একটি ক্রিয়ার অর্থ ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "abgeben asks Herr Wagner to hand something in, so he may not understand; there is also an article mistake.",
+          "bn": "abgeben মানে হের ভাগনারকে কিছু জমা দিতে বলা, তাই তিনি হয়তো বুঝবেন না; একটি আর্টিকেলের ভুলও আছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Die Paket",
+        "corrected": "Das Paket",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Paket is neuter: das Paket.",
+          "bn": "Paket ক্লীবলিঙ্গ: das Paket।"
+        }
+      },
+      {
+        "original": "abgeben",
+        "corrected": "abholen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "abholen means to collect; abgeben means to hand in or leave something.",
+          "bn": "abholen মানে সংগ্রহ করা বা নিয়ে যাওয়া; abgeben মানে কিছু জমা দেওয়া বা রেখে যাওয়া।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\nich habe heute ein Paket für Sie bekommen. Das Paket ist bei mir in Wohnung 7. Sie können es morgen ab 9 Uhr bei mir abholen.\nMit freundlichen Grüßen\nRima",
+    "praise": {
+      "en": "Sie können es morgen ab 9 Uhr …: a clear time with ab.",
+      "bn": "Sie können es morgen ab 9 Uhr …: ab দিয়ে পরিষ্কার সময়।"
+    },
+    "summary": {
+      "en": "Polite and clear. Learn abholen and abgeben together: the parcel was abgegeben with you, and Herr Wagner holt es ab. Also learn das Paket with its article.",
+      "bn": "ভদ্র ও পরিষ্কার। abholen আর abgeben একসঙ্গে শিখুন: পার্সেলটি আপনার কাছে abgegeben হয়েছে, আর হের ভাগনার সেটি abholen করবেন। das Paket আর্টিকেলসহ শিখুন।"
+    },
+    "practice": [
+      "articles-ein-kein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

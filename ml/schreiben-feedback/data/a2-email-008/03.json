@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-008",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Dezember zwei Wochen Urlaub nehmen und nach Bangladesch fliegen. Schreiben Sie Ihrem Chef, Herrn Fischer, eine E-Mail.",
+      "en": "You want to take two weeks off in December and fly to Bangladesh. Write an email to your boss, Herr Fischer.",
+      "bn": "আপনি ডিসেম্বরে দুই সপ্তাহের ছুটি নিয়ে বাংলাদেশে যেতে চান। আপনার বস হের ফিশারকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie Urlaub möchten.",
+        "en": "Say when you want the holiday.",
+        "bn": "কখন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wer Ihre Arbeit macht.",
+        "en": "Say who will do your work.",
+        "bn": "আপনার কাজ কে করবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrter Herr Fischer,\nich bitte Sie um zwei Wochen Urlaub im Dezember, vom 1. bis 14. Dezember. Mein Vater ist alt und krank, und ich möchte ihn in Dhaka besuchen. Ich weiß, im Dezember gibt es viel Arbeit. Deshalb frage ich schon jetzt.\nMit freundlichen Grüßen\nNabila",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The dates and the reason are there, but not who will do your work.",
+          "bn": "তারিখ আর কারণ আছে, কিন্তু আপনার কাজ কে করবে তা নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and thoughtful, with deshalb.",
+          "bn": "ভদ্র ও বিবেচনাপূর্ণ, deshalb-সহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: um Urlaub bitten.",
+          "bn": "শক্ত শব্দ: um Urlaub bitten।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrter Herr Fischer,\nich bitte Sie um zwei Wochen Urlaub im Dezember, vom 1. bis 14. Dezember. Mein Vater ist alt und krank, und ich möchte ihn in Dhaka besuchen. Ich weiß, im Dezember gibt es viel Arbeit. Deshalb frage ich schon jetzt.\nMit freundlichen Grüßen\nNabila",
+    "praise": {
+      "en": "Ich bitte Sie um zwei Wochen Urlaub: a polished formal request.",
+      "bn": "Ich bitte Sie um zwei Wochen Urlaub: একটি মার্জিত আনুষ্ঠানিক অনুরোধ।"
+    },
+    "summary": {
+      "en": "Excellent German. Add who will do your work, for example Mein Kollege Herr Ali vertritt mich.",
+      "bn": "চমৎকার জার্মান। আপনার কাজ কে করবে তা যোগ করুন, যেমন Mein Kollege Herr Ali vertritt mich।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

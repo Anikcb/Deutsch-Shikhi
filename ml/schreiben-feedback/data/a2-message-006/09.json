@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-006",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben Ihren Wohnungsschlüssel verloren. Schreiben Sie dem Hausmeister, Herrn Krüger, eine Nachricht.",
+      "en": "You have lost your flat key. Write a message to the caretaker, Herr Krüger.",
+      "bn": "আপনি আপনার ফ্ল্যাটের চাবি হারিয়ে ফেলেছেন। কেয়ারটেকার হের ক্রুগারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was passiert ist.",
+        "en": "Say what happened.",
+        "bn": "কী হয়েছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er einen Ersatzschlüssel hat.",
+        "en": "Ask whether he has a spare key.",
+        "bn": "তাঁর কাছে অতিরিক্ত চাবি আছে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie ihn treffen können.",
+        "en": "Say when you can meet him.",
+        "bn": "কখন তাঁর সঙ্গে দেখা করতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Krüger,\nich habe meinen Schlüssel verloren und komme nicht in meine Wohnung. Haben Sie einen Ersatzschlüssel? Dann können Sie mir vielleicht die Tür zuschließen. Ich warte heute ab 16 Uhr unten.\nViele Grüße\nTarek",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what happened, the spare key, and when you are waiting.",
+          "bn": "তিনটি বিষয়ই আছে: কী হয়েছে, বাড়তি চাবি, আর কখন অপেক্ষা করবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Ersatzschlüssel, unten warten.",
+          "bn": "ভালো শব্দ: Ersatzschlüssel, unten warten।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb asks for the opposite of what you need.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া আপনার যা দরকার তার উল্টো চাইছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "zuschließen",
+        "corrected": "aufschließen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "zuschließen means to lock. You need the door opened: aufschließen.",
+          "bn": "zuschließen মানে তালা দেওয়া। আপনার দরজা খোলা দরকার: aufschließen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Krüger,\nich habe meinen Schlüssel verloren und komme nicht in meine Wohnung. Haben Sie einen Ersatzschlüssel? Dann können Sie mir vielleicht die Tür aufschließen. Ich warte heute ab 16 Uhr unten.\nViele Grüße\nTarek",
+    "praise": {
+      "en": "komme nicht in meine Wohnung is correct: in with the accusative for a direction.",
+      "bn": "komme nicht in meine Wohnung ঠিক আছে: দিক বোঝাতে in-এর সাথে অ্যাকুজেটিভ।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair aufschließen (unlock) and zuschließen (lock).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু aufschließen (তালা খোলা) আর zuschließen (তালা দেওয়া) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

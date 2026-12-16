@@ -1,0 +1,83 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nich freue mich so auf deinen Besuch! Wann kommt dein Zug in Berlin an? Ich hole dich am Bahnhof ab. Am Samstag zeige ich dir das Brandenburger Tor, und abends essen wir zusammen.\nBis bald\nSabbir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: when he arrives, and the plans for Saturday.",
+          "bn": "দুটি বিষয়ই আছে: কখন পৌঁছাবে, আর শনিবারের পরিকল্পনা।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well connected.",
+          "bn": "আন্তরিক ও সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: sich freuen auf, abholen, zeigen.",
+          "bn": "সমৃদ্ধ শব্দ: sich freuen auf, abholen, zeigen।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Hallo Karim,\nich freue mich so auf deinen Besuch! Wann kommt dein Zug in Berlin an? Ich hole dich am Bahnhof ab. Am Samstag zeige ich dir das Brandenburger Tor, und abends essen wir zusammen.\nBis bald\nSabbir",
+    "praise": {
+      "en": "Two separable verbs, both correct: kommt … an, hole … ab.",
+      "bn": "দুটি বিচ্ছেদযোগ্য ক্রিয়া, দুটোই ঠিক: kommt … an, hole … ab।"
+    },
+    "summary": {
+      "en": "A perfect message. Ich freue mich auf deinen Besuch is a phrase worth keeping.",
+      "bn": "একটি নিখুঁত মেসেজ। Ich freue mich auf deinen Besuch বাক্যাংশটি মনে রাখার মতো।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

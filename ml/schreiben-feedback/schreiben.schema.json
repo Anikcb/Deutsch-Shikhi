@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-shikhi.local/schemas/schreiben.schema.json",
+  "title": "Deutsch-Shikhi Schreiben example",
+  "description": "One writing task, one learner answer and the feedback on it. Training data for the feedback model; the feedback part is also exactly what the model must output. Rules a schema cannot express (quotes must come from the answer, scores must follow the rubric …) are checked by check_feedback.py. See RUBRIC.md.",
+  "type": "object",
+  "required": ["task", "answer", "feedback", "review"],
+  "additionalProperties": false,
+  "properties": {
+    "task": { "$ref": "#/$defs/task" },
+    "answer": {
+      "description": "The learner's text exactly as written, mistakes included.",
+      "type": "string",
+      "minLength": 1
+    },
+    "feedback": { "$ref": "#/$defs/feedback" },
+    "review": { "$ref": "#/$defs/review" }
+  },
+  "$defs": {
+    "level": { "enum": ["A1", "A2"] },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "text": {
+      "description": "The same text in English and Bengali.",
+      "type": "object",
+      "required": ["en", "bn"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "bn": { "type": "string", "minLength": 1 }
+      }
+    },
+    "text3": {
+      "description": "The same text in German, English and Bengali.",
+      "type": "object",
+      "required": ["de", "en", "bn"],
+      "additionalProperties": false,
+      "properties": {
+        "de": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 },
+        "bn": { "type": "string", "minLength": 1 }
+      }
+    },
+    "task": {
+      "description": "A writing task, written by Deutsch-Shikhi (never copied from an exam).",
+      "type": "object",
+      "required": ["id", "level", "kind", "register", "situation", "points", "words"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "level-kind-number, e.g. a1-message-001; also the file name.",
+          "type": "string",
+          "pattern": "^(a1|a2)-(message|email)-[0-9]{3}$"
+        },
+        "level": { "$ref": "#/$defs/level" },
+        "kind": { "enum": ["message", "email"] },
+        "register": {
+          "description": "informal: du, Hallo/Liebe …, Viele Grüße. formal: Sie, Sehr geehrte …, Mit freundlichen Grüßen.",
+          "enum": ["informal", "formal"]
+        },
+        "situation": { "$ref": "#/$defs/text3" },
+        "points": {
+          "description": "What the text must do. Each one is judged covered, partly or missing.",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/text3" }
+        },
+        "words": {
+          "description": "Target length in words.",
+          "type": "object",
+          "required": ["min", "max"],
+          "additionalProperties": false,
+          "properties": {
+            "min": { "type": "integer", "minimum": 5 },
+            "max": { "type": "integer", "minimum": 10 }
+          }
+        }
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": ["score", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "score": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "reason": { "$ref": "#/$defs/text" }
+      }
+    },
+    "correction": {
+      "type": "object",
+      "required": ["original", "corrected", "type", "severity", "explain"],
+      "additionalProperties": false,
+      "properties": {
+        "original": {
+          "description": "The wrong words, quoted exactly from the answer: as short as possible, as long as needed to be clear.",
+          "type": "string",
+          "minLength": 1
+        },
+        "corrected": {
+          "description": "What those words become; must appear in correctedText.",
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "description": "What kind of mistake. See RUBRIC.md for each type and the lesson that practises it.",
+          "enum": [
+            "verb-position",
+            "verb-form",
+            "perfect",
+            "separable-verb",
+            "article",
+            "case",
+            "preposition",
+            "plural",
+            "adjective-ending",
+            "pronoun",
+            "negation",
+            "capitalisation",
+            "spelling",
+            "word-choice",
+            "missing-word",
+            "extra-word",
+            "register",
+            "punctuation"
+          ]
+        },
+        "severity": {
+          "description": "meaning: a reader would not understand or would misunderstand. error: wrong, but the meaning is clear. style: correct, but a German would say it differently.",
+          "enum": ["meaning", "error", "style"]
+        },
+        "explain": { "$ref": "#/$defs/text" }
+      }
+    },
+    "feedback": {
+      "description": "What the feedback model outputs for one answer.",
+      "type": "object",
+      "required": ["version", "points", "scores", "corrections", "correctedText", "praise", "summary", "practice"],
+      "additionalProperties": false,
+      "properties": {
+        "version": { "const": 1 },
+        "points": {
+          "description": "One status per task point, in the same order.",
+          "type": "array",
+          "items": { "enum": ["covered", "partly", "missing"] }
+        },
+        "scores": {
+          "type": "object",
+          "required": ["task", "coherence", "vocabulary", "accuracy"],
+          "additionalProperties": false,
+          "properties": {
+            "task": { "$ref": "#/$defs/score" },
+            "coherence": { "$ref": "#/$defs/score" },
+            "vocabulary": { "$ref": "#/$defs/score" },
+            "accuracy": { "$ref": "#/$defs/score" }
+          }
+        },
+        "corrections": {
+          "description": "In the order they appear in the answer.",
+          "type": "array",
+          "maxItems": 15,
+          "items": { "$ref": "#/$defs/correction" }
+        },
+        "correctedText": {
+          "description": "The answer with every correction applied and nothing else changed. Missing task points are not added.",
+          "type": "string",
+          "minLength": 1
+        },
+        "praise": {
+          "description": "One concrete thing the learner did well.",
+          "$ref": "#/$defs/text"
+        },
+        "summary": {
+          "description": "Two or three sentences: how the text works overall and the one thing to improve first.",
+          "$ref": "#/$defs/text"
+        },
+        "practice": {
+          "description": "Up to two grammar lessons (slugs from content-samples/grammar) at or below the task's level.",
+          "type": "array",
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/slug" }
+        }
+      }
+    },
+    "review": {
+      "description": "Who has checked this example. Only examples a teacher has checked go into the test set.",
+      "type": "object",
+      "required": ["german", "bengali"],
+      "additionalProperties": false,
+      "properties": {
+        "german": { "enum": ["draft", "teacher-checked"] },
+        "bengali": { "enum": ["draft", "native-checked"] },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

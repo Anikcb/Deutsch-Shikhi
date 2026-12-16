@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-005",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jan heiratet im Juni und hat Sie zur Hochzeit eingeladen. Schreiben Sie ihm eine E-Mail.",
+      "en": "Your friend Jan is getting married in June and has invited you to the wedding. Write him an email.",
+      "bn": "আপনার বন্ধু ইয়ান জুনে বিয়ে করছে আর আপনাকে বিয়েতে নিমন্ত্রণ করেছে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Gratulieren Sie ihm.",
+        "en": "Congratulate him.",
+        "bn": "তাকে অভিনন্দন জানান।"
+      },
+      {
+        "de": "Sagen Sie zu.",
+        "en": "Say you will come.",
+        "bn": "জানিয়ে দিন যে আপনি আসবেন।"
+      },
+      {
+        "de": "Fragen Sie, was er sich wünscht.",
+        "en": "Ask what he would like as a present.",
+        "bn": "সে উপহার হিসেবে কী চায়, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie jemanden mitbringen dürfen.",
+        "en": "Ask whether you may bring someone.",
+        "bn": "কাউকে সঙ্গে আনতে পারবেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Jan,\nherzliches Beileid zu eurer Hochzeit! Ich habe mich sehr über die Einladung gefreut und komme gern. Gibt es etwas, das ihr euch wünscht? Darf ich meinen Mann mitbringen?\nLiebe Grüße\nSadia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Yes, the present and bringing your husband are there; the congratulations are the wrong phrase.",
+          "bn": "সম্মতি, উপহার আর স্বামীকে আনার কথা আছে; অভিনন্দনের বাক্যাংশটি ভুল।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well built.",
+          "bn": "আন্তরিক ও সুন্দরভাবে গড়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One fixed phrase is badly wrong.",
+          "bn": "একটি বাঁধা বাক্যাংশ মারাত্মকভাবে ভুল।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "herzliches Beileid is said after a death, so Jan would be shocked.",
+          "bn": "herzliches Beileid বলা হয় কারও মৃত্যুর পরে, তাই ইয়ান হতবাক হবে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "herzliches Beileid",
+        "corrected": "herzlichen Glückwunsch",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "Beileid means condolences. For a wedding: herzlichen Glückwunsch.",
+          "bn": "Beileid মানে শোক জানানো। বিয়েতে বলা হয়: herzlichen Glückwunsch।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Jan,\nherzlichen Glückwunsch zu eurer Hochzeit! Ich habe mich sehr über die Einladung gefreut und komme gern. Gibt es etwas, das ihr euch wünscht? Darf ich meinen Mann mitbringen?\nLiebe Grüße\nSadia",
+    "praise": {
+      "en": "Gibt es etwas, das ihr euch wünscht?: a relative clause, impressive at A2.",
+      "bn": "Gibt es etwas, das ihr euch wünscht?: একটি relative clause, A2-এ প্রশংসনীয়।"
+    },
+    "summary": {
+      "en": "Strong German, but learn the fixed phrases for life events: Glückwunsch (wedding, birthday), Gute Besserung (illness), Beileid (death).",
+      "bn": "শক্ত জার্মান, তবে জীবনের ঘটনার বাঁধা বাক্যাংশগুলো শিখুন: Glückwunsch (বিয়ে, জন্মদিন), Gute Besserung (অসুখ), Beileid (মৃত্যু)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

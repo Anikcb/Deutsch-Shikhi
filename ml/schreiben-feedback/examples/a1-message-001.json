@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a1-message-001",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Jonas hat Sie zu seiner Geburtstagsparty am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Jonas eine Nachricht.",
+      "en": "Your friend Jonas has invited you to his birthday party on Saturday. You can't come. Write Jonas a message.",
+      "bn": "আপনার বন্ধু ইয়োনাস আপনাকে শনিবার তার জন্মদিনের পার্টিতে নিমন্ত্রণ করেছে। আপনি যেতে পারবেন না। ইয়োনাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung.",
+        "en": "Thank him for the invitation.",
+        "bn": "নিমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie nicht kommen können.",
+        "en": "Say why you can't come.",
+        "bn": "কেন আসতে পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Tag vor.",
+        "en": "Suggest another day.",
+        "bn": "অন্য একটি দিনের প্রস্তাব দিন।"
+      }
+    ],
+    "words": { "min": 20, "max": 40 }
+  },
+  "answer": "Hallo Jonas,\ndanke für die Einladung. Ich kann nicht kommen, weil ich muss arbeiten am Samstag. Vielleicht wir können am Sonntag treffen? Ich habe ein Geschenk für dich gekauft.\nViele Grüße\nRafi",
+  "feedback": {
+    "version": 1,
+    "points": ["covered", "covered", "covered"],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there: the thanks, the reason, and another day.",
+          "bn": "তিনটি বিষয়ই আছে: ধন্যবাদ, না আসার কারণ, আর অন্য একটি দিন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "It reads like a real message to a friend: Hallo, a clear order, weil for the reason, and Viele Grüße.",
+          "bn": "বন্ধুকে লেখা আসল মেসেজের মতোই: Hallo দিয়ে শুরু, পরিষ্কার ক্রম, কারণ বলতে weil, আর শেষে Viele Grüße।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "The right words for an invitation: Einladung, Geschenk, Samstag, Sonntag.",
+          "bn": "নিমন্ত্রণের জন্য ঠিক শব্দগুলোই ব্যবহার করেছেন: Einladung, Geschenk, Samstag, Sonntag।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes, all easy to understand; two of them are about where the verb goes.",
+          "bn": "তিনটি ভুল আছে, তবে অর্থ বুঝতে অসুবিধা হয় না; এর দুটিই ক্রিয়াপদের জায়গা নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "weil ich muss arbeiten am Samstag",
+        "corrected": "weil ich am Samstag arbeiten muss",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After weil, the conjugated verb (muss) goes to the very end, after arbeiten. The time (am Samstag) comes before both.",
+          "bn": "weil-এর পরে বাক্যের ক্রিয়াপদ (muss) একেবারে শেষে যায়, arbeiten-এর পরে। সময় (am Samstag) এই দুটির আগে বসে।"
+        }
+      },
+      {
+        "original": "Vielleicht wir können",
+        "corrected": "Vielleicht können wir",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "When a sentence starts with another word (Vielleicht), the verb still comes second, so it goes before the subject: Vielleicht können wir …",
+          "bn": "বাক্য অন্য কোনো শব্দ (Vielleicht) দিয়ে শুরু হলেও ক্রিয়াপদ দ্বিতীয় স্থানেই থাকে, তাই কর্তার (wir) আগে বসে: Vielleicht können wir …"
+        }
+      },
+      {
+        "original": "am Sonntag treffen",
+        "corrected": "uns am Sonntag treffen",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "To meet each other is sich treffen. With wir, sich becomes uns: Können wir uns treffen?",
+          "bn": "একে অপরের সাথে দেখা করা জার্মানে sich treffen। wir-এর সাথে sich হয়ে যায় uns: Können wir uns treffen?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Jonas,\ndanke für die Einladung. Ich kann nicht kommen, weil ich am Samstag arbeiten muss. Vielleicht können wir uns am Sonntag treffen? Ich habe ein Geschenk für dich gekauft.\nViele Grüße\nRafi",
+    "praise": {
+      "en": "You did everything the task asked, and 'Ich habe ein Geschenk für dich gekauft' is a warm extra that Jonas will like.",
+      "bn": "কাজে যা চাওয়া হয়েছিল তার সবই করেছেন, আর 'Ich habe ein Geschenk für dich gekauft' বাক্যটি সুন্দর একটি সংযোজন।"
+    },
+    "summary": {
+      "en": "A clear, friendly message that does everything it should. Work on word order first: two of the three mistakes are about where the verb goes.",
+      "bn": "পরিষ্কার ও বন্ধুত্বপূর্ণ একটি মেসেজ, যা দরকার সবই করেছে। প্রথমে শব্দক্রম নিয়ে কাজ করুন: তিনটি ভুলের দুটিই ক্রিয়াপদের জায়গা নিয়ে।"
+    },
+    "practice": ["word-order-and-questions"]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Worked example written by Claude for the rubric; needs a teacher check and a native Bengali check."
+  }
+}

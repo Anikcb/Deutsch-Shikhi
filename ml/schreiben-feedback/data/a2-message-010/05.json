@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Meier,\nherzlichen Dank, dass Sie mit mir sprechen möchten. Am Dienstag arbeite ich leider bis abends. Geht es vielleicht am Dienstag um 16 Uhr?\nMit freundlichen Grüßen\nTahsin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks and the reason are there; the new time is Tuesday again, so it is partly done.",
+          "bn": "ধন্যবাদ আর কারণ আছে; নতুন সময়টি আবার মঙ্গলবার, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and clear.",
+          "bn": "ভদ্র ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: herzlichen Dank, bis abends.",
+          "bn": "ভালো শব্দ: herzlichen Dank, bis abends।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "You suggest the day you just said you can't come, so Frau Meier will be confused.",
+          "bn": "যে দিন আসতে পারবেন না বললেন, আবার সেই দিনেরই প্রস্তাব দিয়েছেন, তাই ফ্রাউ মায়ার বিভ্রান্ত হবেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "am Dienstag um 16 Uhr",
+        "corrected": "am Donnerstag um 16 Uhr",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "You can't on Tuesday, so suggest another day, for example Donnerstag. Dienstag and Donnerstag are easy to mix up.",
+          "bn": "মঙ্গলবার পারবেন না, তাই অন্য দিন প্রস্তাব করুন, যেমন Donnerstag। Dienstag আর Donnerstag সহজেই গুলিয়ে যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Meier,\nherzlichen Dank, dass Sie mit mir sprechen möchten. Am Dienstag arbeite ich leider bis abends. Geht es vielleicht am Donnerstag um 16 Uhr?\nMit freundlichen Grüßen\nTahsin",
+    "praise": {
+      "en": "dass Sie mit mir sprechen möchten: a polished dass clause.",
+      "bn": "dass Sie mit mir sprechen möchten: একটি মার্জিত dass-বাক্য।"
+    },
+    "summary": {
+      "en": "A polished message. Re-read days and times before sending: Dienstag and Donnerstag look alike.",
+      "bn": "একটি মার্জিত মেসেজ। পাঠানোর আগে দিন আর সময় আবার পড়ুন: Dienstag আর Donnerstag দেখতে একই রকম।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

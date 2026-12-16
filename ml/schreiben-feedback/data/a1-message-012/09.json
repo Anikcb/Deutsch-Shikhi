@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-012",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Lena fragt, ob Sie am Sonntag zusammen schwimmen gehen. Antworten Sie ihr.",
+      "en": "Your friend Lena asks whether you will go swimming together on Sunday. Reply to her.",
+      "bn": "আপনার বান্ধবী লেনা জানতে চায়, রবিবার আপনারা একসঙ্গে সাঁতার কাটতে যাবেন কি না। তাকে উত্তর দিন।"
+    },
+    "points": [
+      {
+        "de": "Sagen Sie ja.",
+        "en": "Say yes.",
+        "bn": "রাজি হন।"
+      },
+      {
+        "de": "Schlagen Sie eine Uhrzeit vor.",
+        "en": "Suggest a time.",
+        "bn": "একটি সময়ের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, wo Sie sich treffen.",
+        "en": "Ask where you will meet.",
+        "bn": "কোথায় দেখা হবে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lena,\nja, gute Idee! Ich habe am Sonntag Zeit. Wir können um 11 Uhr schwimmen. Wann treffen wir uns? Ich bringe Wasser und Obst mit.\nViele Grüße\nAkash",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Yes and a time are there. But you ask when you meet, and you have already given the time; the task asks where.",
+          "bn": "হ্যাঁ আর সময় আছে। কিন্তু জিজ্ঞেস করেছেন কখন দেখা হবে, অথচ সময় আগেই দিয়েছেন; কাজটি জানতে চায় কোথায়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: gute Idee, mitbringen, Obst.",
+          "bn": "ভালো শব্দ: gute Idee, mitbringen, Obst।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one question word asks the wrong thing.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি প্রশ্নবোধক শব্দ ভুল জিনিস জিজ্ঞেস করছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wann treffen wir uns?",
+        "corrected": "Wo treffen wir uns?",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "wann asks when; wo asks where. You already know the time, so ask Wo treffen wir uns?",
+          "bn": "wann জিজ্ঞেস করে কখন; wo জিজ্ঞেস করে কোথায়। সময় তো জানা, তাই জিজ্ঞেস করুন Wo treffen wir uns?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lena,\nja, gute Idee! Ich habe am Sonntag Zeit. Wir können um 11 Uhr schwimmen. Wo treffen wir uns? Ich bringe Wasser und Obst mit.\nViele Grüße\nAkash",
+    "praise": {
+      "en": "Ich bringe Wasser und Obst mit: the separable verb is split correctly.",
+      "bn": "Ich bringe Wasser und Obst mit: বিচ্ছেদযোগ্য ক্রিয়া ঠিকভাবে আলাদা হয়েছে।"
+    },
+    "summary": {
+      "en": "Correct German, but check the question words: wo (where), wann (when), wie (how).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু প্রশ্নবোধক শব্দগুলো খেয়াল করুন: wo (কোথায়), wann (কখন), wie (কীভাবে)।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

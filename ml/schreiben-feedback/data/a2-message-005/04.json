@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nkönnen Sie am Montag für mich arbeiten? Ich muss mit meiner Tochter zum Arzt. Ich arbeite dafür am Freitag, der Freitag ist für mich besser als der Montag.\nDanke!\nShohel",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and fair, with a reason.",
+          "bn": "পরিষ্কার ও ন্যায্য, কারণসহ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: dafür, besser als.",
+          "bn": "ভালো শব্দ: dafür, besser als।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One Sie to a colleague you say du to.",
+          "bn": "যে সহকর্মীকে du বলেন, তাঁকে একবার Sie।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "können Sie",
+        "corrected": "kannst du",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You and Felix say du to each other: kannst du am Montag für mich arbeiten?",
+          "bn": "আপনি আর ফেলিক্স একে অপরকে du বলেন: kannst du am Montag für mich arbeiten?"
+        }
+      }
+    ],
+    "correctedText": "Hallo Felix,\nkannst du am Montag für mich arbeiten? Ich muss mit meiner Tochter zum Arzt. Ich arbeite dafür am Freitag, der Freitag ist für mich besser als der Montag.\nDanke!\nShohel",
+    "praise": {
+      "en": "besser als der Montag: a correct comparison.",
+      "bn": "besser als der Montag: একটি সঠিক তুলনা।"
+    },
+    "summary": {
+      "en": "A clear, fair request. Use du with colleagues who say du to you.",
+      "bn": "একটি পরিষ্কার ও ন্যায্য অনুরোধ। যে সহকর্মীরা আপনাকে du বলেন, তাঁদের du বলুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

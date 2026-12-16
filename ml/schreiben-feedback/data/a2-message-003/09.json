@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-003",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie waren am Wochenende in Hamburg. Schreiben Sie Ihrem Freund Max eine Nachricht.",
+      "en": "You were in Hamburg at the weekend. Write a message to your friend Max.",
+      "bn": "সপ্তাহান্তে আপনি হামবুর্গে গিয়েছিলেন। আপনার বন্ধু মাক্সকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie gemacht haben.",
+        "en": "Say what you did.",
+        "bn": "কী কী করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen am besten gefallen hat.",
+        "en": "Say what you liked best.",
+        "bn": "কোনটা সবচেয়ে ভালো লেগেছে, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie vor, das nächste Mal zusammen hinzufahren.",
+        "en": "Suggest going there together next time.",
+        "bn": "পরের বার একসঙ্গে সেখানে যাওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Max,\nam Wochenende war ich in Hamburg. Ich habe den Michel und die Speicherstadt besucht. Am besten hat mir der Hafen gefehlt. Möchtest du nächstes Mal mitkommen?\nViele Grüße\nAbir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "What you did and the suggestion are there. But the sentence about the best part says you missed the harbour.",
+          "bn": "কী করেছেন আর প্রস্তাব আছে। কিন্তু সবচেয়ে ভালো লাগার বাক্যটি বলছে আপনি বন্দরের অভাব বোধ করেছেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Speicherstadt, besuchen, mitkommen.",
+          "bn": "ভালো শব্দ: Speicherstadt, besuchen, mitkommen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb changes the meaning.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া অর্থ বদলে দিয়েছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gefehlt",
+        "corrected": "gefallen",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "fehlen means to be missing (Der Hafen hat mir gefehlt = I missed the harbour). To say you liked it best: Am besten hat mir der Hafen gefallen.",
+          "bn": "fehlen মানে অনুপস্থিত থাকা (Der Hafen hat mir gefehlt = বন্দরের অভাব বোধ করেছি)। সবচেয়ে ভালো লেগেছে বলতে: Am besten hat mir der Hafen gefallen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Max,\nam Wochenende war ich in Hamburg. Ich habe den Michel und die Speicherstadt besucht. Am besten hat mir der Hafen gefallen. Möchtest du nächstes Mal mitkommen?\nViele Grüße\nAbir",
+    "praise": {
+      "en": "am Wochenende war ich in Hamburg is correct: verb second after the time.",
+      "bn": "am Wochenende war ich in Hamburg ঠিক আছে: সময়ের পরে ক্রিয়া দ্বিতীয় স্থানে।"
+    },
+    "summary": {
+      "en": "Correct German, but gefallen and gefehlt look alike and mean very different things.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু gefallen আর gefehlt দেখতে একরকম হলেও অর্থ একদম আলাদা।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

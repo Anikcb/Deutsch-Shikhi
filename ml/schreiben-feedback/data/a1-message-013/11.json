@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a1-message-013",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Zug hat eine Stunde Verspätung. Schreiben Sie Ihrer Chefin, Frau Schneider, eine Nachricht.",
+      "en": "Your train is an hour late. Write a message to your boss, Frau Schneider.",
+      "bn": "আপনার ট্রেন এক ঘণ্টা দেরিতে চলছে। আপনার বস ফ্রাউ শ্নাইডারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie später kommen.",
+        "en": "Say that you will be late.",
+        "bn": "লিখুন যে আপনার আসতে দেরি হবে।"
+      },
+      {
+        "de": "Schreiben Sie, warum.",
+        "en": "Say why.",
+        "bn": "কেন, তা লিখুন।"
+      },
+      {
+        "de": "Entschuldigen Sie sich.",
+        "en": "Apologise.",
+        "bn": "দুঃখ প্রকাশ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Schneider,\nich komme heute leider eine Stunde später ins Büro. Das tut mir sehr leid. Ich bin um 9:45 Uhr da.\nMit freundlichen Grüßen\nIrfan Chowdhury",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "missing",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: you'll be later and you apologise, but you don't say why.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: দেরি হবে আর দুঃখপ্রকাশ করেছেন, কিন্তু কেন তা বলেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and formal.",
+          "bn": "পরিষ্কার ও আনুষ্ঠানিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: später, Büro, Das tut mir leid.",
+          "bn": "ভালো শব্দ: später, Büro, Das tut mir leid।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Frau Schneider,\nich komme heute leider eine Stunde später ins Büro. Das tut mir sehr leid. Ich bin um 9:45 Uhr da.\nMit freundlichen Grüßen\nIrfan Chowdhury",
+    "praise": {
+      "en": "ich komme heute leider eine Stunde später ins Büro is correct and polite.",
+      "bn": "ich komme heute leider eine Stunde später ins Büro ঠিক ও ভদ্র।"
+    },
+    "summary": {
+      "en": "Everything is correct. Add the reason, for example Mein Zug hat Verspätung.",
+      "bn": "সবকিছু ঠিক আছে। কারণ যোগ করুন, যেমন Mein Zug hat Verspätung।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

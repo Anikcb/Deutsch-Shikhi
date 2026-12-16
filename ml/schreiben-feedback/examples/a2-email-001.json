@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": { "min": 40, "max": 70 }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\n\nich habe Ihre Anzeige in der Zeitung gelesen. Ich möchte ein Deutschkurs machen, weil ich in Deutschland arbeiten will. Wann beginnt der Kurs? Wie viel kostet der Kurs? Ich habe am Wochenende Zeit.\n\nIch warte auf Ihre Antwort.\n\nMit freundliche Grüßen\nTanvir Ahmed",
+  "feedback": {
+    "version": 1,
+    "points": ["covered", "covered", "missing"],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: the start and the price are asked, but not whether there is an evening course (Gibt es auch einen Kurs am Abend?).",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: শুরুর তারিখ আর দাম জিজ্ঞেস করেছেন, কিন্তু সন্ধ্যার কোর্সের কথা জিজ্ঞেস করেননি (Gibt es auch einen Kurs am Abend?)।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A well-built formal email: it says why you are writing, gives a reason with weil, asks clear questions and closes properly.",
+          "bn": "সুন্দরভাবে সাজানো একটি আনুষ্ঠানিক ইমেইল: কেন লিখছেন তা বলা আছে, weil দিয়ে কারণ দেওয়া আছে, প্রশ্নগুলো পরিষ্কার, আর শেষটাও ঠিকঠাক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good A2 words for the topic: Anzeige, Zeitung, Deutschkurs, kosten, Wochenende.",
+          "bn": "বিষয়ের জন্য ভালো A2 শব্দ: Anzeige, Zeitung, Deutschkurs, kosten, Wochenende।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two small grammar mistakes (an Akkusativ and an adjective ending); the meaning is always clear.",
+          "bn": "দুটি ছোট ব্যাকরণগত ভুল (একটি Akkusativ আর একটি বিশেষণের শেষাংশ); তবে অর্থ সবসময় পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ein Deutschkurs",
+        "corrected": "einen Deutschkurs",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "Deutschkurs is the object of machen, so it is in the Akkusativ: der Kurs becomes einen Kurs.",
+          "bn": "Deutschkurs এখানে machen-এর কর্ম, তাই এটি Akkusativ-এ থাকে: der Kurs হয়ে যায় einen Kurs।"
+        }
+      },
+      {
+        "original": "Ich warte auf Ihre Antwort",
+        "corrected": "Ich freue mich auf Ihre Antwort",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Correct German, but it can sound impatient. Emails usually close with Ich freue mich auf Ihre Antwort.",
+          "bn": "জার্মান হিসেবে সঠিক, তবে একটু অধৈর্য শোনাতে পারে। ইমেইলের শেষে সাধারণত লেখা হয় Ich freue mich auf Ihre Antwort।"
+        }
+      },
+      {
+        "original": "Mit freundliche Grüßen",
+        "corrected": "Mit freundlichen Grüßen",
+        "type": "adjective-ending",
+        "severity": "error",
+        "explain": {
+          "en": "This closing never changes: after mit the adjective ends in -en, so Mit freundlichen Grüßen.",
+          "bn": "এই সমাপ্তি সবসময় একই থাকে: mit-এর পরে বিশেষণের শেষে -en বসে, তাই Mit freundlichen Grüßen।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\n\nich habe Ihre Anzeige in der Zeitung gelesen. Ich möchte einen Deutschkurs machen, weil ich in Deutschland arbeiten will. Wann beginnt der Kurs? Wie viel kostet der Kurs? Ich habe am Wochenende Zeit.\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nTanvir Ahmed",
+    "praise": {
+      "en": "Your weil clause is exactly right, with the verb at the end: weil ich in Deutschland arbeiten will.",
+      "bn": "আপনার weil-বাক্যটি একদম ঠিক, ক্রিয়াপদ শেষে বসেছে: weil ich in Deutschland arbeiten will।"
+    },
+    "summary": {
+      "en": "A polite, well-organised email with only small mistakes. First, check that you answer every point: the question about an evening course is missing. Then review the Akkusativ after verbs like machen and haben.",
+      "bn": "ভদ্র ও সুন্দরভাবে সাজানো একটি ইমেইল, ভুল সামান্যই। প্রথমে খেয়াল রাখুন যেন প্রতিটি বিষয়ের উত্তর থাকে: সন্ধ্যার কোর্সের প্রশ্নটি বাদ পড়েছে। তারপর machen ও haben-এর মতো ক্রিয়ার পরে Akkusativ আবার দেখে নিন।"
+    },
+    "practice": ["accusative"]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Worked example written by Claude for the rubric: a missing point, a style note, and two errors. Needs a teacher check and a native Bengali check."
+  }
+}

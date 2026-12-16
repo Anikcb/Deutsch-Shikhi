@@ -1,0 +1,116 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrter Herr Wagner,\nheute hat der Postbote gekommen und hat ein Paket für Sie bei mir gelassen. Ich bin den ganzen Tag zu hause. Sie können es immer abholen.\nFreundliche Grüße\nMahfuza",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points are there.",
+          "bn": "দুটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Postbote, abholen.",
+          "bn": "ভালো শব্দ: Postbote, abholen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A Perfekt with the wrong helping verb and a small letter; the meaning is clear.",
+          "bn": "ভুল সাহায্যকারী ক্রিয়াসহ একটি Perfekt আর একটি ছোট হাতের অক্ষর; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "hat der Postbote gekommen",
+        "corrected": "ist der Postbote gekommen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "kommen is a verb of movement, so its Perfekt uses sein: ist gekommen.",
+          "bn": "kommen চলাচল বোঝানো ক্রিয়া, তাই এর Perfekt হয় sein দিয়ে: ist gekommen।"
+        }
+      },
+      {
+        "original": "zu hause",
+        "corrected": "zu Hause",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "zu Hause is written with a capital H.",
+          "bn": "zu Hause বড় হাতের H দিয়ে লেখা হয়।"
+        }
+      },
+      {
+        "original": "immer",
+        "corrected": "jederzeit",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "immer means always; for 'any time' Germans say jederzeit.",
+          "bn": "immer মানে সবসময়; 'যেকোনো সময়' বোঝাতে জার্মানরা বলে jederzeit।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrter Herr Wagner,\nheute ist der Postbote gekommen und hat ein Paket für Sie bei mir gelassen. Ich bin den ganzen Tag zu Hause. Sie können es jederzeit abholen.\nFreundliche Grüße\nMahfuza",
+    "praise": {
+      "en": "hat … gelassen: you used haben correctly with lassen.",
+      "bn": "hat … gelassen: lassen-এর সঙ্গে haben ঠিকভাবে ব্যবহার করেছেন।"
+    },
+    "summary": {
+      "en": "A polite note. Learn which verbs take sein in the Perfekt: verbs of movement like kommen, gehen and fahren.",
+      "bn": "একটি ভদ্র নোট। শিখে নিন কোন ক্রিয়ার Perfekt sein দিয়ে হয়: kommen, gehen, fahren-এর মতো চলাচলের ক্রিয়া।"
+    },
+    "practice": [
+      "perfect-tense"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

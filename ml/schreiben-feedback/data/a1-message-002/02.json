@@ -1,0 +1,112 @@
+{
+  "task": {
+    "id": "a1-message-002",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+      "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+      "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie krank sind.",
+        "en": "Say that you are ill.",
+        "bn": "লিখুন যে আপনি অসুস্থ।"
+      },
+      {
+        "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+        "en": "Say that you won't come tomorrow.",
+        "bn": "লিখুন যে কাল আসবেন না।"
+      },
+      {
+        "de": "Bitten Sie um die Hausaufgaben.",
+        "en": "Ask for the homework.",
+        "bn": "বাড়ির কাজটি চেয়ে নিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Becker,\nich bin leider krank. Ich habe eine grippe. Ich komme morgen nicht in die Kurs. Ich gehe zum Arzt.\nMit freundlichen Grüßen\nMim Akter",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Two of three points: you are ill and won't come, but you don't ask for the homework.",
+          "bn": "তিনটির মধ্যে দুটি বিষয় আছে: অসুস্থ আর আসবেন না, কিন্তু বাড়ির কাজ চাননি।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Opening and closing are right, but the sentences are a list that never connects (try und).",
+          "bn": "শুরু আর শেষ ঠিক, কিন্তু বাক্যগুলো একটা তালিকার মতো, কোথাও যুক্ত হয়নি (und ব্যবহার করে দেখুন)।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Grippe, Kurs, Arzt.",
+          "bn": "মানানসই শব্দ: Grippe, Kurs, Arzt।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes, a capital letter and an article. The meaning is clear.",
+          "bn": "দুটি ভুল, একটি বড় হাতের অক্ষর আর একটি আর্টিকেল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "eine grippe",
+        "corrected": "eine Grippe",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "Grippe is a noun, so it starts with a capital letter.",
+          "bn": "Grippe একটি বিশেষ্য, তাই বড় হাতের অক্ষরে শুরু হয়।"
+        }
+      },
+      {
+        "original": "in die Kurs",
+        "corrected": "in den Kurs",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Kurs is masculine (der Kurs). After in, when you go somewhere, it takes the Akkusativ: in den Kurs. You can also say zum Kurs.",
+          "bn": "Kurs পুংলিঙ্গ (der Kurs)। কোথাও যাওয়া বোঝাতে in-এর পরে Akkusativ হয়: in den Kurs। zum Kurs-ও বলা যায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Becker,\nich bin leider krank. Ich habe eine Grippe. Ich komme morgen nicht in den Kurs. Ich gehe zum Arzt.\nMit freundlichen Grüßen\nMim Akter",
+    "praise": {
+      "en": "Sehr geehrte Frau Becker and Mit freundlichen Grüßen are a correct formal frame.",
+      "bn": "Sehr geehrte Frau Becker আর Mit freundlichen Grüßen একটি সঠিক আনুষ্ঠানিক কাঠামো।"
+    },
+    "summary": {
+      "en": "Polite and clear, but one point is missing: ask for the homework, for example Können Sie mir bitte die Hausaufgaben schicken? Also learn each noun with its article: der Kurs.",
+      "bn": "ভদ্র ও পরিষ্কার, তবে একটি বিষয় বাদ পড়েছে: বাড়ির কাজ চেয়ে নিন, যেমন Können Sie mir bitte die Hausaufgaben schicken? আর প্রতিটি বিশেষ্য তার আর্টিকেলসহ শিখুন: der Kurs।"
+    },
+    "practice": [
+      "accusative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

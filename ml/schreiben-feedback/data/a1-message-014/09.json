@@ -1,0 +1,94 @@
+{
+  "task": {
+    "id": "a1-message-014",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Bruder Karim besucht Sie nächste Woche in Berlin. Schreiben Sie ihm eine Nachricht.",
+      "en": "Your brother Karim is visiting you in Berlin next week. Write him a message.",
+      "bn": "আপনার ভাই করিম আগামী সপ্তাহে বার্লিনে আপনার কাছে বেড়াতে আসছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann er ankommt.",
+        "en": "Ask when he arrives.",
+        "bn": "সে কখন পৌঁছাবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie zusammen machen.",
+        "en": "Say what you will do together.",
+        "bn": "আপনারা একসঙ্গে কী করবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Karim,\nich freue mich auf nächste Woche! Wann fährst du ab? Ich hole dich am Bahnhof ab. Wir kochen zusammen und gehen in den Tiergarten.\nDein Bruder Alamin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You say what you'll do together. But you ask when he leaves, not when he arrives, and you need that to pick him up.",
+          "bn": "একসাথে কী করবেন তা বলেছেন। কিন্তু জিজ্ঞেস করেছেন কখন রওনা দেবে, কখন পৌঁছাবে তা নয়, অথচ তাকে আনতে সেটাই দরকার।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: abholen, kochen, Tiergarten.",
+          "bn": "ভালো শব্দ: abholen, kochen, Tiergarten।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb asks the wrong question.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া ভুল প্রশ্ন করছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wann fährst du ab?",
+        "corrected": "Wann kommst du an?",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "abfahren means to leave. To pick him up you need the time he arrives: ankommen.",
+          "bn": "abfahren মানে রওনা দেওয়া। তাকে আনতে আপনার দরকার পৌঁছানোর সময়: ankommen।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Karim,\nich freue mich auf nächste Woche! Wann kommst du an? Ich hole dich am Bahnhof ab. Wir kochen zusammen und gehen in den Tiergarten.\nDein Bruder Alamin",
+    "praise": {
+      "en": "Ich hole dich am Bahnhof ab: the separable verb abholen is split correctly.",
+      "bn": "Ich hole dich am Bahnhof ab: বিচ্ছেদযোগ্য ক্রিয়া abholen ঠিকভাবে আলাদা হয়েছে।"
+    },
+    "summary": {
+      "en": "Correct German, but learn the pair abfahren (leave) and ankommen (arrive).",
+      "bn": "জার্মান ঠিক আছে, কিন্তু abfahren (রওনা দেওয়া) আর ankommen (পৌঁছানো) জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

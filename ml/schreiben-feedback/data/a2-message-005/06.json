@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-005",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie möchten am Montag freihaben. Schreiben Sie Ihrem Kollegen Felix und fragen Sie, ob er mit Ihnen die Schicht tauscht.",
+      "en": "You want Monday off. Write to your colleague Felix and ask whether he will swap shifts with you.",
+      "bn": "আপনি সোমবার ছুটি চান। আপনার সহকর্মী ফেলিক্সকে লিখে জিজ্ঞেস করুন, সে আপনার সঙ্গে শিফট বদল করবে কি না।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, warum Sie freihaben möchten.",
+        "en": "Say why you want the day off.",
+        "bn": "কেন ছুটি চান, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er tauscht.",
+        "en": "Ask whether he will swap.",
+        "bn": "সে বদল করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Bieten Sie ihm einen anderen Tag an.",
+        "en": "Offer him another day in return.",
+        "bn": "বদলে তাকে অন্য একটি দিন দেওয়ার প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Felix,\nich brauche am Montag frei. Meine Freundin ankommt am Montag vom Flughafen und ich will sie abholen. Kannst du meine Schicht nehmen? Ich kann arbeiten deine Schicht am Dienstag.\nTschüss\nRubina",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points are there.",
+          "bn": "তিনটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and sensible.",
+          "bn": "পরিষ্কার ও যুক্তিসংগত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: abholen, Schicht.",
+          "bn": "মানানসই শব্দ: abholen, Schicht।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes with the place of verbs; the meaning is clear.",
+          "bn": "ক্রিয়ার জায়গা নিয়ে দুটি ভুল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Meine Freundin ankommt am Montag vom Flughafen",
+        "corrected": "Meine Freundin kommt am Montag am Flughafen an",
+        "type": "separable-verb",
+        "severity": "error",
+        "explain": {
+          "en": "ankommen is separable (kommt … an), and you arrive am Flughafen, not vom.",
+          "bn": "ankommen বিচ্ছেদযোগ্য (kommt … an), আর পৌঁছানো হয় am Flughafen, vom নয়।"
+        }
+      },
+      {
+        "original": "Ich kann arbeiten deine Schicht am Dienstag",
+        "corrected": "Ich kann am Dienstag deine Schicht arbeiten",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "With kann, the infinitive goes to the end: Ich kann … arbeiten.",
+          "bn": "kann-এর সঙ্গে infinitive শেষে যায়: Ich kann … arbeiten।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Felix,\nich brauche am Montag frei. Meine Freundin kommt am Montag am Flughafen an und ich will sie abholen. Kannst du meine Schicht nehmen? Ich kann am Dienstag deine Schicht arbeiten.\nTschüss\nRubina",
+    "praise": {
+      "en": "ich will sie abholen: modal verb and infinitive at the end, right.",
+      "bn": "ich will sie abholen: Modalverb আর শেষে infinitive, ঠিক।"
+    },
+    "summary": {
+      "en": "A complete request. Practise the end of the sentence: prefixes (an) and infinitives (arbeiten) go there.",
+      "bn": "একটি সম্পূর্ণ অনুরোধ। বাক্যের শেষ অংশ অনুশীলন করুন: prefix (an) আর infinitive (arbeiten) সেখানে যায়।"
+    },
+    "practice": [
+      "separable-verbs",
+      "modal-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

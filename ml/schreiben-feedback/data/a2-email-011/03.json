@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Nina,\nich habe gestern an unseren Urlaub gedacht. Was hältst du von den Bergen in Österreich? Wir können wandern, und es ist dort nicht so heiß wie in der Stadt. Ich kann ab Mitte Juli zwei Wochen Urlaub nehmen. Schreib mir, ob dir die Idee gefällt!\nViele Grüße\nJannat",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "A destination with reasons and your free time are there, but you don't ask about train or car.",
+          "bn": "কারণসহ গন্তব্য আর আপনার ছুটির সময় আছে, কিন্তু ট্রেন না গাড়ি তা জিজ্ঞেস করেননি।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well joined.",
+          "bn": "আন্তরিক ও সুন্দরভাবে যুক্ত।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong words: Was hältst du von …, wandern, Mitte Juli.",
+          "bn": "শক্ত শব্দ: Was hältst du von …, wandern, Mitte Juli।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Liebe Nina,\nich habe gestern an unseren Urlaub gedacht. Was hältst du von den Bergen in Österreich? Wir können wandern, und es ist dort nicht so heiß wie in der Stadt. Ich kann ab Mitte Juli zwei Wochen Urlaub nehmen. Schreib mir, ob dir die Idee gefällt!\nViele Grüße\nJannat",
+    "praise": {
+      "en": "Schreib mir, ob dir die Idee gefällt: an ob clause with the verb at the end, excellent.",
+      "bn": "Schreib mir, ob dir die Idee gefällt: শেষে ক্রিয়াসহ ob-উপবাক্য, চমৎকার।"
+    },
+    "summary": {
+      "en": "Excellent German. Add the last point: Fahren wir mit dem Zug oder mit dem Auto?",
+      "bn": "চমৎকার জার্মান। শেষ বিষয়টি যোগ করুন: Fahren wir mit dem Zug oder mit dem Auto?"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

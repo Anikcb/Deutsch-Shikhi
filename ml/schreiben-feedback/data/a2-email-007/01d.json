@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-email-007",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihr Freund Samir möchte auch Deutsch lernen. Schreiben Sie ihm eine E-Mail über Ihren Deutschkurs.",
+      "en": "Your friend Samir wants to learn German too. Write him an email about your German course.",
+      "bn": "আপনার বন্ধু সামিরও জার্মান শিখতে চায়। আপনার জার্মান কোর্স নিয়ে তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann und wo der Kurs ist.",
+        "en": "Say when and where the course is.",
+        "bn": "কোর্সটি কবে আর কোথায় হয়, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Ihnen gefällt und was nicht.",
+        "en": "Say what you like and what you don't.",
+        "bn": "কী ভালো লাগে আর কী লাগে না, তা লিখুন।"
+      },
+      {
+        "de": "Geben Sie ihm einen Tipp zum Lernen.",
+        "en": "Give him a tip for learning.",
+        "bn": "শেখার জন্য তাকে একটি পরামর্শ দিন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Lieber Samir,\nschön, dass du willst auch Deutsch lernen! Mein Kurs ist an der Volkshochschule am Marktplatz, immer montags und mittwochs von 18 bis 20 Uhr. Die Lehrerin erklärt sehr gut und wir sprechen viel. Leider die Gruppe ist ziemlich groß. Mein Tipp: Hör jeden Tag zehn Minuten deutsche Podcasts!\nViele grüße\nAfsana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: when and where, likes and dislikes, and a tip.",
+          "bn": "তিনটি বিষয়ই আছে: কখন ও কোথায়, ভালো-মন্দ, আর একটি পরামর্শ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Warm and well organised, with leider for the downside.",
+          "bn": "আন্তরিক ও সুন্দরভাবে সাজানো, খারাপ দিকের জন্য leider।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Rich words: erklären, ziemlich, Podcasts.",
+          "bn": "সমৃদ্ধ শব্দ: erklären, ziemlich, Podcasts।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: the verb at the end after weil, dass, ob and wenn, the verb in second place and capital letters for nouns. The meaning is clear.",
+          "bn": "তিনটি ভুল: weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো, ক্রিয়া দ্বিতীয় স্থানে রাখা আর বিশেষ্যের বড় হাতের অক্ষর। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "dass du willst auch Deutsch lernen",
+        "corrected": "dass du auch Deutsch lernen willst",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After dass the conjugated verb goes to the end of the clause: dass du auch Deutsch lernen willst.",
+          "bn": "dass-এর পরে রূপান্তরিত ক্রিয়া বাক্যাংশের একদম শেষে যায়: dass du auch Deutsch lernen willst।"
+        }
+      },
+      {
+        "original": "Leider die Gruppe ist",
+        "corrected": "Leider ist die Gruppe",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a main clause the conjugated verb comes second. After Leider comes the verb, then the subject: Leider ist die Gruppe.",
+          "bn": "মূল বাক্যে রূপান্তরিত ক্রিয়া দ্বিতীয় স্থানে বসে। Leider-এর পরে আগে ক্রিয়া, তারপর কর্তা: Leider ist die Gruppe।"
+        }
+      },
+      {
+        "original": "grüße",
+        "corrected": "Grüße",
+        "type": "capitalisation",
+        "severity": "error",
+        "explain": {
+          "en": "In German, nouns and names always start with a capital letter: Grüße.",
+          "bn": "জার্মানে বিশেষ্য আর নাম সবসময় বড় হাতের অক্ষরে শুরু হয়: Grüße।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Samir,\nschön, dass du auch Deutsch lernen willst! Mein Kurs ist an der Volkshochschule am Marktplatz, immer montags und mittwochs von 18 bis 20 Uhr. Die Lehrerin erklärt sehr gut und wir sprechen viel. Leider ist die Gruppe ziemlich groß. Mein Tipp: Hör jeden Tag zehn Minuten deutsche Podcasts!\nViele Grüße\nAfsana",
+    "praise": {
+      "en": "Hör jeden Tag zehn Minuten deutsche Podcasts!: a concrete, correct tip.",
+      "bn": "Hör jeden Tag zehn Minuten deutsche Podcasts!: একটি নির্দিষ্ট ও সঠিক পরামর্শ।"
+    },
+    "summary": {
+      "en": "A clear text that covers the task. Practise the verb at the end after weil, dass, ob and wenn, the verb in second place and capital letters for nouns.",
+      "bn": "একটি পরিষ্কার লেখা, কাজের সব বিষয় আছে। weil, dass, ob আর wenn-এর পরে ক্রিয়া শেষে বসানো, ক্রিয়া দ্বিতীয় স্থানে রাখা আর বিশেষ্যের বড় হাতের অক্ষর অনুশীলন করুন।"
+    },
+    "practice": [
+      "weil-and-dass",
+      "word-order-and-questions"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Generated by augment.py from data/a2-email-007/01.json: errors put in by rule, explanations from templates. Needs a teacher check and a native Bengali check."
+  }
+}

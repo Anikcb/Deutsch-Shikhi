@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a2-message-010",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Die Lehrerin Ihrer Tochter, Frau Meier, möchte Sie am Dienstag sprechen. An dem Tag haben Sie keine Zeit. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your daughter's teacher, Frau Meier, wants to talk to you on Tuesday. You aren't free that day. Write her a message.",
+      "bn": "আপনার মেয়ের শিক্ষিকা ফ্রাউ মায়ার মঙ্গলবার আপনার সঙ্গে কথা বলতে চান। সেদিন আপনার সময় নেই। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Bedanken Sie sich für die Einladung zum Gespräch.",
+        "en": "Thank her for the invitation to talk.",
+        "bn": "আলোচনার আমন্ত্রণের জন্য ধন্যবাদ দিন।"
+      },
+      {
+        "de": "Schreiben Sie, warum Sie am Dienstag nicht können.",
+        "en": "Say why you can't make Tuesday.",
+        "bn": "মঙ্গলবার কেন পারবেন না, তা লিখুন।"
+      },
+      {
+        "de": "Schlagen Sie einen anderen Termin vor.",
+        "en": "Suggest another time.",
+        "bn": "অন্য একটি সময়ের প্রস্তাব দিন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Frau Meier,\ndanke für die Einladung! Am Dienstag habe ich leider keine Zeit, ich habe eine Prüfung. Ich hoffe, du verstehst das.\nViele Grüße\nPapri",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "missing"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Thanks and the reason are there, but no other time is suggested.",
+          "bn": "ধন্যবাদ আর কারণ আছে, কিন্তু অন্য কোনো সময়ের প্রস্তাব নেই।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words.",
+          "bn": "মানানসই শব্দ।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One du to the teacher.",
+          "bn": "শিক্ষিকাকে একবার du।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "du verstehst",
+        "corrected": "Sie verstehen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Your daughter's teacher gets Sie: Ich hoffe, Sie verstehen das.",
+          "bn": "মেয়ের শিক্ষিকাকে Sie: Ich hoffe, Sie verstehen das।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Frau Meier,\ndanke für die Einladung! Am Dienstag habe ich leider keine Zeit, ich habe eine Prüfung. Ich hoffe, Sie verstehen das.\nViele Grüße\nPapri",
+    "praise": {
+      "en": "keine Zeit: kein used correctly.",
+      "bn": "keine Zeit: kein ঠিকভাবে ব্যবহার হয়েছে।"
+    },
+    "summary": {
+      "en": "A friendly message. Suggest another time (Geht es am Donnerstag?), and use Sie with teachers.",
+      "bn": "একটি আন্তরিক মেসেজ। অন্য একটি সময়ের প্রস্তাব দিন (Geht es am Donnerstag?), আর শিক্ষকদের Sie বলুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 message batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

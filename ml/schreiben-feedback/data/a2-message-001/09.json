@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-message-001",
+    "level": "A2",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Julia liegt krank im Bett. Schreiben Sie ihr eine Nachricht.",
+      "en": "Your friend Julia is ill in bed. Write her a message.",
+      "bn": "আপনার বান্ধবী ইউলিয়া অসুস্থ হয়ে বিছানায় আছে। তাকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Wünschen Sie ihr gute Besserung.",
+        "en": "Wish her a quick recovery.",
+        "bn": "তার দ্রুত সুস্থতা কামনা করুন।"
+      },
+      {
+        "de": "Bieten Sie Hilfe an.",
+        "en": "Offer help.",
+        "bn": "সাহায্যের প্রস্তাব দিন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie sie besuchen dürfen.",
+        "en": "Ask whether you may visit her.",
+        "bn": "তাকে দেখতে যেতে পারেন কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Liebe Julia,\ngute Besserung! Ich hoffe, du bist bald wieder fit. Ich kann für dich kochen oder mit deinem Hund spazieren gehen. Darfst du mich am Samstag besuchen?\nDein Sayem",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "partly"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Wishes and help are there. But the last question asks if Julia may visit you, not if you may visit her.",
+          "bn": "শুভেচ্ছা আর সাহায্য আছে। কিন্তু শেষ প্রশ্নটি জানতে চায় Julia আপনাকে দেখতে আসতে পারবে কি না, আপনি তাকে দেখতে যেতে পারবেন কি না তা নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and warm.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: fit, spazieren gehen, Hund.",
+          "bn": "ভালো শব্দ: fit, spazieren gehen, Hund।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but swapped pronouns change the question.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু সর্বনাম অদলবদল হয়ে প্রশ্নটি বদলে গেছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Darfst du mich",
+        "corrected": "Darf ich dich",
+        "type": "pronoun",
+        "severity": "meaning",
+        "explain": {
+          "en": "Darfst du mich besuchen? asks if Julia may visit you, but she is ill in bed. You want to visit her: Darf ich dich besuchen?",
+          "bn": "Darfst du mich besuchen? জানতে চায় Julia আপনাকে দেখতে আসতে পারবে কি না, অথচ সে অসুস্থ হয়ে শুয়ে আছে। আপনি তাকে দেখতে যেতে চান: Darf ich dich besuchen?"
+        }
+      }
+    ],
+    "correctedText": "Liebe Julia,\ngute Besserung! Ich hoffe, du bist bald wieder fit. Ich kann für dich kochen oder mit deinem Hund spazieren gehen. Darf ich dich am Samstag besuchen?\nDein Sayem",
+    "praise": {
+      "en": "Ich hoffe, du bist bald wieder fit is correct: without dass, the verb stays in second place.",
+      "bn": "Ich hoffe, du bist bald wieder fit ঠিক আছে: dass ছাড়া ক্রিয়া দ্বিতীয় স্থানেই থাকে।"
+    },
+    "summary": {
+      "en": "Correct German, but check who does what: ich visits dich.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু কে কী করছে খেয়াল করুন: ich দেখতে যায় dich-কে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-003",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie gehen heute einkaufen. Schreiben Sie Ihrem Mitbewohner Lukas eine Nachricht.",
+      "en": "You are going shopping today. Write a message to your flatmate Lukas.",
+      "bn": "আপনি আজ বাজার করতে যাচ্ছেন। আপনার ফ্ল্যাটমেট লুকাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie einkaufen gehen.",
+        "en": "Say when you are going shopping.",
+        "bn": "কখন বাজারে যাচ্ছেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, was er braucht.",
+        "en": "Ask what he needs.",
+        "bn": "তার কী লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er am Abend mit Ihnen kocht.",
+        "en": "Ask whether he will cook with you in the evening.",
+        "bn": "সন্ধ্যায় আপনার সঙ্গে রান্না করবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lukas,\nich gehe gestern um 5 Uhr einkaufen. Brauchst du etwas aus dem Supermarkt? Möchtest du heute Abend mit mir kochen? Ich habe Zeit.\nBis dann\nRuma",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "His needs and cooking are there; the time is given, but gestern gives the wrong day, so that point is partly done.",
+          "bn": "তার কী লাগবে আর রান্নার কথা আছে; সময় দিয়েছেন, কিন্তু gestern ভুল দিন বোঝায়, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly, with good questions.",
+          "bn": "ভালো প্রশ্নসহ পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 2,
+        "reason": {
+          "en": "One wrong word changes the day.",
+          "bn": "একটি ভুল শব্দে দিনই বদলে গেছে।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "gestern makes Lukas think you went shopping yesterday.",
+          "bn": "gestern পড়ে লুকাস ভাববে আপনি গতকাল বাজারে গিয়েছিলেন।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gestern",
+        "corrected": "heute",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "gestern means yesterday. For today use heute (tomorrow is morgen).",
+          "bn": "gestern মানে গতকাল। আজকের জন্য heute (আগামীকাল হলো morgen)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lukas,\nich gehe heute um 5 Uhr einkaufen. Brauchst du etwas aus dem Supermarkt? Möchtest du heute Abend mit mir kochen? Ich habe Zeit.\nBis dann\nRuma",
+    "praise": {
+      "en": "Möchtest du heute Abend mit mir kochen? is a perfect invitation.",
+      "bn": "Möchtest du heute Abend mit mir kochen? একটি নিখুঁত নিমন্ত্রণ।"
+    },
+    "summary": {
+      "en": "Nearly perfect; just learn gestern, heute and morgen well, as one wrong word changes the plan.",
+      "bn": "প্রায় নিখুঁত; শুধু gestern, heute আর morgen ভালো করে শিখে নিন, কারণ একটি ভুল শব্দে পুরো পরিকল্পনা বদলে যায়।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

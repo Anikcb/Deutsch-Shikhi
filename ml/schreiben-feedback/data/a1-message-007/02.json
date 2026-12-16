@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-007",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Der Postbote hat ein Paket für Ihren Nachbarn, Herrn Wagner, bei Ihnen abgegeben. Er war nicht zu Hause. Schreiben Sie ihm eine Nachricht.",
+      "en": "The postman left a parcel for your neighbour, Herr Wagner, with you. He wasn't at home. Write him a message.",
+      "bn": "ডাকপিয়ন আপনার প্রতিবেশী হের ভাগনারের একটি পার্সেল আপনার কাছে রেখে গেছেন। তিনি বাড়িতে ছিলেন না। তাঁকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, dass Sie sein Paket haben.",
+        "en": "Say that you have his parcel.",
+        "bn": "লিখুন যে তাঁর পার্সেলটি আপনার কাছে আছে।"
+      },
+      {
+        "de": "Schreiben Sie, wann er es abholen kann.",
+        "en": "Say when he can collect it.",
+        "bn": "তিনি কখন সেটি নিতে পারবেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Herr Wagner,\nich habe Ihr Paket. Der Postbote hat es mir gegeben. Du kannst es morgen abholen, ich bin den ganzen Tag zu Hause.\nViele Grüße\nNasir",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points: you have the parcel and he can collect it tomorrow.",
+          "bn": "দুটি বিষয়ই আছে: পার্সেল আপনার কাছে, আর কাল তিনি নিতে পারবেন।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and short, with a useful detail (all day at home).",
+          "bn": "পরিষ্কার ও সংক্ষিপ্ত, কাজের একটি তথ্যসহ (সারাদিন বাড়িতে)।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words: Paket, abholen, den ganzen Tag.",
+          "bn": "মানানসই শব্দ: Paket, abholen, den ganzen Tag।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "One du to a neighbour you call Herr Wagner.",
+          "bn": "যে প্রতিবেশীকে Herr Wagner বলছেন, তাঁকে একবার du বলা।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo Herr Wagner",
+        "corrected": "Lieber Herr Wagner",
+        "type": "register",
+        "severity": "style",
+        "explain": {
+          "en": "Hallo is not wrong, but in a message with Sie, Lieber Herr Wagner sounds more polite.",
+          "bn": "Hallo ভুল নয়, তবে Sie দিয়ে লেখা মেসেজে Lieber Herr Wagner বেশি ভদ্র শোনায়।"
+        }
+      },
+      {
+        "original": "Du kannst",
+        "corrected": "Sie können",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "You write Herr Wagner and Ihr Paket, so stay with Sie: Sie können es abholen.",
+          "bn": "আপনি Herr Wagner আর Ihr Paket লিখেছেন, তাই Sie-তেই থাকুন: Sie können es abholen।"
+        }
+      }
+    ],
+    "correctedText": "Lieber Herr Wagner,\nich habe Ihr Paket. Der Postbote hat es mir gegeben. Sie können es morgen abholen, ich bin den ganzen Tag zu Hause.\nViele Grüße\nNasir",
+    "praise": {
+      "en": "Ich habe Ihr Paket: short, clear and polite.",
+      "bn": "Ich habe Ihr Paket: সংক্ষিপ্ত, পরিষ্কার ও ভদ্র।"
+    },
+    "summary": {
+      "en": "A clear note. Once you start with Herr and Ihr, keep to Sie and its verb form (Sie können) to the end.",
+      "bn": "একটি পরিষ্কার নোট। Herr আর Ihr দিয়ে শুরু করলে শেষ পর্যন্ত Sie আর তার ক্রিয়ারূপ (Sie können) রাখুন।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

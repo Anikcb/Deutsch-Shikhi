@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a1-message-015",
+    "level": "A1",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie möchten im Fitnessstudio FitPlus trainieren. Schreiben Sie dem Studio eine Nachricht.",
+      "en": "You want to train at the FitPlus gym. Write a message to the gym.",
+      "bn": "আপনি FitPlus জিমে ব্যায়াম করতে চান। জিমে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie nach den Öffnungszeiten.",
+        "en": "Ask about the opening hours.",
+        "bn": "জিম কখন খোলা থাকে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, was ein Monat kostet.",
+        "en": "Ask what a month costs.",
+        "bn": "এক মাসের খরচ কত, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Fitnessstudio. Was sind die Offnungszeiten? Wie viel kostet die Monat? Ich bin Student.\nMit freundlichen Grüßen\nNafis",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "Both points are there.",
+          "bn": "দুটি বিষয়ই আছে।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Polite and clear.",
+          "bn": "ভদ্র ও পরিষ্কার।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: sich interessieren für, Öffnungszeiten.",
+          "bn": "ভালো শব্দ: sich interessieren für, Öffnungszeiten।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "A missing umlaut and a wrong article; the meaning is clear.",
+          "bn": "একটি umlaut বাদ আর একটি ভুল আর্টিকেল; অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Offnungszeiten",
+        "corrected": "Öffnungszeiten",
+        "type": "spelling",
+        "severity": "error",
+        "explain": {
+          "en": "Öffnungszeiten has an umlaut: Ö. Without the dots it is a different sound.",
+          "bn": "Öffnungszeiten-এ umlaut আছে: Ö। দুটি বিন্দু ছাড়া উচ্চারণই আলাদা।"
+        }
+      },
+      {
+        "original": "die Monat",
+        "corrected": "der Monat",
+        "type": "article",
+        "severity": "error",
+        "explain": {
+          "en": "Monat is masculine: der Monat.",
+          "bn": "Monat পুংলিঙ্গ: der Monat।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Fitnessstudio. Was sind die Öffnungszeiten? Wie viel kostet der Monat? Ich bin Student.\nMit freundlichen Grüßen\nNafis",
+    "praise": {
+      "en": "ich interessiere mich für …: a correct reflexive phrase, impressive at A1.",
+      "bn": "ich interessiere mich für …: একটি সঠিক reflexive বাক্যাংশ, A1-এ প্রশংসনীয়।"
+    },
+    "summary": {
+      "en": "A polite enquiry. Type the umlauts (ä, ö, ü) carefully, and learn der Monat, die Woche, das Jahr.",
+      "bn": "একটি ভদ্র জিজ্ঞাসা। umlaut (ä, ö, ü) সাবধানে লিখুন, আর der Monat, die Woche, das Jahr শিখে নিন।"
+    },
+    "practice": [
+      "articles-ein-kein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

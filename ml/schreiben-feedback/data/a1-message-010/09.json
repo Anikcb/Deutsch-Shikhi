@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Daniel,\nich ziehe am Samstag in eine größere Wohnung. Kannst du mir helfen? Wir hören um 10 Uhr auf. Es gibt Brötchen, Kaffee und Kuchen für dich.\nLiebe Grüße\nBablu",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "You ask for help and say what there is to eat. But you give the time you stop, not when you start.",
+          "bn": "সাহায্য চেয়েছেন আর কী খাবার আছে তা বলেছেন। কিন্তু কখন শেষ করবেন সেই সময় দিয়েছেন, কখন শুরু করবেন তা নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: größere Wohnung, Brötchen, Kuchen.",
+          "bn": "ভালো শব্দ: größere Wohnung, Brötchen, Kuchen।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb says the opposite of what you mean.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া আপনি যা বোঝাতে চান তার উল্টো বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Wir hören um 10 Uhr auf",
+        "corrected": "Wir fangen um 10 Uhr an",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "aufhören means to stop. To start is anfangen: Wir fangen um 10 Uhr an.",
+          "bn": "aufhören মানে থামা বা শেষ করা। শুরু করা হলো anfangen: Wir fangen um 10 Uhr an।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Daniel,\nich ziehe am Samstag in eine größere Wohnung. Kannst du mir helfen? Wir fangen um 10 Uhr an. Es gibt Brötchen, Kaffee und Kuchen für dich.\nLiebe Grüße\nBablu",
+    "praise": {
+      "en": "in eine größere Wohnung is correct: accusative after in for a move, with the right ending.",
+      "bn": "in eine größere Wohnung ঠিক আছে: কোথাও যাওয়ায় in-এর পরে অ্যাকুজেটিভ, সঠিক শেষাংশসহ।"
+    },
+    "summary": {
+      "en": "Correct German, but Daniel would think you stop at 10. Learn the pair anfangen and aufhören.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু Daniel ভাববে আপনি ১০টায় শেষ করবেন। anfangen আর aufhören জোড়াটি শিখুন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

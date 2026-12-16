@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige gelesen und möchte an der Kurs teilnehmen. Können Sie mir sagen, wann fängt der Kurs an? Wie hoch ist die Kursgebühr? Ich arbeite tagsüber, deshalb ich brauche einen Abendkurs. Gibt es so einen Kurs?\nViele Grüße\nSujana",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the start, the fee and an evening course.",
+          "bn": "তিনটি বিষয়ই আছে: শুরু, ফি আর সন্ধ্যার কোর্স।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with deshalb giving the reason.",
+          "bn": "পরিষ্কার, deshalb দিয়ে কারণ দেওয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: teilnehmen, Kursgebühr, Abendkurs.",
+          "bn": "ভালো শব্দ: teilnehmen, Kursgebühr, Abendkurs।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: a case after an and two word-order mistakes. The meaning is clear.",
+          "bn": "তিনটি ভুল: an-এর পরে কারক আর শব্দক্রমের দুটি ভুল। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "an der Kurs",
+        "corrected": "am Kurs",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "teilnehmen an takes the dative. Kurs is masculine, so an dem Kurs, shortened to am Kurs.",
+          "bn": "teilnehmen an-এর সাথে ডেটিভ। Kurs পুংলিঙ্গ, তাই an dem Kurs, সংক্ষেপে am Kurs।"
+        }
+      },
+      {
+        "original": "wann fängt der Kurs an",
+        "corrected": "wann der Kurs anfängt",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After Können Sie mir sagen, … the question is inside the sentence, so the verb goes to the end and anfängt is written as one word.",
+          "bn": "Können Sie mir sagen, …-এর পরে প্রশ্নটি বাক্যের ভেতরে, তাই ক্রিয়া শেষে যায় আর anfängt এক শব্দে লেখা হয়।"
+        }
+      },
+      {
+        "original": "deshalb ich brauche",
+        "corrected": "deshalb brauche ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "After deshalb the verb comes first, then the subject: deshalb brauche ich.",
+          "bn": "deshalb-এর পরে আগে ক্রিয়া, তারপর কর্তা: deshalb brauche ich।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige gelesen und möchte am Kurs teilnehmen. Können Sie mir sagen, wann der Kurs anfängt? Wie hoch ist die Kursgebühr? Ich arbeite tagsüber, deshalb brauche ich einen Abendkurs. Gibt es so einen Kurs?\nViele Grüße\nSujana",
+    "praise": {
+      "en": "Wie hoch ist die Kursgebühr? is a correct and polite question.",
+      "bn": "Wie hoch ist die Kursgebühr? একটি নির্ভুল ও ভদ্র প্রশ্ন।"
+    },
+    "summary": {
+      "en": "A complete email. Practise indirect questions (verb at the end) and the verb right after deshalb.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। পরোক্ষ প্রশ্ন (ক্রিয়া শেষে) আর deshalb-এর ঠিক পরে ক্রিয়া অনুশীলন করুন।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "dative"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

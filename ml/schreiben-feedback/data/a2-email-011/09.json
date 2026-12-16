@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-011",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Sie und Ihre Freundin Nina möchten im Sommer zusammen verreisen. Schreiben Sie ihr eine E-Mail.",
+      "en": "You and your friend Nina want to go on holiday together in summer. Write her an email.",
+      "bn": "আপনি আর আপনার বান্ধবী নিনা গ্রীষ্মে একসঙ্গে বেড়াতে যেতে চান। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schlagen Sie ein Reiseziel vor und sagen Sie, warum.",
+        "en": "Suggest a destination and say why.",
+        "bn": "কোথায় যাবেন তার প্রস্তাব দিন আর কেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie Zeit haben.",
+        "en": "Say when you are free.",
+        "bn": "কখন আপনার সময় আছে, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie mit dem Zug oder mit dem Auto fahren.",
+        "en": "Ask whether you should go by train or by car.",
+        "bn": "ট্রেনে যাবেন না গাড়িতে, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Nina,\nwas hältst du von einer Reise an den Gardasee? Dort ist es im Sommer warm, und wir können jeden Tag schwimmen. Ich habe im Juli keine Zeit, vom 1. bis 20. Juli habe ich nämlich Urlaub. Fahren wir mit dem Zug oder mit meinem Auto?\nViele Grüße\nShuvo",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "partly",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "The destination with a reason and the train-or-car question are there. But keine Zeit contradicts your holiday dates.",
+          "bn": "গন্তব্য আর কারণ, আর ট্রেন না গাড়ির প্রশ্ন আছে। কিন্তু keine Zeit আপনার ছুটির তারিখের সাথে মেলে না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও বন্ধুসুলভ।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Gardasee, nämlich, Urlaub.",
+          "bn": "ভালো শব্দ: Gardasee, nämlich, Urlaub।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one word says the opposite.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি শব্দ উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "keine Zeit",
+        "corrected": "Zeit",
+        "type": "negation",
+        "severity": "meaning",
+        "explain": {
+          "en": "You have holiday from 1 to 20 July, so you do have time: Ich habe im Juli Zeit. keine means no.",
+          "bn": "১ থেকে ২০ জুলাই আপনার ছুটি, তাই সময় আছে: Ich habe im Juli Zeit। keine মানে কোনো … নেই।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Nina,\nwas hältst du von einer Reise an den Gardasee? Dort ist es im Sommer warm, und wir können jeden Tag schwimmen. Ich habe im Juli Zeit, vom 1. bis 20. Juli habe ich nämlich Urlaub. Fahren wir mit dem Zug oder mit meinem Auto?\nViele Grüße\nShuvo",
+    "praise": {
+      "en": "was hältst du von einer Reise an den Gardasee? is a natural way to suggest a trip.",
+      "bn": "was hältst du von einer Reise an den Gardasee? ভ্রমণের প্রস্তাব দেওয়ার একটি স্বাভাবিক উপায়।"
+    },
+    "summary": {
+      "en": "Correct German, but Nina will be confused. Check that keine/kein really means what you want.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু নিনা বিভ্রান্ত হবে। keine/kein সত্যিই আপনার কথাটা বলছে কি না দেখে নিন।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

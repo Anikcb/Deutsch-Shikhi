@@ -1,0 +1,113 @@
+{
+  "task": {
+    "id": "a2-message-004",
+    "level": "A2",
+    "kind": "message",
+    "register": "formal",
+    "situation": {
+      "de": "Sie machen am Freitagabend eine Party. Schreiben Sie Ihrer Nachbarin, Frau Hoffmann, eine Nachricht.",
+      "en": "You are having a party on Friday evening. Write a message to your neighbour, Frau Hoffmann.",
+      "bn": "শুক্রবার সন্ধ্যায় আপনি একটি পার্টি দিচ্ছেন। আপনার প্রতিবেশী ফ্রাউ হফমানকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Informieren Sie sie über die Party.",
+        "en": "Tell her about the party.",
+        "bn": "তাঁকে পার্টির কথা জানান।"
+      },
+      {
+        "de": "Entschuldigen Sie sich für den Lärm.",
+        "en": "Apologise for the noise.",
+        "bn": "শব্দের জন্য আগেই দুঃখ প্রকাশ করুন।"
+      },
+      {
+        "de": "Laden Sie sie ein.",
+        "en": "Invite her.",
+        "bn": "তাঁকে নিমন্ত্রণ করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Sehr geehrte Frau Hoffmann,\nam Freitagabend feiern wir in unsere Wohnung eine Party. Ich entschuldige mir für den Lärm. Wir möchten Sie herzlich einladen. Kommen Sie ab 20 Uhr!\nMit freundlichen Grüßen\nFamilie Islam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the party, an apology for the noise, and an invitation.",
+          "bn": "তিনটি বিষয়ই আছে: পার্টি, শব্দের জন্য দুঃখপ্রকাশ, আর নিমন্ত্রণ।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and polite.",
+          "bn": "পরিষ্কার ও ভদ্র।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Lärm, herzlich einladen.",
+          "bn": "ভালো শব্দ: Lärm, herzlich einladen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Two mistakes: a two-way preposition and a reflexive pronoun. The meaning is clear.",
+          "bn": "দুটি ভুল: একটি দ্বিমুখী অব্যয় আর একটি আত্মবাচক সর্বনাম। অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "in unsere Wohnung",
+        "corrected": "in unserer Wohnung",
+        "type": "case",
+        "severity": "error",
+        "explain": {
+          "en": "The party takes place in the flat (where?), so in takes the dative: in unserer Wohnung.",
+          "bn": "পার্টি ফ্ল্যাটের ভেতরে হচ্ছে (কোথায়?), তাই in-এর পরে ডেটিভ: in unserer Wohnung।"
+        }
+      },
+      {
+        "original": "Ich entschuldige mir",
+        "corrected": "Ich entschuldige mich",
+        "type": "pronoun",
+        "severity": "error",
+        "explain": {
+          "en": "sich entschuldigen takes the accusative: ich entschuldige mich.",
+          "bn": "sich entschuldigen-এর সাথে অ্যাকুজেটিভ: ich entschuldige mich।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Frau Hoffmann,\nam Freitagabend feiern wir in unserer Wohnung eine Party. Ich entschuldige mich für den Lärm. Wir möchten Sie herzlich einladen. Kommen Sie ab 20 Uhr!\nMit freundlichen Grüßen\nFamilie Islam",
+    "praise": {
+      "en": "Wir möchten Sie herzlich einladen is correct and polite.",
+      "bn": "Wir möchten Sie herzlich einladen ঠিক ও ভদ্র।"
+    },
+    "summary": {
+      "en": "A complete and polite note. Practise the dative for places after in, and mich with sich entschuldigen.",
+      "bn": "একটি সম্পূর্ণ ও ভদ্র চিরকুট। জায়গা বোঝাতে in-এর পরে ডেটিভ, আর sich entschuldigen-এর সাথে mich অনুশীলন করুন।"
+    },
+    "practice": [
+      "two-way-prepositions",
+      "reflexive-verbs"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 message batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

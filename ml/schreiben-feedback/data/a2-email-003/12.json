@@ -1,0 +1,133 @@
+{
+  "task": {
+    "id": "a2-email-003",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben im Internet eine Jacke bestellt. Die Jacke ist zu klein. Schreiben Sie dem Kundenservice eine E-Mail.",
+      "en": "You ordered a jacket online. It is too small. Write an email to customer service.",
+      "bn": "আপনি অনলাইনে একটি জ্যাকেট অর্ডার করেছিলেন। জ্যাকেটটি ছোট হয়েছে। কাস্টমার সার্ভিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, was Sie bestellt haben.",
+        "en": "Say what you ordered.",
+        "bn": "কী অর্ডার করেছিলেন, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie die Jacke umtauschen können.",
+        "en": "Ask whether you can exchange the jacket.",
+        "bn": "জ্যাকেটটি বদলানো যাবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Hallo,\nich habe bei euch eine Jacke bestellt, Größe M, Farbe grau. Die Bestellnummer ist 55120. Gestern ist sie gekommt. Sie ist leider zu klein. Kann ich sie umtauschen? Bitte schickt mir eine Jacke in Größe L.\nDanke und Grüße\nSakib",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: what you ordered, the problem, and the exchange.",
+          "bn": "তিনটি বিষয়ই আছে: কী অর্ডার করেছেন, সমস্যা, আর বদল।"
+        }
+      },
+      "coherence": {
+        "score": 2,
+        "reason": {
+          "en": "Clear, with useful details, but Hallo is too casual for a company.",
+          "bn": "পরিষ্কার, কাজের তথ্যসহ, কিন্তু কোম্পানির জন্য Hallo বেশি ঘরোয়া।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Bestellnummer, umtauschen.",
+          "bn": "ভালো শব্দ: Bestellnummer, umtauschen।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes: a past participle and two informal forms for a shop.",
+          "bn": "তিনটি ভুল: একটি পাস্ট পার্টিসিপল আর দোকানের জন্য দুটি অনানুষ্ঠানিক রূপ।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Hallo,",
+        "corrected": "Sehr geehrte Damen und Herren,",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "Hallo is too casual for a company or office. The formal greeting is Sehr geehrte Damen und Herren.",
+          "bn": "কোনো প্রতিষ্ঠান বা অফিসের জন্য Hallo বেশি ঘরোয়া। আনুষ্ঠানিক সম্ভাষণ হলো Sehr geehrte Damen und Herren।"
+        }
+      },
+      {
+        "original": "bei euch",
+        "corrected": "bei Ihnen",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "euch is informal. To a company use the polite Ihnen.",
+          "bn": "euch অনানুষ্ঠানিক। প্রতিষ্ঠানকে ভদ্র Ihnen ব্যবহার করুন।"
+        }
+      },
+      {
+        "original": "gekommt",
+        "corrected": "gekommen",
+        "type": "perfect",
+        "severity": "error",
+        "explain": {
+          "en": "kommen is irregular: its past participle is gekommen.",
+          "bn": "kommen অনিয়মিত: এর পাস্ট পার্টিসিপল gekommen।"
+        }
+      },
+      {
+        "original": "Bitte schickt mir",
+        "corrected": "Bitte schicken Sie mir",
+        "type": "register",
+        "severity": "error",
+        "explain": {
+          "en": "schickt is the ihr form. To a company use Sie: Bitte schicken Sie mir …",
+          "bn": "schickt হলো ihr-রূপ। প্রতিষ্ঠানকে Sie ব্যবহার করুন: Bitte schicken Sie mir …"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe bei Ihnen eine Jacke bestellt, Größe M, Farbe grau. Die Bestellnummer ist 55120. Gestern ist sie gekommen. Sie ist leider zu klein. Kann ich sie umtauschen? Bitte schicken Sie mir eine Jacke in Größe L.\nDanke und Grüße\nSakib",
+    "praise": {
+      "en": "Gestern ist sie … is correct: kommen takes sein in the Perfekt.",
+      "bn": "Gestern ist sie … ঠিক আছে: Perfekt-এ kommen-এর সাথে sein।"
+    },
+    "summary": {
+      "en": "A complete email. Write to shops with Sie, and learn gekommen.",
+      "bn": "একটি সম্পূর্ণ ইমেইল। দোকানকে Sie দিয়ে লিখুন, আর gekommen শিখুন।"
+    },
+    "practice": [
+      "perfect-tense",
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

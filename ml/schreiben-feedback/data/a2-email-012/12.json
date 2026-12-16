@@ -1,0 +1,106 @@
+{
+  "task": {
+    "id": "a2-email-012",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Ihr Internet funktioniert seit einer Woche nicht. Schreiben Sie Ihrem Internetanbieter eine E-Mail.",
+      "en": "Your internet hasn't worked for a week. Write an email to your internet provider.",
+      "bn": "এক সপ্তাহ ধরে আপনার ইন্টারনেট কাজ করছে না। আপনার ইন্টারনেট কোম্পানিকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Beschreiben Sie das Problem.",
+        "en": "Describe the problem.",
+        "bn": "সমস্যাটি বর্ণনা করুন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie schon versucht haben.",
+        "en": "Say what you have already tried.",
+        "bn": "এরই মধ্যে কী কী চেষ্টা করেছেন, তা লিখুন।"
+      },
+      {
+        "de": "Bitten Sie um einen Techniker.",
+        "en": "Ask for a technician.",
+        "bn": "একজন টেকনিশিয়ান পাঠাতে বলুন।"
+      },
+      {
+        "de": "Fragen Sie, ob Sie für diese Woche weniger bezahlen.",
+        "en": "Ask whether you will pay less for this week.",
+        "bn": "এই সপ্তাহের জন্য কম টাকা দিতে হবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nmein Internet ist seit einer Woche weg. Ich habe den Router neu gestartet und die Kabel kontrolliert, aber nichts hat geholfen. Bitte schicken Sie einen Techniker zu mir. Ich bezahle jeden Monat 40 Euro, deshalb frage ich: Muss ich für diese Woche auch bezahlen?\nMit freundlichen Grüßen\nRubel Khan",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All four points: the problem, what you tried, a technician, and the payment.",
+          "bn": "চারটি বিষয়ই আছে: সমস্যা, কী চেষ্টা করেছেন, টেকনিশিয়ান, আর টাকা দেওয়া।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear, with deshalb leading to the question.",
+          "bn": "পরিষ্কার, deshalb দিয়ে প্রশ্নে পৌঁছানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: kontrollieren, helfen, deshalb.",
+          "bn": "ভালো শব্দ: kontrollieren, helfen, deshalb।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No grammar mistakes; the note is only about more natural wording.",
+          "bn": "কোনো ব্যাকরণগত ভুল নেই; মন্তব্যটি শুধু আরও স্বাভাবিক শব্দচয়ন নিয়ে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ist seit einer Woche weg",
+        "corrected": "funktioniert seit einer Woche nicht",
+        "type": "word-choice",
+        "severity": "style",
+        "explain": {
+          "en": "Understandable, but weg is spoken German. In a formal email, funktioniert nicht sounds better.",
+          "bn": "বোঝা যায়, কিন্তু weg মুখের ভাষা। আনুষ্ঠানিক ইমেইলে funktioniert nicht বেশি ভালো শোনায়।"
+        }
+      }
+    ],
+    "correctedText": "Sehr geehrte Damen und Herren,\nmein Internet funktioniert seit einer Woche nicht. Ich habe den Router neu gestartet und die Kabel kontrolliert, aber nichts hat geholfen. Bitte schicken Sie einen Techniker zu mir. Ich bezahle jeden Monat 40 Euro, deshalb frage ich: Muss ich für diese Woche auch bezahlen?\nMit freundlichen Grüßen\nRubel Khan",
+    "praise": {
+      "en": "deshalb frage ich is correct: the verb comes right after deshalb.",
+      "bn": "deshalb frage ich ঠিক আছে: deshalb-এর ঠিক পরেই ক্রিয়া।"
+    },
+    "summary": {
+      "en": "A correct and complete email. The only note is a more formal word for the problem.",
+      "bn": "একটি নির্ভুল ও সম্পূর্ণ ইমেইল। মন্তব্য শুধু সমস্যাটির জন্য আরও আনুষ্ঠানিক শব্দ নিয়ে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "task": {
+    "id": "a1-message-010",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie ziehen am Samstag in eine neue Wohnung. Schreiben Sie Ihrem Freund Daniel eine Nachricht.",
+      "en": "You are moving into a new flat on Saturday. Write a message to your friend Daniel.",
+      "bn": "শনিবার আপনি নতুন ফ্ল্যাটে উঠছেন। আপনার বন্ধু ড্যানিয়েলকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, ob er Ihnen hilft.",
+        "en": "Ask whether he will help you.",
+        "bn": "সে আপনাকে সাহায্য করবে কি না, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Schreiben Sie, wann Sie anfangen.",
+        "en": "Say what time you are starting.",
+        "bn": "কখন শুরু করবেন, তা লিখুন।"
+      },
+      {
+        "de": "Schreiben Sie, was es zu essen gibt.",
+        "en": "Say what there will be to eat.",
+        "bn": "খাওয়ার জন্য কী থাকবে, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Daniel,\nich ziehe am Samstag um. Kann ich dir helfen? Wir fangen um 10 Uhr an. Zum Essen gibt es Pizza und Getränke.\nBis Samstag\nMilon",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "Time and food are there; the request for help is turned round, so it is only partly done.",
+          "bn": "সময় আর খাবারের কথা আছে; সাহায্যের অনুরোধটি উল্টে গেছে, তাই বিষয়টি আংশিক।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and friendly.",
+          "bn": "পরিষ্কার ও আন্তরিক।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Zum Essen, Getränke.",
+          "bn": "ভালো শব্দ: Zum Essen, Getränke।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "Kann ich dir helfen? offers help instead of asking for it.",
+          "bn": "Kann ich dir helfen? মানে সাহায্যের প্রস্তাব, সাহায্য চাওয়া নয়।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "Kann ich dir helfen?",
+        "corrected": "Kannst du mir helfen?",
+        "type": "pronoun",
+        "severity": "meaning",
+        "explain": {
+          "en": "Kann ich dir helfen? means 'Can I help you?'. You need Kannst du mir helfen? (Can you help me?).",
+          "bn": "Kann ich dir helfen? মানে 'আমি কি তোমাকে সাহায্য করতে পারি?'। আপনার দরকার Kannst du mir helfen? (তুমি কি আমাকে সাহায্য করতে পারো?)।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Daniel,\nich ziehe am Samstag um. Kannst du mir helfen? Wir fangen um 10 Uhr an. Zum Essen gibt es Pizza und Getränke.\nBis Samstag\nMilon",
+    "praise": {
+      "en": "Wir fangen um 10 Uhr an: separable verb correct.",
+      "bn": "Wir fangen um 10 Uhr an: বিচ্ছেদযোগ্য ক্রিয়া ঠিক।"
+    },
+    "summary": {
+      "en": "Clear and nearly correct, but check who helps whom: ich/mir and du/dir change the meaning completely.",
+      "bn": "পরিষ্কার ও প্রায় নির্ভুল, তবে কে কাকে সাহায্য করছে মিলিয়ে নিন: ich/mir আর du/dir অর্থ পুরো বদলে দেয়।"
+    },
+    "practice": [
+      "personal-pronouns-and-sein"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 2). Needs a teacher check and a native Bengali check."
+  }
+}

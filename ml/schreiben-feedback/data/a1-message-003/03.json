@@ -1,0 +1,123 @@
+{
+  "task": {
+    "id": "a1-message-003",
+    "level": "A1",
+    "kind": "message",
+    "register": "informal",
+    "situation": {
+      "de": "Sie gehen heute einkaufen. Schreiben Sie Ihrem Mitbewohner Lukas eine Nachricht.",
+      "en": "You are going shopping today. Write a message to your flatmate Lukas.",
+      "bn": "আপনি আজ বাজার করতে যাচ্ছেন। আপনার ফ্ল্যাটমেট লুকাসকে একটি মেসেজ লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, wann Sie einkaufen gehen.",
+        "en": "Say when you are going shopping.",
+        "bn": "কখন বাজারে যাচ্ছেন, তা লিখুন।"
+      },
+      {
+        "de": "Fragen Sie, was er braucht.",
+        "en": "Ask what he needs.",
+        "bn": "তার কী লাগবে, জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob er am Abend mit Ihnen kocht.",
+        "en": "Ask whether he will cook with you in the evening.",
+        "bn": "সন্ধ্যায় আপনার সঙ্গে রান্না করবে কি না, জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 20,
+      "max": 40
+    }
+  },
+  "answer": "Hallo Lukas,\nich gehen jetzt zu Lidl. Was du brauchst? Milch, Brot? Heute Abend ich möchte mit dir kochen. Hast du Zeit?\nViele Grüße\nPapia",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: now, what he needs, and cooking tonight.",
+          "bn": "তিনটি বিষয়ই আছে: এখন, তার কী লাগবে, আর আজ রাতে রান্না।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A clear order for a quick message.",
+          "bn": "দ্রুত মেসেজের জন্য পরিষ্কার ক্রম।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Fitting words; the examples Milch, Brot? are helpful.",
+          "bn": "মানানসই শব্দ; Milch, Brot? উদাহরণগুলো কাজের।"
+        }
+      },
+      "accuracy": {
+        "score": 2,
+        "reason": {
+          "en": "Three mistakes, all with the verb. The meaning is still clear.",
+          "bn": "তিনটি ভুল, সবই ক্রিয়া নিয়ে। তবু অর্থ পরিষ্কার।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "ich gehen",
+        "corrected": "ich gehe",
+        "type": "verb-form",
+        "severity": "error",
+        "explain": {
+          "en": "With ich the verb ends in -e: ich gehe. gehen is the form for wir and sie.",
+          "bn": "ich-এর সঙ্গে ক্রিয়ার শেষে -e: ich gehe। gehen হয় wir আর sie-এর সঙ্গে।"
+        }
+      },
+      {
+        "original": "Was du brauchst?",
+        "corrected": "Was brauchst du?",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "In a question with a question word, the verb comes right after it: Was brauchst du?",
+          "bn": "প্রশ্নবোধক শব্দের পরে সঙ্গে সঙ্গে ক্রিয়া বসে: Was brauchst du?"
+        }
+      },
+      {
+        "original": "Heute Abend ich möchte",
+        "corrected": "Heute Abend möchte ich",
+        "type": "verb-position",
+        "severity": "error",
+        "explain": {
+          "en": "Heute Abend is in first place, so the verb möchte comes second.",
+          "bn": "Heute Abend প্রথম স্থানে, তাই ক্রিয়া möchte দ্বিতীয় স্থানে।"
+        }
+      }
+    ],
+    "correctedText": "Hallo Lukas,\nich gehe jetzt zu Lidl. Was brauchst du? Milch, Brot? Heute Abend möchte ich mit dir kochen. Hast du Zeit?\nViele Grüße\nPapia",
+    "praise": {
+      "en": "Hast du Zeit? is a correct and friendly question.",
+      "bn": "Hast du Zeit? একটি সঠিক ও বন্ধুসুলভ প্রশ্ন।"
+    },
+    "summary": {
+      "en": "Your message does its job. The one thing to work on first is the verb: its ending (ich gehe) and its place (second in a statement, after the question word).",
+      "bn": "আপনার মেসেজ তার কাজ করেছে। প্রথমে ক্রিয়া নিয়ে কাজ করুন: এর শেষাংশ (ich gehe) আর এর জায়গা (বিবৃতিতে দ্বিতীয়, প্রশ্নবোধক শব্দের ঠিক পরে)।"
+    },
+    "practice": [
+      "word-order-and-questions",
+      "regular-verbs-present"
+    ]
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A1 batch 1). Needs a teacher check and a native Bengali check."
+  }
+}

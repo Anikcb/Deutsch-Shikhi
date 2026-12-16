@@ -1,0 +1,32 @@
+{
+  "id": "a1-message-002",
+  "level": "A1",
+  "kind": "message",
+  "register": "formal",
+  "situation": {
+    "de": "Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Becker, eine Nachricht.",
+    "en": "You are ill and can't come to your German class tomorrow. Write a message to your teacher, Frau Becker.",
+    "bn": "আপনি অসুস্থ, তাই কাল জার্মান ক্লাসে যেতে পারবেন না। আপনার শিক্ষিকা ফ্রাউ বেকারকে একটি মেসেজ লিখুন।"
+  },
+  "points": [
+    {
+      "de": "Schreiben Sie, dass Sie krank sind.",
+      "en": "Say that you are ill.",
+      "bn": "লিখুন যে আপনি অসুস্থ।"
+    },
+    {
+      "de": "Schreiben Sie, dass Sie morgen nicht kommen.",
+      "en": "Say that you won't come tomorrow.",
+      "bn": "লিখুন যে কাল আসবেন না।"
+    },
+    {
+      "de": "Bitten Sie um die Hausaufgaben.",
+      "en": "Ask for the homework.",
+      "bn": "বাড়ির কাজটি চেয়ে নিন।"
+    }
+  ],
+  "words": {
+    "min": 20,
+    "max": 40
+  }
+}

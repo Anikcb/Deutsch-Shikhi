@@ -1,0 +1,100 @@
+{
+  "task": {
+    "id": "a2-email-013",
+    "level": "A2",
+    "kind": "email",
+    "register": "informal",
+    "situation": {
+      "de": "Ihre Freundin Hanna fragt, welches Fest Sie am liebsten feiern. Schreiben Sie ihr eine E-Mail.",
+      "en": "Your friend Hanna asks which festival you like celebrating most. Write her an email.",
+      "bn": "আপনার বান্ধবী হান্না জানতে চায়, কোন উৎসব পালন করতে আপনার সবচেয়ে ভালো লাগে। তাকে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Schreiben Sie, welches Fest es ist und wann man es feiert.",
+        "en": "Say which festival it is and when it is celebrated.",
+        "bn": "কোন উৎসব আর কখন পালন করা হয়, তা লিখুন।"
+      },
+      {
+        "de": "Beschreiben Sie, was Sie an dem Tag machen.",
+        "en": "Describe what you do on that day.",
+        "bn": "সেদিন কী কী করেন, বর্ণনা দিন।"
+      },
+      {
+        "de": "Schreiben Sie, was Sie an dem Tag am liebsten essen.",
+        "en": "Say what you like eating most on that day.",
+        "bn": "সেদিন কী খেতে সবচেয়ে ভালোবাসেন, তা লিখুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Liebe Hanna,\nmein Lieblingsfest ist Nabanna, das Erntefest in Bangladesch. Man feiert es im November, wenn der neue Reis gepflanzt wird. Im Dorf meiner Großmutter gibt es dann Musik und einen Markt. Am liebsten esse ich an diesem Tag Pitha, kleine Kuchen aus Reismehl.\nLiebe Grüße\nSharmin",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "partly",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 2,
+        "reason": {
+          "en": "What you do and the food are there. But a harvest festival is when rice is harvested, not planted.",
+          "bn": "কী করেন আর খাবার আছে। কিন্তু নবান্ন হলো ধান কাটার উৎসব, রোপণের নয়।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "Clear and well ordered.",
+          "bn": "পরিষ্কার ও সুন্দরভাবে সাজানো।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Good words: Erntefest, Reismehl, Dorf.",
+          "bn": "ভালো শব্দ: Erntefest, Reismehl, Dorf।"
+        }
+      },
+      "accuracy": {
+        "score": 1,
+        "reason": {
+          "en": "The grammar is correct, but one verb says the opposite of the festival.",
+          "bn": "ব্যাকরণ ঠিক আছে, কিন্তু একটি ক্রিয়া উৎসবের উল্টো কথা বলছে।"
+        }
+      }
+    },
+    "corrections": [
+      {
+        "original": "gepflanzt",
+        "corrected": "geerntet",
+        "type": "word-choice",
+        "severity": "meaning",
+        "explain": {
+          "en": "pflanzen means to plant. At Nabanna the new rice is harvested: geerntet, like in Erntefest.",
+          "bn": "pflanzen মানে রোপণ করা। নবান্নে নতুন ধান কাটা হয়: geerntet, ঠিক Erntefest শব্দের মতো।"
+        }
+      }
+    ],
+    "correctedText": "Liebe Hanna,\nmein Lieblingsfest ist Nabanna, das Erntefest in Bangladesch. Man feiert es im November, wenn der neue Reis geerntet wird. Im Dorf meiner Großmutter gibt es dann Musik und einen Markt. Am liebsten esse ich an diesem Tag Pitha, kleine Kuchen aus Reismehl.\nLiebe Grüße\nSharmin",
+    "praise": {
+      "en": "Im Dorf meiner Großmutter uses the genitive correctly.",
+      "bn": "Im Dorf meiner Großmutter-এ জেনিটিভ ঠিকভাবে ব্যবহৃত।"
+    },
+    "summary": {
+      "en": "Correct German, but Ernte (harvest) and pflanzen (plant) are opposites in farming.",
+      "bn": "জার্মান ঠিক আছে, কিন্তু চাষে Ernte (ফসল কাটা) আর pflanzen (রোপণ) উল্টো কাজ।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (round 2, A2 email batch 3). Needs a teacher check and a native Bengali check."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task": {
+    "id": "a2-email-001",
+    "level": "A2",
+    "kind": "email",
+    "register": "formal",
+    "situation": {
+      "de": "Sie haben in der Zeitung eine Anzeige für einen Deutschkurs an der Volkshochschule gelesen. Schreiben Sie eine E-Mail an das Kursbüro.",
+      "en": "You read an advert in the newspaper for a German course at the adult education centre. Write an email to the course office.",
+      "bn": "আপনি পত্রিকায় একটি বয়স্ক শিক্ষাকেন্দ্রের (Volkshochschule) জার্মান কোর্সের বিজ্ঞাপন পড়েছেন। কোর্স অফিসে একটি ইমেইল লিখুন।"
+    },
+    "points": [
+      {
+        "de": "Fragen Sie, wann der Kurs beginnt.",
+        "en": "Ask when the course starts.",
+        "bn": "কোর্স কবে শুরু হবে জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie nach dem Preis.",
+        "en": "Ask about the price.",
+        "bn": "কোর্সের দাম জিজ্ঞেস করুন।"
+      },
+      {
+        "de": "Fragen Sie, ob es auch einen Kurs am Abend gibt.",
+        "en": "Ask whether there is also an evening course.",
+        "bn": "সন্ধ্যায় কোনো কোর্স আছে কি না জিজ্ঞেস করুন।"
+      }
+    ],
+    "words": {
+      "min": 40,
+      "max": 70
+    }
+  },
+  "answer": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige für den Deutschkurs gelesen und interessiere mich sehr dafür. Können Sie mir bitte sagen, wann der nächste Kurs beginnt und wie viel er kostet? Ich arbeite tagsüber, deshalb möchte ich wissen, ob es auch einen Abendkurs gibt.\nVielen Dank im Voraus!\nMit freundlichen Grüßen\nMahbub Alam",
+  "feedback": {
+    "version": 1,
+    "points": [
+      "covered",
+      "covered",
+      "covered"
+    ],
+    "scores": {
+      "task": {
+        "score": 3,
+        "reason": {
+          "en": "All three points: the start, the price and an evening course.",
+          "bn": "তিনটি বিষয়ই আছে: শুরুর সময়, দাম আর সন্ধ্যার কোর্স।"
+        }
+      },
+      "coherence": {
+        "score": 3,
+        "reason": {
+          "en": "A model email: why you write, clear questions, a reason with deshalb, a polite close.",
+          "bn": "একটি আদর্শ ইমেইল: কেন লিখছেন, পরিষ্কার প্রশ্ন, deshalb দিয়ে কারণ, ভদ্র সমাপ্তি।"
+        }
+      },
+      "vocabulary": {
+        "score": 3,
+        "reason": {
+          "en": "Strong A2 words: sich interessieren für, tagsüber, Vielen Dank im Voraus.",
+          "bn": "A2-এর শক্ত শব্দ: sich interessieren für, tagsüber, Vielen Dank im Voraus।"
+        }
+      },
+      "accuracy": {
+        "score": 3,
+        "reason": {
+          "en": "No mistakes.",
+          "bn": "কোনো ভুল নেই।"
+        }
+      }
+    },
+    "corrections": [],
+    "correctedText": "Sehr geehrte Damen und Herren,\nich habe Ihre Anzeige für den Deutschkurs gelesen und interessiere mich sehr dafür. Können Sie mir bitte sagen, wann der nächste Kurs beginnt und wie viel er kostet? Ich arbeite tagsüber, deshalb möchte ich wissen, ob es auch einen Abendkurs gibt.\nVielen Dank im Voraus!\nMit freundlichen Grüßen\nMahbub Alam",
+    "praise": {
+      "en": "Three indirect questions (wann …, wie viel …, ob …), all with the verb at the end.",
+      "bn": "তিনটি পরোক্ষ প্রশ্ন (wann …, wie viel …, ob …), সবগুলোতে ক্রিয়া শেষে।"
+    },
+    "summary": {
+      "en": "An excellent email. Indirect questions like these make your German sound polite and confident.",
+      "bn": "একটি চমৎকার ইমেইল। এ ধরনের পরোক্ষ প্রশ্ন আপনার জার্মানকে ভদ্র ও আত্মবিশ্বাসী করে তোলে।"
+    },
+    "practice": []
+  },
+  "review": {
+    "german": "draft",
+    "bengali": "draft",
+    "notes": "Synthetic answer and feedback written by Claude (A2 email batch 1). Needs a teacher check and a native Bengali check."
+  }
+}
