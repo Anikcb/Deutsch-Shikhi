@@ -26,3 +26,5 @@ exports/
 /.claude/
 /docs/
 /.github/
+/tools/
+.vscode/

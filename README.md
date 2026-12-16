@@ -189,7 +189,6 @@ are only basic shells so far.
 | [`src/`](src) | The .NET services, the gateway and the Aspire setup |
 | [`content-samples/`](content-samples) | Words and lessons as JSON files, with schemas |
 | [`ml/schreiben-feedback/`](ml/schreiben-feedback) | Writing tasks, training data and the feedback model |
-| [`tools/vocab-scraper/`](tools/vocab-scraper) | Builds the word lists with help from Wiktionary |
 
 <details>
 <summary><b>For developers: tests and conventions</b></summary>
