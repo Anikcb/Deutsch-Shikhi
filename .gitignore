@@ -21,3 +21,8 @@ Thumbs.db
 
 # Generated downloads
 exports/
+
+# Kept on this machine only
+/.claude/
+/docs/
+/.github/
