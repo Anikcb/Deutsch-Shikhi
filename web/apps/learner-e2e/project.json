@@ -1,0 +1,9 @@
+{
+  "name": "learner-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/learner-e2e/src",
+  "tags": ["scope:learner", "type:e2e"],
+  "implicitDependencies": ["learner"],
+  "targets": {}
+}

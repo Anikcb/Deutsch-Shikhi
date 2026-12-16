@@ -30,7 +30,18 @@ var content = AddService<Projects.DeutschShikhi_Content_Api>(ServiceNames.Conten
     .WithReference(redis).WaitFor(redis)
     .WithEnvironment("Content__SeedDirectory", Path.Combine(contentSamples, "vocabulary"))
     .WithEnvironment("Content__LessonsDirectory", contentSamples);
-var assessment = AddService<Projects.DeutschShikhi_Assessment_Api>(ServiceNames.Assessment);
+// Schreiben feedback: the fine-tuned model runs on this Mac with MLX (ml/schreiben-feedback/local_model.py).
+// It needs `pip install -r requirements-mlx.txt` and `python local_model.py prepare` once; without it,
+// answers are still accepted but end as "failed" until the model is there.
+var schreibenDirectory = Path.GetFullPath(Path.Combine(builder.AppHostDirectory, "../../../ml/schreiben-feedback"));
+var schreibenModel = builder.AddExecutable(
+        "schreiben-model", Path.Combine(schreibenDirectory, ".venv/bin/python"), schreibenDirectory, "local_model.py", "serve")
+    .WithHttpEndpoint(env: "PORT")
+    .WithHttpHealthCheck("/health");
+var assessment = AddService<Projects.DeutschShikhi_Assessment_Api>(ServiceNames.Assessment)
+    .WithReference(identity)
+    .WithEnvironment("Schreiben__TasksDirectory", Path.Combine(schreibenDirectory, "tasks"))
+    .WithEnvironment("Schreiben__ModelAddress", schreibenModel.GetEndpoint("http"));
 // Learning validates access tokens with Identity's public keys, found through service discovery.
 var learning = AddService<Projects.DeutschShikhi_Learning_Api>(ServiceNames.Learning)
     .WithReference(identity);

@@ -8,8 +8,8 @@
 // Dark ("Abend") is the default. Light ("Morgen") is warm paper with the
 // same ink and a deeper amber. The theme follows the device until the
 // learner picks one with the toggle, which sets data-theme on <html>.
-// The departure board and other dark panels keep their night palette in
-// both themes.
+// The departure board and the other board-style panels follow the theme
+// too; only the split flaps stay dark with amber letters, like real ones.
 // ---------------------------------------------------------------
 :root {
   --bg: #0f0f0c;
@@ -41,6 +41,9 @@
   --board-text: #ede8dc;
   --board-dim: #a39e91;
   --board-ok: #9cc9a4;
+  --flap-bg: #090907;
+  --flap-fg: #e9b44c;
+  --flap-edge: #1f1e19;
 
   --shadow: none;
   --shadow-lg: none;
@@ -76,6 +79,17 @@
   --der: #2453b0;
   --die: #b3303a;
   --das: #1d7449;
+
+  --board: #ede6d8;
+  --board-2: #ede6d8;
+  --board-line: #d8d0bf;
+  --board-fg: #9a5f08;
+  --board-text: #1c1a15;
+  --board-dim: #625d51;
+  --board-ok: #2c7343;
+  --flap-bg: #1c1a15;
+  --flap-fg: #f0c25e;
+  --flap-edge: #1c1a15;
   color-scheme: light;
 }
 

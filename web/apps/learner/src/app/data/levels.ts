@@ -15,6 +15,8 @@ export interface Level {
   hasLessons?: boolean;
   /** True when the level has reading lessons (a level may have them before grammar and listening). */
   hasReading?: boolean;
+  /** True when the level has Schreiben tasks with AI feedback. */
+  hasWriting?: boolean;
 }
 
 /** CEFR levels in learning order. */
@@ -29,6 +31,7 @@ export const LEVELS: readonly Level[] = [
     topics: ['Greetings', 'Family', 'Numbers', 'At home'],
     hasVocabulary: true,
     hasLessons: true,
+    hasWriting: true,
   },
   {
     code: 'A2',
@@ -40,6 +43,7 @@ export const LEVELS: readonly Level[] = [
     topics: ['Shopping', 'Travel', 'Work', 'Health'],
     hasVocabulary: true,
     hasLessons: true,
+    hasWriting: true,
   },
   {
     code: 'B1',

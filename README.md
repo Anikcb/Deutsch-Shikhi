@@ -74,6 +74,17 @@ must be running.
 cd web && npx nx run-many -t lint test build
 ```
 
+End-to-end tests drive the learner app in a real browser (desktop and phone sizes).
+They start the dev server themselves with the backend switched off, so the app runs on
+its bundled words and lessons and no containers are needed:
+
+```bash
+cd web && npx playwright install chromium   # once
+cd web && npm run e2e
+```
+
+Set `BASE_URL` to test an app that is already running (e.g. under Aspire) instead.
+
 ## Conventions
 
 - Service endpoints live under `/api/{service}/…`; `GET /api/{service}/info` reports name and version

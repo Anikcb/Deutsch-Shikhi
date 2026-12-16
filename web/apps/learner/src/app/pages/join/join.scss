@@ -18,12 +18,14 @@
   background: var(--board);
 }
 
+// A printed ticket: the same ink and paper in both themes.
 .pass {
+  --ink: #1c1a15;
   width: min(100%, 440px);
   overflow: hidden;
   border-radius: 22px;
-  background: var(--board-fg);
-  color: var(--board);
+  background: #e9b44c;
+  color: var(--ink);
   box-shadow: var(--shadow-lg);
   transform: rotate(-3deg);
 }
@@ -96,9 +98,9 @@ dd {
   height: 34px;
   background: repeating-linear-gradient(
     90deg,
-    var(--board) 0 2px,
+    var(--ink) 0 2px,
     transparent 2px 4px,
-    var(--board) 4px 7px,
+    var(--ink) 4px 7px,
     transparent 7px 9px
   );
 }

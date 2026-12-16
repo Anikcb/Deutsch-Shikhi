@@ -7,6 +7,7 @@
     "start:admin": "nx serve admin --port=${PORT:-4300} --host=127.0.0.1",
     "build": "nx run-many -t build",
     "test": "nx run-many -t test",
+    "e2e": "nx e2e learner-e2e",
     "lint": "nx run-many -t lint",
     "format": "nx format:write"
   },

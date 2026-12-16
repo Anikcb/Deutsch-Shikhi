@@ -28,6 +28,9 @@ export const serverRoutes: ServerRoute[] = [
   { path: 'levels/:code/reading/:slug', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening/:slug', renderMode: RenderMode.Client },
+  // Writing tasks come from the Assessment API; answers and feedback need the signed-in learner.
+  { path: 'levels/:code/writing', renderMode: RenderMode.Client },
+  { path: 'levels/:code/writing/:taskId', renderMode: RenderMode.Client },
   { path: 'dashboard', renderMode: RenderMode.Client },
   // Stamps come from progress kept on the device.
   { path: 'passport', renderMode: RenderMode.Client },

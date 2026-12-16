@@ -77,8 +77,11 @@ export class DepartureBoard {
           this.english.set(en);
           return;
         }
+        // The meaning changes once the last flap has settled on its letter.
+        let settled = 0;
         target.forEach((letter, i) => {
           const spins = 3 + (i % 4);
+          settled = Math.max(settled, i * 35 + spins * 70);
           for (let n = 0; n <= spins; n++) {
             timeouts.push(
               setTimeout(
@@ -108,7 +111,7 @@ export class DepartureBoard {
           setTimeout(() => {
             this.meaning.set(bn);
             this.english.set(en);
-          }, 650),
+          }, settled + 90),
         );
       };
 

@@ -41,9 +41,9 @@
   width: clamp(20px, 3.1vw, 34px);
   height: clamp(32px, 4.6vw, 50px);
   border-radius: 5px;
-  background: #090907;
-  box-shadow: inset 0 0 0 1px #1f1e19;
-  color: var(--board-fg);
+  background: var(--flap-bg);
+  box-shadow: inset 0 0 0 1px var(--flap-edge);
+  color: var(--flap-fg);
   font-family: var(--f-board);
   font-weight: 700;
   font-size: clamp(20px, 3vw, 32px);

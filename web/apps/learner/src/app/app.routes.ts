@@ -135,6 +135,18 @@ export const appRoutes: Route[] = [
             (m) => m.ListeningLessonPage,
           ),
       },
+      {
+        path: 'levels/:code/writing',
+        title: (route) => site(`${code(route)} Writing`),
+        loadComponent: () =>
+          import('./pages/writing/writing-list').then((m) => m.WritingListPage),
+      },
+      {
+        path: 'levels/:code/writing/:taskId',
+        title: (route) => site(`${code(route)} Writing`),
+        loadComponent: () =>
+          import('./pages/writing/writing-task').then((m) => m.WritingTaskPage),
+      },
       ...SECTIONS.filter((s) => s.comingSoon).map(comingSoon),
       {
         path: 'exams',

@@ -5,6 +5,7 @@ export type SectionId =
   | 'grammar'
   | 'reading'
   | 'listening'
+  | 'writing'
   | 'tutorials'
   | 'tests';
 
@@ -73,6 +74,19 @@ export const SECTIONS: readonly Section[] = [
       'Short dialogues at this level',
       'Transcript in German, help in Bengali',
       'Questions after each recording',
+    ],
+  },
+  {
+    id: 'writing',
+    title: 'Writing',
+    titleBn: 'লেখা',
+    icon: 'tag',
+    summary:
+      'Schreiben practice: write a message or email for a real situation and get feedback in Bengali and English.',
+    features: [
+      'Tasks in the exam format',
+      'Corrections with the grammar rule',
+      'AI feedback in under a minute',
     ],
   },
   {

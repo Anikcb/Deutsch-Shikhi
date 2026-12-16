@@ -37,6 +37,7 @@ export class LevelPage {
     if (section.id === 'vocabulary') return !!level?.hasVocabulary;
     if (section.id === 'reading')
       return !!(level?.hasLessons || level?.hasReading);
+    if (section.id === 'writing') return !!level?.hasWriting;
     if (section.id === 'grammar' || section.id === 'listening')
       return !!level?.hasLessons;
     return false;

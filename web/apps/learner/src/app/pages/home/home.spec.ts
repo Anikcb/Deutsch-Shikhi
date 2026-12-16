@@ -78,7 +78,7 @@ describe('Home', () => {
     ]);
   });
 
-  it('lists all six parts of a level, reading included', async () => {
+  it('lists all seven parts of a level, reading and writing included', async () => {
     const { el } = await createHome();
     const parts = Array.from(el.querySelectorAll('a.part')).map((a) =>
       a.getAttribute('href'),
@@ -89,6 +89,7 @@ describe('Home', () => {
       '/levels/A1/grammar',
       '/levels/A1/reading',
       '/levels/A1/listening',
+      '/levels/A1/writing',
       '/levels/A1/tutorials',
       '/levels/A1/tests',
     ]);
