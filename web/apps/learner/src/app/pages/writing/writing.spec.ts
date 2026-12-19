@@ -89,7 +89,12 @@ const submission = (over: Partial<Submission> = {}): Submission => ({
 
 const USER: UserProfile = { id: 'u1', email: 'r@example.test', displayName: 'Rahim' } as UserProfile;
 
+const currentUser = signal<UserProfile | null>(null);
+const logouts = signal(0);
+
 function setUp(user: UserProfile | null) {
+  currentUser.set(user);
+  logouts.set(0);
   TestBed.configureTestingModule({
     providers: [
       provideRouter(
@@ -101,7 +106,7 @@ function setUp(user: UserProfile | null) {
       ),
       provideHttpClient(),
       provideHttpClientTesting(),
-      { provide: AuthService, useValue: { user: signal(user) } },
+      { provide: AuthService, useValue: { user: currentUser, logouts } },
     ],
   });
   return TestBed.inject(HttpTestingController);
@@ -266,6 +271,31 @@ describe('WritingTaskPage', () => {
     expect(el.querySelectorAll('.score')).toHaveLength(1);
     expect(el.querySelector('.praise')?.textContent).toContain('Good greeting.');
     expect(el.querySelector('.corrected')?.textContent).toContain('Hallo Mia');
+  });
+
+  it('clears the text and its feedback when the learner logs out', async () => {
+    const { el, harness } = await open(USER, [submission({ status: 'ready', feedback: FEEDBACK })]);
+    expect(el.querySelector('.correction')).not.toBeNull();
+
+    logouts.set(1);
+    currentUser.set(null);
+    harness.detectChanges();
+    await harness.fixture.whenStable();
+
+    expect((el.querySelector('textarea') as HTMLTextAreaElement).value).toBe('');
+    expect(el.querySelector('.ai-warning')).toBeNull();
+    expect(el.querySelector('.correction')).toBeNull();
+  });
+
+  it('keeps the text when the session only expired', async () => {
+    const { el, harness } = await open(USER);
+    type(el, 'Mein Entwurf');
+
+    currentUser.set(null);
+    harness.detectChanges();
+    await harness.fixture.whenStable();
+
+    expect((el.querySelector('textarea') as HTMLTextAreaElement).value).toBe('Mein Entwurf');
   });
 
   it('lets the learner send again when no feedback could be made', async () => {

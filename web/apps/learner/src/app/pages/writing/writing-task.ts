@@ -11,6 +11,7 @@ import {
   untracked,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { Subject, takeUntil } from 'rxjs';
 import { AuthService, problemMessage } from '@deutsch-shikhi/shared/api';
 import { findLevel } from '../../data/levels';
 import {
@@ -399,7 +400,8 @@ export class WritingTaskPage {
   readonly taskId = input<string>();
 
   private readonly api = inject(SchreibenApi);
-  protected readonly user = inject(AuthService).user;
+  private readonly auth = inject(AuthService);
+  protected readonly user = this.auth.user;
   protected readonly maxLength = 2000;
 
   protected readonly level = computed(() => findLevel(this.code()));
@@ -449,9 +451,20 @@ export class WritingTaskPage {
 
   private timer: ReturnType<typeof setTimeout> | undefined;
   private loadedFor: string | null = null;
+  /** Fires on log-out: answers still on their way belong to the learner who left. */
+  private readonly left = new Subject<void>();
 
   constructor() {
     inject(DestroyRef).onDestroy(() => clearTimeout(this.timer));
+
+    // After a log-out the next person at this device must not see the text or its feedback.
+    let seen = this.auth.logouts();
+    effect(() => {
+      const logouts = this.auth.logouts();
+      if (logouts === seen) return;
+      seen = logouts;
+      untracked(() => this.clear());
+    });
 
     // Once signed in (the session may be restored after the page opens), show the last answer to this task.
     effect(() => {
@@ -462,7 +475,7 @@ export class WritingTaskPage {
       if (this.loadedFor === key) return;
       this.loadedFor = key;
       untracked(() =>
-        this.api.forTask(taskId).subscribe({
+        this.api.forTask(taskId).pipe(takeUntil(this.left)).subscribe({
           next: (list) => {
             const last = list[0];
             if (!last || this.current()) return;
@@ -476,12 +489,22 @@ export class WritingTaskPage {
     });
   }
 
+  private clear(): void {
+    clearTimeout(this.timer);
+    this.left.next();
+    this.loadedFor = null;
+    this.answer.set('');
+    this.current.set(null);
+    this.sending.set(false);
+    this.error.set(null);
+  }
+
   protected send(): void {
     const taskId = this.taskId();
     if (!taskId || !this.canSend()) return;
     this.sending.set(true);
     this.error.set(null);
-    this.api.submit(taskId, this.answer().trim()).subscribe({
+    this.api.submit(taskId, this.answer().trim()).pipe(takeUntil(this.left)).subscribe({
       next: (submission) => {
         this.sending.set(false);
         this.current.set(submission);
@@ -518,7 +541,7 @@ export class WritingTaskPage {
   private poll(id: string): void {
     clearTimeout(this.timer);
     this.timer = setTimeout(() => {
-      this.api.get(id).subscribe({
+      this.api.get(id).pipe(takeUntil(this.left)).subscribe({
         next: (submission) => {
           this.current.set(submission);
           if (isWaiting(submission)) this.poll(id);

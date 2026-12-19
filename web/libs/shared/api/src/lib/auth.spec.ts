@@ -76,6 +76,7 @@ describe('AuthService', () => {
 
     expect(await result).toBe(false);
     expect(auth.status()).toBe('signed-out');
+    expect(auth.logouts()).toBe(0);
   });
 
   it('keeps the learner signed in when a refresh fails because the server is busy', async () => {
@@ -120,8 +121,10 @@ describe('AuthService', () => {
     auth.logout().subscribe();
     const logout = http.expectOne(`${AUTH_URL}/logout`);
     expect(logout.request.headers.has('Authorization')).toBe(false);
+    expect(auth.logouts()).toBe(0);
     logout.flush(null);
     expect(auth.status()).toBe('signed-out');
+    expect(auth.logouts()).toBe(1);
   });
 
   it('refreshes once on 401 and repeats the call with the new token', async () => {

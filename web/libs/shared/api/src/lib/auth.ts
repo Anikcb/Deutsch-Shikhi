@@ -103,6 +103,9 @@ export class AuthService {
   private readonly failed = signal(false);
   private refreshing: Observable<boolean> | null = null;
 
+  /** Counts log-outs the learner asked for (an expired session is not one), so pages can clear private text. */
+  readonly logouts = signal(0);
+
   readonly user = computed(() => this.session()?.user ?? null);
   readonly status = computed<AuthStatus>(() =>
     this.session()
@@ -158,7 +161,10 @@ export class AuthService {
     return this.http.post<void>(`${AUTH_URL}/logout`, null).pipe(
       catchError(() => of(undefined)),
       map(() => undefined),
-      finalize(() => this.end()),
+      finalize(() => {
+        this.end();
+        this.logouts.update((n) => n + 1);
+      }),
     );
   }
 
