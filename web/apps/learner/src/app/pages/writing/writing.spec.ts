@@ -298,6 +298,24 @@ describe('WritingTaskPage', () => {
     expect((el.querySelector('textarea') as HTMLTextAreaElement).value).toBe('Mein Entwurf');
   });
 
+  it('does not replace what the learner is typing when the last answer loads late', async () => {
+    const http = setUp(USER);
+    const harness = await RouterTestingHarness.create();
+    await harness.navigateByUrl('/levels/A1/writing/a1-message-004', WritingTaskPage);
+    http.expectOne(taskUrl('a1-message-004')).flush(TASK);
+    harness.detectChanges();
+    await harness.fixture.whenStable();
+    const el = harness.routeNativeElement as HTMLElement;
+    type(el, 'Mein neuer Entwurf');
+
+    http
+      .expectOne(`${SUBMISSIONS_URL}?taskId=a1-message-004`)
+      .flush([submission({ status: 'ready', feedback: FEEDBACK })]);
+    harness.detectChanges();
+
+    expect((el.querySelector('textarea') as HTMLTextAreaElement).value).toBe('Mein neuer Entwurf');
+  });
+
   it('lets the learner send again when no feedback could be made', async () => {
     const { el } = await open(USER, [submission({ status: 'failed' })]);
 

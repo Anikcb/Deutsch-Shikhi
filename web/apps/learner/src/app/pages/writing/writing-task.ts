@@ -480,7 +480,8 @@ export class WritingTaskPage {
             const last = list[0];
             if (!last || this.current()) return;
             this.current.set(last);
-            this.answer.set(last.answer);
+            // It may load after the learner has started to type: their new text stays.
+            if (!this.answer()) this.answer.set(last.answer);
             if (isWaiting(last)) this.poll(last.id);
           },
           error: () => undefined, // The page still works without the history.
