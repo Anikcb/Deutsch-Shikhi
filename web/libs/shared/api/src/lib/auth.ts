@@ -18,7 +18,10 @@ import { isPlatformBrowser } from '@angular/common';
 import {
   Observable,
   catchError,
+  defer,
   finalize,
+  firstValueFrom,
+  from,
   map,
   of,
   shareReplay,
@@ -74,6 +77,20 @@ const isRejected = (error: unknown) =>
   (error.status === 401 || error.status === 403);
 
 /**
+ * Runs the request while no other tab of this browser runs one: the next tab then sends the
+ * cookie this one received. Browsers without Web Locks just send it.
+ */
+function oneTabAtATime<T>(send: () => Observable<T>): Observable<T> {
+  return defer(() =>
+    typeof navigator !== 'undefined' && navigator.locks
+      ? from(
+          navigator.locks.request('ds-refresh', () => firstValueFrom(send())),
+        )
+      : send(),
+  );
+}
+
+/**
  * The signed-in learner. The access token lives only in memory (never localStorage, where
  * any injected script could read it); the refresh token is an HttpOnly cookie the browser
  * sends to /api/identity/auth by itself, so a page reload signs back in through refresh().
@@ -116,23 +133,24 @@ export class AuthService {
   /**
    * Swaps the refresh cookie for a new access token. Calls made while one is in flight share
    * it: the server accepts each refresh token once, so two parallel refreshes would end the session.
+   * Other tabs share the cookie too, so they take turns.
    */
   refresh(): Observable<boolean> {
-    this.refreshing ??= this.http
-      .post<AuthResponse>(`${AUTH_URL}/refresh`, null)
-      .pipe(
-        map((response) => {
-          this.start(response);
-          return true;
-        }),
-        catchError((error: unknown) => {
-          if (isRejected(error)) this.end();
-          else this.failed.set(true);
-          return of(false);
-        }),
-        finalize(() => (this.refreshing = null)),
-        shareReplay(1),
-      );
+    this.refreshing ??= oneTabAtATime(() =>
+      this.http.post<AuthResponse>(`${AUTH_URL}/refresh`, null),
+    ).pipe(
+      map((response) => {
+        this.start(response);
+        return true;
+      }),
+      catchError((error: unknown) => {
+        if (isRejected(error)) this.end();
+        else this.failed.set(true);
+        return of(false);
+      }),
+      finalize(() => (this.refreshing = null)),
+      shareReplay(1),
+    );
     return this.refreshing;
   }
 

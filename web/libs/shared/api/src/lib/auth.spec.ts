@@ -147,6 +147,31 @@ describe('AuthService', () => {
 
     expect(await Promise.all([first, second])).toEqual([true, true]);
   });
+
+  it('waits for a refresh in another tab, so each tab sends the newest cookie', async () => {
+    let otherTabDone = () => undefined as void;
+    const otherTab = new Promise<void>((done) => (otherTabDone = done));
+    const request = vi.fn(async (_name: string, work: () => Promise<unknown>) => {
+      await otherTab;
+      return work();
+    });
+    vi.stubGlobal('navigator', { locks: { request } });
+    try {
+      const result = firstValueFrom(auth.refresh());
+      await Promise.resolve();
+      http.expectNone(`${AUTH_URL}/refresh`);
+
+      otherTabDone();
+      await vi.waitFor(() =>
+        http.expectOne(`${AUTH_URL}/refresh`).flush(session('t')),
+      );
+
+      expect(await result).toBe(true);
+      expect(request).toHaveBeenCalledWith('ds-refresh', expect.any(Function));
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
 });
 
 describe('problemMessage', () => {
