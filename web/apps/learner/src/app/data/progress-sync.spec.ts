@@ -3,11 +3,11 @@ import {
   HttpTestingController,
   provideHttpClientTesting,
 } from '@angular/common/http/testing';
-import { signal } from '@angular/core';
+import { computed, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { AuthService, UserProfile } from '@deutsch-shikhi/shared/api';
-import { CardDto, ProgressSync, isNewer } from './progress-sync';
-import { ReviewStore } from './review-store';
+import { AuthService, AuthStatus, UserProfile } from '@deutsch-shikhi/shared/api';
+import { CardDto, ProgressSync } from './progress-sync';
+import { ReviewStore, isNewer } from './review-store';
 import { VocabularyEntry } from './vocabulary';
 
 const DAY = 86_400_000;
@@ -25,15 +25,18 @@ describe('ProgressSync', () => {
   let http: HttpTestingController;
   let store: ReviewStore;
   const signedIn = signal<UserProfile | null>(null);
+  const withoutUser = signal<AuthStatus>('signed-out');
+  const status = computed<AuthStatus>(() => (signedIn() ? 'signed-in' : withoutUser()));
 
   beforeEach(() => {
     localStorage.clear();
     signedIn.set(null);
+    withoutUser.set('signed-out');
     TestBed.configureTestingModule({
       providers: [
         provideHttpClient(),
         provideHttpClientTesting(),
-        { provide: AuthService, useValue: { user: signedIn } },
+        { provide: AuthService, useValue: { user: signedIn, status } },
       ],
     });
     http = TestBed.inject(HttpTestingController);
@@ -96,6 +99,93 @@ describe('ProgressSync', () => {
     await vi.waitFor(() => expect(sync.status()).toBe('offline'));
 
     expect(store.states()['A1:noun:Haus'].reps).toBe(1);
+  });
+
+  describe('on a shared device', () => {
+    const second = { id: 'u2', displayName: 'Karim' } as UserProfile;
+    const haus = { 'A1:noun:Haus': { due: 1000, interval: 1, reps: 1 } };
+
+    async function firstLearnerReviewsAndLogsOut(): Promise<ProgressSync> {
+      const sync = await signIn();
+      http.expectOne('/api/learning/progress').flush([]);
+      await vi.waitFor(() => expect(sync.status()).toBe('synced'));
+      store.replace(haus);
+      signedIn.set(null);
+      TestBed.tick();
+      return sync;
+    }
+
+    it("hides a learner's cards after logout and never gives them to the next account", async () => {
+      const sync = await firstLearnerReviewsAndLogsOut();
+      expect(store.states()).toEqual({});
+
+      signedIn.set(second);
+      TestBed.tick();
+      http.expectOne('/api/learning/progress').flush([]);
+      await vi.waitFor(() => expect(sync.status()).toBe('synced'));
+
+      http.expectNone('/api/learning/progress/import');
+      expect(store.states()).toEqual({});
+    });
+
+    it('uploads reviews the first learner could not send, when they log in again', async () => {
+      const sync = await firstLearnerReviewsAndLogsOut();
+
+      signedIn.set(user);
+      TestBed.tick();
+      expect(store.states()).toEqual(haus);
+      http.expectOne('/api/learning/progress').flush([]);
+      await Promise.resolve();
+      http.expectOne('/api/learning/progress/import').flush({ added: 1, updated: 0, kept: 0 });
+      await vi.waitFor(() => expect(sync.status()).toBe('synced'));
+    });
+
+    it('moves reviews made without an account to the one that logs in, once', async () => {
+      store.replace(haus);
+      const sync = await signIn();
+      http.expectOne('/api/learning/progress').flush([]);
+      await Promise.resolve();
+      http.expectOne('/api/learning/progress/import').flush({ added: 1, updated: 0, kept: 0 });
+      await vi.waitFor(() => expect(sync.status()).toBe('synced'));
+
+      signedIn.set(null);
+      TestBed.tick();
+
+      expect(store.states()).toEqual({});
+    });
+
+    it('ignores answers that arrive after the learner has logged out', async () => {
+      const sync = await signIn();
+      const progress = http.expectOne('/api/learning/progress');
+      sync.record({ level: 'A1', word: 'Haus', partOfSpeech: 'noun' } as VocabularyEntry, 'good', {
+        due: DAY,
+        interval: 1,
+        reps: 1,
+      });
+      const review = http.expectOne('/api/learning/reviews');
+      signedIn.set(null);
+      TestBed.tick();
+
+      progress.flush([card('Tisch', 3)]);
+      review.flush(card('Haus', 7));
+      await new Promise((done) => setTimeout(done));
+
+      expect(store.states()).toEqual({});
+      expect(sync.status()).toBe('local');
+    });
+
+    it("still shows a learner's own cards while the account server is unreachable", async () => {
+      const sync = await signIn();
+      http.expectOne('/api/learning/progress').flush([]);
+      await vi.waitFor(() => expect(sync.status()).toBe('synced'));
+      store.replace(haus);
+
+      withoutUser.set('unreachable');
+      signedIn.set(null);
+      TestBed.tick();
+
+      expect(store.states()).toEqual(haus);
+    });
   });
 
   it('does nothing while signed out', () => {

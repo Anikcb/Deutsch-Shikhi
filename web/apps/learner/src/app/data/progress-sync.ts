@@ -10,7 +10,7 @@ import {
 import { isPlatformBrowser } from '@angular/common';
 import { firstValueFrom } from 'rxjs';
 import { AuthService } from '@deutsch-shikhi/shared/api';
-import { ReviewStore, cardKey, parseCardKey } from './review-store';
+import { ReviewStore, cardKey, isNewer, parseCardKey } from './review-store';
 import { CardState, Grade } from './srs';
 import { VocabularyEntry } from './vocabulary';
 
@@ -26,11 +26,6 @@ export interface CardDto {
 }
 
 export type SyncStatus = 'local' | 'syncing' | 'synced' | 'offline';
-
-/** The state with more reviews wins; with equal reviews, the one due later (the newer schedule). */
-export function isNewer(a: CardState, b: CardState): boolean {
-  return a.reps > b.reps || (a.reps === b.reps && a.due > b.due);
-}
 
 /**
  * Keeps review progress in step with the learner's account. Scheduling stays in the browser,
@@ -51,12 +46,16 @@ export class ProgressSync {
     if (!isPlatformBrowser(inject(PLATFORM_ID))) return;
     effect(() => {
       const user = this.auth.user();
+      const status = this.auth.status();
       untracked(() => {
         if (!user) {
           this.syncedUser = null;
           this.status.set('local');
+          // Only once the server has said so: while it is unreachable the learner keeps their cards.
+          if (status === 'signed-out') this.store.use(null);
         } else if (this.syncedUser !== user.id) {
           this.syncedUser = user.id;
+          this.store.use(user.id);
           void this.sync();
         }
       });
@@ -65,11 +64,13 @@ export class ProgressSync {
 
   /** Merges the account's progress with this device's and uploads what the account lacks. */
   async sync(): Promise<void> {
+    const user = this.syncedUser;
     this.status.set('syncing');
     try {
       const remote = await firstValueFrom(
         this.http.get<CardDto[]>(`${LEARNING_URL}/progress`),
       );
+      if (this.syncedUser !== user) return;
       const merged: Record<string, CardState> = {};
       for (const card of remote) merged[cardKey(card)] = card.state;
 
@@ -88,8 +89,9 @@ export class ProgressSync {
           this.http.post(`${LEARNING_URL}/progress/import`, { cards: upload }),
         );
       }
-      this.status.set('synced');
+      if (this.syncedUser === user) this.status.set('synced');
     } catch {
+      if (this.syncedUser !== user) return;
       // Progress stays on this device; the next sign-in or page load tries again.
       this.status.set('offline');
     }
@@ -97,7 +99,9 @@ export class ProgressSync {
 
   /** Sends one review to the account. If it fails, the next sync uploads it. */
   record(entry: VocabularyEntry, grade: Grade, state: CardState): void {
-    if (!this.auth.user()) return;
+    const user = this.auth.user()?.id;
+    if (!user) return;
+    const sameLearner = () => this.auth.user()?.id === user;
     this.http
       .post<CardDto>(`${LEARNING_URL}/reviews`, {
         level: entry.level,
@@ -109,11 +113,14 @@ export class ProgressSync {
       })
       .subscribe({
         next: (card) => {
+          if (!sameLearner()) return;
           // Another device was further along: take the account's state.
           if (isNewer(card.state, state)) this.store.set(cardKey(card), card.state);
           this.status.set('synced');
         },
-        error: () => this.status.set('offline'),
+        error: () => {
+          if (sameLearner()) this.status.set('offline');
+        },
       });
   }
 }
