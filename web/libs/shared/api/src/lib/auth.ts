@@ -59,8 +59,19 @@ export interface LoginRequest {
   password: string;
 }
 
-/** "unknown" until the first refresh attempt has answered. */
-export type AuthStatus = 'unknown' | 'signed-in' | 'signed-out';
+/**
+ * "unknown" until the first refresh attempt has answered; "unreachable" when it could not be
+ * answered (server down or too busy), so nobody knows yet whether the learner is signed in.
+ */
+export type AuthStatus = 'unknown' | 'unreachable' | 'signed-in' | 'signed-out';
+
+/** Waits between tries to restore the session while the server is unreachable; the last one repeats. */
+const RESTORE_RETRY_MS = [5_000, 15_000, 30_000, 60_000];
+
+/** Only the server saying so ends a session; a network error, 429 or 5xx says nothing about it. */
+const isRejected = (error: unknown) =>
+  error instanceof HttpErrorResponse &&
+  (error.status === 401 || error.status === 403);
 
 /**
  * The signed-in learner. The access token lives only in memory (never localStorage, where
@@ -72,11 +83,18 @@ export class AuthService {
   private readonly http = inject(HttpClient);
   private readonly session = signal<AuthResponse | null>(null);
   private readonly checked = signal(false);
+  private readonly failed = signal(false);
   private refreshing: Observable<boolean> | null = null;
 
   readonly user = computed(() => this.session()?.user ?? null);
   readonly status = computed<AuthStatus>(() =>
-    this.session() ? 'signed-in' : this.checked() ? 'signed-out' : 'unknown',
+    this.session()
+      ? 'signed-in'
+      : this.checked()
+        ? 'signed-out'
+        : this.failed()
+          ? 'unreachable'
+          : 'unknown',
   );
 
   accessToken(): string | null {
@@ -107,8 +125,9 @@ export class AuthService {
           this.start(response);
           return true;
         }),
-        catchError(() => {
-          this.end();
+        catchError((error: unknown) => {
+          if (isRejected(error)) this.end();
+          else this.failed.set(true);
           return of(false);
         }),
         finalize(() => (this.refreshing = null)),
@@ -125,11 +144,18 @@ export class AuthService {
     );
   }
 
-  /** Signs back in after a page load if the refresh cookie is still valid. */
-  restore(): void {
-    if (this.status() === 'unknown') {
-      this.refresh().subscribe();
-    }
+  /**
+   * Signs back in after a page load if the refresh cookie is still valid. While the server is
+   * unreachable it keeps trying, less and less often.
+   */
+  restore(attempt = 0): void {
+    if (this.session() || this.checked()) return;
+    this.refresh().subscribe(() => {
+      if (this.status() !== 'unreachable') return;
+      const wait =
+        RESTORE_RETRY_MS[Math.min(attempt, RESTORE_RETRY_MS.length - 1)];
+      setTimeout(() => this.restore(attempt + 1), wait);
+    });
   }
 
   private start(response: AuthResponse): UserProfile {

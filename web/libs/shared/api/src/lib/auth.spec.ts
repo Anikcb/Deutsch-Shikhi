@@ -78,6 +78,37 @@ describe('AuthService', () => {
     expect(auth.status()).toBe('signed-out');
   });
 
+  it('keeps the learner signed in when a refresh fails because the server is busy', async () => {
+    await signIn('old');
+
+    const result = firstValueFrom(auth.refresh());
+    http
+      .expectOne(`${AUTH_URL}/refresh`)
+      .flush(null, { status: 429, statusText: 'Too Many Requests' });
+
+    expect(await result).toBe(false);
+    expect(auth.status()).toBe('signed-in');
+  });
+
+  it('tries again when the server is unreachable at startup', () => {
+    vi.useFakeTimers();
+    try {
+      auth.restore();
+      http
+        .expectOne(`${AUTH_URL}/refresh`)
+        .flush(null, { status: 503, statusText: 'Unavailable' });
+      expect(auth.status()).toBe('unreachable');
+
+      vi.advanceTimersByTime(5_000);
+      http.expectOne(`${AUTH_URL}/refresh`).flush(session('t'));
+      expect(auth.status()).toBe('signed-in');
+
+      vi.advanceTimersByTime(600_000); // No more tries once signed in.
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it('adds the access token to API calls but not to auth calls', async () => {
     await signIn('token-1');
 

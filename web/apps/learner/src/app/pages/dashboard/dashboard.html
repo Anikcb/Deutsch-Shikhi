@@ -13,7 +13,15 @@
   </a>
 </div>
 
-@if (!user()) {
+@if (authStatus() === 'unreachable') {
+<section class="card panel prompt" role="status">
+  <h2>Your account could not be reached</h2>
+  <p class="muted">
+    The server is busy or not reachable right now. Reviews still work and are
+    saved on this device. This page keeps trying by itself.
+  </p>
+</section>
+} @else if (!user()) {
 <section class="card panel prompt">
   <h2>Log in to see your progress</h2>
   <p class="muted">

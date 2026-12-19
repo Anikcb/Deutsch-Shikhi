@@ -3,10 +3,10 @@ import {
   HttpTestingController,
   provideHttpClientTesting,
 } from '@angular/common/http/testing';
-import { signal } from '@angular/core';
+import { computed, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
-import { AuthService, UserProfile } from '@deutsch-shikhi/shared/api';
+import { AuthService, AuthStatus, UserProfile } from '@deutsch-shikhi/shared/api';
 import { DashboardData, DashboardPage } from './dashboard';
 
 const DATA: DashboardData = {
@@ -30,16 +30,21 @@ const DATA: DashboardData = {
 
 describe('DashboardPage', () => {
   const user = signal<UserProfile | null>(null);
+  const signedOutStatus = signal<AuthStatus>('signed-out');
+  const status = computed<AuthStatus>(() =>
+    user() ? 'signed-in' : signedOutStatus(),
+  );
   let http: HttpTestingController;
 
   beforeEach(() => {
     user.set(null);
+    signedOutStatus.set('signed-out');
     TestBed.configureTestingModule({
       providers: [
         provideRouter([]),
         provideHttpClient(),
         provideHttpClientTesting(),
-        { provide: AuthService, useValue: { user } },
+        { provide: AuthService, useValue: { user, status } },
       ],
     });
     http = TestBed.inject(HttpTestingController);
@@ -63,6 +68,17 @@ describe('DashboardPage', () => {
     const root = fixture.nativeElement as HTMLElement;
     expect(root.querySelector('h2')?.textContent).toContain('Log in');
     http.expectNone((r) => r.url.startsWith('/api/learning/dashboard'));
+  });
+
+  it('does not ask to log in while the account server cannot be reached', async () => {
+    signedOutStatus.set('unreachable');
+    const fixture = TestBed.createComponent(DashboardPage);
+    TestBed.tick();
+    levels();
+    await fixture.whenStable();
+
+    const heading = (fixture.nativeElement as HTMLElement).querySelector('h2');
+    expect(heading?.textContent).toContain('could not be reached');
   });
 
   it("shows the learner's numbers, week and levels", async () => {

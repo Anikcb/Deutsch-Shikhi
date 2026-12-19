@@ -42,7 +42,9 @@ const WEEKDAY = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
 })
 export class DashboardPage {
   private readonly sync = inject(ProgressSync);
-  protected readonly user = inject(AuthService).user;
+  private readonly auth = inject(AuthService);
+  protected readonly user = this.auth.user;
+  protected readonly authStatus = this.auth.status;
   /** Buttons open the level the learner was last in. */
   protected readonly level = inject(CurrentLevel).code;
 
