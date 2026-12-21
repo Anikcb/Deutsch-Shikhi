@@ -73,7 +73,8 @@ export class Review {
   protected readonly card = computed(() => this.session()?.[this.index()]);
   protected readonly finished = computed(() => {
     const s = this.session();
-    return !!s && this.index() >= s.length;
+    // An empty session is not a finished one: there was nothing to review.
+    return !!s?.length && this.index() >= s.length;
   });
   protected readonly progress = computed(() => {
     const s = this.session();

@@ -90,6 +90,19 @@ describe('Review', () => {
     expect(store.states()['A1:noun:Haus'].interval).toBe(1);
   });
 
+  it('says there is nothing to review when every card is scheduled for later', async () => {
+    const later = { due: Date.now() + 9e8, interval: 10, reps: 3 };
+    TestBed.inject(ReviewStore).replace({
+      'A1:noun:Haus': later,
+      'A1:noun:Tisch': later,
+    });
+
+    const { el } = await open();
+
+    expect(el.textContent).toContain('Nothing to review right now');
+    expect(el.textContent).not.toContain('Session complete');
+  });
+
   it('shows a summary after the last card', async () => {
     const { fixture, el } = await open();
     for (let i = 0; i < WORDS.length; i++) {
