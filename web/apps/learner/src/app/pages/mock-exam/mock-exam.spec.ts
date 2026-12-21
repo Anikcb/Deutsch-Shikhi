@@ -7,6 +7,7 @@ import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
+import { Mistakes } from '../../data/mistakes';
 import { MockExam } from '../../data/mock-exam';
 import { Speech } from '../../data/speech';
 import { MockExamPage } from './mock-exam';
@@ -144,6 +145,25 @@ describe('MockExamPage', () => {
     expect(
       TestBed.inject(LessonProgress).get(lessonKey('tests', 'A1', 'm1')),
     ).toMatchObject({ best: 2, total: 3 });
+  });
+
+  it('puts wrong answers in the notebook at the end, but not unanswered questions', async () => {
+    await open();
+    const mistakes = TestBed.inject(Mistakes);
+    await click('Only Lesen');
+    await answer('Mina schreibt.', 'Richtig');
+    expect(mistakes.ofLevel('A1')).toEqual([]); // may still be changed
+    await pass(25 * 60);
+
+    expect(mistakes.ofLevel('A1')).toMatchObject([
+      {
+        source: 'tests',
+        slug: 'm1',
+        yours: 'Richtig',
+        task: { type: 'choice', prompt: 'Mina schreibt.' },
+        material: { kind: 'text', lines: [{ de: 'Liebe Mina' }] },
+      },
+    ]);
   });
 
   it('ends the section when the time is up', async () => {

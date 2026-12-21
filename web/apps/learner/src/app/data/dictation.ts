@@ -1,11 +1,32 @@
 import { shuffle } from './shuffle';
-import { VocabularyEntry } from './vocabulary';
+import { VocabularyEntry, spokenForm } from './vocabulary';
 
 /** A sentence to write down, with the word whose example it is. */
 export interface DictationSentence {
   text: string;
   entry: VocabularyEntry;
 }
+
+/** A sentence to write down with all that is shown afterwards; the mistake notebook keeps it. */
+export interface DictationTask {
+  type: 'dictation';
+  text: string;
+  /** The word the sentence is an example of, with its article. */
+  word: string;
+  meanings: VocabularyEntry['meanings'];
+  source?: VocabularyEntry['source'];
+}
+
+export const dictationTask = ({
+  text,
+  entry,
+}: DictationSentence): DictationTask => ({
+  type: 'dictation',
+  text,
+  word: spokenForm(entry),
+  meanings: entry.meanings,
+  source: entry.source,
+});
 
 /** Neighbouring letters that are all right or all wrong. */
 export interface LetterRun {

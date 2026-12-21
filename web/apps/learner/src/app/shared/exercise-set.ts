@@ -7,7 +7,7 @@ import {
   output,
   signal,
 } from '@angular/core';
-import { Exercise, isCorrect, rightAnswer } from '../data/lessons';
+import { Exercise, ExerciseAnswer, isCorrect, rightAnswer } from '../data/lessons';
 import { RichText } from './rich-text';
 
 /**
@@ -19,7 +19,9 @@ import { RichText } from './rich-text';
   imports: [RichText],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    @if (finished()) {
+    @if (finished() && single()) {
+      <!-- The page around it goes on. -->
+    } @else if (finished()) {
       <div class="done">
         <p class="score">{{ correct() }} / {{ exercises().length }}</p>
         <p class="bn-display">
@@ -34,13 +36,15 @@ import { RichText } from './rich-text';
         </button>
       </div>
     } @else if (current(); as ex) {
-      <p class="muted counter">
-        {{ label() }} {{ index() + 1 }} of {{ exercises().length }} · score
-        {{ correct() }}
-      </p>
-      <div class="bar" aria-hidden="true">
-        <span [style.width.%]="progress()"></span>
-      </div>
+      @if (!single()) {
+        <p class="muted counter">
+          {{ label() }} {{ index() + 1 }} of {{ exercises().length }} · score
+          {{ correct() }}
+        </p>
+        <div class="bar" aria-hidden="true">
+          <span [style.width.%]="progress()"></span>
+        </div>
+      }
       @if (ex.instruction) {
         <p class="instruction">
           <ds-rich [text]="ex.instruction.en" />
@@ -116,7 +120,11 @@ import { RichText } from './rich-text';
           <p><ds-rich [text]="ex.explain.en" /></p>
           <p lang="bn"><ds-rich [text]="ex.explain.bn" /></p>
           <button type="button" class="btn btn-accent" (click)="next()">
-            {{ index() + 1 === exercises().length ? 'See result' : 'Next' }}
+            {{
+              index() + 1 === exercises().length && !single()
+                ? 'See result'
+                : 'Next'
+            }}
           </button>
         </div>
       }
@@ -240,6 +248,10 @@ export class ExerciseSet {
   readonly exercises = input.required<Exercise[]>();
   /** Word shown in the counter, e.g. "Exercise" or "Question". */
   readonly label = input('Exercise');
+  /** Shows one question on its own, for a page that counts and scores itself. */
+  readonly single = input(false);
+  /** Emitted for every answer as soon as it is checked. */
+  readonly answered = output<ExerciseAnswer>();
   /** Emitted once, after the last exercise, with the number answered right. */
   readonly completed = output<{ score: number; total: number }>();
 
@@ -282,14 +294,14 @@ export class ExerciseSet {
     const ex = this.current();
     if (!ex || this.checked()) return;
     this.chosen.set(option);
-    this.settle(isCorrect(ex, option));
+    this.settle(ex, isCorrect(ex, option), ex.type === 'choice' ? ex.options[option] : '');
   }
 
   protected check(event: Event): void {
     event.preventDefault();
     const ex = this.current();
     if (!ex || this.checked() || !this.typedText().trim()) return;
-    this.settle(isCorrect(ex, this.typedText()));
+    this.settle(ex, isCorrect(ex, this.typedText()), this.typedText().trim());
   }
 
   protected next(): void {
@@ -311,9 +323,10 @@ export class ExerciseSet {
     this.correct.set(0);
   }
 
-  private settle(right: boolean): void {
+  private settle(exercise: Exercise, right: boolean, yours: string): void {
     this.wasRight.set(right);
     this.checked.set(true);
     if (right) this.correct.update((c) => c + 1);
+    this.answered.emit({ exercise, right, yours });
   }
 }

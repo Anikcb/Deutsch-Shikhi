@@ -10,6 +10,7 @@ import {
 import { RouterLink } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
 import { CurrentLevel } from '../../data/current-level';
+import { Mistakes } from '../../data/mistakes';
 import { LEARNING_URL, ProgressSync } from '../../data/progress-sync';
 import { Icon } from '../../shared/icon';
 
@@ -47,6 +48,11 @@ export class DashboardPage {
   protected readonly authStatus = this.auth.status;
   /** Buttons open the level the learner was last in. */
   protected readonly level = inject(CurrentLevel).code;
+  private readonly mistakes = inject(Mistakes);
+  /** Kept on this device, so it also shows without an account. */
+  protected readonly mistakesDue = computed(
+    () => this.mistakes.due(this.level()).length,
+  );
 
   /** Days are counted in the learner's own time zone. */
   protected readonly data = httpResource<DashboardData>(() =>

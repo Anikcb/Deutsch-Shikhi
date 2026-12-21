@@ -15,6 +15,10 @@
       <span>{{ item.label }}</span>
       @if (item.soon) {
       <span class="soon">Soon</span>
+      } @if (item.countsMistakes && mistakesDue()) {
+      <span class="count"
+        >{{ mistakesDue() }}<span class="sr-only"> to practise</span></span
+      >
       }
     </a>
     } }

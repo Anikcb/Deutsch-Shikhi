@@ -8,6 +8,7 @@ const PAGES = [
   ['/levels/A1/listening/im-cafe', '.option'],
   ['/levels/A1/articles', '.art-btn'],
   ['/levels/A1/dictation', 'input.answer'],
+  ['/levels/A1/mistakes', 'h1'],
 ] as const;
 
 for (const [path, ready] of PAGES) {

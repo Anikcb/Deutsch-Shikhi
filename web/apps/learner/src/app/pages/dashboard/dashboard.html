@@ -13,7 +13,19 @@
   </a>
 </div>
 
-@if (authStatus() === 'unreachable') {
+@if (mistakesDue(); as count) {
+<section class="card panel prompt mistakes">
+  <h2>
+    {{ count }} {{ level() }} {{ count === 1 ? 'mistake' : 'mistakes' }} to
+    practise · <span lang="bn">ভুলের খাতা</span>
+  </h2>
+  <div class="actions">
+    <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'mistakes']"
+      >Open the notebook</a
+    >
+  </div>
+</section>
+} @if (authStatus() === 'unreachable') {
 <section class="card panel prompt" role="status">
   <h2>Your account could not be reached</h2>
   <p class="muted">

@@ -1,0 +1,96 @@
+@let t = task();
+<div class="actions">
+  <button type="button" class="btn btn-brand" (click)="play()">
+    <ds-icon name="volume" [size]="18" />Play · শুনুন
+  </button>
+  <button type="button" class="btn btn-ghost" (click)="play(true)">
+    Slower · ধীরে
+  </button>
+</div>
+
+@if (result(); as r) {
+<div class="outcome" role="status">
+  <p class="verdict" [class.right]="perfect()">
+    {{ perfect() ? 'Richtig! · একদম ঠিক!' : 'Not quite · পুরোপুরি ঠিক হয়নি' }}
+  </p>
+  <p class="correct" lang="de">{{ t.text }}</p>
+  @if (!perfect() && answer().trim()) {
+  <p class="label">Your answer, corrected · আপনার উত্তর</p>
+  <p class="words" lang="de">
+    @for (w of r; track $index) {
+    <span class="word {{ w.kind }}">
+      @if (w.typed.length) {
+      <span class="typed"
+        >@for (run of w.typed; track $index) {<span [class.bad]="!run.ok"
+          >{{ run.text }}</span
+        >}</span
+      >
+      } @if (w.kind === 'extra') {
+      <span class="sr-only">(extra word)</span>
+      } @else if (w.kind !== 'right') {
+      <span class="sr-only"
+        >{{ w.kind === 'missing' ? '(missing word)' : 'should be' }}</span
+      >
+      <span class="fix"
+        >@for (run of w.expected; track $index) {<span [class.good]="!run.ok"
+          >{{ run.text }}</span
+        >}</span
+      >
+      }
+    </span>
+    }
+  </p>
+  }
+  <p class="meaning">
+    <b lang="de">{{ t.word }}</b> =
+    <span lang="bn">{{ t.meanings.bn }}</span>
+    @if (t.meanings.en) { · {{ t.meanings.en }} }
+  </p>
+  @if (t.source; as source) {
+  <p class="muted small">
+    Sentence:
+    <a [href]="source.url" target="_blank" rel="noopener">{{ source.name }}</a>,
+    {{ source.license }}
+  </p>
+  }
+</div>
+<button #nextButton type="button" class="btn btn-accent" (click)="next.emit()">
+  {{ nextLabel() }}
+</button>
+} @else {
+<form (submit)="submit($event)">
+  <label [for]="inputId">Write what you hear · যা শুনছেন তা লিখুন</label>
+  <input
+    #answerField
+    [id]="inputId"
+    class="answer"
+    type="text"
+    lang="de"
+    autocomplete="off"
+    autocapitalize="off"
+    autocorrect="off"
+    spellcheck="false"
+    [value]="answer()"
+    (input)="answer.set(answerField.value)"
+  />
+  <div class="letters" role="group" aria-label="German letters">
+    @for (letter of letters; track letter) {
+    <button type="button" lang="de" (click)="insert(letter)">
+      {{ letter }}
+    </button>
+    }
+  </div>
+  <p class="muted small">
+    Capital letters count, punctuation does not. · বড় হাতের অক্ষর গোনা হয়,
+    যতিচিহ্ন নয়।
+  </p>
+  <div class="actions">
+    <button type="submit" class="btn btn-accent" [disabled]="!answer().trim()">
+      Check · মিলিয়ে দেখুন
+    </button>
+    <button type="button" class="btn btn-ghost" (click)="check('')">
+      Show answer
+    </button>
+  </div>
+</form>
+}

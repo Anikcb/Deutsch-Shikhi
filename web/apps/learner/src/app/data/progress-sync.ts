@@ -10,6 +10,7 @@ import {
 import { isPlatformBrowser } from '@angular/common';
 import { firstValueFrom } from 'rxjs';
 import { AuthService } from '@deutsch-shikhi/shared/api';
+import { Mistakes } from './mistakes';
 import { ReviewStore, cardKey, isNewer, parseCardKey } from './review-store';
 import { CardState, Grade } from './srs';
 import { VocabularyEntry } from './vocabulary';
@@ -37,6 +38,7 @@ export class ProgressSync {
   private readonly http = inject(HttpClient);
   private readonly auth = inject(AuthService);
   private readonly store = inject(ReviewStore);
+  private readonly mistakes = inject(Mistakes);
   private syncedUser: string | null = null;
 
   /** "local" while signed out: progress lives on this device only. */
@@ -52,14 +54,20 @@ export class ProgressSync {
           this.syncedUser = null;
           this.status.set('local');
           // Only once the server has said so: while it is unreachable the learner keeps their cards.
-          if (status === 'signed-out') this.store.use(null);
+          if (status === 'signed-out') this.useOwner(null);
         } else if (this.syncedUser !== user.id) {
           this.syncedUser = user.id;
-          this.store.use(user.id);
+          this.useOwner(user.id);
           void this.sync();
         }
       });
     });
+  }
+
+  /** Cards and mistakes on this device belong to one learner at a time. */
+  private useOwner(owner: string | null): void {
+    this.store.use(owner);
+    this.mistakes.use(owner);
   }
 
   /** Merges the account's progress with this device's and uploads what the account lacks. */

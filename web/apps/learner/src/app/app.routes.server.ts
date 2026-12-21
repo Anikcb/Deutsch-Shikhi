@@ -29,6 +29,8 @@ export const serverRoutes: ServerRoute[] = [
   { path: 'levels/:code/reading/:slug', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening', renderMode: RenderMode.Client },
   { path: 'levels/:code/listening/:slug', renderMode: RenderMode.Client },
+  // The mistake notebook is kept on the device.
+  { path: 'levels/:code/mistakes', renderMode: RenderMode.Client },
   { path: 'levels/:code/speaking', renderMode: RenderMode.Client },
   { path: 'levels/:code/speaking/:slug', renderMode: RenderMode.Client },
   { path: 'levels/:code/tests', renderMode: RenderMode.Client },

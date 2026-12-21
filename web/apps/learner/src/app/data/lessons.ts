@@ -42,6 +42,14 @@ export interface FillExercise {
 
 export type Exercise = ChoiceExercise | FillExercise;
 
+/** An answer the learner has just checked. */
+export interface ExerciseAnswer {
+  exercise: Exercise;
+  right: boolean;
+  /** The option or the text the learner chose. */
+  yours: string;
+}
+
 export type GrammarBlock =
   | { type: 'text' | 'tip'; en: string; bn: string }
   | { type: 'table'; caption?: LessonText; head: string[]; rows: string[][] }

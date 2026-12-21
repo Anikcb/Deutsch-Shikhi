@@ -11,6 +11,7 @@ import {
 import { RouterLink } from '@angular/router';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import {
+  ExerciseAnswer,
   LessonSummary,
   ReadingLesson,
   ReadingWord,
@@ -23,6 +24,7 @@ import {
   wordLevels,
 } from '../../data/lessons';
 import { findLevel } from '../../data/levels';
+import { Mistakes } from '../../data/mistakes';
 import { SaveResult, SavedWords } from '../../data/saved-words';
 import { Speech } from '../../data/speech';
 import { ExerciseSet } from '../../shared/exercise-set';
@@ -253,6 +255,7 @@ const TEXT_TYPES: Record<TextType, { de: string; bn: string }> = {
           <ds-exercise-set
             label="Question"
             [exercises]="l.questions"
+            (answered)="note(l, $event)"
             (completed)="finish($event.score, $event.total)"
           />
         </section>
@@ -606,6 +609,7 @@ export class ReadingLessonPage {
   protected readonly speech = inject(Speech);
   protected readonly saved = inject(SavedWords);
   private readonly progress = inject(LessonProgress);
+  private readonly mistakes = inject(Mistakes);
   protected readonly level = computed(() => findLevel(this.code()));
 
   protected readonly lesson = httpResource<ReadingLesson>(() => {
@@ -703,6 +707,20 @@ export class ReadingLessonPage {
     return i >= 0 && this.list.hasValue()
       ? this.list.value()[i + step]
       : undefined;
+  }
+
+  /** Wrong answers go into the mistake notebook. */
+  protected note(lesson: ReadingLesson, answer: ExerciseAnswer): void {
+    this.mistakes.note(answer, {
+      source: 'reading',
+      level: lesson.level,
+      slug: lesson.slug,
+      title: lesson.title,
+      material: {
+        kind: 'text',
+        lines: lesson.paragraphs.map((p) => ({ de: p.de })),
+      },
+    });
   }
 
   protected finish(score: number, total: number): void {

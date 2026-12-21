@@ -7,6 +7,7 @@ import { signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
+import { Mistakes } from '../../data/mistakes';
 import { Speech } from '../../data/speech';
 import { VocabularyEntry } from '../../data/vocabulary';
 import { Dictation } from './dictation';
@@ -66,7 +67,7 @@ describe('Dictation', () => {
       await fixture.whenStable();
     };
     const type = async (text: string) => {
-      const input = el.querySelector<HTMLInputElement>('#answer');
+      const input = el.querySelector<HTMLInputElement>('input.answer');
       if (!input) throw new Error('No answer field');
       input.value = text;
       input.dispatchEvent(new Event('input'));
@@ -114,13 +115,32 @@ describe('Dictation', () => {
     ).toMatchObject({ best: 1, total: 1 });
   });
 
+  it('puts a sentence with mistakes in the notebook, a right one not', async () => {
+    const { click, type } = await open();
+    const mistakes = TestBed.inject(Mistakes);
+    await type('Honig ist süß');
+    await click('Check');
+    expect(mistakes.ofLevel('A1')).toEqual([]);
+    await click('See result');
+    await click('Another round');
+    await type('Honig ist suss');
+    await click('Check');
+    expect(mistakes.ofLevel('A1')).toMatchObject([
+      {
+        source: 'dictation',
+        yours: 'Honig ist suss',
+        task: { type: 'dictation', text: 'Honig ist süß.', word: 'der Honig' },
+      },
+    ]);
+  });
+
   it('types German letters from the buttons', async () => {
     const { el, button, click, type } = await open();
     expect(button('Check').disabled).toBe(true);
     await type('Honig ist s');
     await click('ü');
     await click('ß');
-    expect(el.querySelector<HTMLInputElement>('#answer')?.value).toBe(
+    expect(el.querySelector<HTMLInputElement>('input.answer')?.value).toBe(
       'Honig ist süß',
     );
   });
@@ -136,7 +156,7 @@ describe('Dictation', () => {
     speech.supported = false;
     const { el } = await open();
     expect(el.textContent).toContain('cannot read German aloud');
-    expect(el.querySelector('#answer')).toBeNull();
+    expect(el.querySelector('input.answer')).toBeNull();
   });
 
   it('says when a level has no usable sentences', async () => {

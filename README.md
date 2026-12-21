@@ -91,6 +91,9 @@ the mistakes and explains each one in Bengali and English.
 
 <img src="images/passport.webp" width="640" alt="The Reisepass page: a passport with five of ten city stamps collected">
 
+Your **mistake notebook** (ভুলের খাতা) collects what you answer wrong in lessons, dictation, der · die · das and mock
+exams, and asks it again until you get it right three times on different days.
+
 Your **Reisepass** (passport) gets a stamp from a German city for each milestone, such as your first grammar lesson
 or your first 25 words.
 

@@ -1,0 +1,114 @@
+:host {
+  display: grid;
+  gap: 18px;
+}
+
+p,
+h2 {
+  margin: 0;
+}
+
+h2:focus {
+  outline: none;
+}
+
+.block {
+  display: block;
+}
+
+.small {
+  font-size: 14px;
+}
+
+.stack,
+.material,
+.lines {
+  display: grid;
+  gap: 16px;
+}
+
+.material {
+  justify-items: start;
+}
+
+.lines {
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--surface-2);
+
+  b {
+    display: block;
+    font-size: 14px;
+    color: var(--muted);
+  }
+}
+
+.de {
+  white-space: pre-line;
+}
+
+.counter {
+  font-size: 1.1rem;
+}
+
+.actions,
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.done {
+  justify-items: center;
+  text-align: center;
+
+  .actions {
+    justify-content: center;
+  }
+}
+
+.score {
+  font-family: var(--f-board);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.fixed {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mistake {
+  display: grid;
+  gap: 10px;
+  padding: 16px 18px;
+}
+
+.question {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+details p {
+  margin-top: 8px;
+}
+
+summary {
+  cursor: pointer;
+}
+
+.remove {
+  margin-left: auto;
+}

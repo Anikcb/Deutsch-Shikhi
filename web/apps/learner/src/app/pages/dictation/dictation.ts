@@ -3,9 +3,6 @@ import {
   ChangeDetectionStrategy,
   Component,
   DestroyRef,
-  ElementRef,
-  Injector,
-  afterNextRender,
   computed,
   effect,
   inject,
@@ -13,34 +10,30 @@ import {
   linkedSignal,
   signal,
   untracked,
-  viewChild,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import {
   DictationSentence,
-  WordResult,
-  checkDictation,
+  dictationTask,
   dictationWords,
-  isPerfect,
   pickSentences,
 } from '../../data/dictation';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { findLevel } from '../../data/levels';
+import { Mistakes } from '../../data/mistakes';
 import { Speech } from '../../data/speech';
+import { VocabularyEntry, vocabularyUrl } from '../../data/vocabulary';
 import {
-  VocabularyEntry,
-  spokenForm,
-  vocabularyUrl,
-} from '../../data/vocabulary';
+  DICTATION_RATE,
+  DictationAnswer,
+  DictationCard,
+} from '../../shared/dictation-card';
 import { Icon } from '../../shared/icon';
-
-const NORMAL = 0.9;
-const SLOW = 0.6;
 
 /** Diktat: the browser reads an example sentence of the level, and the learner writes it down. */
 @Component({
   selector: 'ds-dictation',
-  imports: [RouterLink, Icon],
+  imports: [RouterLink, Icon, DictationCard],
   templateUrl: './dictation.html',
   styleUrl: './dictation.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -50,11 +43,8 @@ export class Dictation {
   readonly code = input<string>();
 
   private readonly progress = inject(LessonProgress);
-  private readonly injector = inject(Injector);
+  private readonly mistakes = inject(Mistakes);
   protected readonly speech = inject(Speech);
-  protected readonly letters = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'];
-  protected readonly spoken = spokenForm;
-
   protected readonly level = computed(() => findLevel(this.code()));
   protected readonly words = httpResource<VocabularyEntry[]>(() => {
     const level = this.level();
@@ -67,19 +57,16 @@ export class Dictation {
     computation: () => null,
   });
   protected readonly index = signal(0);
-  protected readonly answer = signal('');
-  /** The checked answer, word by word; null while the learner is still writing. */
-  protected readonly result = signal<WordResult[] | null>(null);
   protected readonly missed = signal<DictationSentence[]>([]);
 
   protected readonly sentence = computed(() => this.round()?.[this.index()]);
+  protected readonly task = computed(() => {
+    const sentence = this.sentence();
+    return sentence && dictationTask(sentence);
+  });
   protected readonly wordCount = computed(
     () => dictationWords(this.sentence()?.text ?? '').length,
   );
-  protected readonly perfect = computed(() => {
-    const result = this.result();
-    return !!result && isPerfect(result);
-  });
   protected readonly last = computed(
     () => this.index() + 1 === this.round()?.length,
   );
@@ -94,11 +81,6 @@ export class Dictation {
     const level = this.level();
     return level && this.progress.get(lessonKey('dictation', level.code));
   });
-
-  private readonly field =
-    viewChild<ElementRef<HTMLInputElement>>('answerField');
-  private readonly nextButton =
-    viewChild<ElementRef<HTMLButtonElement>>('nextButton');
 
   constructor() {
     effect(() => {
@@ -116,51 +98,32 @@ export class Dictation {
     this.round.set(pickSentences(words, this.level()?.code ?? ''));
     this.index.set(0);
     this.missed.set([]);
-    this.clear();
   }
 
-  protected play(sentence: DictationSentence, slow = false): void {
-    this.speech.speak(sentence.text, undefined, slow ? SLOW : NORMAL);
-    if (!this.result()) this.field()?.nativeElement.focus();
+  protected play(sentence: DictationSentence): void {
+    this.speech.speak(sentence.text, undefined, DICTATION_RATE);
   }
 
-  /** Puts a letter that many keyboards lack where the cursor is. */
-  protected insert(letter: string): void {
-    const field = this.field()?.nativeElement;
-    if (!field) return;
-    field.setRangeText(
-      letter,
-      field.selectionStart ?? field.value.length,
-      field.selectionEnd ?? field.value.length,
-      'end',
-    );
-    this.answer.set(field.value);
-    field.focus();
-  }
-
-  protected submit(event: Event): void {
-    event.preventDefault();
-    if (this.answer().trim()) this.check(this.answer());
-  }
-
-  /** Checks the answer; an empty one means the learner asked for the sentence. */
-  protected check(answer: string): void {
-    const sentence = this.sentence();
-    if (!sentence || this.result()) return;
-    const result = checkDictation(sentence.text, answer);
-    this.result.set(result);
-    if (!isPerfect(result)) this.missed.update((all) => [...all, sentence]);
-    // Enter then goes on to the next sentence.
-    this.focusLater(() => this.nextButton());
+  /** A sentence with mistakes goes into the mistake notebook. */
+  protected note(
+    sentence: DictationSentence,
+    { perfect, yours }: DictationAnswer,
+  ): void {
+    if (perfect) return;
+    this.missed.update((all) => [...all, sentence]);
+    this.mistakes.add({
+      source: 'dictation',
+      level: sentence.entry.level,
+      task: dictationTask(sentence),
+      yours,
+    });
   }
 
   protected next(): void {
     this.index.update((i) => i + 1);
-    this.clear();
     const sentence = this.sentence();
     if (sentence) {
-      this.speech.speak(sentence.text, undefined, NORMAL);
-      this.focusLater(() => this.field());
+      this.play(sentence);
       return;
     }
     this.speech.stop();
@@ -173,18 +136,5 @@ export class Dictation {
         total,
       );
     }
-  }
-
-  private clear(): void {
-    this.answer.set('');
-    this.result.set(null);
-  }
-
-  private focusLater(
-    element: () => ElementRef<HTMLElement> | undefined,
-  ): void {
-    afterNextRender(() => element()?.nativeElement.focus(), {
-      injector: this.injector,
-    });
   }
 }

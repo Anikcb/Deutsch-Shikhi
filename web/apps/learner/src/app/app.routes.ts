@@ -104,6 +104,12 @@ export const appRoutes: Route[] = [
           import('./pages/articles/articles').then((m) => m.Articles),
       },
       {
+        path: 'levels/:code/mistakes',
+        title: (route) => site(`${code(route)} Mistake notebook`),
+        loadComponent: () =>
+          import('./pages/mistakes/mistakes').then((m) => m.MistakesPage),
+      },
+      {
         path: 'levels/:code/dictation',
         title: (route) => site(`${code(route)} Dictation`),
         loadComponent: () =>
@@ -177,6 +183,7 @@ export const appRoutes: Route[] = [
       toCurrentLevel('review', 'flashcards'),
       toCurrentLevel('flashcards', 'flashcards'),
       toCurrentLevel('articles', 'articles'),
+      toCurrentLevel('mistakes', 'mistakes'),
       ...SECTIONS.filter((s) => s.id !== 'vocabulary').map((s) =>
         toCurrentLevel(s.id, s.id),
       ),

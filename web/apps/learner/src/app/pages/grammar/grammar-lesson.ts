@@ -10,12 +10,14 @@ import {
 import { RouterLink } from '@angular/router';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import {
+  ExerciseAnswer,
   GrammarLesson,
   LessonSummary,
   lessonUrl,
   lessonsUrl,
 } from '../../data/lessons';
 import { findLevel } from '../../data/levels';
+import { Mistakes } from '../../data/mistakes';
 import { Speech } from '../../data/speech';
 import { ExerciseSet } from '../../shared/exercise-set';
 import { Icon } from '../../shared/icon';
@@ -137,6 +139,7 @@ import { RichText } from '../../shared/rich-text';
           <h2 id="practice-title">Practice · অনুশীলন</h2>
           <ds-exercise-set
             [exercises]="l.exercises"
+            (answered)="note(l, $event)"
             (completed)="finish($event.score, $event.total)"
           />
         </section>
@@ -345,6 +348,7 @@ export class GrammarLessonPage {
 
   protected readonly speech = inject(Speech);
   private readonly progress = inject(LessonProgress);
+  private readonly mistakes = inject(Mistakes);
   protected readonly level = computed(() => findLevel(this.code()));
 
   protected readonly lesson = httpResource<GrammarLesson>(() => {
@@ -383,6 +387,16 @@ export class GrammarLessonPage {
     return i >= 0 && this.list.hasValue()
       ? this.list.value()[i + step]
       : undefined;
+  }
+
+  /** Wrong answers go into the mistake notebook. */
+  protected note(lesson: GrammarLesson, answer: ExerciseAnswer): void {
+    this.mistakes.note(answer, {
+      source: 'grammar',
+      level: lesson.level,
+      slug: lesson.slug,
+      title: lesson.title,
+    });
   }
 
   protected finish(score: number, total: number): void {
