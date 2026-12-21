@@ -198,6 +198,9 @@ public sealed class SubmissionsTests(AssessmentApiFactory factory) : IClassFixtu
         var second = await client.PostAsJsonAsync("/api/assessment/schreiben/submissions", new SubmitRequest("a1-message-004", Answer + " Tschüss"));
 
         Assert.Equal(HttpStatusCode.Conflict, second.StatusCode);
+        // The app shows the "detail" of a problem response to the learner.
+        var problem = await second.Content.ReadFromJsonAsync<JsonElement>();
+        Assert.Equal("Your previous answer is still being checked.", problem.GetProperty("detail").GetString());
         while (await factory.ProcessNextAsync())
         {
         }

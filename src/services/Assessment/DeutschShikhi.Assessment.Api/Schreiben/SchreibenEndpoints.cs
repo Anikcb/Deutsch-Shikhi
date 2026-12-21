@@ -36,7 +36,7 @@ public static class SchreibenEndpoints
     private static Results<Ok<TaskDetail>, NotFound> GetTask(TaskCatalog catalog, string id) =>
         catalog.Find(id) is { } task ? TypedResults.Ok(task.Detail) : TypedResults.NotFound();
 
-    private static async Task<Results<Accepted<SubmissionDto>, NotFound, Conflict<string>, ProblemHttpResult>> Submit(
+    private static async Task<Results<Accepted<SubmissionDto>, NotFound, ProblemHttpResult>> Submit(
         SubmitRequest request,
         ClaimsPrincipal user,
         AssessmentDbContext db,
@@ -55,7 +55,7 @@ public static class SchreibenEndpoints
         var mine = db.Submissions.Where(s => s.UserId == userId);
         if (await mine.AnyAsync(s => s.Status == SubmissionStatus.Pending || s.Status == SubmissionStatus.Working, cancellationToken))
         {
-            return TypedResults.Conflict("Your previous answer is still being checked.");
+            return TypedResults.Problem("Your previous answer is still being checked.", statusCode: StatusCodes.Status409Conflict);
         }
 
         var since = now.AddDays(-1);
