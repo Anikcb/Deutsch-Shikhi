@@ -111,6 +111,50 @@ namespace DeutschShikhi.Learning.Api.Data.Migrations
 
                     b.ToTable("review_log", (string)null);
                 });
+
+            modelBuilder.Entity("DeutschShikhi.Learning.Api.Data.StoredSyncItem", b =>
+                {
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Kind")
+                        .HasMaxLength(10)
+                        .HasColumnType("character varying(10)");
+
+                    b.Property<string>("Key")
+                        .HasMaxLength(1000)
+                        .HasColumnType("character varying(1000)");
+
+                    b.Property<string>("Data")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<DateTimeOffset>("UpdatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<long>("Version")
+                        .HasColumnType("bigint");
+
+                    b.HasKey("UserId", "Kind", "Key");
+
+                    b.HasIndex("UserId", "Version");
+
+                    b.ToTable("sync_item", (string)null);
+                });
+
+            modelBuilder.Entity("DeutschShikhi.Learning.Api.Data.SyncVersion", b =>
+                {
+                    b.Property<Guid>("UserId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<long>("Version")
+                        .HasColumnType("bigint");
+
+                    b.HasKey("UserId");
+
+                    b.ToTable("sync_version", (string)null);
+                });
 #pragma warning restore 612, 618
         }
     }

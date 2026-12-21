@@ -23,6 +23,11 @@ export class ReviewStore {
   private owner: string | null = this.storedOwner();
   readonly states = signal<Record<string, CardState>>(this.read());
 
+  /** Whose cards are in use: a user id, or null without an account. */
+  get currentOwner(): string | null {
+    return this.owner;
+  }
+
   /**
    * Switches to an account's cards, or with null to those reviewed without an account. Cards
    * reviewed before signing in move to the account.

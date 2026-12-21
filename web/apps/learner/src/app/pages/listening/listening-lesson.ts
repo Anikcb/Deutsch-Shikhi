@@ -12,12 +12,14 @@ import {
 import { RouterLink } from '@angular/router';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import {
+  ExerciseAnswer,
   LessonSummary,
   ListeningLesson,
   lessonUrl,
   lessonsUrl,
 } from '../../data/lessons';
 import { findLevel } from '../../data/levels';
+import { Mistakes } from '../../data/mistakes';
 import { Speech } from '../../data/speech';
 import { ExerciseSet } from '../../shared/exercise-set';
 import { Icon } from '../../shared/icon';
@@ -169,6 +171,7 @@ const SLOW = 0.72;
           <ds-exercise-set
             label="Question"
             [exercises]="l.questions"
+            (answered)="note(l, $event)"
             (completed)="finish($event.score, $event.total)"
           />
         </section>
@@ -407,6 +410,7 @@ export class ListeningLessonPage {
 
   protected readonly speech = inject(Speech);
   private readonly progress = inject(LessonProgress);
+  private readonly mistakes = inject(Mistakes);
   protected readonly level = computed(() => findLevel(this.code()));
 
   protected readonly lesson = httpResource<ListeningLesson>(() => {
@@ -496,6 +500,24 @@ export class ListeningLessonPage {
     return i >= 0 && this.list.hasValue()
       ? this.list.value()[i + step]
       : undefined;
+  }
+
+  /** Wrong answers go into the mistake notebook. */
+  protected note(lesson: ListeningLesson, answer: ExerciseAnswer): void {
+    this.mistakes.note(answer, {
+      source: 'listening',
+      level: lesson.level,
+      slug: lesson.slug,
+      title: lesson.title,
+      material: {
+        kind: 'recording',
+        lines: lesson.lines.map((line) => ({
+          de: line.de,
+          label: this.name(lesson, line.speaker),
+          voice: lesson.speakers.find((s) => s.id === line.speaker)?.voice,
+        })),
+      },
+    });
   }
 
   protected finish(score: number, total: number): void {

@@ -1,0 +1,166 @@
+:host {
+  display: grid;
+  gap: 18px;
+}
+
+p,
+h2,
+h3 {
+  margin: 0;
+}
+
+h2:focus {
+  outline: none;
+}
+
+.stack,
+.answer,
+.partner,
+.model {
+  display: grid;
+  gap: 14px;
+}
+
+.stack {
+  gap: 20px;
+}
+
+.model,
+.partner {
+  justify-items: start;
+}
+
+.answer > .btn {
+  justify-self: start;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sentences,
+.cues,
+.todo {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sentences li,
+.sentence {
+  display: grid;
+  gap: 2px;
+}
+
+.sentences strong,
+.sentence strong {
+  font-size: 1.1rem;
+}
+
+.cues {
+  display: flex;
+  flex-wrap: wrap;
+
+  li {
+    padding: 12px 18px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r);
+    background: var(--surface-2);
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+}
+
+.note {
+  padding: 12px 14px;
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+
+  [lang='bn'] {
+    display: block;
+  }
+}
+
+audio {
+  width: min(100%, 420px);
+}
+
+.square {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--die);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    animation: none;
+  }
+}
+
+.checks {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+
+  legend {
+    padding: 0 6px;
+    font-weight: 600;
+  }
+
+  label {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+  input {
+    width: 20px;
+    height: 20px;
+    margin: 2px 0 0;
+    accent-color: var(--accent);
+  }
+}
+
+.checks [lang='bn'],
+.todo [lang='bn'] {
+  display: block;
+  color: var(--muted);
+}
+
+.score {
+  font-family: var(--f-board);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}

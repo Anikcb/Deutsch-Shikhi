@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { Exercise } from '../data/lessons';
+import { Exercise, ExerciseAnswer } from '../data/lessons';
 import { ExerciseSet } from './exercise-set';
 
 const EXERCISES: Exercise[] = [
@@ -48,6 +48,40 @@ describe('ExerciseSet', () => {
     expect(el.querySelector('.feedback b')?.textContent).toBe('bin');
     expect(el.querySelector('.gap')?.textContent?.trim()).toBe('bin');
     expect(el.querySelector('.option.wrong')?.textContent?.trim()).toBe('bist');
+  });
+
+  it('reports every answer with what was picked or typed', async () => {
+    const { fixture, el, click } = await create();
+    const answers: ExerciseAnswer[] = [];
+    fixture.componentInstance.answered.subscribe((a) => answers.push(a));
+
+    await click('.option', 'bist');
+    await click('.feedback .btn');
+    const input = el.querySelector<HTMLInputElement>('.fill input');
+    if (!input) throw new Error('answer box missing');
+    input.value = ' sind ';
+    input.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    el.querySelector('form')?.dispatchEvent(new Event('submit'));
+
+    expect(answers).toEqual([
+      { exercise: EXERCISES[0], right: false, yours: 'bist' },
+      { exercise: EXERCISES[1], right: true, yours: 'sind' },
+    ]);
+  });
+
+  it('asks a single question without a counter or a score', async () => {
+    const { fixture, el, completed, click } = await create();
+    fixture.componentRef.setInput('exercises', [EXERCISES[0]]);
+    fixture.componentRef.setInput('single', true);
+    await fixture.whenStable();
+    expect(el.querySelector('.counter')).toBeNull();
+
+    await click('.option', 'bin');
+    await click('.feedback .btn', 'Next');
+
+    expect(completed).toEqual([{ score: 1, total: 1 }]);
+    expect(el.querySelector('.score')).toBeNull();
   });
 
   it('checks a typed answer and emits the score after the last exercise', async () => {

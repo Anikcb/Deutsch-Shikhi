@@ -18,6 +18,7 @@ import {
 import { appRoutes } from './app.routes';
 import { offlineLessonsInterceptor } from './data/lessons';
 import { offlineVocabularyInterceptor } from './data/vocabulary';
+import { AccountSync } from './data/account-sync';
 import { ProgressSync } from './data/progress-sync';
 import { ScrollRestorer } from './data/scroll-restorer';
 import {
@@ -49,7 +50,10 @@ export const appConfig: ApplicationConfig = {
     ),
     provideAuth(),
     // Starts syncing review progress with the account whenever a learner is signed in.
-    provideAppInitializer(() => void inject(ProgressSync)),
+    provideAppInitializer(() => {
+      inject(ProgressSync);
+      inject(AccountSync);
+    }),
     provideAppInitializer(() => void inject(ScrollRestorer)),
   ],
 };

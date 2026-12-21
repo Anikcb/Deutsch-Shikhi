@@ -1,7 +1,7 @@
 namespace DeutschShikhi.Content.Api.Data;
 
 /// <summary>
-/// One grammar, listening or reading lesson, or one mock exam. The whole lesson is kept as the validated JSON document
+/// One grammar, listening or reading lesson, one set of speaking tasks, or one mock exam. The whole lesson is kept as the validated JSON document
 /// (<see cref="Body"/>); the list columns are copied out of it so a level's lessons can be
 /// listed without reading every document. <see cref="Id"/> survives re-imports (matched by slug).
 /// </summary>
@@ -9,7 +9,7 @@ public sealed class Lesson
 {
     public Guid Id { get; set; }
 
-    /// <summary>"grammar", "listening", "reading" or "tests" (mock exams).</summary>
+    /// <summary>"grammar", "listening", "reading", "speaking" or "tests" (mock exams).</summary>
     public required string Kind { get; set; }
 
     /// <summary>CEFR level, e.g. "A1".</summary>

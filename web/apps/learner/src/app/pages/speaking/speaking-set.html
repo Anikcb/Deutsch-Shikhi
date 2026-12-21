@@ -1,0 +1,260 @@
+@if (level(); as lv) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> /
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> /
+  <a [routerLink]="['/levels', lv.code, 'speaking']">Speaking</a>
+</nav>
+
+@if (set.isLoading()) {
+<p class="muted">Loading the tasks…</p>
+} @else if (set.hasValue()) { @let s = set.value();
+<header class="page-head">
+  <div>
+    <span class="eyebrow">{{ lv.code }} Sprechen · Teil {{ s.part }}</span>
+    <h1>{{ s.title.en }}</h1>
+    <p class="bn-display" lang="bn">{{ s.title.bn }}</p>
+  </div>
+</header>
+
+@if (step() < 0) {
+<section class="card panel stack">
+  <p>{{ s.instruction.en }}</p>
+  <p lang="bn">{{ s.instruction.bn }}</p>
+  <h2>Useful phrases · কাজের বাক্য</h2>
+  <ul class="sentences">
+    @for (p of s.phrases; track p.de) {
+    <li>
+      <strong lang="de">{{ p.de }}</strong>
+      <span class="muted">{{ p.en }}</span>
+      <span lang="bn">{{ p.bn }}</span>
+    </li>
+    }
+  </ul>
+  @if (recorder.supported) {
+  <p class="note">
+    You can record your answers and listen to them. Recordings never leave this
+    device and are deleted when you go to the next card.
+    <span lang="bn"
+      >রেকর্ডিং আপনার ডিভাইসের বাইরে যায় না, পরের কার্ডে গেলেই মুছে যায়।</span
+    >
+  </p>
+  }
+  <div class="actions">
+    <button type="button" class="btn btn-accent" (click)="start()">
+      Start · শুরু করুন
+    </button>
+  </div>
+</section>
+} @else if (card(); as c) {
+<section class="card panel stack">
+  <div>
+    <h2 #heading tabindex="-1">
+      Card {{ step() + 1 }} of {{ s.cards.length }}
+    </h2>
+    <p>{{ c.task.en }}</p>
+    <p lang="bn">{{ c.task.bn }}</p>
+  </div>
+
+  @if (c.cues; as cues) {
+  <ul class="cues" lang="de" aria-label="Words on the card">
+    @for (cue of cues; track cue) {
+    <li>{{ cue }}</li>
+    }
+  </ul>
+  } @if (c.partner; as partner) {
+  <div class="partner">
+    @if (speech.supported) {
+    <div class="actions">
+      <button
+        type="button"
+        class="btn btn-brand btn-sm"
+        [disabled]="speech.speaking() || recorder.state() !== 'idle'"
+        (click)="speech.speak(partner.de, partner.voice)"
+      >
+        <ds-icon name="volume" [size]="16" />Play your partner · শুনুন
+      </button>
+      @if (!revealed()) {
+      <button
+        type="button"
+        class="btn btn-ghost btn-sm"
+        [attr.aria-expanded]="showPartner()"
+        (click)="showPartner.set(!showPartner())"
+      >
+        {{ showPartner() ? 'Hide the text' : 'Show the text' }}
+      </button>
+      }
+    </div>
+    } @if (showPartner() || revealed()) {
+    <p class="sentence">
+      <strong lang="de">{{ partner.de }}</strong>
+      <span class="muted">{{ partner.en }}</span>
+      <span lang="bn">{{ partner.bn }}</span>
+    </p>
+    }
+  </div>
+  }
+
+  <div class="answer">
+    @if (recorder.supported) { @if (recorder.state() === 'recording') {
+    <div class="actions">
+      <button type="button" class="btn btn-accent" (click)="recorder.stop()">
+        <span class="square" aria-hidden="true"></span>Stop · থামুন
+      </button>
+      <span class="timer num"
+        ><span class="dot" aria-hidden="true"></span>{{ timer() }}</span
+      >
+      <span class="sr-only" role="status">Recording</span>
+    </div>
+    } @else {
+    <button
+      type="button"
+      class="btn"
+      [class.btn-accent]="!recorder.url()"
+      [class.btn-ghost]="recorder.url()"
+      [disabled]="recorder.state() === 'asking'"
+      (click)="record()"
+    >
+      <ds-icon name="mic" [size]="18" />{{ recorder.url() ? 'Record again' :
+      'Record my answer' }} · রেকর্ড করুন
+    </button>
+    } @if (recorder.state() === 'asking') {
+    <p class="muted" role="status">
+      Waiting for the microphone. If your browser asks, please allow it.
+      <span lang="bn">ব্রাউজার অনুমতি চাইলে দয়া করে অনুমতি দিন।</span>
+    </p>
+    } @if (recorder.url(); as url) {
+    <audio controls [src]="url" aria-label="Your answer"></audio>
+    } @if (recorder.problem(); as problem) {
+    <p class="note" role="alert">
+      @switch (problem) { @case ('blocked') { The microphone is blocked. Allow
+      it in the browser's settings for this site, then try again.
+      <span lang="bn"
+        >মাইক্রোফোন বন্ধ আছে। ব্রাউজারের সেটিংসে অনুমতি দিয়ে আবার চেষ্টা করুন।</span
+      >
+      } @case ('missing') { No microphone was found. Connect one, or just say
+      your answer aloud.
+      <span lang="bn"
+        >কোনো মাইক্রোফোন পাওয়া যায়নি। চাইলে শুধু জোরে বলেও অনুশীলন করতে পারেন।</span
+      >
+      } @default { The recording did not work. Another app may be using the
+      microphone. Try again, or just say your answer aloud.
+      <span lang="bn">রেকর্ড করা যায়নি। আবার চেষ্টা করুন।</span>
+      } }
+    </p>
+    } } @else {
+    <p class="note">
+      Say your answer aloud. This browser cannot record here, but you can still
+      compare your answer.
+      <span lang="bn">জোরে জোরে উত্তর বলুন, তারপর মিলিয়ে দেখুন।</span>
+    </p>
+    }
+  </div>
+
+  @if (!revealed()) {
+  <div class="actions">
+    <button
+      type="button"
+      class="btn btn-ghost"
+      [disabled]="recorder.state() === 'recording'"
+      (click)="revealed.set(true)"
+    >
+      Show a model answer · নমুনা উত্তর
+    </button>
+  </div>
+  } @else {
+  <div class="model">
+    <h3>One good answer · একটি ভালো উত্তর</h3>
+    <ul class="sentences">
+      @for (m of c.model; track $index) {
+      <li>
+        <strong lang="de">{{ m.de }}</strong>
+        <span class="muted">{{ m.en }}</span>
+        <span lang="bn">{{ m.bn }}</span>
+      </li>
+      }
+    </ul>
+    @if (speech.supported) {
+    <button
+      type="button"
+      class="btn btn-brand btn-sm"
+      [disabled]="speech.speaking() || recorder.state() !== 'idle'"
+      (click)="speech.speak(modelText())"
+    >
+      <ds-icon name="volume" [size]="16" />Listen · শুনুন
+    </button>
+    }
+  </div>
+  <fieldset class="checks">
+    <legend>Check your own answer · নিজের উত্তর মিলিয়ে নিন</legend>
+    @for (check of c.checks; track $index) { @let key = step() + ':' + $index;
+    <label>
+      <input
+        type="checkbox"
+        [checked]="ticked().has(key)"
+        (change)="toggle(key)"
+      />
+      <span>{{ check.en }} <span lang="bn">{{ check.bn }}</span></span>
+    </label>
+    }
+  </fieldset>
+  <div class="actions">
+    <button
+      type="button"
+      class="btn btn-accent"
+      [disabled]="recorder.state() === 'recording'"
+      (click)="next()"
+    >
+      {{ step() + 1 < s.cards.length ? 'Next card · পরের কার্ড' : 'Finish · শেষ'
+      }}
+    </button>
+  </div>
+  }
+</section>
+} @else {
+<section class="card panel stack">
+  <h2 #heading tabindex="-1">Well done! · দারুণ!</h2>
+  <p class="score">
+    {{ checks().length - todo().length }} / {{ checks().length }}
+  </p>
+  <p>
+    This is your own check, not an exam grade.
+    <span lang="bn">এটি আপনার নিজের যাচাই, পরীক্ষার নম্বর নয়।</span>
+  </p>
+  @if (todo().length) {
+  <h3>Watch out for next time · পরের বার খেয়াল রাখুন</h3>
+  <ul class="todo">
+    @for (check of todo(); track check.key) {
+    <li>
+      <span class="muted">Card {{ check.card + 1 }}:</span> {{ check.text.en }}
+      <span lang="bn">{{ check.text.bn }}</span>
+    </li>
+    }
+  </ul>
+  }
+  <div class="actions">
+    <button type="button" class="btn btn-accent" (click)="start()">
+      Practise again
+    </button>
+    <a class="btn btn-ghost" [routerLink]="['/levels', lv.code, 'speaking']"
+      >All {{ lv.code }} speaking tasks</a
+    >
+  </div>
+</section>
+} @if (s.needsReview?.includes('bn')) {
+<p class="muted small">
+  The Bengali text is machine-assisted and waiting for review by a native
+  speaker.
+</p>
+} } @else {
+<section class="card panel">
+  <h1>Speaking tasks not found</h1>
+  <a class="btn btn-accent" [routerLink]="['/levels', lv.code, 'speaking']"
+    >All {{ lv.code }} speaking tasks</a
+  >
+</section>
+} } @else {
+<section class="card panel">
+  <h1>Level not found</h1>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
+</section>
+}

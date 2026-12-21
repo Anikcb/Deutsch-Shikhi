@@ -13,6 +13,7 @@ import { RouterLink } from '@angular/router';
 import { Article, articleRule } from '../../data/articles';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { findLevel } from '../../data/levels';
+import { Mistakes } from '../../data/mistakes';
 import { shuffle } from '../../data/shuffle';
 import { VocabularyEntry, vocabularyUrl } from '../../data/vocabulary';
 
@@ -43,6 +44,7 @@ export class Articles {
   readonly code = input<string>();
 
   private readonly progress = inject(LessonProgress);
+  private readonly mistakes = inject(Mistakes);
   protected readonly level = computed(() => findLevel(this.code()));
   protected readonly words = httpResource<VocabularyEntry[]>(() => {
     const level = this.level();
@@ -87,6 +89,29 @@ export class Articles {
     if (!noun || this.picked()) return;
     this.picked.set(article);
     if (article === noun.article) this.score.update((s) => s + 1);
+    else this.note(noun, article);
+  }
+
+  /** A wrong article goes into the mistake notebook as a question of its own. */
+  private note(noun: VocabularyEntry, picked: Article): void {
+    if (!noun.article) return;
+    const rule = articleRule(noun.word, noun.article);
+    const { bn, en } = noun.meanings;
+    this.mistakes.add({
+      source: 'articles',
+      level: noun.level,
+      task: {
+        type: 'choice',
+        prompt: `___ ${noun.word}`,
+        options: [...this.options],
+        answer: this.options.indexOf(noun.article),
+        explain: {
+          en: en ? `${noun.word}: ${en}. ${rule.en}` : rule.en,
+          bn: `${noun.word}: ${bn}। ${rule.bn}`,
+        },
+      },
+      yours: picked,
+    });
   }
 
   protected next(): void {

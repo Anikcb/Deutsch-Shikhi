@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
+import { Mistakes } from '../data/mistakes';
 import { AppShell, navGroups } from './app-shell';
 
 @Component({ template: '' })
@@ -13,6 +14,7 @@ describe('navGroups', () => {
     expect(level.title).toBe('Level A2 · Grundstufe');
     expect(level.items.map((i) => i.path)).toEqual([
       '/levels/A2',
+      '/levels/A2/mistakes',
       '/levels/A2/vocabulary',
       '/levels/A2/flashcards',
       '/levels/A2/articles',
@@ -21,10 +23,12 @@ describe('navGroups', () => {
       '/levels/A2/listening',
       '/levels/A2/dictation',
       '/levels/A2/writing',
+      '/levels/A2/speaking',
       '/levels/A2/tutorials',
       '/levels/A2/tests',
     ]);
     expect(level.items.filter((i) => i.soon).map((i) => i.label)).toEqual([
+      'Speaking',
       'Tutorials',
       'Mock exams',
     ]);
@@ -68,6 +72,24 @@ describe('AppShell', () => {
     expect(
       el.querySelector('a.nav[aria-current="page"]')?.getAttribute('href'),
     ).toBe('/levels/A1/grammar');
+  });
+
+  it("counts the current level's mistakes that wait for practice", async () => {
+    const mistakes = TestBed.inject(Mistakes);
+    const { fixture, el } = await openAt('/levels/A2');
+    const count = () => el.querySelector('a.nav .count')?.textContent;
+    expect(count()).toBeUndefined();
+
+    const task = {
+      type: 'fill' as const,
+      prompt: 'Ich ___',
+      answers: ['bin'],
+      explain: { en: '', bn: '' },
+    };
+    mistakes.add({ source: 'grammar', level: 'A1', yours: 'x', task });
+    mistakes.add({ source: 'grammar', level: 'A2', yours: 'x', task });
+    await fixture.whenStable();
+    expect(count()).toContain('1');
   });
 
   it('keeps the last level on pages outside a level', async () => {

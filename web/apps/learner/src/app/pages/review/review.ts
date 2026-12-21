@@ -10,6 +10,7 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { DailyPlan } from '../../data/daily-plan';
 import { ReviewStore, cardKey } from '../../data/review-store';
 import { ProgressSync } from '../../data/progress-sync';
 import { AuthService } from '@deutsch-shikhi/shared/api';
@@ -44,6 +45,7 @@ const GRADES: readonly { id: Grade; label: string; key: string }[] = [
 export class Review {
   private readonly store = inject(ReviewStore);
   private readonly sync = inject(ProgressSync);
+  private readonly plan = inject(DailyPlan);
   protected readonly signedIn = inject(AuthService).user;
 
   /** Bound from the :code route parameter. */
@@ -126,6 +128,7 @@ export class Review {
     if (!card || !this.flipped()) return;
     const state = this.store.grade(cardKey(card), grade);
     this.sync.record(card, grade, state);
+    this.plan.count(`cards:${card.level}`);
     this.counts.update((c) => ({ ...c, [grade]: c[grade] + 1 }));
     this.flipped.set(false);
     this.index.update((i) => i + 1);

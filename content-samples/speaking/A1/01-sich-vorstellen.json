@@ -1,0 +1,220 @@
+{
+  "slug": "sich-vorstellen",
+  "level": "A1",
+  "title": {
+    "en": "Introduce yourself",
+    "bn": "নিজের পরিচয় দিন"
+  },
+  "summary": {
+    "en": "Say who you are, spell your name and say a number, as in part 1 of the exam.",
+    "bn": "পরীক্ষার প্রথম অংশের মতো নিজের পরিচয় দিন, নাম বানান করুন এবং একটি নম্বর বলুন।"
+  },
+  "part": 1,
+  "instruction": {
+    "en": "In part 1 you introduce yourself with the words on a card. Then the examiner asks you to spell a word and to say a number.",
+    "bn": "প্রথম অংশে কার্ডের শব্দগুলো দেখে নিজের পরিচয় দিতে হয়। তারপর পরীক্ষক একটি শব্দ বানান করতে এবং একটি নম্বর বলতে বলেন।"
+  },
+  "phrases": [
+    {
+      "de": "Ich heiße …",
+      "en": "My name is …",
+      "bn": "আমার নাম …"
+    },
+    {
+      "de": "Ich komme aus …",
+      "en": "I come from …",
+      "bn": "আমি … থেকে এসেছি"
+    },
+    {
+      "de": "Ich wohne in …",
+      "en": "I live in …",
+      "bn": "আমি …-এ থাকি"
+    },
+    {
+      "de": "Ich spreche …",
+      "en": "I speak …",
+      "bn": "আমি … বলতে পারি"
+    },
+    {
+      "de": "Ich … gern.",
+      "en": "I like to …",
+      "bn": "আমি … পছন্দ করি"
+    }
+  ],
+  "cards": [
+    {
+      "task": {
+        "en": "Introduce yourself. Say one sentence for each word.",
+        "bn": "নিজের পরিচয় দিন। প্রতিটি শব্দের জন্য একটি বাক্য বলুন।"
+      },
+      "cues": [
+        "Name",
+        "Alter",
+        "Land",
+        "Wohnort",
+        "Sprachen",
+        "Beruf",
+        "Hobby"
+      ],
+      "model": [
+        {
+          "de": "Guten Tag! Ich heiße Rima Akter.",
+          "en": "Hello! My name is Rima Akter.",
+          "bn": "শুভ দিন! আমার নাম রিমা আক্তার।"
+        },
+        {
+          "de": "Ich bin 27 Jahre alt.",
+          "en": "I am 27 years old.",
+          "bn": "আমার বয়স ২৭ বছর।"
+        },
+        {
+          "de": "Ich komme aus Bangladesch.",
+          "en": "I come from Bangladesh.",
+          "bn": "আমি বাংলাদেশ থেকে এসেছি।"
+        },
+        {
+          "de": "Ich wohne in Khulna.",
+          "en": "I live in Khulna.",
+          "bn": "আমি খুলনায় থাকি।"
+        },
+        {
+          "de": "Ich spreche Bengali, Englisch und ein bisschen Deutsch.",
+          "en": "I speak Bengali, English and a little German.",
+          "bn": "আমি বাংলা, ইংরেজি আর একটু জার্মান বলতে পারি।"
+        },
+        {
+          "de": "Ich bin Köchin von Beruf.",
+          "en": "I am a cook by profession.",
+          "bn": "পেশায় আমি রাঁধুনি।"
+        },
+        {
+          "de": "In meiner Freizeit lese ich gern.",
+          "en": "In my free time I like to read.",
+          "bn": "অবসরে আমি বই পড়তে পছন্দ করি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I said something about at least five of the words.",
+          "bn": "অন্তত পাঁচটি শব্দ নিয়ে কিছু বলেছি।"
+        },
+        {
+          "en": "The verb is in second place in every sentence.",
+          "bn": "প্রতিটি বাক্যে ক্রিয়া দ্বিতীয় স্থানে আছে।"
+        },
+        {
+          "en": "The verbs end in -e after ich (ich komme, ich wohne), but: ich bin.",
+          "bn": "ich-এর পরে ক্রিয়ার শেষে -e আছে (ich komme, ich wohne), তবে: ich bin।"
+        },
+        {
+          "en": "I spoke in sentences, not single words.",
+          "bn": "আলাদা শব্দ নয়, পুরো বাক্য বলেছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "The examiner asks about your family name. Say it and spell it.",
+        "bn": "পরীক্ষক আপনার পদবি জানতে চান। পদবি বলুন এবং বানান করুন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Wie ist Ihr Familienname? Buchstabieren Sie bitte.",
+        "en": "What is your family name? Please spell it.",
+        "bn": "আপনার পদবি কী? দয়া করে বানান করুন।"
+      },
+      "model": [
+        {
+          "de": "Mein Familienname ist Akter.",
+          "en": "My family name is Akter.",
+          "bn": "আমার পদবি আক্তার।"
+        },
+        {
+          "de": "Das schreibt man A – K – T – E – R.",
+          "en": "It is spelled A – K – T – E – R.",
+          "bn": "বানানটি হলো A – K – T – E – R।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the German names of the letters (A = ah, E = eh, I = ih).",
+          "bn": "অক্ষরের জার্মান উচ্চারণ ব্যবহার করেছি (A = আ, E = এ, I = ই)।"
+        },
+        {
+          "en": "I spelled slowly enough to write it down.",
+          "bn": "এমন ধীরে বানান করেছি যেন লিখে নেওয়া যায়।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "The examiner asks for your phone number. You can make one up.",
+        "bn": "পরীক্ষক আপনার ফোন নম্বর জানতে চান। বানানো নম্বরও বলতে পারেন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Wie ist Ihre Telefonnummer?",
+        "en": "What is your phone number?",
+        "bn": "আপনার ফোন নম্বর কত?"
+      },
+      "model": [
+        {
+          "de": "Meine Telefonnummer ist null – eins – sieben – drei – fünf – acht – zwei – neun.",
+          "en": "My phone number is 0 1 7 3 5 8 2 9.",
+          "bn": "আমার ফোন নম্বর ০১৭৩৫৮২৯।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I said the digits one by one.",
+          "bn": "অঙ্কগুলো একটি একটি করে বলেছি।"
+        },
+        {
+          "en": "I began with a sentence: Meine Telefonnummer ist …",
+          "bn": "বাক্য দিয়ে শুরু করেছি: Meine Telefonnummer ist …"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "The examiner asks one more question. Answer it with two sentences.",
+        "bn": "পরীক্ষক আরেকটি প্রশ্ন করেন। দুটি বাক্যে উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Haben Sie eine große Familie?",
+        "en": "Do you have a big family?",
+        "bn": "আপনার পরিবার কি বড়?"
+      },
+      "model": [
+        {
+          "de": "Ja, ich habe eine große Familie.",
+          "en": "Yes, I have a big family.",
+          "bn": "হ্যাঁ, আমার পরিবার বড়।"
+        },
+        {
+          "de": "Ich habe zwei Brüder und eine Schwester.",
+          "en": "I have two brothers and a sister.",
+          "bn": "আমার দুই ভাই ও এক বোন আছে।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I said two sentences.",
+          "bn": "দুটি বাক্য বলেছি।"
+        },
+        {
+          "en": "I used the plural after a number: zwei Brüder, zwei Schwestern.",
+          "bn": "সংখ্যার পরে বহুবচন ব্যবহার করেছি: zwei Brüder, zwei Schwestern।"
+        }
+      ]
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

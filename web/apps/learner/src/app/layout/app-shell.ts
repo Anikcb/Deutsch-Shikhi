@@ -15,6 +15,7 @@ import {
 } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
 import { CurrentLevel } from '../data/current-level';
+import { Mistakes } from '../data/mistakes';
 import { Passport } from '../data/passport';
 import { LevelCode, findLevel } from '../data/levels';
 import { SECTIONS } from '../data/sections';
@@ -29,6 +30,8 @@ interface NavItem {
   soon?: boolean;
   /** Shown indented under the item before it (e.g. flashcards under Vocabulary). */
   sub?: boolean;
+  /** Shows how many mistakes are waiting. */
+  countsMistakes?: boolean;
 }
 
 interface NavGroup {
@@ -40,13 +43,24 @@ interface NavGroup {
 export function navGroups(code: LevelCode): NavGroup[] {
   const level = findLevel(code);
   const base = `/levels/${code}`;
-  const sections: NavItem[] = [{ label: 'Overview', path: base, icon: 'map' }];
+  const sections: NavItem[] = [
+    { label: 'Overview', path: base, icon: 'map' },
+    {
+      label: 'Mistakes',
+      path: `${base}/mistakes`,
+      icon: 'notebook',
+      countsMistakes: true,
+    },
+  ];
   for (const s of SECTIONS) {
     sections.push({
       label: s.title,
       path: `${base}/${s.id}`,
       icon: s.icon,
-      soon: !!s.comingSoon || (s.id === 'tests' && !level?.hasTests),
+      soon:
+        !!s.comingSoon ||
+        (s.id === 'speaking' && !level?.hasSpeaking) ||
+        (s.id === 'tests' && !level?.hasTests),
     });
     if (s.id === 'vocabulary') {
       sections.push(
@@ -105,6 +119,7 @@ export class AppShell {
   private readonly auth = inject(AuthService);
   protected readonly user = this.auth.user;
   protected readonly passport = inject(Passport);
+  private readonly mistakes = inject(Mistakes);
 
   private readonly url = toSignal(
     this.router.events.pipe(
@@ -126,6 +141,12 @@ export class AppShell {
       .filter((i) => path.startsWith(i.path + '/'))
       .sort((a, b) => b.path.length - a.path.length);
     return parents[0]?.path ?? null;
+  });
+
+  /** Counted again on every page change, because time passes too. */
+  protected readonly mistakesDue = computed(() => {
+    this.url();
+    return this.mistakes.due(this.level.code()).length;
   });
 
   constructor() {

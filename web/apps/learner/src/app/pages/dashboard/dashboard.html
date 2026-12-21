@@ -13,7 +13,21 @@
   </a>
 </div>
 
-@if (authStatus() === 'unreachable') {
+<ds-plan-card />
+
+@if (mistakesDue(); as count) {
+<section class="card panel prompt mistakes">
+  <h2>
+    {{ count }} {{ level() }} {{ count === 1 ? 'mistake' : 'mistakes' }} to
+    practise · <span lang="bn">ভুলের খাতা</span>
+  </h2>
+  <div class="actions">
+    <a class="btn btn-ghost" [routerLink]="['/levels', level(), 'mistakes']"
+      >Open the notebook</a
+    >
+  </div>
+</section>
+} @if (authStatus() === 'unreachable') {
 <section class="card panel prompt" role="status">
   <h2>Your account could not be reached</h2>
   <p class="muted">
@@ -25,9 +39,9 @@
 <section class="card panel prompt">
   <h2>Log in to see your progress</h2>
   <p class="muted">
-    Your words due, daily streak and progress per level are saved to your
-    account, so they follow you to every device. Words you review before
-    logging in move to your account when you log in, but your streak and
+    Your words, lessons, mistakes, daily plan and streak are saved to your
+    account, so they follow you to every device. What you do before logging in
+    moves to your account when you log in, but your streak and
     today's reviews count from your first review while logged in.
   </p>
   <div class="actions">

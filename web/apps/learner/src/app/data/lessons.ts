@@ -4,7 +4,8 @@ import { catchError, throwError } from 'rxjs';
 /** Lessons from the Content service; the shapes follow content-samples/<kind>/<kind>.schema.json. */
 
 /** "tests" are the mock exams (see mock-exam.ts). */
-export type LessonKind = 'grammar' | 'listening' | 'reading' | 'tests';
+export type LessonKind =
+  'grammar' | 'listening' | 'reading' | 'speaking' | 'tests';
 
 /** The same text in English and Bengali. German inside may be marked **bold**. */
 export interface LessonText {
@@ -40,6 +41,14 @@ export interface FillExercise {
 }
 
 export type Exercise = ChoiceExercise | FillExercise;
+
+/** An answer the learner has just checked. */
+export interface ExerciseAnswer {
+  exercise: Exercise;
+  right: boolean;
+  /** The option or the text the learner chose. */
+  yours: string;
+}
 
 export type GrammarBlock =
   | { type: 'text' | 'tip'; en: string; bn: string }
@@ -104,6 +113,34 @@ export interface ReadingLesson {
   paragraphs: { de: string; en: string; bn: string }[];
   words: ReadingWord[];
   questions: ChoiceExercise[];
+  needsReview?: string[];
+}
+
+export interface SpokenSentence {
+  de: string;
+  en: string;
+  bn: string;
+}
+
+/** One speaking task: answer the partner or use the words on the card. */
+export interface SpeakingCard {
+  task: LessonText;
+  cues?: string[];
+  partner?: SpokenSentence & { voice: 'female' | 'male' };
+  model: SpokenSentence[];
+  checks: LessonText[];
+}
+
+export interface SpeakingSet {
+  slug: string;
+  level: string;
+  title: LessonText;
+  summary: LessonText;
+  /** Teil 1, 2 or 3 of the speaking exam. */
+  part: number;
+  instruction: LessonText;
+  phrases: SpokenSentence[];
+  cards: SpeakingCard[];
   needsReview?: string[];
 }
 
@@ -194,7 +231,7 @@ export function offlineLessonsUrl(
 }
 
 const LESSONS =
-  /^\/api\/content\/levels\/([A-Za-z0-9]+)\/(grammar|listening|reading|tests)(?:\/([^/]+))?$/;
+  /^\/api\/content\/levels\/([A-Za-z0-9]+)\/(grammar|listening|reading|speaking|tests)(?:\/([^/]+))?$/;
 
 /**
  * Falls back to the bundled lessons when the Content service cannot be reached

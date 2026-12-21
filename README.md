@@ -24,7 +24,7 @@ that explains it in **Bengali and English**, for people who speak Bengali and wa
 
 You pick a level, learn its words, read and listen to short German texts, and write your own.
 Each level is a separate space with everything you need in one place. You can start **without an account**, and your
-progress is saved in your browser. Sign in, and your flashcard progress follows you to other devices.
+progress is saved in your browser. Sign in, and your flashcards, lessons, mistakes and daily plan follow you to other devices.
 
 ## What you can do
 
@@ -91,6 +91,12 @@ the mistakes and explains each one in Bengali and English.
 
 <img src="images/passport.webp" width="640" alt="The Reisepass page: a passport with five of ten city stamps collected">
 
+**Today's plan** (আজকের পরিকল্পনা) turns your level, daily time and exam date into a short list for the day. It ticks
+itself off as you learn and tells you whether you will finish the lessons before the exam.
+
+Your **mistake notebook** (ভুলের খাতা) collects what you answer wrong in lessons, dictation, der · die · das and mock
+exams, and asks it again until you get it right three times on different days.
+
 Your **Reisepass** (passport) gets a stamp from a German city for each milestone, such as your first grammar lesson
 or your first 25 words.
 
@@ -104,12 +110,12 @@ or your first 25 words.
 
 ## What is ready
 
-| Level | Words | Grammar lessons | Reading texts | Listening | Writing tasks | Mock exams |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 | 1 (Hören, Lesen) |
-| **A2** Elementary | 1,102 | 5 | 20 | 3 | 25 | planned |
-| **B1** Intermediate | 2,184 | planned | 50 | planned | planned | planned |
-| **B2, C1, C2** | planned | planned | planned | planned | planned | planned |
+| Level | Words | Grammar lessons | Reading texts | Listening | Writing tasks | Speaking tasks | Mock exams |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 | 34 | 1 (Hören, Lesen) |
+| **A2** Elementary | 1,102 | 5 | 20 | 3 | 25 | planned | planned |
+| **B1** Intermediate | 2,184 | planned | 50 | planned | planned | planned | planned |
+| **B2, C1, C2** | planned | planned | planned | planned | planned | planned | planned |
 
 Mock exams use our own questions in the style of the Goethe, telc and ÖSD exams. Video tutorials are planned as well. The project is in active development and
 is not hosted online yet, so for now you run it on your own computer.

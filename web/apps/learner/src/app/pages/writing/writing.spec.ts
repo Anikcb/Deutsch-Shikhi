@@ -8,6 +8,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { AuthService, UserProfile } from '@deutsch-shikhi/shared/api';
+import { DailyPlan } from '../../data/daily-plan';
 import {
   Feedback,
   Submission,
@@ -221,6 +222,7 @@ describe('WritingTaskPage', () => {
     post.flush(submission());
     harness.detectChanges();
     expect(el.querySelector('.checking')?.textContent).toContain('Checking your text');
+    expect(TestBed.inject(DailyPlan).done('writing:A1')).toBe(1);
 
     await vi.advanceTimersByTimeAsync(3000);
     http.expectOne(`${SUBMISSIONS_URL}/s1`).flush(submission({ status: 'working' }));

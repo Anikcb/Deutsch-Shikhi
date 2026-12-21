@@ -22,6 +22,7 @@ import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { lessonUrl } from '../../data/lessons';
 import { findLevel } from '../../data/levels';
 import {
+  Answers,
   Attempt,
   ExamAttempts,
   ExamPart,
@@ -32,6 +33,7 @@ import {
   examSection,
   sectionScore,
 } from '../../data/mock-exam';
+import { Mistakes } from '../../data/mistakes';
 import { Speech } from '../../data/speech';
 import { Icon } from '../../shared/icon';
 
@@ -64,6 +66,7 @@ export class MockExamPage {
   protected readonly speech = inject(Speech);
   private readonly attempts = inject(ExamAttempts);
   private readonly progress = inject(LessonProgress);
+  private readonly mistakes = inject(Mistakes);
   private readonly injector = inject(Injector);
   protected readonly skillNames = SKILLS;
   protected readonly pass = PASS;
@@ -212,12 +215,36 @@ export class MockExamPage {
     const level = this.level();
     if (!attempt?.deadline || !level) return;
     this.speech.stop();
+    this.noteMistakes(attempt.answers);
     this.save({ ...attempt, step: attempt.step + 1, deadline: null });
     const results = this.results();
     // Only the full exam is a result; one skill alone is practice.
     if (results && attempt.skills.length > 1)
       this.progress.record(this.key(), results.right, results.total);
     this.focusHeading();
+  }
+
+  /** Wrong answers of the section that ends go into the notebook; blank ones say nothing. */
+  private noteMistakes(answers: Answers): void {
+    if (!this.exam.hasValue()) return;
+    const exam = this.exam.value();
+    for (const { task, questions } of this.section().flatMap((p) => p.tasks)) {
+      for (const { question, index } of questions) {
+        const chosen = answers[index];
+        if (chosen === undefined || chosen === question.answer) continue;
+        this.mistakes.add({
+          source: 'tests',
+          level: exam.level,
+          slug: exam.slug,
+          title: exam.title,
+          material: task.lines
+            ? { kind: 'recording', lines: task.lines }
+            : { kind: 'text', lines: task.texts ?? [] },
+          task: question,
+          yours: question.options[chosen],
+        });
+      }
+    }
   }
 
   protected restart(): void {

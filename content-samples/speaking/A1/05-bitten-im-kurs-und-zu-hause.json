@@ -1,0 +1,226 @@
+{
+  "slug": "bitten-im-kurs-und-zu-hause",
+  "level": "A1",
+  "title": {
+    "en": "Requests: in class and at home",
+    "bn": "অনুরোধ: ক্লাসে ও বাড়িতে"
+  },
+  "summary": {
+    "en": "Ask for things and help, and react to requests, as in part 3 of the exam.",
+    "bn": "পরীক্ষার তৃতীয় অংশের মতো জিনিস বা সাহায্য চান এবং অনুরোধে সাড়া দিন।"
+  },
+  "part": 3,
+  "instruction": {
+    "en": "In part 3 you make a request about the thing on the card. Then your partner asks you for something and you react.",
+    "bn": "তৃতীয় অংশে কার্ডের জিনিসটি নিয়ে অনুরোধ করতে হয়। তারপর সঙ্গী আপনাকে কিছু অনুরোধ করেন, আর আপনি সাড়া দেন।"
+  },
+  "phrases": [
+    {
+      "de": "Können Sie mir bitte … geben?",
+      "en": "Can you please give me …?",
+      "bn": "দয়া করে আমাকে … দিতে পারেন?"
+    },
+    {
+      "de": "Kannst du bitte …?",
+      "en": "Can you please …?",
+      "bn": "তুমি কি দয়া করে … করতে পারো?"
+    },
+    {
+      "de": "Ja, natürlich. Hier, bitte.",
+      "en": "Yes, of course. Here you are.",
+      "bn": "হ্যাঁ, অবশ্যই। এই নিন।"
+    },
+    {
+      "de": "Ja, gern.",
+      "en": "Yes, gladly.",
+      "bn": "হ্যাঁ, খুশি হয়ে।"
+    },
+    {
+      "de": "Tut mir leid, das geht leider nicht.",
+      "en": "I'm sorry, that is not possible.",
+      "bn": "দুঃখিত, এটা সম্ভব নয়।"
+    }
+  ],
+  "cards": [
+    {
+      "task": {
+        "en": "You need this. Ask for it politely.",
+        "bn": "আপনার এটি দরকার। ভদ্রভাবে অনুরোধ করুন।"
+      },
+      "cues": [
+        "Stift"
+      ],
+      "model": [
+        {
+          "de": "Können Sie mir bitte einen Stift geben?",
+          "en": "Can you please give me a pen?",
+          "bn": "দয়া করে আমাকে একটি কলম দিতে পারেন?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I was polite: bitte, or können Sie / kannst du.",
+          "bn": "ভদ্রভাবে বলেছি: bitte অথবা können Sie / kannst du।"
+        },
+        {
+          "en": "I used the right article: einen, eine or ein.",
+          "bn": "ঠিক আর্টিকেল ব্যবহার করেছি: einen, eine বা ein।"
+        },
+        {
+          "en": "With können, the second verb is at the end.",
+          "bn": "können থাকলে দ্বিতীয় ক্রিয়াটি বাক্যের শেষে আছে।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's request and react to it.",
+        "bn": "সঙ্গীর অনুরোধ শুনুন এবং সাড়া দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Kannst du bitte das Fenster zumachen?",
+        "en": "Can you please close the window?",
+        "bn": "তুমি কি দয়া করে জানালাটা বন্ধ করতে পারো?"
+      },
+      "model": [
+        {
+          "de": "Ja, natürlich. Mir ist auch kalt.",
+          "en": "Yes, of course. I'm cold too.",
+          "bn": "হ্যাঁ, অবশ্যই। আমারও ঠান্ডা লাগছে।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I said clearly yes or no.",
+          "bn": "হ্যাঁ বা না পরিষ্কার করে বলেছি।"
+        },
+        {
+          "en": "I added a friendly sentence or a reason.",
+          "bn": "একটি আন্তরিক বাক্য বা কারণ যোগ করেছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "You need this. Ask for it politely.",
+        "bn": "আপনার এটি দরকার। ভদ্রভাবে অনুরোধ করুন।"
+      },
+      "cues": [
+        "Wörterbuch"
+      ],
+      "model": [
+        {
+          "de": "Entschuldigung, kann ich bitte dein Wörterbuch haben?",
+          "en": "Excuse me, can I have your dictionary, please?",
+          "bn": "মাফ করবে, তোমার অভিধানটা কি একটু পেতে পারি?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I was polite: bitte, or können Sie / kannst du.",
+          "bn": "ভদ্রভাবে বলেছি: bitte অথবা können Sie / kannst du।"
+        },
+        {
+          "en": "It is clear what I need.",
+          "bn": "আমার কী দরকার তা পরিষ্কার।"
+        },
+        {
+          "en": "With können, the second verb is at the end.",
+          "bn": "können থাকলে দ্বিতীয় ক্রিয়াটি বাক্যের শেষে আছে।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's request and react to it.",
+        "bn": "সঙ্গীর অনুরোধ শুনুন এবং সাড়া দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Hilfst du mir bitte bei den Hausaufgaben?",
+        "en": "Will you please help me with the homework?",
+        "bn": "তুমি কি আমাকে বাড়ির কাজে সাহায্য করবে?"
+      },
+      "model": [
+        {
+          "de": "Ja, gern. Hast du heute Abend Zeit?",
+          "en": "Yes, gladly. Do you have time this evening?",
+          "bn": "হ্যাঁ, খুশি হয়ে। আজ সন্ধ্যায় তোমার সময় আছে?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I said clearly yes or no.",
+          "bn": "হ্যাঁ বা না পরিষ্কার করে বলেছি।"
+        },
+        {
+          "en": "I added a friendly sentence or a reason.",
+          "bn": "একটি আন্তরিক বাক্য বা কারণ যোগ করেছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "You need this. Ask for it politely.",
+        "bn": "আপনার এটি দরকার। ভদ্রভাবে অনুরোধ করুন।"
+      },
+      "cues": [
+        "Licht"
+      ],
+      "model": [
+        {
+          "de": "Mach bitte das Licht an!",
+          "en": "Please turn on the light!",
+          "bn": "দয়া করে বাতিটা জ্বালাও!"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I was polite: bitte, or können Sie / kannst du.",
+          "bn": "ভদ্রভাবে বলেছি: bitte অথবা können Sie / kannst du।"
+        },
+        {
+          "en": "It is clear what I need.",
+          "bn": "আমার কী দরকার তা পরিষ্কার।"
+        },
+        {
+          "en": "I put an at the end: Mach bitte das Licht an!",
+          "bn": "an শেষে বলেছি: Mach bitte das Licht an!"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's request and react to it.",
+        "bn": "সঙ্গীর অনুরোধ শুনুন এবং সাড়া দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Bitte sprechen Sie hier leise!",
+        "en": "Please speak quietly here!",
+        "bn": "দয়া করে এখানে আস্তে কথা বলুন!"
+      },
+      "model": [
+        {
+          "de": "Oh, Entschuldigung! Natürlich.",
+          "en": "Oh, sorry! Of course.",
+          "bn": "ওহ, দুঃখিত! অবশ্যই।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I said clearly yes or no.",
+          "bn": "হ্যাঁ বা না পরিষ্কার করে বলেছি।"
+        },
+        {
+          "en": "I added a friendly sentence or a reason.",
+          "bn": "একটি আন্তরিক বাক্য বা কারণ যোগ করেছি।"
+        }
+      ]
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -7,6 +7,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { Speech } from '../../data/speech';
+import { Mistakes } from '../../data/mistakes';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import {
   GrammarLesson,
@@ -236,6 +237,47 @@ describe('lesson pages', () => {
       TestBed.inject(LessonProgress).get(lessonKey('grammar', 'A1', 'plural'))
         ?.best,
     ).toBe(1);
+  });
+
+  it('puts wrong answers in the notebook, with the text or recording they are about', async () => {
+    const mistakes = TestBed.inject(Mistakes);
+    const answerWrong = async (option: number) => {
+      await harness.fixture.whenStable();
+      el().querySelectorAll<HTMLButtonElement>('.option')[option].click();
+      await harness.fixture.whenStable();
+    };
+
+    await harness.navigateByUrl('/levels/A1/grammar/plural');
+    http.expectOne('/api/content/levels/A1/grammar/plural').flush(GRAMMAR);
+    http.expectOne('/api/content/levels/A1/grammar').flush(LIST);
+    await answerWrong(1);
+    await harness.navigateByUrl('/levels/A1/reading/mein-tag');
+    http.expectOne('/api/content/levels/A1/reading/mein-tag').flush(READING);
+    http.expectOne('/api/content/levels/A1/reading').flush([]);
+    await answerWrong(0);
+    await harness.navigateByUrl('/levels/A1/listening/im-cafe');
+    http.expectOne('/api/content/levels/A1/listening/im-cafe').flush(LISTENING);
+    http.expectOne('/api/content/levels/A1/listening').flush([]);
+    await answerWrong(1);
+
+    const of = (source: string) =>
+      mistakes.ofLevel('A1').find((m) => m.source === source);
+    expect(of('grammar')).toMatchObject({
+      slug: 'plural',
+      yours: 'Kinde',
+      task: GRAMMAR.exercises[0],
+    });
+    expect(of('reading')?.material).toEqual({
+      kind: 'text',
+      lines: [{ de: 'Ich stehe früh auf.\nDann Kaffee!' }],
+    });
+    expect(of('listening')?.material).toEqual({
+      kind: 'recording',
+      lines: [
+        { label: 'Kellnerin', voice: 'female', de: 'Was möchten Sie?' },
+        { label: 'Rafi', voice: 'male', de: 'Einen Tee, bitte.' },
+      ],
+    });
   });
 
   it('keeps the transcript of a recording hidden until asked for', async () => {

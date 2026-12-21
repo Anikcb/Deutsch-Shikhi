@@ -215,7 +215,7 @@ public static class ProgressEndpoints
         card.VocabularyId,
         new CardState(card.DueAt.ToUnixTimeMilliseconds(), card.IntervalDays, card.Reps));
 
-    private static Guid UserId(ClaimsPrincipal user) =>
+    internal static Guid UserId(ClaimsPrincipal user) =>
         Guid.Parse(user.FindFirstValue(IdentityAuthentication.UserIdClaim)
             ?? throw new InvalidOperationException("Authenticated user without a 'sub' claim."));
 }

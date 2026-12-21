@@ -6,6 +6,7 @@ export type SectionId =
   | 'reading'
   | 'listening'
   | 'writing'
+  | 'speaking'
   | 'tutorials'
   | 'tests';
 
@@ -87,6 +88,19 @@ export const SECTIONS: readonly Section[] = [
       'Tasks in the exam format',
       'Corrections with the grammar rule',
       'AI feedback in under a minute',
+    ],
+  },
+  {
+    id: 'speaking',
+    title: 'Speaking',
+    titleBn: 'বলা',
+    icon: 'mic',
+    summary:
+      'Sprechen practice: answer exam-style cards aloud, record yourself and compare with a model answer.',
+    features: [
+      'All three parts of the A1 exam',
+      'Recordings stay on your device',
+      'A model answer and a checklist',
     ],
   },
   {

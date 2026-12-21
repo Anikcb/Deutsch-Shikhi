@@ -1,6 +1,7 @@
 using DeutschShikhi.Common;
 using DeutschShikhi.Learning.Api.Data;
 using DeutschShikhi.Learning.Api.Progress;
+using DeutschShikhi.Learning.Api.Sync;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 
@@ -28,6 +29,7 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapProgressEndpoints();
+app.MapSyncEndpoints();
 app.MapDefaultEndpoints();
 
 await app.RunAsync();

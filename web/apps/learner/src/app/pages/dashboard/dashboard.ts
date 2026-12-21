@@ -10,8 +10,10 @@ import {
 import { RouterLink } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
 import { CurrentLevel } from '../../data/current-level';
+import { Mistakes } from '../../data/mistakes';
 import { LEARNING_URL, ProgressSync } from '../../data/progress-sync';
 import { Icon } from '../../shared/icon';
+import { PlanCard } from './plan-card';
 
 /** Response of GET /api/learning/dashboard. */
 export interface DashboardData {
@@ -35,7 +37,7 @@ const WEEKDAY = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
 /** The signed-in learner's progress: words due, streak, this week's reviews and each level. */
 @Component({
   selector: 'ds-dashboard',
-  imports: [RouterLink, Icon],
+  imports: [RouterLink, Icon, PlanCard],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -47,6 +49,11 @@ export class DashboardPage {
   protected readonly authStatus = this.auth.status;
   /** Buttons open the level the learner was last in. */
   protected readonly level = inject(CurrentLevel).code;
+  private readonly mistakes = inject(Mistakes);
+  /** Kept on this device, so it also shows without an account. */
+  protected readonly mistakesDue = computed(
+    () => this.mistakes.due(this.level()).length,
+  );
 
   /** Days are counted in the learner's own time zone. */
   protected readonly data = httpResource<DashboardData>(() =>

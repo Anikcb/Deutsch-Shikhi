@@ -6,6 +6,8 @@ import {
 import { computed, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { AuthService, AuthStatus, UserProfile } from '@deutsch-shikhi/shared/api';
+import { DailyPlan } from './daily-plan';
+import { Mistakes } from './mistakes';
 import { CardDto, ProgressSync } from './progress-sync';
 import { ReviewStore, isNewer } from './review-store';
 import { VocabularyEntry } from './vocabulary';
@@ -186,6 +188,31 @@ describe('ProgressSync', () => {
 
       expect(store.states()).toEqual(haus);
     });
+  });
+
+  it("keeps each learner's mistakes and plan to themselves", async () => {
+    const mistakes = TestBed.inject(Mistakes);
+    mistakes.add({
+      source: 'grammar',
+      level: 'A1',
+      yours: 'bist',
+      task: {
+        type: 'fill',
+        prompt: 'Ich ___',
+        answers: ['bin'],
+        explain: { en: '', bn: '' },
+      },
+    });
+    await signIn();
+    http.expectOne('/api/learning/progress').flush([]);
+    expect(mistakes.ofLevel('A1')).toHaveLength(1);
+    const plan = TestBed.inject(DailyPlan);
+    plan.configure({ level: 'A1', minutes: 20, examDate: null });
+
+    signedIn.set(null);
+    TestBed.tick();
+    expect(mistakes.ofLevel('A1')).toEqual([]);
+    expect(plan.settings()).toBeNull();
   });
 
   it('does nothing while signed out', () => {

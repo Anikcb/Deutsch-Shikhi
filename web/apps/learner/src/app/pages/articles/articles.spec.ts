@@ -5,6 +5,7 @@ import {
 } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { Mistakes } from '../../data/mistakes';
 import { VocabularyEntry } from '../../data/vocabulary';
 import { Articles, pickNouns } from './articles';
 
@@ -39,7 +40,8 @@ describe('pickNouns', () => {
 });
 
 describe('Articles', () => {
-  it('scores a correct answer and explains the rule', async () => {
+  async function open() {
+    localStorage.clear();
     TestBed.configureTestingModule({
       providers: [
         provideHttpClient(),
@@ -55,15 +57,43 @@ describe('Articles', () => {
       .flush([noun('Wohnung', 'die')]);
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;
+    const pick = async (article: string) => {
+      Array.from(el.querySelectorAll<HTMLButtonElement>('.art-btn'))
+        .find((b) => b.textContent?.trim() === article)
+        ?.click();
+      await fixture.whenStable();
+    };
+    return { el, pick };
+  }
 
-    const die = Array.from(
-      el.querySelectorAll<HTMLButtonElement>('.art-btn'),
-    ).find((b) => b.textContent?.trim() === 'die');
-    die?.click();
-    await fixture.whenStable();
+  it('scores a correct answer and explains the rule', async () => {
+    const { el, pick } = await open();
+    await pick('die');
 
     expect(el.querySelector('.tip')?.textContent).toContain('Richtig!');
     expect(el.querySelector('.tip')?.textContent).toContain('-ung');
     expect(el.textContent).toContain('score 1');
+    expect(TestBed.inject(Mistakes).ofLevel('A1')).toEqual([]);
+  });
+
+  it('puts a wrong article in the notebook as a question with its rule', async () => {
+    const { pick } = await open();
+    await pick('das');
+
+    const [mistake] = TestBed.inject(Mistakes).ofLevel('A1');
+    expect(mistake).toMatchObject({
+      source: 'articles',
+      yours: 'das',
+      task: {
+        type: 'choice',
+        prompt: '___ Wohnung',
+        options: ['der', 'die', 'das'],
+        answer: 1,
+      },
+    });
+    expect(mistake.task).toHaveProperty(
+      'explain.en',
+      expect.stringContaining('-ung'),
+    );
   });
 });

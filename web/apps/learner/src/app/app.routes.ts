@@ -104,12 +104,18 @@ export const appRoutes: Route[] = [
           import('./pages/articles/articles').then((m) => m.Articles),
       },
       {
+        path: 'levels/:code/mistakes',
+        title: (route) => site(`${code(route)} Mistake notebook`),
+        loadComponent: () =>
+          import('./pages/mistakes/mistakes').then((m) => m.MistakesPage),
+      },
+      {
         path: 'levels/:code/dictation',
         title: (route) => site(`${code(route)} Dictation`),
         loadComponent: () =>
           import('./pages/dictation/dictation').then((m) => m.Dictation),
       },
-      ...(['grammar', 'reading', 'listening', 'tests'] as const).map((kind): Route => ({
+      ...(['grammar', 'reading', 'listening', 'speaking', 'tests'] as const).map((kind): Route => ({
         path: `levels/:code/${kind}`,
         title: (route) =>
           site(`${code(route)} ${SECTIONS.find((s) => s.id === kind)?.title}`),
@@ -142,6 +148,14 @@ export const appRoutes: Route[] = [
           ),
       },
       {
+        path: 'levels/:code/speaking/:slug',
+        title: (route) => site(`${code(route)} Speaking`),
+        loadComponent: () =>
+          import('./pages/speaking/speaking-set').then(
+            (m) => m.SpeakingSetPage,
+          ),
+      },
+      {
         path: 'levels/:code/tests/:slug',
         title: (route) => site(`${code(route)} Mock exam`),
         loadComponent: () =>
@@ -169,6 +183,7 @@ export const appRoutes: Route[] = [
       toCurrentLevel('review', 'flashcards'),
       toCurrentLevel('flashcards', 'flashcards'),
       toCurrentLevel('articles', 'articles'),
+      toCurrentLevel('mistakes', 'mistakes'),
       ...SECTIONS.filter((s) => s.id !== 'vocabulary').map((s) =>
         toCurrentLevel(s.id, s.id),
       ),

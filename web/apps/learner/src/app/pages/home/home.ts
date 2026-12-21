@@ -60,7 +60,7 @@ const CAFE: readonly {
   },
 ];
 
-/** The seven parts of every level, as listed on the home page. */
+/** The eight parts of every level, as listed on the home page. */
 const PARTS = [
   {
     name: 'Vocabulary',
@@ -95,6 +95,13 @@ const PARTS = [
     bn: 'লেখা',
     text: 'Schreiben tasks in the exam format, with AI feedback on every mistake in Bengali and English.',
     link: '/levels/A1/writing',
+    live: true,
+  },
+  {
+    name: 'Speaking',
+    bn: 'বলা',
+    text: 'Answer exam-style cards aloud, record yourself and compare with a model answer.',
+    link: '/levels/A1/speaking',
     live: true,
   },
   {

@@ -1,0 +1,184 @@
+@if (level(); as lv) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> /
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> / Mistakes
+</nav>
+<div class="page-head">
+  <div>
+    <h1>{{ lv.code }} Mistake notebook</h1>
+    <p class="bn-display" lang="bn">ভুলের খাতা</p>
+  </div>
+</div>
+
+@if (round(); as r) { @if (current(); as m) {
+<section class="card panel stack">
+  <h2 #heading tabindex="-1" class="counter">
+    {{ index() + 1 }} of {{ r.length }}
+    <span class="muted">· {{ sources[m.source].en }}</span>
+  </h2>
+  @if (m.material; as material) {
+  <div class="material">
+    @if (material.kind === 'recording' && speech.supported) {
+    <button
+      type="button"
+      class="btn btn-brand btn-sm"
+      [disabled]="speech.speaking()"
+      (click)="play(material)"
+    >
+      <ds-icon name="volume" [size]="16" />Play · শুনুন
+    </button>
+    } @if (showLines(material)) {
+    <div class="lines" lang="de">
+      @for (line of material.lines; track $index) {
+      <p>
+        @if (line.label) {
+        <b>{{ line.label }}</b>
+        }
+        <span class="de">{{ line.de }}</span>
+      </p>
+      }
+    </div>
+    }
+  </div>
+  } @if (dictation(); as task) {
+  <ds-dictation-card
+    [task]="task"
+    (checked)="record(m, $event.perfect, $event.yours)"
+    (next)="next()"
+  />
+  } @else {
+  <ds-exercise-set
+    [single]="true"
+    [exercises]="exercises()"
+    (answered)="record(m, $event.right, $event.yours)"
+    (completed)="next()"
+  />
+  }
+</section>
+} @else {
+<section class="card panel stack done">
+  <h2 #heading tabindex="-1">Round finished · রাউন্ড শেষ</h2>
+  <p class="score">{{ right() }} / {{ r.length }}</p>
+  @if (fixed()) {
+  <p class="fixed">
+    <ds-icon name="check" [size]="18" />{{ fixed() }} {{ fixed() === 1 ?
+    'mistake' : 'mistakes' }} fixed for good! ·
+    <span lang="bn">দারুণ! ভুল শুধরে গেছে।</span>
+  </p>
+  }
+  <p class="muted">
+    What you got right comes back in a few days, to make sure it stays. ·
+    <span lang="bn">সঠিক উত্তরগুলো কয়েক দিন পরে আবার আসবে।</span>
+  </p>
+  <div class="actions">
+    @if (due().length) {
+    <button type="button" class="btn btn-accent" (click)="start()">
+      Practise {{ due().length }} more
+    </button>
+    }
+    <button type="button" class="btn btn-ghost" (click)="close()">
+      Back to the notebook
+    </button>
+  </div>
+</section>
+} } @else if (!all().length) {
+<section class="card panel stack">
+  <h2>No mistakes yet · এখনো কোনো ভুল নেই</h2>
+  <p>
+    Whatever you answer wrong in {{ lv.code }} grammar, reading, listening,
+    dictation, der · die · das or a mock exam is collected here, so you can
+    practise it again.
+  </p>
+  <p lang="bn">
+    অনুশীলনে যা ভুল হবে তা এখানে জমা থাকবে, যাতে পরে আবার চেষ্টা করতে পারেন।
+  </p>
+  <div class="actions">
+    <a class="btn btn-accent" [routerLink]="['/levels', lv.code]"
+      >Go to {{ lv.code }}</a
+    >
+  </div>
+</section>
+} @else {
+<section class="card panel stack">
+  @if (due().length) {
+  <p>
+    A mistake leaves the notebook after {{ rightNeeded }} right answers on
+    different days.
+    <span class="block muted" lang="bn"
+      >আলাদা আলাদা দিনে মোট ৩ বার সঠিক উত্তর দিলে ভুলটি খাতা থেকে মুছে যায়।</span
+    >
+  </p>
+  <div class="actions">
+    <button type="button" class="btn btn-accent" (click)="start()">
+      Practise {{ due().length }} now · অনুশীলন করুন
+    </button>
+  </div>
+  } @else {
+  <h2>Nothing to practise today · আজ আর কিছু নেই</h2>
+  @if (nextDay(); as day) {
+  <p class="muted">The next mistakes come back {{ day }}.</p>
+  } }
+</section>
+
+<ul class="list">
+  @for (m of all(); track m.id) {
+  <li class="card mistake">
+    <div class="meta">
+      <span class="chip c-blue">{{ sources[m.source].en }}</span>
+      <span class="muted small"
+        >{{ m.right }} of {{ rightNeeded }} right @if (m.times > 1) { · wrong {{
+        m.times }} times }</span
+      >
+    </div>
+    <p class="question" [attr.lang]="m.task.type === 'dictation' ? null : 'de'">
+      {{ question(m) }}
+    </p>
+    <details>
+      <summary>Show the answer · উত্তর দেখুন</summary>
+      <p>
+        <b lang="de">{{ answer(m) }}</b> @if (m.yours) {
+        <span class="muted"
+          >· you wrote <span lang="de">{{ m.yours }}</span></span
+        >
+        }
+      </p>
+      @if (m.task.type === 'dictation') {
+      <p>
+        <span lang="de">{{ m.task.word }}</span> =
+        <span lang="bn">{{ m.task.meanings.bn }}</span>
+      </p>
+      } @else {
+      <p><ds-rich [text]="m.task.explain.en" /></p>
+      <p lang="bn"><ds-rich [text]="m.task.explain.bn" /></p>
+      }
+    </details>
+    <div class="actions">
+      @if (m.slug) {
+      <a class="small" [routerLink]="['/levels', lv.code, m.source, m.slug]"
+        >{{ m.title?.en ?? 'Open the lesson' }}</a
+      >
+      }
+      <button
+        type="button"
+        class="btn btn-ghost btn-sm remove"
+        [attr.aria-label]="'Remove: ' + question(m)"
+        (click)="remove(m)"
+      >
+        Remove
+      </button>
+    </div>
+  </li>
+  }
+</ul>
+<p class="muted small">
+  @if (inAccount()) { The notebook is saved to your account. ·
+  <span lang="bn">খাতাটি আপনার অ্যাকাউন্টে থাকে।</span>
+  } @else { The notebook is kept on this device. ·
+  <span lang="bn">খাতাটি শুধু এই ডিভাইসে থাকে।</span> }
+</p>
+} } @else {
+<section class="card panel">
+  <h1>Level not found</h1>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
+</section>
+}
