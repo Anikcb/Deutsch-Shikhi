@@ -142,7 +142,7 @@ public static class ProgressEndpoints
             .Select(g => new
             {
                 Level = g.Key,
-                Studied = g.Count(),
+                Studied = g.Count(c => c.Reps > 0),
                 Learned = g.Count(c => c.IntervalDays >= 1),
                 DueNow = g.Count(c => c.DueAt <= now),
                 DueToday = g.Count(c => c.DueAt < todayStart.AddDays(1)),

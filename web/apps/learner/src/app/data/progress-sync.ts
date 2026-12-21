@@ -97,6 +97,29 @@ export class ProgressSync {
     }
   }
 
+  /** Sends a card saved for later to the account. If it fails, the next sync uploads it. */
+  save(entry: VocabularyEntry, state: CardState): void {
+    const user = this.auth.user()?.id;
+    if (!user) return;
+    const { level, word, partOfSpeech } = entry;
+    const card = {
+      level,
+      word,
+      partOfSpeech,
+      vocabularyId: entry.id ?? null,
+      state,
+    };
+    const done = (status: SyncStatus) => {
+      if (this.auth.user()?.id === user) this.status.set(status);
+    };
+    this.http
+      .post(`${LEARNING_URL}/progress/import`, { cards: [card] })
+      .subscribe({
+        next: () => done('synced'),
+        error: () => done('offline'),
+      });
+  }
+
   /** Sends one review to the account. If it fails, the next sync uploads it. */
   record(entry: VocabularyEntry, grade: Grade, state: CardState): void {
     const user = this.auth.user()?.id;

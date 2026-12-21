@@ -142,6 +142,22 @@ public sealed class ProgressEndpointsTests(LearningApiFactory factory) : IClassF
     }
 
     [Fact]
+    public async Task A_word_saved_for_later_is_due_but_not_studied()
+    {
+        using var client = factory.ClientFor(Guid.NewGuid());
+        await client.PostAsJsonAsync("/api/learning/progress/import", new ImportRequest(
+        [
+            new ImportCard("A1", "Kaffee", "noun", null, new CardState(Now - 1000, 0, 0)),
+        ]));
+
+        var dashboard = await Read<Dashboard>(await client.GetAsync(new Uri("/api/learning/dashboard", UriKind.Relative)));
+
+        Assert.Equal((0, 1), (dashboard.CardsStudied, dashboard.DueNow));
+        Assert.Equal((0, 0), (dashboard.ReviewsToday, dashboard.StreakDays));
+        Assert.Equal(0, Assert.Single(dashboard.Levels).Studied);
+    }
+
+    [Fact]
     public async Task A_new_learner_has_an_empty_dashboard()
     {
         using var client = factory.ClientFor(Guid.NewGuid());

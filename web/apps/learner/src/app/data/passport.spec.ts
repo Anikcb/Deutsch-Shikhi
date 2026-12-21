@@ -39,6 +39,16 @@ describe('Passport', () => {
     expect(stamps.find((s) => s.code === 'CGN')?.value).toBe(1);
   });
 
+  it('does not count a word saved for later as reviewed', () => {
+    TestBed.inject(ReviewStore).set('A1:noun:Haus', {
+      due: 0,
+      interval: 0,
+      reps: 0,
+    });
+
+    expect(TestBed.inject(Passport).stats().reviewed).toBe(0);
+  });
+
   it('celebrates a stamp earned during the visit, not the ones from before', async () => {
     TestBed.inject(LessonProgress).record(
       lessonKey('grammar', 'A1', 'plural'),

@@ -35,6 +35,25 @@ test.describe('Reading', () => {
     await expect(page.locator('article.text p.en').first()).toBeVisible();
   });
 
+  test('a word saved from a text comes first in the flashcards @mobile', async ({
+    page,
+  }) => {
+    await page.goto('/levels/A1/reading/eine-email-von-rafi');
+    await page
+      .locator('article.text button.w')
+      .filter({ hasText: /^Informatiker$/ })
+      .click();
+    const card = page.locator('.word-card');
+    await card.getByRole('button', { name: /Add to flashcards/ }).click();
+
+    const link = card.getByRole('link', { name: /In your [AB]\d flashcards/ });
+    await expect(link).toBeVisible();
+    await link.click();
+
+    await expect(page).toHaveURL(/\/flashcards$/);
+    await expect(page.locator('.front .word')).toContainText('Informatiker');
+  });
+
   test('answering every question records the best score on the list', async ({
     page,
   }) => {

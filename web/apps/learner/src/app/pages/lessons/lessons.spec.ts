@@ -304,4 +304,63 @@ describe('lesson pages', () => {
       'Nadia steht spät auf.',
     );
   });
+
+  describe('saving a word from a reading text', () => {
+    const save = () =>
+      el().querySelector<HTMLButtonElement>('.word-card .save');
+    const status = () =>
+      el().querySelector('.word-card .save-status')?.textContent ?? '';
+
+    async function openKaffee() {
+      await harness.navigateByUrl('/levels/A1/reading/mein-tag');
+      http.expectOne('/api/content/levels/A1/reading/mein-tag').flush(READING);
+      http.expectOne('/api/content/levels/A1/reading').flush([]);
+      await harness.fixture.whenStable();
+      el().querySelectorAll<HTMLButtonElement>('.w')[2].click();
+      await harness.fixture.whenStable();
+    }
+
+    it('adds it to the flashcards and links to them', async () => {
+      await openKaffee();
+      expect(save()?.textContent).toContain('Add to flashcards');
+
+      save()?.click();
+      http.expectOne('/api/content/levels/A1/vocabulary').flush([
+        {
+          word: 'Kaffee',
+          article: 'der',
+          partOfSpeech: 'noun',
+          level: 'A1',
+          topic: 'Essen',
+          meanings: { bn: 'কফি' },
+        },
+      ]);
+      await vi.waitFor(async () => {
+        await harness.fixture.whenStable();
+        expect(status()).toContain('In your A1 flashcards');
+      });
+
+      expect(save()).toBeNull();
+      expect(
+        el().querySelector('.word-card .save-status a')?.getAttribute('href'),
+      ).toBe('/levels/A1/flashcards');
+    });
+
+    it('says when it did not work, for that word only', async () => {
+      await openKaffee();
+      save()?.click();
+      http
+        .expectOne('/api/content/levels/A1/vocabulary')
+        .flush('', { status: 404, statusText: 'Not Found' });
+      await vi.waitFor(async () => {
+        await harness.fixture.whenStable();
+        expect(status()).toContain('could not be added');
+      });
+      expect(save()?.disabled).toBe(false);
+
+      el().querySelectorAll<HTMLButtonElement>('.w')[0].click();
+      await harness.fixture.whenStable();
+      expect(status()).toBe('');
+    });
+  });
 });

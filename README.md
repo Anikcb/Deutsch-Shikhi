@@ -62,7 +62,7 @@ progress is saved in your browser. Sign in, and your flashcard progress follows 
 <td width="50%"><img src="images/listening.webp" alt="A listening lesson at the station with a play button, slower option and hidden transcript"></td>
 </tr>
 <tr>
-<td><b>Tap a word to understand it</b><br>Short texts with meanings, read-aloud, translation and questions.</td>
+<td><b>Tap a word to understand it</b><br>Save it to your flashcards. With read-aloud, translation and questions.</td>
 <td><b>Everyday conversations</b><br>At the station, in a café, at the doctor. Play them slower if you need to.</td>
 </tr>
 </table>

@@ -179,7 +179,8 @@ export class Passport {
         ([key, r]) => key.startsWith(kind + ':') && r.best === r.total,
       ).length;
     return {
-      reviewed: states.length,
+      // A word saved from a text has a card before its first review.
+      reviewed: states.filter((s) => s.reps > 0).length,
       learned: states.filter((s) => s.interval >= 1).length,
       grammar: this.lessons.finished()['grammar'] ?? 0,
       listening: this.lessons.finished()['listening'] ?? 0,

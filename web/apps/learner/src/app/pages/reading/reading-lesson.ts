@@ -23,6 +23,7 @@ import {
   wordLevels,
 } from '../../data/lessons';
 import { findLevel } from '../../data/levels';
+import { SaveResult, SavedWords } from '../../data/saved-words';
 import { Speech } from '../../data/speech';
 import { ExerciseSet } from '../../shared/exercise-set';
 import { Icon } from '../../shared/icon';
@@ -170,6 +171,37 @@ const TEXT_TYPES: Record<TextType, { de: string; bn: string }> = {
                 <p class="meaning-bn" lang="bn">{{ w.bn }}</p>
                 <p class="muted">{{ w.en }}</p>
                 <span class="chip c-blue">{{ w.level }}</span>
+                @let cardLevel = saved.levelOf(w);
+                @if (!cardLevel && saving() !== 'no-card') {
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-sm save"
+                    [disabled]="saving() === 'saving'"
+                    (click)="save(w)"
+                  >
+                    <ds-icon name="cards" [size]="16" /> Add to flashcards ·
+                    <span lang="bn">যোগ করুন</span>
+                  </button>
+                }
+                @if (cardLevel) {
+                  <p class="save-status">
+                    <a [routerLink]="['/levels', cardLevel, 'flashcards']"
+                      >In your {{ cardLevel }} flashcards</a
+                    >
+                    · <span lang="bn">ফ্ল্যাশকার্ডে আছে</span>
+                  </p>
+                } @else if (saving() === 'no-card') {
+                  <p class="save-status muted">
+                    There is no flashcard for this word yet. ·
+                    <span lang="bn">এই শব্দের ফ্ল্যাশকার্ড এখনো নেই।</span>
+                  </p>
+                } @else if (saving() === 'failed') {
+                  <p class="save-status">
+                    The word could not be added. Check your connection and try
+                    again. ·
+                    <span lang="bn">শব্দটি যোগ করা যায়নি, আবার চেষ্টা করুন।</span>
+                  </p>
+                }
               } @else {
                 <p class="muted">
                   Tap a dotted word in the text. · লেখার যেকোনো ডট দেওয়া শব্দে
@@ -463,6 +495,12 @@ const TEXT_TYPES: Record<TextType, { de: string; bn: string }> = {
       font-family: var(--f-bn-text);
       font-size: 18px;
     }
+    .save {
+      margin-top: 4px;
+    }
+    .save-status {
+      font-size: 14px;
+    }
     .levels {
       display: grid;
       gap: 8px;
@@ -566,6 +604,7 @@ export class ReadingLessonPage {
   readonly slug = input<string>();
 
   protected readonly speech = inject(Speech);
+  protected readonly saved = inject(SavedWords);
   private readonly progress = inject(LessonProgress);
   protected readonly level = computed(() => findLevel(this.code()));
 
@@ -602,6 +641,15 @@ export class ReadingLessonPage {
     computation: () => null,
   });
 
+  /** What happened to the open word's "Add to flashcards"; another word starts afresh. */
+  protected readonly saving = linkedSignal<
+    ReadingWord | null,
+    SaveResult | 'saving' | null
+  >({
+    source: this.picked,
+    computation: () => null,
+  });
+
   private readonly index = computed(() =>
     this.list.hasValue()
       ? this.list.value().findIndex((l) => l.slug === this.slug())
@@ -629,6 +677,12 @@ export class ReadingLessonPage {
 
   protected pick(word: ReadingWord): void {
     this.picked.set(this.picked() === word ? null : word);
+  }
+
+  protected async save(word: ReadingWord): Promise<void> {
+    this.saving.set('saving');
+    const result = await this.saved.save(word);
+    if (this.picked() === word) this.saving.set(result);
   }
 
   protected say(word: ReadingWord): void {
