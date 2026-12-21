@@ -2,6 +2,7 @@ import { httpResource } from '@angular/common/http';
 import {
   ChangeDetectionStrategy,
   Component,
+  DestroyRef,
   computed,
   inject,
   input,
@@ -366,6 +367,11 @@ export class GrammarLessonPage {
       ? this.progress.get(lessonKey('grammar', level.code, slug))
       : undefined;
   });
+
+  constructor() {
+    // Leaving the page stops the voice.
+    inject(DestroyRef).onDestroy(() => this.speech.stop());
+  }
 
   protected neighbour(step: number): LessonSummary | undefined {
     const i = this.index();

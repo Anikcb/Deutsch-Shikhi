@@ -6,6 +6,7 @@ import {
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
+import { Speech } from '../../data/speech';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import {
   GrammarLesson,
@@ -169,6 +170,18 @@ describe('lesson pages', () => {
   });
 
   afterEach(() => http.verify());
+
+  it('stops the voice when the learner leaves a grammar lesson', async () => {
+    await harness.navigateByUrl('/levels/A1/grammar/plural');
+    http.expectOne('/api/content/levels/A1/grammar/plural').flush(GRAMMAR);
+    http.expectOne('/api/content/levels/A1/grammar').flush(LIST);
+    const stop = vi.spyOn(TestBed.inject(Speech), 'stop');
+
+    await harness.navigateByUrl('/levels/A1/grammar');
+    http.expectOne('/api/content/levels/A1/grammar').flush(LIST);
+
+    expect(stop).toHaveBeenCalled();
+  });
 
   it("lists a level's grammar lessons and marks the finished ones", async () => {
     TestBed.inject(LessonProgress).record(
