@@ -113,6 +113,9 @@
   <section class="card panel">
     <h2>Levels</h2>
     <p class="muted small">Words studied at least once</p>
+    @if (levels.error()) {
+    <p class="muted">The levels could not be loaded. Please try again later.</p>
+    }
     <ul class="levels">
       @for (level of levelRows(); track level.code) {
       <li>

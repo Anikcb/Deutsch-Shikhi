@@ -81,6 +81,26 @@ describe('DashboardPage', () => {
     expect(heading?.textContent).toContain('could not be reached');
   });
 
+  it('still shows the numbers and week when the word lists cannot be loaded', async () => {
+    user.set({ id: 'u1', displayName: 'Rahim' } as UserProfile);
+    const fixture = TestBed.createComponent(DashboardPage);
+    TestBed.tick();
+    http
+      .expectOne('/api/content/levels')
+      .flush(null, { status: 503, statusText: 'Unavailable' });
+    http
+      .expectOne('/api/learning/progress')
+      .flush(null, { status: 503, statusText: 'Unavailable' });
+    http
+      .expectOne((r) => r.url.startsWith('/api/learning/dashboard'))
+      .flush(DATA);
+    await fixture.whenStable();
+
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelectorAll('.chart .col').length).toBe(7);
+    expect(root.textContent).toContain('The levels could not be loaded');
+  });
+
   it("shows the learner's numbers, week and levels", async () => {
     user.set({ id: 'u1', displayName: 'Rahim Uddin' } as UserProfile);
     const fixture = TestBed.createComponent(DashboardPage);

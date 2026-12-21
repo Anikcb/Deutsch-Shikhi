@@ -88,7 +88,8 @@ export class DashboardPage {
   /** Every level with vocabulary, with how much of it the learner has studied. */
   protected readonly levelRows = computed(() => {
     const progress = this.data.value()?.levels ?? [];
-    return (this.levels.value() ?? []).map((level) => {
+    const levels = this.levels.hasValue() ? this.levels.value() : [];
+    return levels.map((level) => {
       const mine = progress.find((p) => p.level === level.code);
       const studied = mine?.studied ?? 0;
       return {
