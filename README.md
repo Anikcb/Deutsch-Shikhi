@@ -104,14 +104,14 @@ or your first 25 words.
 
 ## What is ready
 
-| Level | Words | Grammar lessons | Reading texts | Listening | Writing tasks |
-|---|:---:|:---:|:---:|:---:|:---:|
-| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 |
-| **A2** Elementary | 1,102 | 5 | 20 | 3 | 25 |
-| **B1** Intermediate | 2,184 | planned | 50 | planned | planned |
-| **B2, C1, C2** | planned | planned | planned | planned | planned |
+| Level | Words | Grammar lessons | Reading texts | Listening | Writing tasks | Mock exams |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 | 1 (Hören, Lesen) |
+| **A2** Elementary | 1,102 | 5 | 20 | 3 | 25 | planned |
+| **B1** Intermediate | 2,184 | planned | 50 | planned | planned | planned |
+| **B2, C1, C2** | planned | planned | planned | planned | planned | planned |
 
-Video tutorials and mock exams for Goethe, telc and ÖSD are planned as well. The project is in active development and
+Mock exams use our own questions in the style of the Goethe, telc and ÖSD exams. Video tutorials are planned as well. The project is in active development and
 is not hosted online yet, so for now you run it on your own computer.
 
 ## Try it

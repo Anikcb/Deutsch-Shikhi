@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-shikhi.local/schemas/tests.schema.json",
+  "title": "Deutsch-Shikhi mock exam",
+  "description": "One mock exam: Hören and Lesen parts with their recordings and texts, and the questions about them. Our own questions, never copied from an exam provider. Imported by the Content service.",
+  "type": "object",
+  "required": [
+    "slug",
+    "level",
+    "title",
+    "summary",
+    "minutes",
+    "parts",
+    "questions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "slug": {
+      "$ref": "#/$defs/slug"
+    },
+    "level": {
+      "$ref": "#/$defs/level"
+    },
+    "title": {
+      "$ref": "#/$defs/text"
+    },
+    "summary": {
+      "$ref": "#/$defs/text"
+    },
+    "minutes": {
+      "type": "object",
+      "required": [
+        "listening",
+        "reading"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "listening": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "reading": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        }
+      }
+    },
+    "parts": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/listeningPart"
+          },
+          {
+            "$ref": "#/$defs/readingPart"
+          }
+        ]
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    },
+    "needsReview": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "en",
+        "bn"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bn": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "question": {
+      "description": "A question in German about one task. answer is the index of the right option.",
+      "type": "object",
+      "required": [
+        "task",
+        "type",
+        "prompt",
+        "options",
+        "answer",
+        "explain"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "task": {
+          "$ref": "#/$defs/slug"
+        },
+        "type": {
+          "const": "choice"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "listeningTask": {
+      "type": "object",
+      "required": [
+        "id",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "voice",
+              "de"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "voice": {
+                "description": "Which kind of German voice reads the line.",
+                "enum": [
+                  "female",
+                  "male"
+                ]
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "readingTask": {
+      "type": "object",
+      "required": [
+        "id",
+        "texts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "texts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "de"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "description": "Where the text is found, or the name of an ad.",
+                "type": "string",
+                "minLength": 1
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "listeningPart": {
+      "type": "object",
+      "required": [
+        "skill",
+        "number",
+        "instruction",
+        "plays",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "skill": {
+          "const": "listening"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "$ref": "#/$defs/text"
+        },
+        "plays": {
+          "description": "How often each recording may be played.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/listeningTask"
+          }
+        }
+      }
+    },
+    "readingPart": {
+      "type": "object",
+      "required": [
+        "skill",
+        "number",
+        "instruction",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "skill": {
+          "const": "reading"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "$ref": "#/$defs/text"
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/readingTask"
+          }
+        }
+      }
+    }
+  }
+}

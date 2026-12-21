@@ -46,7 +46,7 @@ export function navGroups(code: LevelCode): NavGroup[] {
       label: s.title,
       path: `${base}/${s.id}`,
       icon: s.icon,
-      soon: !!s.comingSoon,
+      soon: !!s.comingSoon || (s.id === 'tests' && !level?.hasTests),
     });
     if (s.id === 'vocabulary') {
       sections.push(

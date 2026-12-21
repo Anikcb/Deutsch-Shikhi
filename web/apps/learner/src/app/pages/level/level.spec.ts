@@ -84,6 +84,20 @@ describe('LevelPage', () => {
     expect(writingTile()).toContain('Coming soon');
   });
 
+  it('shows mock exams as available where a level has one (A1)', async () => {
+    const harness = await RouterTestingHarness.create();
+    const examTile = () =>
+      Array.from(
+        (harness.routeNativeElement as HTMLElement).querySelectorAll('.section-tile'),
+      ).find((t) => t.getAttribute('href')?.endsWith('/tests'))?.textContent ?? '';
+
+    await harness.navigateByUrl('/levels/A1', LevelPage);
+    expect(examTile()).toContain('Available now');
+
+    await harness.navigateByUrl('/levels/A2', LevelPage);
+    expect(examTile()).toContain('Coming soon');
+  });
+
   it('shows a not-found message for an unknown level', async () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/levels/X9', LevelPage);

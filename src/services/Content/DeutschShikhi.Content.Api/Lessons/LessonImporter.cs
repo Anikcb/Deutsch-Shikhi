@@ -13,7 +13,11 @@ public static class LessonKinds
     public const string Listening = "listening";
     public const string Reading = "reading";
 
-    public static readonly IReadOnlyList<string> All = [Grammar, Listening, Reading];
+
+    /// <summary>Mock exams.</summary>
+    public const string Tests = "tests";
+
+    public static readonly IReadOnlyList<string> All = [Grammar, Listening, Reading, Tests];
 
     /// <summary>The array of exercises in a lesson of this kind.</summary>
     public static string ExercisesProperty(string kind) => kind == Grammar ? "exercises" : "questions";
@@ -178,6 +182,11 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
                 CheckWordForms(root, name, problems);
             }
 
+            if (kind == LessonKinds.Tests)
+            {
+                CheckTasks(root, name, problems);
+            }
+
             if (problems.Count > fileProblems)
             {
                 continue;
@@ -235,6 +244,50 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
 
             index++;
         }
+    }
+
+    /// <summary>
+    /// A mock exam's questions name the recording or text they are about, so task ids must be
+    /// unique and known, and a task without a question would only cost the learner time.
+    /// </summary>
+    private static void CheckTasks(JsonElement root, string name, List<ImportProblem> problems)
+    {
+        var withoutQuestion = new List<string>();
+        var known = new HashSet<string>(StringComparer.Ordinal);
+        var partIndex = 0;
+        foreach (var part in root.GetProperty("parts").EnumerateArray())
+        {
+            var taskIndex = 0;
+            foreach (var id in part.GetProperty("tasks").EnumerateArray().Select(t => t.GetProperty("id").GetString()!))
+            {
+                if (known.Add(id))
+                {
+                    withoutQuestion.Add(id);
+                }
+                else
+                {
+                    problems.Add(new ImportProblem(name, $"/parts/{partIndex}/tasks/{taskIndex}/id", $"Task '{id}' is already used."));
+                }
+
+                taskIndex++;
+            }
+
+            partIndex++;
+        }
+
+        var index = 0;
+        foreach (var task in root.GetProperty("questions").EnumerateArray().Select(q => q.GetProperty("task").GetString()!))
+        {
+            withoutQuestion.Remove(task);
+            if (!known.Contains(task))
+            {
+                problems.Add(new ImportProblem(name, $"/questions/{index}/task", $"Task '{task}' is not in parts."));
+            }
+
+            index++;
+        }
+
+        problems.AddRange(withoutQuestion.Select(id => new ImportProblem(name, "/parts", $"Task '{id}' has no question.")));
     }
 
     /// <summary>A word as the learner app splits text: letters, with inner hyphens (S-Bahn).</summary>

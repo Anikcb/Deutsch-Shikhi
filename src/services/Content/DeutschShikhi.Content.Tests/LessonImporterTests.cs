@@ -133,5 +133,39 @@ public sealed class LessonImporterTests(EmptyContentApiFactory factory) : IClass
             report.Problems.Select(p => (p.Location, p.Message)));
     }
 
+    [Fact]
+    public async Task F_every_exam_question_belongs_to_a_task_and_every_task_has_a_question()
+    {
+        var tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam =>
+        {
+            exam["questions"]![0]!["task"] = "no-such-task"; // leaves "kaufhaus" without a question
+            exam["parts"]![0]!["tasks"]![2]!["id"] = "im-lokal"; // used twice; "besuch" is gone
+        });
+
+        var report = await ImportAsync(LessonKinds.Tests, tests);
+
+        Assert.Equal(
+            [
+                ("/parts/0/tasks/2/id", "Task 'im-lokal' is already used."),
+                ("/questions/0/task", "Task 'no-such-task' is not in parts."),
+                ("/questions/2/task", "Task 'besuch' is not in parts."),
+                ("/parts", "Task 'kaufhaus' has no question."),
+            ],
+            report.Problems.Select(p => (p.Location, p.Message)));
+    }
+
+    [Fact]
+    public async Task G_an_exam_recording_needs_lines_and_a_text_needs_texts()
+    {
+        var tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam => exam["parts"]![0]!["skill"] = "reading");
+
+        var report = await ImportAsync(LessonKinds.Tests, tests);
+
+        Assert.False(report.Succeeded);
+        Assert.All(report.Problems, p => Assert.EndsWith("-modelltest-1.json", p.File, StringComparison.Ordinal));
+    }
+
     public void Dispose() => Directory.Delete(workDirectory, recursive: true);
 }

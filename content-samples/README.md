@@ -26,9 +26,9 @@ name order, and new review sessions follow it (`01-begruessung-und-kontakt.json`
 The Content service import (milestone M3) validates every entry against this
 schema and reports errors by file and index.
 
-## Grammar, listening and reading lessons
+## Grammar, listening and reading lessons, and mock exams
 
-`grammar/`, `listening/` and `reading/<LEVEL>/<NN>-<slug>.json` hold one lesson
+`grammar/`, `listening/`, `reading/` and `tests/<LEVEL>/<NN>-<slug>.json` hold one lesson
 per file and must validate against [`grammar/grammar.schema.json`](grammar/grammar.schema.json)
 and [`listening/listening.schema.json`](listening/listening.schema.json). As with vocabulary,
 the number sets the order within a level, and the Content service imports them on startup in
@@ -48,9 +48,14 @@ Development (`Content:LessonsDirectory` points at this folder).
   `article`, its `level`, `en` and `bn`) and multiple-choice `questions` (Richtig/Falsch is a
   question with those two options). The app shows how many key words belong to each level.
 
+- **Mock exams:** `tests/<LEVEL>/<NN>-<slug>.json` against [`tests/tests.schema.json`](tests/tests.schema.json).
+  The `minutes` for each skill, the `parts` (Teil 1, 2, 3 of `listening` and `reading`) with their
+  `tasks` (`lines` to read aloud, or `texts`), and the multiple-choice `questions`, each naming the
+  `task` it is about.
+
 The import also checks what the schema cannot: an `answer` must point at an option, a line's
 `speaker` must be listed, every form of a reading word must be a word of its text and belong to
-one entry only, slugs are unique per kind and a lesson sits in its level's folder.
+one entry only, every exam question must name a known task and every task needs a question, slugs are unique per kind and a lesson sits in its level's folder.
 
 All lessons here are written for Deutsch-Shikhi. Do not copy Goethe, telc, ÖSD or DW (Nicos
 Weg) material into them. Bengali text marked `"needsReview": ["bn"]` still needs a native

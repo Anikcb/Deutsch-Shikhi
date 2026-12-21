@@ -50,8 +50,13 @@ export class Speech {
     this.speakAll([{ text, voice }], rate);
   }
 
-  /** Reads the lines one after another, starting at `from`. */
-  speakAll(lines: readonly SpokenLine[], rate = 0.95, from = 0): void {
+  /** Reads the lines one after another, starting at `from`; `started` is called once it is heard. */
+  speakAll(
+    lines: readonly SpokenLine[],
+    rate = 0.95,
+    from = 0,
+    started?: () => void,
+  ): void {
     if (!this.supported || !lines.length) return;
     this.stop();
     const run = ++this.run;
@@ -65,7 +70,9 @@ export class Speech {
       if (voice) utterance.voice = voice;
       utterance.pitch = pitch;
       utterance.onstart = () => {
-        if (run === this.run) this.current.set(index);
+        if (run !== this.run) return;
+        this.current.set(index);
+        if (offset === 0) started?.();
       };
       if (index === lines.length - 1) {
         utterance.onend = () => this.finish(run);

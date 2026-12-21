@@ -13,7 +13,7 @@ import { findLevel } from '../../data/levels';
 import { findSection } from '../../data/sections';
 import { Icon } from '../../shared/icon';
 
-/** A level's grammar, reading or listening lessons (/levels/A1/grammar), with what is already done. */
+/** A level's grammar, reading or listening lessons, or its mock exams (/levels/A1/grammar), with what is already done. */
 @Component({
   selector: 'ds-lesson-list',
   imports: [RouterLink, Icon],
@@ -55,9 +55,10 @@ import { Icon } from '../../shared/icon';
       } @else if (lessons.hasValue() && !lessons.value().length) {
         <section class="card panel empty">
           <span class="chip c-gold">Coming soon</span>
-          <h2>{{ lv.code }} {{ section()?.title }} is being prepared</h2>
+          <h2>{{ lv.code }} {{ section()?.title }}
+            {{ kind() === 'tests' ? 'are' : 'is' }} being prepared</h2>
           <p class="muted">
-            Every level gets its own lessons. Nothing from another level shows
+            Every level gets its own content. Nothing from another level shows
             up here.
           </p>
           <a class="btn btn-accent" [routerLink]="['/levels', lv.code]"
@@ -214,6 +215,8 @@ export class LessonListPage {
           'Everyday texts like the ones in the exam: emails, messages, notices and ads. Tap a word for its meaning, then answer the questions.',
         listening:
           'Listen to everyday German, then answer questions. Turn on the transcript only when you need it.',
+        tests:
+          'Check how ready you are: timed Hören and Lesen in the style of the exam, with an explanation for every answer at the end.',
       })[this.kind()],
   );
 

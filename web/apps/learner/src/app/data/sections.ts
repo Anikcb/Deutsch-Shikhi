@@ -108,14 +108,13 @@ export const SECTIONS: readonly Section[] = [
     title: 'Mock exams',
     titleBn: 'মক পরীক্ষা',
     icon: 'clock',
-    summary: 'Topic tests and full mock exams in Goethe, telc and ÖSD format.',
+    summary:
+      'Timed Hören and Lesen in the style of the Goethe, telc and ÖSD exams, graded at once.',
     features: [
-      'Lesen, Hören, Schreiben, Sprechen',
-      'Timed mock exams',
-      'Teacher feedback',
+      'Hören and Lesen',
+      'A clock, as in the exam room',
+      'Every answer explained',
     ],
-    comingSoon:
-      'Timed mock exams for this level in Goethe, telc and ÖSD format.',
   },
 ];
 

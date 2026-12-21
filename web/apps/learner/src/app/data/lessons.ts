@@ -3,7 +3,8 @@ import { catchError, throwError } from 'rxjs';
 
 /** Lessons from the Content service; the shapes follow content-samples/<kind>/<kind>.schema.json. */
 
-export type LessonKind = 'grammar' | 'listening' | 'reading';
+/** "tests" are the mock exams (see mock-exam.ts). */
+export type LessonKind = 'grammar' | 'listening' | 'reading' | 'tests';
 
 /** The same text in English and Bengali. German inside may be marked **bold**. */
 export interface LessonText {
@@ -193,7 +194,7 @@ export function offlineLessonsUrl(
 }
 
 const LESSONS =
-  /^\/api\/content\/levels\/([A-Za-z0-9]+)\/(grammar|listening|reading)(?:\/([^/]+))?$/;
+  /^\/api\/content\/levels\/([A-Za-z0-9]+)\/(grammar|listening|reading|tests)(?:\/([^/]+))?$/;
 
 /**
  * Falls back to the bundled lessons when the Content service cannot be reached

@@ -107,9 +107,9 @@ const PARTS = [
   {
     name: 'Mock exams',
     bn: 'মক পরীক্ষা',
-    text: 'Mock exams in Goethe, telc and ÖSD format.',
+    text: 'Timed Hören and Lesen in the style of the exam, with every answer explained.',
     link: '/levels/A1/tests',
-    live: false,
+    live: true,
   },
 ] as const;
 

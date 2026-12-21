@@ -38,7 +38,7 @@ if (app.Environment.IsDevelopment())
             .ImportAsync(seedDirectory, CancellationToken.None);
     }
 
-    // content-samples: grammar/ and listening/ each hold their schema and level folders.
+    // content-samples: grammar/, listening/, reading/ and tests/ each hold their schema and level folders.
     var lessonsDirectory = app.Configuration["Content:LessonsDirectory"];
     if (!string.IsNullOrWhiteSpace(lessonsDirectory))
     {

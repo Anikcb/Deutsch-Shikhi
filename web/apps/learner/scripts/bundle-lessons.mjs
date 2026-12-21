@@ -6,7 +6,8 @@
 //   <kind>/<LEVEL>/<slug>.json  one lesson, byte for byte as in content-samples
 //
 // Order and exercise counts follow the Content service's LessonImporter: files sort by
-// name (NN-slug.json); grammar counts "exercises", listening and reading count "questions".
+// name (NN-slug.json); grammar counts "exercises", the other kinds count "questions".
+// A level without lessons gets an empty list, as from the API.
 //
 // Run from the web/ folder: node apps/learner/scripts/bundle-lessons.mjs
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
@@ -14,20 +15,20 @@ import { join } from 'node:path';
 
 const SOURCE = '../content-samples';
 const TARGET = 'tmp/lesson-data';
-const KINDS = ['grammar', 'listening', 'reading'];
-const LEVELS = /^(A1|A2|B1|B2|C1|C2)$/;
+const KINDS = ['grammar', 'listening', 'reading', 'tests'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 await rm(TARGET, { recursive: true, force: true });
 let total = 0;
 
 for (const kind of KINDS) {
   const kindDir = join(SOURCE, kind);
-  const levels = (await readdir(kindDir, { withFileTypes: true }))
-    .filter((d) => d.isDirectory() && LEVELS.test(d.name))
-    .map((d) => d.name);
+  const folders = await readdir(kindDir);
 
-  for (const level of levels) {
-    const files = (await readdir(join(kindDir, level)))
+  for (const level of LEVELS) {
+    const files = (
+      folders.includes(level) ? await readdir(join(kindDir, level)) : []
+    )
       .filter((f) => f.endsWith('.json'))
       .sort();
     const outDir = join(TARGET, kind, level);

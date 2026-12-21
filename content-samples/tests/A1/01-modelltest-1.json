@@ -1,0 +1,862 @@
+{
+  "slug": "modelltest-1",
+  "level": "A1",
+  "title": {
+    "en": "A1 mock exam 1",
+    "bn": "A1 মক পরীক্ষা ১"
+  },
+  "summary": {
+    "en": "Hören and Lesen like in the A1 exam: 30 questions in 45 minutes.",
+    "bn": "A1 পরীক্ষার মতো শোনা ও পড়া: ৪৫ মিনিটে ৩০টি প্রশ্ন।"
+  },
+  "minutes": {
+    "listening": 20,
+    "reading": 25
+  },
+  "parts": [
+    {
+      "skill": "listening",
+      "number": 1,
+      "instruction": {
+        "en": "Short conversations. You can play each one twice. Choose the right answer.",
+        "bn": "ছোট কথোপকথন। প্রতিটি দুবার শুনতে পারবেন। সঠিক উত্তরটি বেছে নিন।"
+      },
+      "plays": 2,
+      "tasks": [
+        {
+          "id": "kaufhaus",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Entschuldigung, wo finde ich Schuhe?"
+            },
+            {
+              "voice": "male",
+              "de": "Schuhe? Die sind im zweiten Stock."
+            },
+            {
+              "voice": "female",
+              "de": "Und ist das Café auch dort?"
+            },
+            {
+              "voice": "male",
+              "de": "Nein, das Café ist ganz oben, im vierten Stock."
+            }
+          ]
+        },
+        {
+          "id": "im-lokal",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Guten Abend. Was möchten Sie trinken?"
+            },
+            {
+              "voice": "female",
+              "de": "Haben Sie Tee?"
+            },
+            {
+              "voice": "male",
+              "de": "Leider nicht mehr. Aber wir haben Kaffee und Saft."
+            },
+            {
+              "voice": "female",
+              "de": "Dann nehme ich einen Apfelsaft, bitte."
+            }
+          ]
+        },
+        {
+          "id": "besuch",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Hallo Karim, kommst du morgen mit dem Bus?"
+            },
+            {
+              "voice": "male",
+              "de": "Nein, der Bus fährt am Sonntag nicht so oft."
+            },
+            {
+              "voice": "female",
+              "de": "Nimmst du das Auto?"
+            },
+            {
+              "voice": "male",
+              "de": "Mein Auto ist kaputt. Ich komme mit dem Fahrrad."
+            }
+          ]
+        },
+        {
+          "id": "arzttermin",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Praxis Doktor Klein, guten Tag."
+            },
+            {
+              "voice": "female",
+              "de": "Guten Tag, hier ist Rahman. Ich brauche einen Termin."
+            },
+            {
+              "voice": "male",
+              "de": "Geht es am Dienstag um neun Uhr?"
+            },
+            {
+              "voice": "female",
+              "de": "Am Dienstag arbeite ich leider."
+            },
+            {
+              "voice": "male",
+              "de": "Dann am Donnerstag um halb zehn?"
+            },
+            {
+              "voice": "female",
+              "de": "Ja, das passt. Vielen Dank!"
+            }
+          ]
+        },
+        {
+          "id": "auf-dem-markt",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Was kosten die Tomaten?"
+            },
+            {
+              "voice": "male",
+              "de": "Ein Kilo kostet zwei Euro achtzig."
+            },
+            {
+              "voice": "female",
+              "de": "Und die Kartoffeln?"
+            },
+            {
+              "voice": "male",
+              "de": "Ein Kilo kostet einen Euro fünfzig."
+            },
+            {
+              "voice": "female",
+              "de": "Gut, dann nehme ich ein Kilo Kartoffeln."
+            }
+          ]
+        },
+        {
+          "id": "familienfoto",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Ist das deine Familie auf dem Foto?"
+            },
+            {
+              "voice": "female",
+              "de": "Ja, das ist mein Bruder und das ist meine Mutter."
+            },
+            {
+              "voice": "male",
+              "de": "Und wer ist das Mädchen?"
+            },
+            {
+              "voice": "female",
+              "de": "Das ist die Tochter von meinem Bruder. Sie heißt Lina."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "listening",
+      "number": 2,
+      "instruction": {
+        "en": "Announcements. You can play each one once. Is the sentence right or wrong?",
+        "bn": "ঘোষণা। প্রতিটি একবার শুনতে পারবেন। বাক্যটি ঠিক না ভুল?"
+      },
+      "plays": 1,
+      "tasks": [
+        {
+          "id": "am-gleis",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Achtung an Gleis drei! Der Zug nach Hamburg, Abfahrt vierzehn Uhr zwanzig, hat heute zehn Minuten Verspätung."
+            }
+          ]
+        },
+        {
+          "id": "im-supermarkt",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Liebe Kundinnen und Kunden, heute haben wir Brot im Angebot. Ein Brot kostet heute nur zwei Euro. Sie finden die Bäckerei am Eingang."
+            }
+          ]
+        },
+        {
+          "id": "im-schwimmbad",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Liebe Gäste, unser Schwimmbad schließt in dreißig Minuten. Bitte gehen Sie jetzt zu den Duschen. Morgen öffnen wir wieder um acht Uhr."
+            }
+          ]
+        },
+        {
+          "id": "am-flughafen",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Herr Miguel Santos aus Lissabon, bitte kommen Sie zur Information in Halle B. Ihre Frau wartet dort auf Sie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "listening",
+      "number": 3,
+      "instruction": {
+        "en": "Messages on the phone. You can play each one twice. Choose the right answer.",
+        "bn": "ফোনে রেখে যাওয়া বার্তা। প্রতিটি দুবার শুনতে পারবেন। সঠিক উত্তরটি বেছে নিন।"
+      },
+      "plays": 2,
+      "tasks": [
+        {
+          "id": "kino",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Hallo Tim, hier ist Sara. Wir wollten heute Abend ins Kino gehen. Aber ich habe Fieber und bleibe im Bett. Können wir am Samstag gehen? Ruf mich bitte an!"
+            }
+          ]
+        },
+        {
+          "id": "werkstatt",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Guten Tag, Frau Ahmed, hier ist die Autowerkstatt Schulz. Ihr Auto ist fertig. Sie können es heute bis achtzehn Uhr abholen. Morgen haben wir geschlossen."
+            }
+          ]
+        },
+        {
+          "id": "ankunft",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Hallo Papa, hier ist Nina. Ich bin schon am Bahnhof. Du musst nicht mit dem Auto kommen, ich nehme die U-Bahn nach Hause. Bis gleich!"
+            }
+          ]
+        },
+        {
+          "id": "party",
+          "lines": [
+            {
+              "voice": "male",
+              "de": "Hallo Rima, hier ist Paul. Am Freitag ist meine Party. Essen und Getränke habe ich schon. Kannst du bitte Musik mitbringen? Danke und bis Freitag!"
+            }
+          ]
+        },
+        {
+          "id": "sprachschule",
+          "lines": [
+            {
+              "voice": "female",
+              "de": "Guten Tag, Herr Das, hier ist die Sprachschule. Ihr Kurs beginnt nicht am Montag, er beginnt am Mittwoch um neun Uhr. Ihr Kursraum ist Zimmer zwölf. Auf Wiederhören!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "reading",
+      "number": 1,
+      "instruction": {
+        "en": "Read the two texts. Is each sentence right or wrong?",
+        "bn": "দুটি লেখা পড়ুন। প্রতিটি বাক্য ঠিক না ভুল?"
+      },
+      "tasks": [
+        {
+          "id": "neuer-nachbar",
+          "texts": [
+            {
+              "de": "Liebe Frau Krüger,\nich heiße Farhan Islam und wohne seit Montag im dritten Stock. Am Samstag mache ich eine kleine Party. Sie beginnt um 18 Uhr. Um 22 Uhr ist die Musik aus. Möchten Sie auch kommen? Es gibt Essen aus Bangladesch.\nBitte schreiben Sie mir bis Freitag.\nViele Grüße\nFarhan Islam"
+            }
+          ]
+        },
+        {
+          "id": "gruesse-aus-wien",
+          "texts": [
+            {
+              "de": "Hallo Leyla,\nich bin seit drei Tagen in Wien. Das Hotel ist klein, aber sehr schön. Das Wetter ist leider schlecht: Es regnet jeden Tag. Gestern war ich im Museum und morgen gehe ich in ein Konzert. Am Donnerstag fahre ich wieder nach Hause.\nLiebe Grüße\nJonas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "reading",
+      "number": 2,
+      "instruction": {
+        "en": "Read the situation and the two ads. Which ad fits?",
+        "bn": "পরিস্থিতি ও দুটি বিজ্ঞাপন পড়ুন। কোন বিজ্ঞাপনটি মানানসই?"
+      },
+      "tasks": [
+        {
+          "id": "deutschkurs",
+          "texts": [
+            {
+              "label": "Anzeige a",
+              "de": "Sprachschule Linde\nDeutsch A1 für Anfänger\nMontag bis Freitag, 9–12 Uhr"
+            },
+            {
+              "label": "Anzeige b",
+              "de": "Deutsch lernen am Park\nKurse A1 und A2\njeden Samstag, 10–14 Uhr"
+            }
+          ]
+        },
+        {
+          "id": "wohnung",
+          "texts": [
+            {
+              "label": "Anzeige a",
+              "de": "2 Zimmer, Küche, Bad\n54 m², mit Balkon\n620 € im Monat"
+            },
+            {
+              "label": "Anzeige b",
+              "de": "Zimmer in einer WG frei\n14 m², Küche und Balkon für alle\nnur für eine Person, 340 €"
+            }
+          ]
+        },
+        {
+          "id": "fahrrad",
+          "texts": [
+            {
+              "label": "Anzeige a",
+              "de": "Fahrrad-Service Mertens\nIhr Fahrrad ist kaputt?\nWir reparieren es schnell und billig."
+            },
+            {
+              "label": "Anzeige b",
+              "de": "Radladen am Markt\nneue und gebrauchte Fahrräder\nab 60 €"
+            }
+          ]
+        },
+        {
+          "id": "essen-gehen",
+          "texts": [
+            {
+              "label": "Anzeige a",
+              "de": "Café Morgenrot\nFrühstück und Kuchen\nMontag bis Sonntag, 8–14 Uhr"
+            },
+            {
+              "label": "Anzeige b",
+              "de": "Restaurant Sonne\nwarmes Essen\ntäglich 11–22 Uhr"
+            }
+          ]
+        },
+        {
+          "id": "koeln",
+          "texts": [
+            {
+              "label": "Anzeige a",
+              "de": "Wetter in Köln\nheute, morgen und am Wochenende\nRegen? Sonne? Hier lesen Sie es!"
+            },
+            {
+              "label": "Anzeige b",
+              "de": "Köln entdecken\nMuseen, Hotels, Stadtpläne\nInformationen für Touristen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "reading",
+      "number": 3,
+      "instruction": {
+        "en": "Read the signs. Is each sentence right or wrong?",
+        "bn": "নোটিসগুলো পড়ুন। প্রতিটি বাক্য ঠিক না ভুল?"
+      },
+      "tasks": [
+        {
+          "id": "arztpraxis",
+          "texts": [
+            {
+              "label": "An der Tür einer Arztpraxis",
+              "de": "Praxis Dr. Sommer\nVom 1. bis 14. August geschlossen.\nAb 15. August sind wir wieder für Sie da."
+            }
+          ]
+        },
+        {
+          "id": "haltestelle",
+          "texts": [
+            {
+              "label": "An der Bushaltestelle",
+              "de": "Die Linie 12 hält heute nicht hier.\nBitte gehen Sie zur Haltestelle „Rathaus“."
+            }
+          ]
+        },
+        {
+          "id": "restaurant",
+          "texts": [
+            {
+              "label": "Im Restaurant",
+              "de": "Bitte hier nicht rauchen!\nRauchen können Sie im Garten."
+            }
+          ]
+        },
+        {
+          "id": "bibliothek",
+          "texts": [
+            {
+              "label": "In der Bibliothek",
+              "de": "Bitte nicht essen!\nWasser in Flaschen ist erlaubt."
+            }
+          ]
+        },
+        {
+          "id": "supermarkt",
+          "texts": [
+            {
+              "label": "Am Supermarkt",
+              "de": "Neue Öffnungszeiten\nMontag bis Samstag 7–21 Uhr\nSonntag geschlossen"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "task": "kaufhaus",
+      "type": "choice",
+      "prompt": "Wo gibt es Schuhe?",
+      "options": [
+        "Im ersten Stock",
+        "Im zweiten Stock",
+        "Im vierten Stock"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "“Die sind im zweiten Stock.” The café is on the fourth floor.",
+        "bn": "“Die sind im zweiten Stock.” – জুতা তৃতীয় তলায় (জার্মান zweiter Stock)। vierter Stock-এ আছে ক্যাফে।"
+      }
+    },
+    {
+      "task": "im-lokal",
+      "type": "choice",
+      "prompt": "Was trinkt die Frau?",
+      "options": [
+        "Tee",
+        "Kaffee",
+        "Apfelsaft"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "She asks for tea, but there is none left. She takes an apple juice.",
+        "bn": "তিনি চা চেয়েছিলেন, কিন্তু চা শেষ। তাই তিনি আপেলের জুস নেন।"
+      }
+    },
+    {
+      "task": "besuch",
+      "type": "choice",
+      "prompt": "Wie kommt Karim?",
+      "options": [
+        "Mit dem Fahrrad",
+        "Mit dem Bus",
+        "Mit dem Auto"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The bus does not run often on Sunday and his car is broken, so he comes by bike.",
+        "bn": "রবিবার বাস কম চলে আর তাঁর গাড়ি নষ্ট, তাই তিনি সাইকেলে আসবেন।"
+      }
+    },
+    {
+      "task": "arzttermin",
+      "type": "choice",
+      "prompt": "Wann hat Frau Rahman einen Termin?",
+      "options": [
+        "Am Dienstag um 9.00 Uhr",
+        "Am Donnerstag um 9.30 Uhr",
+        "Am Donnerstag um 10.30 Uhr"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "She works on Tuesday. “Halb zehn” is half an hour before ten: 9:30, not 10:30.",
+        "bn": "মঙ্গলবার তিনি কাজ করেন। “halb zehn” মানে দশটার আধা ঘণ্টা আগে: সাড়ে নয়টা, সাড়ে দশটা নয়।"
+      }
+    },
+    {
+      "task": "auf-dem-markt",
+      "type": "choice",
+      "prompt": "Was bezahlt die Frau?",
+      "options": [
+        "1,50 €",
+        "2,80 €",
+        "4,30 €"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "She only takes a kilo of potatoes, for 1.50 euros. 2.80 euros is the price of the tomatoes.",
+        "bn": "তিনি শুধু এক কেজি আলু নেন, দাম ১ ইউরো ৫০ সেন্ট। ২ ইউরো ৮০ সেন্ট টমেটোর দাম।"
+      }
+    },
+    {
+      "task": "familienfoto",
+      "type": "choice",
+      "prompt": "Wer ist Lina?",
+      "options": [
+        "Die Schwester von der Frau",
+        "Die Tochter von der Frau",
+        "Die Tochter von ihrem Bruder"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "“Das ist die Tochter von meinem Bruder.” Lina is her niece.",
+        "bn": "“Das ist die Tochter von meinem Bruder.” – লিনা তাঁর ভাইয়ের মেয়ে।"
+      }
+    },
+    {
+      "task": "am-gleis",
+      "type": "choice",
+      "prompt": "Der Zug nach Hamburg fährt pünktlich.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "The train is ten minutes late (“zehn Minuten Verspätung”), so it is not on time (pünktlich).",
+        "bn": "ট্রেন দশ মিনিট দেরিতে (“zehn Minuten Verspätung”), তাই এটি সময়মতো (pünktlich) নয়।"
+      }
+    },
+    {
+      "task": "im-supermarkt",
+      "type": "choice",
+      "prompt": "Brot ist heute billig.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Bread is on special offer today (“im Angebot”) and costs only two euros.",
+        "bn": "আজ রুটিতে ছাড় আছে (“im Angebot”), দাম মাত্র দুই ইউরো।"
+      }
+    },
+    {
+      "task": "im-schwimmbad",
+      "type": "choice",
+      "prompt": "Das Schwimmbad ist morgen geschlossen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "It closes in thirty minutes today, but opens again tomorrow at eight.",
+        "bn": "আজ ত্রিশ মিনিট পরে বন্ধ হবে, কিন্তু কাল আটটায় আবার খুলবে।"
+      }
+    },
+    {
+      "task": "am-flughafen",
+      "type": "choice",
+      "prompt": "Herr Santos soll zur Information gehen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "“Bitte kommen Sie zur Information”: his wife is waiting for him there.",
+        "bn": "“Bitte kommen Sie zur Information” – সেখানে তাঁর স্ত্রী তাঁর জন্য অপেক্ষা করছেন।"
+      }
+    },
+    {
+      "task": "kino",
+      "type": "choice",
+      "prompt": "Warum geht Sara heute nicht ins Kino?",
+      "options": [
+        "Sie muss arbeiten.",
+        "Sie ist krank.",
+        "Sie hat kein Geld."
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "“Ich habe Fieber und bleibe im Bett.” Sara is ill.",
+        "bn": "“Ich habe Fieber und bleibe im Bett.” – জ্বর হয়েছে, অর্থাৎ সারা অসুস্থ।"
+      }
+    },
+    {
+      "task": "werkstatt",
+      "type": "choice",
+      "prompt": "Bis wann kann Frau Ahmed das Auto heute abholen?",
+      "options": [
+        "Bis 8 Uhr",
+        "Bis 16 Uhr",
+        "Bis 18 Uhr"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "“Bis achtzehn Uhr”: until 6 p.m. Acht is 8, sechzehn is 16, achtzehn is 18.",
+        "bn": "“bis achtzehn Uhr” – সন্ধ্যা ছয়টা পর্যন্ত। acht = ৮, sechzehn = ১৬, achtzehn = ১৮।"
+      }
+    },
+    {
+      "task": "ankunft",
+      "type": "choice",
+      "prompt": "Wie fährt Nina vom Bahnhof nach Hause?",
+      "options": [
+        "Mit dem Auto",
+        "Mit der U-Bahn",
+        "Mit dem Zug"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "“Ich nehme die U-Bahn nach Hause.” Her father does not have to come by car.",
+        "bn": "“Ich nehme die U-Bahn nach Hause.” – বাবাকে গাড়ি নিয়ে আসতে হবে না।"
+      }
+    },
+    {
+      "task": "party",
+      "type": "choice",
+      "prompt": "Was soll Rima mitbringen?",
+      "options": [
+        "Musik",
+        "Essen",
+        "Getränke"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Paul already has food and drinks. He asks Rima to bring music.",
+        "bn": "খাবার ও পানীয় পলের কাছে আছে। তিনি রিমাকে গান (মিউজিক) আনতে বলেন।"
+      }
+    },
+    {
+      "task": "sprachschule",
+      "type": "choice",
+      "prompt": "Wann beginnt der Kurs von Herrn Das?",
+      "options": [
+        "Am Montag",
+        "Am Dienstag",
+        "Am Mittwoch"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "“Nicht am Montag, er beginnt am Mittwoch.” Listen for the word “nicht”.",
+        "bn": "“nicht am Montag, er beginnt am Mittwoch” – “nicht” শব্দটি খেয়াল করে শুনুন।"
+      }
+    },
+    {
+      "task": "neuer-nachbar",
+      "type": "choice",
+      "prompt": "Farhan wohnt schon lange im Haus.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "He has lived there only since Monday (“seit Montag”).",
+        "bn": "তিনি মাত্র সোমবার থেকে (“seit Montag”) সেখানে থাকেন।"
+      }
+    },
+    {
+      "task": "neuer-nachbar",
+      "type": "choice",
+      "prompt": "Die Party beginnt am Abend um sechs Uhr.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "18 Uhr is six o’clock in the evening.",
+        "bn": "18 Uhr মানে সন্ধ্যা ছয়টা।"
+      }
+    },
+    {
+      "task": "neuer-nachbar",
+      "type": "choice",
+      "prompt": "Frau Krüger soll bis Freitag antworten.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "“Bitte schreiben Sie mir bis Freitag.”",
+        "bn": "“Bitte schreiben Sie mir bis Freitag.” – শুক্রবারের মধ্যে উত্তর দিতে বলা হয়েছে।"
+      }
+    },
+    {
+      "task": "gruesse-aus-wien",
+      "type": "choice",
+      "prompt": "In Wien scheint die Sonne.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "“Es regnet jeden Tag”: it rains every day.",
+        "bn": "“Es regnet jeden Tag” – প্রতিদিন বৃষ্টি হচ্ছে।"
+      }
+    },
+    {
+      "task": "gruesse-aus-wien",
+      "type": "choice",
+      "prompt": "Jonas geht morgen ins Konzert.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Yesterday (gestern) he was at the museum; tomorrow (morgen) he is going to a concert.",
+        "bn": "গতকাল (gestern) তিনি জাদুঘরে ছিলেন, আগামীকাল (morgen) কনসার্টে যাবেন।"
+      }
+    },
+    {
+      "task": "deutschkurs",
+      "type": "choice",
+      "prompt": "Sie arbeiten von Montag bis Freitag und möchten am Wochenende Deutsch lernen.",
+      "options": [
+        "Anzeige a",
+        "Anzeige b"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Saturday (Samstag) is at the weekend. The course in ad a is from Monday to Friday.",
+        "bn": "শনিবার (Samstag) সপ্তাহান্তে পড়ে। বিজ্ঞাপন a-র কোর্স সোম থেকে শুক্রবার।"
+      }
+    },
+    {
+      "task": "wohnung",
+      "type": "choice",
+      "prompt": "Sie suchen eine Wohnung mit Balkon für zwei Personen.",
+      "options": [
+        "Anzeige a",
+        "Anzeige b"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Ad a is a whole flat with a balcony. Ad b is one room for one person only.",
+        "bn": "বিজ্ঞাপন a বারান্দাসহ পুরো ফ্ল্যাট। বিজ্ঞাপন b শুধু একজনের জন্য একটি ঘর।"
+      }
+    },
+    {
+      "task": "fahrrad",
+      "type": "choice",
+      "prompt": "Sie möchten ein altes Fahrrad kaufen. Es darf nicht viel kosten.",
+      "options": [
+        "Anzeige a",
+        "Anzeige b"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "Ad b sells used (gebrauchte) bikes from 60 euros. Ad a only repairs bikes.",
+        "bn": "বিজ্ঞাপন b-তে ৬০ ইউরো থেকে পুরোনো (gebrauchte) সাইকেল বিক্রি হয়। a শুধু সাইকেল মেরামত করে।"
+      }
+    },
+    {
+      "task": "essen-gehen",
+      "type": "choice",
+      "prompt": "Sie möchten am Sonntagabend warm essen.",
+      "options": [
+        "Anzeige a",
+        "Anzeige b"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "The restaurant is open every day (täglich) until 10 p.m. The café closes at 2 p.m.",
+        "bn": "রেস্তোরাঁটি প্রতিদিন (täglich) রাত দশটা পর্যন্ত খোলা। ক্যাফে দুপুর দুটোয় বন্ধ হয়ে যায়।"
+      }
+    },
+    {
+      "task": "koeln",
+      "type": "choice",
+      "prompt": "Sie fahren morgen nach Köln. Brauchen Sie einen Regenschirm?",
+      "options": [
+        "Anzeige a",
+        "Anzeige b"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "You need the weather report (Wetter). Ad b is about museums and hotels.",
+        "bn": "ছাতা লাগবে কি না জানতে আবহাওয়ার (Wetter) খবর দরকার। b জাদুঘর ও হোটেল নিয়ে।"
+      }
+    },
+    {
+      "task": "arztpraxis",
+      "type": "choice",
+      "prompt": "Am 10. August ist die Praxis offen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "It is closed from 1 to 14 August, so also on the 10th.",
+        "bn": "১ থেকে ১৪ আগস্ট বন্ধ, তাই ১০ তারিখেও বন্ধ।"
+      }
+    },
+    {
+      "task": "haltestelle",
+      "type": "choice",
+      "prompt": "Sie können heute am Rathaus in die Linie 12 einsteigen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Line 12 does not stop here today; you should go to the stop “Rathaus”.",
+        "bn": "আজ ১২ নম্বর বাস এখানে থামবে না; “Rathaus” স্টপে যেতে বলা হয়েছে।"
+      }
+    },
+    {
+      "task": "restaurant",
+      "type": "choice",
+      "prompt": "Im Garten darf man rauchen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Smoking is not allowed inside, but it is in the garden.",
+        "bn": "ভেতরে ধূমপান নিষেধ, কিন্তু বাগানে করা যায়।"
+      }
+    },
+    {
+      "task": "bibliothek",
+      "type": "choice",
+      "prompt": "Sie dürfen hier Wasser trinken.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "“Erlaubt” means allowed: water in bottles is fine.",
+        "bn": "“erlaubt” মানে অনুমতি আছে: বোতলের পানি খাওয়া যায়।"
+      }
+    },
+    {
+      "task": "supermarkt",
+      "type": "choice",
+      "prompt": "Am Sonntag können Sie hier einkaufen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "explain": {
+        "en": "On Sunday the shop is closed (geschlossen).",
+        "bn": "রবিবার দোকান বন্ধ (geschlossen)।"
+      }
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

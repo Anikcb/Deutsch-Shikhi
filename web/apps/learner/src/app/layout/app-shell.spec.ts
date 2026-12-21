@@ -28,6 +28,11 @@ describe('navGroups', () => {
       'Tutorials',
       'Mock exams',
     ]);
+    expect(
+      navGroups('A1')[1]
+        .items.filter((i) => i.soon)
+        .map((i) => i.label),
+    ).toEqual(['Tutorials']);
   });
 });
 

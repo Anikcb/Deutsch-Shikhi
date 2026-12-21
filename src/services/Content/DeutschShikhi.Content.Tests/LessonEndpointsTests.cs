@@ -25,6 +25,7 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
     [InlineData("reading", "A1")]
     [InlineData("reading", "A2")]
     [InlineData("reading", "B1")]
+    [InlineData("tests", "A1")]
     public async Task A_level_lists_its_lessons_in_file_order(string kind, string level)
     {
         var files = Files(kind, level);
@@ -80,6 +81,18 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
         Assert.Equal(file.GetProperty("paragraphs").GetArrayLength(), lesson.GetProperty("paragraphs").GetArrayLength());
         Assert.Equal(file.GetProperty("words").GetArrayLength(), lesson.GetProperty("words").GetArrayLength());
         Assert.Equal(file.GetProperty("questions").GetArrayLength(), lesson.GetProperty("questions").GetArrayLength());
+    }
+
+    [Fact]
+    public async Task A_mock_exam_is_served_with_its_times_parts_and_questions()
+    {
+        using var response = await client.GetAsync(new Uri("/api/content/levels/A1/tests/modelltest-1", UriKind.Relative));
+        var exam = JsonDocument.Parse(await response.Content.ReadAsStringAsync()).RootElement;
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Equal(20, exam.GetProperty("minutes").GetProperty("listening").GetInt32());
+        Assert.Equal(6, exam.GetProperty("parts").GetArrayLength());
+        Assert.Equal(30, exam.GetProperty("questions").GetArrayLength());
     }
 
     [Theory]
