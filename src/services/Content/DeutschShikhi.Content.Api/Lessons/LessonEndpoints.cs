@@ -14,7 +14,7 @@ public sealed record LessonText(string En, string Bn);
 public sealed record LessonSummary(string Slug, string Level, LessonText Title, LessonText Summary, int Exercises);
 
 /// <summary>
-/// Read-only grammar, listening and reading lessons per level. Everything here is public and cached in
+/// Read-only grammar, listening and reading lessons, speaking tasks and mock exams per level. Everything here is public and cached in
 /// Redis; a lesson is served exactly as imported (see content-samples/&lt;kind&gt;/&lt;kind&gt;.schema.json).
 /// </summary>
 public static class LessonEndpoints

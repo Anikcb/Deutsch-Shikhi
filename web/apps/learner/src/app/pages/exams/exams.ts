@@ -53,7 +53,7 @@ const PARTS: readonly Part[] = [
     name: 'Sprechen',
     nameBn: 'বলা',
     icon: 'users',
-    text: 'Record your answers in the browser; a teacher gives feedback.',
+    text: 'Speaking cards: record your answers on your device and compare them with a model answer.',
   },
 ];
 

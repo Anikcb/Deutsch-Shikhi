@@ -1,0 +1,235 @@
+{
+  "slug": "essen-und-trinken",
+  "level": "A1",
+  "title": {
+    "en": "Questions: food and drink",
+    "bn": "প্রশ্ন: খাবার ও পানীয়"
+  },
+  "summary": {
+    "en": "Ask and answer questions about meals, as in part 2 of the exam.",
+    "bn": "পরীক্ষার দ্বিতীয় অংশের মতো খাবার নিয়ে প্রশ্ন করুন ও উত্তর দিন।"
+  },
+  "part": 2,
+  "instruction": {
+    "en": "In part 2 you get cards with a topic and a word. You ask your partner a question with the word, and you answer your partner's question.",
+    "bn": "দ্বিতীয় অংশে একটি বিষয় ও একটি শব্দসহ কার্ড পাবেন। শব্দটি দিয়ে সঙ্গীকে প্রশ্ন করবেন, আর সঙ্গীর প্রশ্নের উত্তর দেবেন।"
+  },
+  "phrases": [
+    {
+      "de": "Was isst du gern?",
+      "en": "What do you like to eat?",
+      "bn": "তুমি কী খেতে পছন্দ করো?"
+    },
+    {
+      "de": "Trinken Sie …?",
+      "en": "Do you drink …?",
+      "bn": "আপনি কি … পান করেন?"
+    },
+    {
+      "de": "Wann …?",
+      "en": "When …?",
+      "bn": "কখন …?"
+    },
+    {
+      "de": "Ich esse gern …",
+      "en": "I like to eat …",
+      "bn": "আমি … খেতে পছন্দ করি"
+    },
+    {
+      "de": "Ich trinke lieber …",
+      "en": "I prefer to drink …",
+      "bn": "আমি বরং … পান করি"
+    }
+  ],
+  "cards": [
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Frühstück"
+      ],
+      "model": [
+        {
+          "de": "Was isst du zum Frühstück?",
+          "en": "What do you eat for breakfast?",
+          "bn": "সকালের নাশতায় তুমি কী খাও?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Trinken Sie gern Kaffee?",
+        "en": "Do you like to drink coffee?",
+        "bn": "আপনি কি কফি পান করতে পছন্দ করেন?"
+      },
+      "model": [
+        {
+          "de": "Nein, ich trinke lieber Tee mit Milch.",
+          "en": "No, I prefer tea with milk.",
+          "bn": "না, আমি বরং দুধ-চা পান করি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Fleisch"
+      ],
+      "model": [
+        {
+          "de": "Essen Sie Fleisch?",
+          "en": "Do you eat meat?",
+          "bn": "আপনি কি মাংস খান?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Was ist Ihr Lieblingsessen?",
+        "en": "What is your favourite food?",
+        "bn": "আপনার প্রিয় খাবার কী?"
+      },
+      "model": [
+        {
+          "de": "Mein Lieblingsessen ist Reis mit Fisch.",
+          "en": "My favourite food is rice with fish.",
+          "bn": "আমার প্রিয় খাবার মাছ-ভাত।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        },
+        {
+          "en": "I used mein: Mein Lieblingsessen ist …",
+          "bn": "mein ব্যবহার করেছি: Mein Lieblingsessen ist …"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Restaurant"
+      ],
+      "model": [
+        {
+          "de": "Gehst du oft ins Restaurant?",
+          "en": "Do you often go to a restaurant?",
+          "bn": "তুমি কি প্রায়ই রেস্তোরাঁয় যাও?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Wer kocht bei Ihnen zu Hause?",
+        "en": "Who cooks at your home?",
+        "bn": "আপনার বাড়িতে কে রান্না করেন?"
+      },
+      "model": [
+        {
+          "de": "Bei uns kocht meistens mein Vater.",
+          "en": "At our home my father usually cooks.",
+          "bn": "আমাদের বাড়িতে বেশির ভাগ সময় বাবা রান্না করেন।"
+        },
+        {
+          "de": "Am Wochenende koche ich.",
+          "en": "At the weekend I cook.",
+          "bn": "সপ্তাহান্তে আমি রান্না করি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        }
+      ]
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

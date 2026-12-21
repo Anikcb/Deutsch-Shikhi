@@ -57,6 +57,15 @@ describe('offlineLessonsInterceptor', () => {
     expect(await result).toEqual([]);
   });
 
+  it('has bundled speaking tasks too', async () => {
+    const result = firstValueFrom(client.get(lessonsUrl('speaking', 'A1')));
+    http
+      .expectOne('/api/content/levels/A1/speaking')
+      .flush(null, { status: 502, statusText: 'Bad Gateway' });
+    http.expectOne('/data/lessons/speaking/A1/index.json').flush([]);
+    expect(await result).toEqual([]);
+  });
+
   it('uses the bundled lesson when the service cannot be reached', async () => {
     const result = firstValueFrom(
       client.get(lessonUrl('listening', 'A1', 'im-cafe')),

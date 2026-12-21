@@ -1,0 +1,235 @@
+{
+  "slug": "einkaufen-und-wohnen",
+  "level": "A1",
+  "title": {
+    "en": "Questions: shopping and home",
+    "bn": "প্রশ্ন: কেনাকাটা ও বাসা"
+  },
+  "summary": {
+    "en": "Ask and answer questions about shops, prices and where you live.",
+    "bn": "দোকান, দাম ও আপনার বাসা নিয়ে প্রশ্ন করুন ও উত্তর দিন।"
+  },
+  "part": 2,
+  "instruction": {
+    "en": "In part 2 you get cards with a topic and a word. You ask your partner a question with the word, and you answer your partner's question.",
+    "bn": "দ্বিতীয় অংশে একটি বিষয় ও একটি শব্দসহ কার্ড পাবেন। শব্দটি দিয়ে সঙ্গীকে প্রশ্ন করবেন, আর সঙ্গীর প্রশ্নের উত্তর দেবেন।"
+  },
+  "phrases": [
+    {
+      "de": "Wo kaufst du …?",
+      "en": "Where do you buy …?",
+      "bn": "তুমি … কোথায় কেনো?"
+    },
+    {
+      "de": "Was kostet …?",
+      "en": "How much is …?",
+      "bn": "…-এর দাম কত?"
+    },
+    {
+      "de": "Wie viele … hast du?",
+      "en": "How many … do you have?",
+      "bn": "তোমার কয়টি … আছে?"
+    },
+    {
+      "de": "Meine Wohnung ist …",
+      "en": "My flat is …",
+      "bn": "আমার বাসা …"
+    },
+    {
+      "de": "Es gibt …",
+      "en": "There is / there are …",
+      "bn": "… আছে"
+    }
+  ],
+  "cards": [
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Supermarkt"
+      ],
+      "model": [
+        {
+          "de": "Wo ist hier ein Supermarkt?",
+          "en": "Where is there a supermarket here?",
+          "bn": "এখানে সুপারমার্কেট কোথায়?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "My voice was clear and not too fast.",
+          "bn": "স্পষ্ট করে, খুব তাড়াহুড়ো না করে বলেছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Wo kaufen Sie Obst und Gemüse?",
+        "en": "Where do you buy fruit and vegetables?",
+        "bn": "আপনি ফল ও সবজি কোথায় কেনেন?"
+      },
+      "model": [
+        {
+          "de": "Ich kaufe Obst und Gemüse auf dem Markt.",
+          "en": "I buy fruit and vegetables at the market.",
+          "bn": "আমি বাজার থেকে ফল ও সবজি কিনি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Zimmer"
+      ],
+      "model": [
+        {
+          "de": "Wie viele Zimmer hat deine Wohnung?",
+          "en": "How many rooms does your flat have?",
+          "bn": "তোমার বাসায় কয়টি ঘর?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Wie ist Ihre Wohnung?",
+        "en": "What is your flat like?",
+        "bn": "আপনার বাসা কেমন?"
+      },
+      "model": [
+        {
+          "de": "Meine Wohnung ist klein, aber schön.",
+          "en": "My flat is small but nice.",
+          "bn": "আমার বাসা ছোট, কিন্তু সুন্দর।"
+        },
+        {
+          "de": "Sie hat einen Balkon.",
+          "en": "It has a balcony.",
+          "bn": "একটি বারান্দা আছে।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        },
+        {
+          "en": "I said sie, not es, for die Wohnung.",
+          "bn": "die Wohnung-এর জন্য es নয়, sie বলেছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Kleidung"
+      ],
+      "model": [
+        {
+          "de": "Kaufen Sie Kleidung im Internet?",
+          "en": "Do you buy clothes online?",
+          "bn": "আপনি কি ইন্টারনেটে কাপড় কেনেন?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Wohnst du allein?",
+        "en": "Do you live alone?",
+        "bn": "তুমি কি একা থাকো?"
+      },
+      "model": [
+        {
+          "de": "Nein, ich wohne mit meiner Familie zusammen.",
+          "en": "No, I live with my family.",
+          "bn": "না, আমি পরিবারের সঙ্গে থাকি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        }
+      ]
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

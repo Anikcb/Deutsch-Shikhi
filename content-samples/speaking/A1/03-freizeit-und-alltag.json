@@ -1,0 +1,239 @@
+{
+  "slug": "freizeit-und-alltag",
+  "level": "A1",
+  "title": {
+    "en": "Questions: free time and daily life",
+    "bn": "প্রশ্ন: অবসর ও দৈনন্দিন জীবন"
+  },
+  "summary": {
+    "en": "Ask and answer questions about hobbies, the weekend and your day.",
+    "bn": "শখ, সপ্তাহান্ত ও আপনার দিন নিয়ে প্রশ্ন করুন ও উত্তর দিন।"
+  },
+  "part": 2,
+  "instruction": {
+    "en": "In part 2 you get cards with a topic and a word. You ask your partner a question with the word, and you answer your partner's question.",
+    "bn": "দ্বিতীয় অংশে একটি বিষয় ও একটি শব্দসহ কার্ড পাবেন। শব্দটি দিয়ে সঙ্গীকে প্রশ্ন করবেন, আর সঙ্গীর প্রশ্নের উত্তর দেবেন।"
+  },
+  "phrases": [
+    {
+      "de": "Was machst du …?",
+      "en": "What do you do …?",
+      "bn": "তুমি … কী করো?"
+    },
+    {
+      "de": "Wie oft …?",
+      "en": "How often …?",
+      "bn": "কত ঘন ঘন …?"
+    },
+    {
+      "de": "Um … Uhr",
+      "en": "At … o'clock",
+      "bn": "…টায়"
+    },
+    {
+      "de": "Am Wochenende …",
+      "en": "At the weekend …",
+      "bn": "সপ্তাহান্তে …"
+    },
+    {
+      "de": "Ich … gern.",
+      "en": "I like to …",
+      "bn": "আমি … পছন্দ করি"
+    }
+  ],
+  "cards": [
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Wochenende"
+      ],
+      "model": [
+        {
+          "de": "Was machst du am Wochenende?",
+          "en": "What do you do at the weekend?",
+          "bn": "সপ্তাহান্তে তুমি কী করো?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Wann stehen Sie morgens auf?",
+        "en": "When do you get up in the morning?",
+        "bn": "সকালে আপনি কখন ওঠেন?"
+      },
+      "model": [
+        {
+          "de": "Ich stehe um sechs Uhr auf.",
+          "en": "I get up at six o'clock.",
+          "bn": "আমি ছয়টায় উঠি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        },
+        {
+          "en": "I put auf at the end: Ich stehe um … auf.",
+          "bn": "auf শেষে বলেছি: Ich stehe um … auf।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Musik"
+      ],
+      "model": [
+        {
+          "de": "Welche Musik hören Sie gern?",
+          "en": "What music do you like to listen to?",
+          "bn": "আপনি কেমন গান শুনতে পছন্দ করেন?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "male",
+        "de": "Machst du Sport?",
+        "en": "Do you do any sport?",
+        "bn": "তুমি কি খেলাধুলা করো?"
+      },
+      "model": [
+        {
+          "de": "Ja, ich spiele jeden Freitag Cricket.",
+          "en": "Yes, I play cricket every Friday.",
+          "bn": "হ্যাঁ, আমি প্রতি শুক্রবার ক্রিকেট খেলি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Ask your partner a question with this word.",
+        "bn": "এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+      },
+      "cues": [
+        "Freunde"
+      ],
+      "model": [
+        {
+          "de": "Wie oft triffst du deine Freunde?",
+          "en": "How often do you meet your friends?",
+          "bn": "তুমি কত ঘন ঘন বন্ধুদের সঙ্গে দেখা করো?"
+        }
+      ],
+      "checks": [
+        {
+          "en": "I used the word on the card.",
+          "bn": "কার্ডের শব্দটি ব্যবহার করেছি।"
+        },
+        {
+          "en": "The verb is in second place after a W-word, or first in a yes/no question.",
+          "bn": "W-শব্দের প্রশ্নে ক্রিয়া দ্বিতীয় স্থানে, হ্যাঁ/না প্রশ্নে ক্রিয়া সবার আগে আছে।"
+        },
+        {
+          "en": "I used one form of address: du or Sie, not both.",
+          "bn": "শুধু du অথবা শুধু Sie ব্যবহার করেছি, দুটি মেশাইনি।"
+        }
+      ]
+    },
+    {
+      "task": {
+        "en": "Listen to your partner's question and answer it.",
+        "bn": "সঙ্গীর প্রশ্ন শুনুন এবং উত্তর দিন।"
+      },
+      "partner": {
+        "voice": "female",
+        "de": "Was machen Sie am Abend?",
+        "en": "What do you do in the evening?",
+        "bn": "সন্ধ্যায় আপনি কী করেন?"
+      },
+      "model": [
+        {
+          "de": "Am Abend lerne ich Deutsch.",
+          "en": "In the evening I learn German.",
+          "bn": "সন্ধ্যায় আমি জার্মান শিখি।"
+        },
+        {
+          "de": "Danach sehe ich einen Film.",
+          "en": "After that I watch a film.",
+          "bn": "তারপর একটি সিনেমা দেখি।"
+        }
+      ],
+      "checks": [
+        {
+          "en": "My answer fits the question.",
+          "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে।"
+        },
+        {
+          "en": "I answered with a whole sentence, not just one word.",
+          "bn": "এক শব্দে নয়, পুরো বাক্যে উত্তর দিয়েছি।"
+        },
+        {
+          "en": "After am Abend the verb comes next: Am Abend lerne ich …",
+          "bn": "am Abend-এর ঠিক পরে ক্রিয়া এসেছে: Am Abend lerne ich …"
+        }
+      ]
+    }
+  ],
+  "needsReview": [
+    "bn"
+  ]
+}

@@ -21,10 +21,12 @@ describe('navGroups', () => {
       '/levels/A2/listening',
       '/levels/A2/dictation',
       '/levels/A2/writing',
+      '/levels/A2/speaking',
       '/levels/A2/tutorials',
       '/levels/A2/tests',
     ]);
     expect(level.items.filter((i) => i.soon).map((i) => i.label)).toEqual([
+      'Speaking',
       'Tutorials',
       'Mock exams',
     ]);

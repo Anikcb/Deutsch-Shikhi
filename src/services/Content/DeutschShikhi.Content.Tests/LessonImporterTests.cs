@@ -167,5 +167,19 @@ public sealed class LessonImporterTests(EmptyContentApiFactory factory) : IClass
         Assert.All(report.Problems, p => Assert.EndsWith("-modelltest-1.json", p.File, StringComparison.Ordinal));
     }
 
+    [Fact]
+    public async Task H_a_speaking_card_needs_cues_or_a_partner_and_a_model_answer()
+    {
+        var speaking = CopyOf(LessonKinds.Speaking);
+        Edit(speaking, "sich-vorstellen", set => set["cards"]![0]!.AsObject().Remove("cues"));
+        Edit(speaking, "essen-und-trinken", set => set["cards"]![0]!["model"] = new JsonArray());
+
+        var report = await ImportAsync(LessonKinds.Speaking, speaking);
+
+        Assert.False(report.Succeeded);
+        Assert.Contains(report.Problems, p => p.File.EndsWith("-sich-vorstellen.json", StringComparison.Ordinal));
+        Assert.Contains(report.Problems, p => p.File.EndsWith("-essen-und-trinken.json", StringComparison.Ordinal));
+    }
+
     public void Dispose() => Directory.Delete(workDirectory, recursive: true);
 }

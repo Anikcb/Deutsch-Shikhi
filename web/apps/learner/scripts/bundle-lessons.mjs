@@ -6,7 +6,7 @@
 //   <kind>/<LEVEL>/<slug>.json  one lesson, byte for byte as in content-samples
 //
 // Order and exercise counts follow the Content service's LessonImporter: files sort by
-// name (NN-slug.json); grammar counts "exercises", the other kinds count "questions".
+// name (NN-slug.json); grammar counts "exercises", speaking "cards", the other kinds count "questions".
 // A level without lessons gets an empty list, as from the API.
 //
 // Run from the web/ folder: node apps/learner/scripts/bundle-lessons.mjs
@@ -15,7 +15,7 @@ import { join } from 'node:path';
 
 const SOURCE = '../content-samples';
 const TARGET = 'tmp/lesson-data';
-const KINDS = ['grammar', 'listening', 'reading', 'tests'];
+const KINDS = ['grammar', 'listening', 'reading', 'speaking', 'tests'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 await rm(TARGET, { recursive: true, force: true });
@@ -39,7 +39,9 @@ for (const kind of KINDS) {
       const body = await readFile(join(kindDir, level, file), 'utf8');
       const lesson = JSON.parse(body);
       const exercises =
-        kind === 'grammar' ? lesson.exercises : lesson.questions;
+        lesson[
+          { grammar: 'exercises', speaking: 'cards' }[kind] ?? 'questions'
+        ];
       index.push({
         slug: lesson.slug,
         level: lesson.level,

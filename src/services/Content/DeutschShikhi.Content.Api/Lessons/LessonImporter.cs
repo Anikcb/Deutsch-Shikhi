@@ -13,14 +13,21 @@ public static class LessonKinds
     public const string Listening = "listening";
     public const string Reading = "reading";
 
+    /// <summary>Sprechen tasks to answer aloud, each with a model answer.</summary>
+    public const string Speaking = "speaking";
 
     /// <summary>Mock exams.</summary>
     public const string Tests = "tests";
 
-    public static readonly IReadOnlyList<string> All = [Grammar, Listening, Reading, Tests];
+    public static readonly IReadOnlyList<string> All = [Grammar, Listening, Reading, Speaking, Tests];
 
     /// <summary>The array of exercises in a lesson of this kind.</summary>
-    public static string ExercisesProperty(string kind) => kind == Grammar ? "exercises" : "questions";
+    public static string ExercisesProperty(string kind) => kind switch
+    {
+        Grammar => "exercises",
+        Speaking => "cards",
+        _ => "questions",
+    };
 }
 
 /// <summary>

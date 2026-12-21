@@ -15,7 +15,7 @@ describe('LevelPage', () => {
     }),
   );
 
-  it('shows the level, its seven sections and links to its neighbours', async () => {
+  it('shows the level, its eight sections and links to its neighbours', async () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/levels/b1', LevelPage);
     const el = harness.routeNativeElement as HTMLElement;
@@ -30,6 +30,7 @@ describe('LevelPage', () => {
       '/levels/B1/reading',
       '/levels/B1/listening',
       '/levels/B1/writing',
+      '/levels/B1/speaking',
       '/levels/B1/tutorials',
       '/levels/B1/tests',
     ]);
@@ -96,6 +97,20 @@ describe('LevelPage', () => {
 
     await harness.navigateByUrl('/levels/A2', LevelPage);
     expect(examTile()).toContain('Coming soon');
+  });
+
+  it('shows speaking as available where a level has tasks (A1)', async () => {
+    const harness = await RouterTestingHarness.create();
+    const tile = () =>
+      (harness.routeNativeElement as HTMLElement).querySelector(
+        '.section-tile[href$="/speaking"]',
+      )?.textContent ?? '';
+
+    await harness.navigateByUrl('/levels/A1', LevelPage);
+    expect(tile()).toContain('Available now');
+
+    await harness.navigateByUrl('/levels/A2', LevelPage);
+    expect(tile()).toContain('Coming soon');
   });
 
   it('shows a not-found message for an unknown level', async () => {

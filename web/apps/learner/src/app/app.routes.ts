@@ -109,7 +109,7 @@ export const appRoutes: Route[] = [
         loadComponent: () =>
           import('./pages/dictation/dictation').then((m) => m.Dictation),
       },
-      ...(['grammar', 'reading', 'listening', 'tests'] as const).map((kind): Route => ({
+      ...(['grammar', 'reading', 'listening', 'speaking', 'tests'] as const).map((kind): Route => ({
         path: `levels/:code/${kind}`,
         title: (route) =>
           site(`${code(route)} ${SECTIONS.find((s) => s.id === kind)?.title}`),
@@ -139,6 +139,14 @@ export const appRoutes: Route[] = [
         loadComponent: () =>
           import('./pages/listening/listening-lesson').then(
             (m) => m.ListeningLessonPage,
+          ),
+      },
+      {
+        path: 'levels/:code/speaking/:slug',
+        title: (route) => site(`${code(route)} Speaking`),
+        loadComponent: () =>
+          import('./pages/speaking/speaking-set').then(
+            (m) => m.SpeakingSetPage,
           ),
       },
       {

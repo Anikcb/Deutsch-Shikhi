@@ -17,6 +17,8 @@ export interface Level {
   hasReading?: boolean;
   /** True when the level has Schreiben tasks with AI feedback. */
   hasWriting?: boolean;
+  /** True when the level has Sprechen tasks. */
+  hasSpeaking?: boolean;
   /** True when the level has a mock exam. */
   hasTests?: boolean;
 }
@@ -34,6 +36,7 @@ export const LEVELS: readonly Level[] = [
     hasVocabulary: true,
     hasLessons: true,
     hasWriting: true,
+    hasSpeaking: true,
     hasTests: true,
   },
   {
