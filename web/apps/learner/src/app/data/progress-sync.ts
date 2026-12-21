@@ -11,6 +11,7 @@ import { isPlatformBrowser } from '@angular/common';
 import { firstValueFrom } from 'rxjs';
 import { AuthService } from '@deutsch-shikhi/shared/api';
 import { DailyPlan } from './daily-plan';
+import { LessonProgress } from './lesson-progress';
 import { Mistakes } from './mistakes';
 import { ReviewStore, cardKey, isNewer, parseCardKey } from './review-store';
 import { CardState, Grade } from './srs';
@@ -41,6 +42,7 @@ export class ProgressSync {
   private readonly store = inject(ReviewStore);
   private readonly mistakes = inject(Mistakes);
   private readonly plan = inject(DailyPlan);
+  private readonly lessons = inject(LessonProgress);
   private syncedUser: string | null = null;
 
   /** "local" while signed out: progress lives on this device only. */
@@ -66,11 +68,12 @@ export class ProgressSync {
     });
   }
 
-  /** Cards, mistakes and the plan on this device belong to one learner at a time. */
+  /** Cards, lesson results, mistakes and the plan on this device belong to one learner at a time. */
   private useOwner(owner: string | null): void {
     this.store.use(owner);
     this.mistakes.use(owner);
     this.plan.use(owner);
+    this.lessons.use(owner);
   }
 
   /** Merges the account's progress with this device's and uploads what the account lacks. */

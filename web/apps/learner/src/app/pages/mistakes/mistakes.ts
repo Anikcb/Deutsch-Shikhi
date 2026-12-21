@@ -62,6 +62,7 @@ export class MistakesPage {
   readonly code = input<string>();
 
   private readonly store = inject(Mistakes);
+  protected readonly inAccount = computed(() => this.store.owner() !== null);
   private readonly injector = inject(Injector);
   protected readonly speech = inject(Speech);
   private readonly heading = viewChild<ElementRef<HTMLElement>>('heading');

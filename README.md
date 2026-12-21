@@ -24,7 +24,7 @@ that explains it in **Bengali and English**, for people who speak Bengali and wa
 
 You pick a level, learn its words, read and listen to short German texts, and write your own.
 Each level is a separate space with everything you need in one place. You can start **without an account**, and your
-progress is saved in your browser. Sign in, and your flashcard progress follows you to other devices.
+progress is saved in your browser. Sign in, and your flashcards, lessons, mistakes and daily plan follow you to other devices.
 
 ## What you can do
 

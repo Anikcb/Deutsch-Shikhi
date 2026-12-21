@@ -7,6 +7,7 @@ import { computed, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { AuthService, AuthStatus, UserProfile } from '@deutsch-shikhi/shared/api';
+import { AccountSync } from '../../data/account-sync';
 import { DashboardData, DashboardPage } from './dashboard';
 
 const DATA: DashboardData = {
@@ -45,6 +46,10 @@ describe('DashboardPage', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         { provide: AuthService, useValue: { user, status } },
+        {
+          provide: AccountSync,
+          useValue: { ready: computed(() => status() !== 'unknown') },
+        },
       ],
     });
     http = TestBed.inject(HttpTestingController);

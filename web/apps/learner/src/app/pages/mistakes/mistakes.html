@@ -171,7 +171,10 @@
   }
 </ul>
 <p class="muted small">
-  The notebook is kept on this device. · খাতাটি শুধু এই ডিভাইসে থাকে।
+  @if (inAccount()) { The notebook is saved to your account. ·
+  <span lang="bn">খাতাটি আপনার অ্যাকাউন্টে থাকে।</span>
+  } @else { The notebook is kept on this device. ·
+  <span lang="bn">খাতাটি শুধু এই ডিভাইসে থাকে।</span> }
 </p>
 } } @else {
 <section class="card panel">

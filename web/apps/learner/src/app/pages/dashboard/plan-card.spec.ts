@@ -11,6 +11,7 @@ import {
   AuthStatus,
   UserProfile,
 } from '@deutsch-shikhi/shared/api';
+import { AccountSync } from '../../data/account-sync';
 import { DailyPlan, dayKey } from '../../data/daily-plan';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { LessonKind } from '../../data/lessons';
@@ -51,6 +52,10 @@ describe('PlanCard', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         { provide: AuthService, useValue: { user, status } },
+        {
+          provide: AccountSync,
+          useValue: { ready: computed(() => status() !== 'unknown') },
+        },
         { provide: Speech, useValue: { supported: true } },
       ],
     });

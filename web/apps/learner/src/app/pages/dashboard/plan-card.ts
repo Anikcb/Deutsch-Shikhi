@@ -10,6 +10,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { AuthService } from '@deutsch-shikhi/shared/api';
+import { AccountSync } from '../../data/account-sync';
 import { CurrentLevel } from '../../data/current-level';
 import {
   DailyPlan,
@@ -94,6 +95,7 @@ export class PlanCard {
   private readonly progress = inject(LessonProgress);
   private readonly mistakes = inject(Mistakes);
   private readonly auth = inject(AuthService);
+  private readonly sync = inject(AccountSync);
   private readonly speech = inject(Speech);
   private readonly current = inject(CurrentLevel).code;
 
@@ -138,7 +140,8 @@ export class PlanCard {
     const settings = this.settings();
     const level = this.level();
     if (!settings || !level) return null;
-    if (this.auth.status() === 'unknown') return null;
+    // Another device may have made today's list or finished lessons already.
+    if (!this.sync.ready()) return null;
     if (this.lists.some(({ list }) => list.isLoading())) return null;
     return {
       level: level.code,

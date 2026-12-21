@@ -6,6 +6,7 @@ import {
   signal,
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import type { SyncedStore } from './account-sync';
 import { LessonText } from './lessons';
 import { LevelCode } from './levels';
 import { ReviewStore } from './review-store';
@@ -214,29 +215,116 @@ export const dayNumber = (day: string): number => Date.parse(day) / DAY;
 export const daysUntil = (date: string, now = Date.now()): number =>
   dayNumber(date) - dayNumber(dayKey(now));
 
-interface Stored {
-  settings: PlanSettings | null;
-  /** The day that `counts` and `items` belong to. */
+/** Today's list, and the settings it was made for. */
+interface PlanList {
+  since: number;
   day: string;
-  counts: Record<string, number>;
-  items: PlanItem[] | null;
+  /** When it was made; of two lists for one day, the first one counts. */
+  fixed: number;
+  items: PlanItem[];
 }
 
-const EMPTY: Stored = { settings: null, day: '', counts: {}, items: null };
+/** The part of the plan that is the same on all devices. */
+interface Plan {
+  settings: PlanSettings | null;
+  /** When the settings were last changed (ms since epoch); 0 if never. */
+  changed: number;
+  /** When level or time last changed: lists made for other settings are void. */
+  since: number;
+  list: PlanList | null;
+}
+
+/** What was done on one day, on one device. */
+interface DayCounts {
+  day: string;
+  counts: Record<string, number>;
+}
+
+interface Stored extends DayCounts {
+  plan: Plan;
+  /** This device's name in the account, made up when it first counts something. */
+  device: string | null;
+  /** What the learner's other devices counted. */
+  others: Record<string, DayCounts>;
+}
+
+/** Random, and says nothing about the device; only tells one learner's devices apart. */
+const newDeviceName = () =>
+  Date.now().toString(36) + Math.random().toString(36).slice(2);
+
+const EMPTY: Stored = {
+  plan: { settings: null, changed: 0, since: 0, list: null },
+  day: '',
+  counts: {},
+  device: null,
+  others: {},
+};
+
+const PLAN_KEY = 'plan';
+const DEVICE_KEY = 'device:';
+
+/** The latest settings, with the first list made for them on the latest day. */
+function mergePlans(mine: Plan, theirs: Plan): Plan {
+  // A plan made before logging in (see `use`) replaces one that was removed, but no other.
+  if (mine.changed === 1 && mine.settings && !theirs.settings)
+    return movedPlan(mine, theirs.changed);
+  const latest = theirs.changed >= mine.changed ? theirs : mine;
+  const [list = null] = [theirs.list, mine.list]
+    .filter((l): l is PlanList => l?.since === latest.since)
+    .sort((a, b) =>
+      a.day === b.day ? a.fixed - b.fixed : a.day < b.day ? 1 : -1,
+    );
+  return { ...latest, list };
+}
+
+/** A plan that counts as chosen right after `changed`. */
+const movedPlan = (plan: Plan, changed: number): Plan => ({
+  settings: plan.settings,
+  changed: changed + 1,
+  since: changed + 1,
+  list:
+    plan.list?.since === plan.since
+      ? { ...plan.list, since: changed + 1 }
+      : null,
+});
 
 /**
  * The daily plan: what the learner chose, today's list, and what was done today. The list is
  * fixed for the day, so a finished lesson is ticked off instead of making room for the next one.
  * Work is counted without a plan too, so one made in the evening knows about the morning.
- * It lives on this device, separately for each account.
+ * It lives on this device, separately for each account, and AccountSync brings an account's plan
+ * to the learner's other devices. Each device counts for itself, so no work is lost or doubled.
  */
 @Injectable({ providedIn: 'root' })
-export class DailyPlan {
+export class DailyPlan implements SyncedStore {
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   private owner = inject(ReviewStore).currentOwner;
   private readonly state = signal<Stored>(this.read());
 
-  readonly settings = computed(() => this.state().settings);
+  readonly settings = computed(() => this.state().plan.settings);
+
+  readonly synced = computed(() => {
+    const { plan, device, day, counts } = this.state();
+    const items: Record<string, Plan | DayCounts> = {};
+    if (plan.changed) items[PLAN_KEY] = plan;
+    if (device) items[DEVICE_KEY + device] = { day, counts };
+    return items;
+  });
+
+  merge(items: Record<string, object>): void {
+    const state = this.state();
+    const today = dayKey();
+    let plan = state.plan;
+    const others = { ...state.others };
+    for (const [key, item] of Object.entries(items)) {
+      if (key === PLAN_KEY) plan = mergePlans(plan, item as Plan);
+      else if (key !== DEVICE_KEY + state.device)
+        others[key] = item as DayCounts;
+    }
+    for (const [key, { day }] of Object.entries(others))
+      if (day < today) delete others[key];
+    this.save({ ...state, plan, others });
+  }
 
   /** Switches to an account's plan; one made before signing in moves to an account without. */
   use(owner: string | null): void {
@@ -252,49 +340,72 @@ export class DailyPlan {
     const counts = { ...today.counts };
     for (const [key, n] of Object.entries(this.today(guest).counts))
       counts[key] = (counts[key] ?? 0) + n;
-    const { settings, items } = mine.settings ? today : this.today(guest);
-    this.save({ ...today, settings, items, counts });
+    const plan =
+      mine.plan.settings || !guest.plan.settings
+        ? mine.plan
+        : movedPlan(guest.plan, mine.plan.changed);
+    this.save({
+      ...today,
+      plan,
+      counts,
+      device: mine.device ?? guest.device,
+    });
     this.clearGuest();
   }
 
   /** Saves the learner's choices; null removes the plan. */
-  configure(settings: PlanSettings | null): void {
-    const { settings: old, items } = this.state();
+  configure(settings: PlanSettings | null, now = Date.now()): void {
+    const { plan } = this.state();
+    const old = plan.settings;
+    // Two changes never get the same time, whatever the clock says.
+    const changed = Math.max(now, plan.changed + 1);
     const same =
       old?.level === settings?.level && old?.minutes === settings?.minutes;
-    this.save({ ...this.state(), settings, items: same ? items : null });
+    this.save({
+      ...this.state(),
+      plan: { ...plan, settings, changed, since: same ? plan.since : changed },
+    });
   }
 
   /** Today's list, or null when it has not been made yet. */
   items(now = Date.now()): PlanItem[] | null {
-    const state = this.state();
-    return state.day === dayKey(now) ? state.items : null;
+    const { list, since } = this.state().plan;
+    return list?.since === since && list.day === dayKey(now)
+      ? list.items
+      : null;
   }
 
   /** Keeps this list for the rest of the day. */
   fix(items: PlanItem[], now = Date.now()): void {
-    this.save({ ...this.today(this.state(), now), items });
+    const { plan } = this.state();
+    const list = { since: plan.since, day: dayKey(now), fixed: now, items };
+    this.save({ ...this.state(), plan: { ...plan, list } });
   }
 
   /** Something was done, e.g. "cards:A1" or "grammar:A1:plural". */
   count(key: string, now = Date.now()): void {
     const today = this.today(this.state(), now);
     const n = (today.counts[key] ?? 0) + 1;
-    this.save({ ...today, counts: { ...today.counts, [key]: n } });
+    this.save({
+      ...today,
+      device: today.device ?? newDeviceName(),
+      counts: { ...today.counts, [key]: n },
+    });
   }
 
-  /** How often it was done today. */
+  /** How often it was done today, on all devices. */
   done(key: string, now = Date.now()): number {
     const state = this.state();
-    return state.day === dayKey(now) ? (state.counts[key] ?? 0) : 0;
+    const today = dayKey(now);
+    return [state, ...Object.values(state.others)]
+      .filter((d) => d.day === today)
+      .reduce((sum, d) => sum + (d.counts[key] ?? 0), 0);
   }
 
-  /** The state without what belongs to an earlier day. */
+  /** The state without what this device counted on an earlier day. */
   private today(state: Stored, now = Date.now()): Stored {
     const day = dayKey(now);
-    return state.day === day
-      ? state
-      : { settings: state.settings, day, counts: {}, items: null };
+    return state.day === day ? state : { ...state, day, counts: {} };
   }
 
   private key(): string {
