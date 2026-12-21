@@ -73,6 +73,23 @@ describe('Review', () => {
     );
   });
 
+  it('grades with the number keys, but not with browser shortcuts like Cmd+3', async () => {
+    const { fixture, el } = await open();
+    const store = TestBed.inject(ReviewStore);
+    el.querySelector<HTMLButtonElement>('.fc')?.click();
+    await fixture.whenStable();
+
+    for (const modifier of ['metaKey', 'ctrlKey', 'altKey']) {
+      document.dispatchEvent(
+        new KeyboardEvent('keydown', { key: '3', [modifier]: true }),
+      );
+    }
+    expect(store.states()).toEqual({});
+
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: '3' }));
+    expect(store.states()['A1:noun:Haus'].interval).toBe(1);
+  });
+
   it('shows a summary after the last card', async () => {
     const { fixture, el } = await open();
     for (let i = 0; i < WORDS.length; i++) {

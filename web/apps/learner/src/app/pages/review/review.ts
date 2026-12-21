@@ -148,6 +148,8 @@ export class Review {
   }
 
   protected onKey(event: KeyboardEvent): void {
+    // Cmd+3 or Ctrl+3 switches browser tabs; it is not a grade.
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
     const target = event.target as HTMLElement | null;
     if (target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
     if (event.key === ' ' && this.card()) {
