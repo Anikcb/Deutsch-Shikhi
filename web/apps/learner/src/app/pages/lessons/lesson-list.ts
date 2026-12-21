@@ -55,8 +55,10 @@ import { Icon } from '../../shared/icon';
       } @else if (lessons.hasValue() && !lessons.value().length) {
         <section class="card panel empty">
           <span class="chip c-gold">Coming soon</span>
-          <h2>{{ lv.code }} {{ section()?.title }}
-            {{ kind() === 'tests' ? 'are' : 'is' }} being prepared</h2>
+          <h2>
+            {{ lv.code }} {{ section()?.title }}
+            {{ kind() === 'tests' ? 'are' : 'is' }} being prepared
+          </h2>
           <p class="muted">
             Every level gets its own content. Nothing from another level shows
             up here.
@@ -222,7 +224,7 @@ export class LessonListPage {
         speaking:
           'Practise the three parts of the speaking exam: say your answer aloud, then compare it with a model answer. No teacher or partner needed.',
         tests:
-          'Check how ready you are: timed Hören and Lesen in the style of the exam, with an explanation for every answer at the end.',
+          'Check how ready you are: Hören, Lesen, Schreiben and Sprechen against the clock, with explanations and model answers at the end.',
       })[this.kind()],
   );
 

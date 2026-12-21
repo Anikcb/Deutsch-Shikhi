@@ -19,9 +19,9 @@
   <p lang="bn">{{ e.summary.bn }}</p>
   <ul>
     <li>
-      <b>Hören</b>: {{ e.minutes.listening }} minutes ·
-      <b>Lesen</b>: {{ e.minutes.reading }} minutes. The clock keeps running if
-      you leave the page.
+      @for (s of skills(); track s) { @if (!$first) { · }
+      <b>{{ skillNames[s].de }}</b>: {{ minutesOf(s) }} min } <br />The clock
+      keeps running if you leave the page.
       <span lang="bn">পাতা ছেড়ে গেলেও ঘড়ি চলতে থাকে।</span>
     </li>
     <li>
@@ -30,35 +30,37 @@
     </li>
     <li>
       These are our own questions in the style of the exam, not official exam
-      material. Schreiben and Sprechen are not included.
+      material.
+      <span lang="bn">প্রশ্নগুলো আমাদের নিজেদের তৈরি, আসল পরীক্ষার প্রশ্ন নয়।</span>
+    </li>
+    @if (skills().includes('speaking')) {
+    <li>
+      Your message and your spoken answers have no single right answer: you
+      compare them with a model answer and give yourself the points. Recordings
+      never leave this device and are deleted when you leave the page.
       <span lang="bn"
-        >প্রশ্নগুলো আমাদের নিজেদের তৈরি, আসল পরীক্ষার প্রশ্ন নয়। লেখা ও বলার
-        অংশ এখানে নেই।</span
+        >বার্তা ও মুখের উত্তর আপনি নিজে নমুনা উত্তরের সঙ্গে মিলিয়ে নম্বর দেবেন। রেকর্ডিং
+        আপনার ডিভাইসের বাইরে যায় না, পাতা ছাড়লেই মুছে যায়।</span
       >
     </li>
+    }
   </ul>
   @if (!speech.supported) {
   <p class="note">
-    This browser cannot read German aloud, so you can only take Lesen here. For
-    Hören, open the page in Chrome, Edge or Safari.
+    This browser cannot read German aloud, so you cannot take Hören here. For
+    the full exam, open the page in Chrome, Edge or Safari.
   </p>
   }
   <div class="actions">
     @if (speech.supported) {
-    <button
-      type="button"
-      class="btn btn-accent"
-      (click)="start('listening', 'reading')"
-    >
-      Start the full exam · শুরু করুন
+    <button type="button" class="btn btn-accent" (click)="start(...skills())">
+      Start the full exam ({{ minutes() }} min) · শুরু করুন
     </button>
-    <button type="button" class="btn btn-ghost" (click)="start('listening')">
-      Only Hören
+    } @for (s of possible(); track s) {
+    <button type="button" class="btn btn-ghost" (click)="start(s)">
+      Only {{ skillNames[s].de }}
     </button>
     }
-    <button type="button" class="btn btn-ghost" (click)="start('reading')">
-      Only Lesen
-    </button>
   </div>
 </section>
 } @else if (skill(); as current) { @if (attempt()?.deadline) {
@@ -70,7 +72,7 @@
   </div>
 </header>
 <ng-container
-  *ngTemplateOutlet="sheet; context: { $implicit: section(), review: false }"
+  *ngTemplateOutlet="sheet; context: { $implicit: section(), stage: 'answer' }"
 />
 <div class="card status">
   <p class="clock num" [class.hurry]="hurry()" aria-label="Time left">
@@ -78,7 +80,9 @@
   </p>
   @if (confirming()) { @let open = tally().total - tally().answered;
   <p role="alert">
-    {{ open }} {{ open === 1 ? 'question has' : 'questions have' }} no answer. ·
+    @if (current === 'speaking') { {{ open }} {{ open === 1 ? 'card has' :
+    'cards have' }} no recording. · } @else { {{ open }} {{ open === 1 ?
+    'question has' : 'questions have' }} no answer. · }
     <span lang="bn">কিছু প্রশ্নের উত্তর বাকি আছে।</span>
   </p>
   <div class="actions">
@@ -97,8 +101,9 @@
       Finish anyway
     </button>
   </div>
-  } @else {
+  } @else { @if (countable()) {
   <p class="muted">{{ tally().answered }} of {{ tally().total }} answered</p>
+  }
   <button type="button" class="btn btn-accent btn-sm" (click)="finish()">
     Finish {{ skillNames[current].de }}
   </button>
@@ -108,7 +113,7 @@
 <section class="card panel intro">
   <h1 #heading tabindex="-1">Next: {{ skillNames[current].de }}</h1>
   <p>
-    Take a short break if you like. The {{ e.minutes[current] }} minutes for {{
+    Take a short break if you like. The {{ minutesOf(current) }} minutes for {{
     skillNames[current].de }} begin when you press the button.
   </p>
   <p lang="bn">চাইলে একটু বিরতি নিন। বোতাম চাপলে সময় শুরু হবে।</p>
@@ -118,7 +123,36 @@
     </button>
   </div>
 </section>
-} } @else if (results(); as r) {
+} } @else if (toCheck().length) {
+<header class="page-head">
+  <div>
+    <span class="eyebrow">{{ e.title.en }}</span>
+    <h1 #heading tabindex="-1">Compare your answers</h1>
+    <p class="bn-display">নিজের উত্তর মিলিয়ে নিন</p>
+  </div>
+</header>
+<p>
+  Read or listen to your answer, compare it with the model and tick what you got
+  right. Be strict: this is how you find out what to practise.
+  <span lang="bn"
+    >নিজের উত্তর নমুনার সঙ্গে মিলিয়ে দেখুন এবং যা ঠিক হয়েছে তাতে টিক দিন।</span
+  >
+</p>
+@for (s of toCheck(); track s.skill) {
+<h2 class="review-title">
+  {{ skillNames[s.skill].de }} ·
+  <span lang="bn">{{ skillNames[s.skill].bn }}</span>
+</h2>
+<ng-container
+  *ngTemplateOutlet="sheet; context: { $implicit: s.parts, stage: 'check' }"
+/>
+}
+<div class="actions">
+  <button type="button" class="btn btn-accent" (click)="grade()">
+    See my result · ফলাফল দেখুন
+  </button>
+</div>
+} @else if (results(); as r) {
 <header class="page-head">
   <div>
     <span class="eyebrow">{{ e.title.en }}</span>
@@ -132,20 +166,19 @@
   @if (r.sections.length > 1) {
   <ul class="split">
     @for (s of r.sections; track s.skill) {
-    <li>
-      <b>{{ skillNames[s.skill].de }}</b> {{ s.right }} / {{ s.total }}
-    </li>
+    <li><b>{{ skillNames[s.skill].de }}</b> {{ s.right }} / {{ s.total }}</li>
     }
   </ul>
   }
   <p>
-    {{ r.percent >= pass ? 'You are on track!' : 'Keep practising!' }} The
-    A1 exam asks for {{ pass }} % of all points, with Schreiben and Sprechen
-    included, so this result is only a guide.
+    {{ r.percent >= pass ? 'You are on track!' : 'Keep practising!' }} The {{
+    lv.code }} exam asks for {{ pass }} % of all points in the four parts
+    together. @if (!r.full) { This was only one part of it. } @if (r.own) { You
+    checked part of this yourself, so the result is only a guide. }
   </p>
   <p lang="bn">
-    A1 পরীক্ষায় পাস করতে লেখা ও বলাসহ মোট {{ pass }}% নম্বর লাগে। তাই এই ফল
-    শুধু একটি ধারণা দেয়।
+    {{ lv.code }} পরীক্ষায় পাস করতে চারটি অংশ মিলিয়ে মোট {{ pass }}% নম্বর লাগে।
+    এই ফল শুধু একটি ধারণা দেয়।
   </p>
   <div class="actions">
     <button type="button" class="btn btn-accent" (click)="restart()">
@@ -159,7 +192,7 @@
 @for (s of r.sections; track s.skill) {
 <h2 class="review-title">{{ skillNames[s.skill].de }}: answers · উত্তর</h2>
 <ng-container
-  *ngTemplateOutlet="sheet; context: { $implicit: s.parts, review: true }"
+  *ngTemplateOutlet="sheet; context: { $implicit: s.parts, stage: 'review' }"
 />
 } @if (e.needsReview?.includes('bn')) {
 <p class="muted small">
@@ -181,8 +214,9 @@
 }
 
 <!-- One skill's questions: to answer during the exam, or marked and explained afterwards. -->
-<ng-template #sheet let-parts let-review="review">
-  @for (p of $any(parts); track p.part.number) {
+<ng-template #sheet let-parts let-stage="stage">
+  @let review = stage === 'review'; @for (p of $any(parts); track p.part.number)
+  {
   <section class="part">
     <h2>Teil {{ p.part.number }}</h2>
     <p class="muted">
@@ -191,8 +225,19 @@
     </p>
     @for (t of p.tasks; track t.task.id) {
     <div class="card task">
-      @if (t.task.lines) { @if (speech.supported) { @let left = playsLeft(p.part,
-      t.task);
+      @if (t.task.checks) {
+      <ds-own-task
+        [task]="t.task"
+        [stage]="stage"
+        [text]="attempt()?.texts?.[t.task.id] ?? ''"
+        [ticked]="attempt()?.ticked ?? []"
+        [recorder]="recorder(t.task.id)"
+        [recording]="recording()"
+        (textChange)="write(t.task, $event)"
+        (tick)="tick($event)"
+      />
+      } @else { @if (t.task.lines) { @if (speech.supported) { @let left =
+      playsLeft(p.part, t.task);
       <button
         type="button"
         class="btn btn-brand btn-sm play"
@@ -220,9 +265,10 @@
         </div>
         }
       </div>
-      } @for (q of t.questions; track q.index) { @let chosen =
-      attempt()?.answers?.[q.index];
-      <fieldset [class.wrong]="review && chosen !== q.question.answer">
+      } @for (q of t.questions; track q.index) { @let given =
+      attempt()?.answers?.[q.index]; @let ok = isRight(q.question, given); @if
+      (q.question.type === 'choice') {
+      <fieldset>
         <legend lang="de">
           <span class="no">{{ q.number }}</span> {{ q.question.prompt }}
         </legend>
@@ -231,35 +277,67 @@
           <label
             lang="de"
             [class.is-right]="review && $index === q.question.answer"
-            [class.is-wrong]="
-              review && $index === chosen && chosen !== q.question.answer
-            "
+            [class.is-wrong]="review && $index === given && !ok"
           >
             <input
               type="radio"
               [name]="'q' + q.index"
-              [checked]="chosen === $index"
+              [checked]="given === $index"
               [disabled]="review"
-              (change)="choose(q, $index)"
+              (change)="answer(q, $index)"
             />
             {{ option }}
           </label>
           }
         </div>
         @if (review) {
-        <div class="explain">
-          <p class="verdict" [class.ok]="chosen === q.question.answer">
-            {{ chosen === undefined ? 'No answer' : chosen ===
-            q.question.answer ? 'Richtig! · সঠিক!' : 'Not quite · ঠিক হয়নি' }}
-          </p>
-          <p>{{ q.question.explain.en }}</p>
-          <p lang="bn">{{ q.question.explain.bn }}</p>
-        </div>
+        <ng-container
+          *ngTemplateOutlet="verdict; context: { $implicit: q, given, ok }"
+        />
         }
       </fieldset>
-      }
+      } @else {
+      <div>
+        <label class="gap" lang="de">
+          <span
+            ><span class="no">{{ q.number }}</span> {{
+            q.question.prompt.replace('___', '') }}</span
+          >
+          <input
+            class="input"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            [value]="given ?? ''"
+            [disabled]="review"
+            (input)="answer(q, $any($event.target).value)"
+          />
+        </label>
+        @if (review) {
+        <ng-container
+          *ngTemplateOutlet="verdict; context: { $implicit: q, given, ok }"
+        />
+        }
+      </div>
+      } } }
     </div>
     }
   </section>
   }
+</ng-template>
+
+<!-- Whether an answer was right, and why. -->
+<ng-template #verdict let-q let-given="given" let-ok="ok">
+  <div class="explain">
+    <p class="verdict" [class.ok]="ok">
+      {{ (given ?? '') === '' ? 'No answer' : ok ? 'Richtig! · সঠিক!' : 'Not
+      quite · ঠিক হয়নি' }}
+    </p>
+    @if (!ok && q.question.type === 'fill') {
+    <p>Right answer: <b lang="de">{{ rightAnswer(q.question) }}</b></p>
+    }
+    <p>{{ q.question.explain.en }}</p>
+    <p lang="bn">{{ q.question.explain.bn }}</p>
+  </div>
 </ng-template>

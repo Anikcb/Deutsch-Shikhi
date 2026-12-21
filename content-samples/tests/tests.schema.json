@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://deutsch-shikhi.local/schemas/tests.schema.json",
   "title": "Deutsch-Shikhi mock exam",
-  "description": "One mock exam: Hören and Lesen parts with their recordings and texts, and the questions about them. Our own questions, never copied from an exam provider. Imported by the Content service.",
+  "description": "One mock exam: the parts of each skill with their recordings, texts and tasks, and the questions about them. Our own questions, never copied from an exam provider. Imported by the Content service.",
   "type": "object",
   "required": [
     "slug",
@@ -44,6 +44,16 @@
           "type": "integer",
           "minimum": 1,
           "maximum": 120
+        },
+        "writing": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "speaking": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
         }
       }
     },
@@ -57,6 +67,12 @@
           },
           {
             "$ref": "#/$defs/readingPart"
+          },
+          {
+            "$ref": "#/$defs/writingPart"
+          },
+          {
+            "$ref": "#/$defs/speakingPart"
           }
         ]
       }
@@ -65,7 +81,14 @@
       "type": "array",
       "minItems": 2,
       "items": {
-        "$ref": "#/$defs/question"
+        "oneOf": [
+          {
+            "$ref": "#/$defs/question"
+          },
+          {
+            "$ref": "#/$defs/gapQuestion"
+          }
+        ]
       }
     },
     "needsReview": {
@@ -288,6 +311,304 @@
           "minItems": 1,
           "items": {
             "$ref": "#/$defs/readingTask"
+          }
+        }
+      }
+    },
+    "gapQuestion": {
+      "description": "A gap to fill in, e.g. in a form. prompt contains ___; answers are the accepted spellings, the best one first.",
+      "type": "object",
+      "required": [
+        "task",
+        "type",
+        "prompt",
+        "answers",
+        "explain"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "task": {
+          "$ref": "#/$defs/slug"
+        },
+        "type": {
+          "const": "fill"
+        },
+        "prompt": {
+          "type": "string",
+          "pattern": "___"
+        },
+        "answers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "explain": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "required": [
+        "de",
+        "en",
+        "bn"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bn": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "model": {
+      "description": "One good answer, sentence by sentence.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sentence"
+      }
+    },
+    "checks": {
+      "description": "What learners tick when they compare their answer with the model, and the points for each tick.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "en",
+          "bn",
+          "points"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "points": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          }
+        }
+      }
+    },
+    "messageTask": {
+      "description": "A message to write. The learner checks it against the model answer, so it has no question.",
+      "type": "object",
+      "required": [
+        "id",
+        "texts",
+        "points",
+        "words",
+        "model",
+        "checks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "texts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "de"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "description": "Where the text is found, or the name of an ad.",
+                "type": "string",
+                "minLength": 1
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "points": {
+          "description": "What the message must say something about, in German.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "words": {
+          "description": "About how many words to write.",
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 300
+        },
+        "model": {
+          "$ref": "#/$defs/model"
+        },
+        "checks": {
+          "$ref": "#/$defs/checks"
+        }
+      }
+    },
+    "speakingTask": {
+      "description": "Something to say aloud, from the words on a card and/or after what the partner says. Checked by the learner.",
+      "type": "object",
+      "required": [
+        "id",
+        "task",
+        "model",
+        "checks"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "cues"
+          ]
+        },
+        {
+          "required": [
+            "partner"
+          ]
+        }
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "task": {
+          "$ref": "#/$defs/text"
+        },
+        "cues": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "partner": {
+          "type": "object",
+          "required": [
+            "voice",
+            "de",
+            "en",
+            "bn"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "voice": {
+              "enum": [
+                "female",
+                "male"
+              ]
+            },
+            "de": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "bn": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "model": {
+          "$ref": "#/$defs/model"
+        },
+        "checks": {
+          "$ref": "#/$defs/checks"
+        }
+      }
+    },
+    "writingPart": {
+      "type": "object",
+      "required": [
+        "skill",
+        "number",
+        "instruction",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "skill": {
+          "const": "writing"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "$ref": "#/$defs/text"
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "description": "A form (texts, with its gaps as questions) or a message.",
+            "oneOf": [
+              {
+                "$ref": "#/$defs/readingTask"
+              },
+              {
+                "$ref": "#/$defs/messageTask"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "speakingPart": {
+      "type": "object",
+      "required": [
+        "skill",
+        "number",
+        "instruction",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "skill": {
+          "const": "speaking"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "$ref": "#/$defs/text"
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/speakingTask"
           }
         }
       }

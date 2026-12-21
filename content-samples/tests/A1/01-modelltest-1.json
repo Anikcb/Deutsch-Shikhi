@@ -6,12 +6,14 @@
     "bn": "A1 মক পরীক্ষা ১"
   },
   "summary": {
-    "en": "Hören and Lesen like in the A1 exam: 30 questions in 45 minutes.",
-    "bn": "A1 পরীক্ষার মতো শোনা ও পড়া: ৪৫ মিনিটে ৩০টি প্রশ্ন।"
+    "en": "All four parts, like in the A1 exam: Hören, Lesen, Schreiben and Sprechen in 80 minutes.",
+    "bn": "A1 পরীক্ষার মতো চারটি অংশ: ৮০ মিনিটে শোনা, পড়া, লেখা ও বলা।"
   },
   "minutes": {
     "listening": 20,
-    "reading": 25
+    "reading": 25,
+    "writing": 20,
+    "speaking": 15
   },
   "parts": [
     {
@@ -417,6 +419,504 @@
             {
               "label": "Am Supermarkt",
               "de": "Neue Öffnungszeiten\nMontag bis Samstag 7–21 Uhr\nSonntag geschlossen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "writing",
+      "number": 1,
+      "instruction": {
+        "en": "Read the text and fill in the five gaps in the form.",
+        "bn": "লেখাটি পড়ুন এবং ফরমের পাঁচটি ফাঁকা ঘর পূরণ করুন।"
+      },
+      "tasks": [
+        {
+          "id": "schwimmkurs",
+          "texts": [
+            {
+              "de": "Ihr Freund Tanvir Hossain möchte einen Schwimmkurs machen. Er wohnt in Bremen, in der Gartenstraße 8. Tanvir ist Koch. Er arbeitet von Montag bis Freitag, immer bis 21 Uhr. Er hat keine Bankkarte.\n\nHelfen Sie Tanvir und schreiben Sie die fünf Informationen in das Formular."
+            },
+            {
+              "label": "Schwimmbad Nord: Anmeldung zum Schwimmkurs",
+              "de": "Familienname: Hossain\nWohnort: 28195 Bremen\nKurse: Mittwoch, 18 Uhr, oder Samstag, 10 Uhr\nZahlung: bar oder mit Karte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "writing",
+      "number": 2,
+      "instruction": {
+        "en": "Write a message of about 30 words. Write something about all three points, with a greeting and a closing.",
+        "bn": "প্রায় ৩০ শব্দের একটি বার্তা লিখুন। তিনটি বিষয় নিয়েই কিছু লিখুন, সঙ্গে সম্বোধন ও বিদায় জানান।"
+      },
+      "tasks": [
+        {
+          "id": "jacke-vergessen",
+          "texts": [
+            {
+              "de": "Sie waren gestern Abend im Restaurant „Sonne“. Ihre Jacke ist noch dort. Schreiben Sie an das Restaurant."
+            }
+          ],
+          "points": [
+            "Warum schreiben Sie?",
+            "Wie sieht die Jacke aus?",
+            "Wann können Sie die Jacke abholen?"
+          ],
+          "words": 30,
+          "model": [
+            {
+              "de": "Sehr geehrte Damen und Herren,",
+              "en": "Dear Sir or Madam,",
+              "bn": "জনাব/জনাবা,"
+            },
+            {
+              "de": "ich war gestern Abend in Ihrem Restaurant und habe meine Jacke vergessen.",
+              "en": "I was in your restaurant yesterday evening and forgot my jacket.",
+              "bn": "আমি গতকাল সন্ধ্যায় আপনাদের রেস্তোরাঁয় ছিলাম এবং আমার জ্যাকেট ভুলে ফেলে এসেছি।"
+            },
+            {
+              "de": "Die Jacke ist blau und neu.",
+              "en": "The jacket is blue and new.",
+              "bn": "জ্যাকেটটি নীল এবং নতুন।"
+            },
+            {
+              "de": "Ich kann sie morgen um 17 Uhr abholen.",
+              "en": "I can pick it up tomorrow at 5 pm.",
+              "bn": "আমি আগামীকাল বিকেল ৫টায় সেটি নিতে আসতে পারি।"
+            },
+            {
+              "de": "Mit freundlichen Grüßen",
+              "en": "Kind regards",
+              "bn": "শুভেচ্ছাসহ"
+            },
+            {
+              "de": "Rima Akter",
+              "en": "Rima Akter",
+              "bn": "রিমা আক্তার"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I said why I am writing: my jacket is in the restaurant.",
+              "bn": "কেন লিখছি তা বলেছি: আমার জ্যাকেট রেস্তোরাঁয় রয়ে গেছে।",
+              "points": 2
+            },
+            {
+              "en": "I described the jacket, for example its colour.",
+              "bn": "জ্যাকেটটি কেমন তা লিখেছি, যেমন রং।",
+              "points": 2
+            },
+            {
+              "en": "I said when I can pick it up: a day or a time.",
+              "bn": "কখন নিতে পারব তা লিখেছি: দিন বা সময়।",
+              "points": 2
+            },
+            {
+              "en": "I began with a greeting and closed with Mit freundlichen Grüßen and my name.",
+              "bn": "সম্বোধন দিয়ে শুরু করেছি এবং শেষে Mit freundlichen Grüßen ও নিজের নাম লিখেছি।",
+              "points": 1
+            },
+            {
+              "en": "I used Sie and Ihr, not du, because I do not know the reader.",
+              "bn": "অপরিচিত মানুষকে লিখছি বলে du নয়, Sie ও Ihr ব্যবহার করেছি।",
+              "points": 1
+            },
+            {
+              "en": "The verb is in the right place: second in a statement, and with kann the other verb is at the end.",
+              "bn": "ক্রিয়া ঠিক জায়গায় আছে: সাধারণ বাক্যে দ্বিতীয় স্থানে, আর kann থাকলে অন্য ক্রিয়াটি শেষে।",
+              "points": 1
+            },
+            {
+              "en": "I wrote about 30 words.",
+              "bn": "প্রায় ৩০টি শব্দ লিখেছি।",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "speaking",
+      "number": 1,
+      "instruction": {
+        "en": "Introduce yourself. Then spell a word and say a number.",
+        "bn": "নিজের পরিচয় দিন। তারপর একটি শব্দ বানান করুন এবং একটি নম্বর বলুন।"
+      },
+      "tasks": [
+        {
+          "id": "vorstellung",
+          "task": {
+            "en": "Introduce yourself. Say one sentence for each word.",
+            "bn": "নিজের পরিচয় দিন। প্রতিটি শব্দের জন্য একটি বাক্য বলুন।"
+          },
+          "cues": [
+            "Name",
+            "Alter",
+            "Land",
+            "Wohnort",
+            "Sprachen",
+            "Beruf",
+            "Hobby"
+          ],
+          "model": [
+            {
+              "de": "Guten Tag! Ich heiße Arif Rahman.",
+              "en": "Hello! My name is Arif Rahman.",
+              "bn": "শুভ দিন! আমার নাম আরিফ রহমান।"
+            },
+            {
+              "de": "Ich bin 31 Jahre alt.",
+              "en": "I am 31 years old.",
+              "bn": "আমার বয়স ৩১ বছর।"
+            },
+            {
+              "de": "Ich komme aus Bangladesch.",
+              "en": "I come from Bangladesh.",
+              "bn": "আমি বাংলাদেশ থেকে এসেছি।"
+            },
+            {
+              "de": "Ich wohne jetzt in Bremen.",
+              "en": "I live in Bremen now.",
+              "bn": "আমি এখন ব্রেমেনে থাকি।"
+            },
+            {
+              "de": "Ich spreche Bengali, Englisch und ein bisschen Deutsch.",
+              "en": "I speak Bengali, English and a little German.",
+              "bn": "আমি বাংলা, ইংরেজি আর একটু জার্মান বলতে পারি।"
+            },
+            {
+              "de": "Ich bin Fahrer von Beruf.",
+              "en": "I am a driver by profession.",
+              "bn": "পেশায় আমি গাড়িচালক।"
+            },
+            {
+              "de": "Mein Hobby ist Fußball.",
+              "en": "My hobby is football.",
+              "bn": "আমার শখ ফুটবল।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I said something about at least five of the words, in whole sentences.",
+              "bn": "অন্তত পাঁচটি শব্দ নিয়ে পূর্ণ বাক্যে কিছু বলেছি।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "buchstabieren",
+          "task": {
+            "en": "Listen to your partner, then answer and spell the word.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর উত্তর দিন এবং শব্দটি বানান করুন।"
+          },
+          "partner": {
+            "voice": "female",
+            "de": "Wie heißt Ihre Straße? Buchstabieren Sie bitte.",
+            "en": "What is your street called? Please spell it.",
+            "bn": "আপনার রাস্তার নাম কী? দয়া করে বানান করুন।"
+          },
+          "model": [
+            {
+              "de": "Meine Straße heißt Lindenweg.",
+              "en": "My street is called Lindenweg.",
+              "bn": "আমার রাস্তার নাম লিন্ডেনভেগ।"
+            },
+            {
+              "de": "Das schreibt man L – I – N – D – E – N – W – E – G.",
+              "en": "It is spelled L – I – N – D – E – N – W – E – G.",
+              "bn": "বানান: L – I – N – D – E – N – W – E – G।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I used the German names of the letters (E = eh, I = ih, W = weh).",
+              "bn": "অক্ষরগুলোর জার্মান নাম বলেছি (E = এ, I = ই, W = ভে)।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "postleitzahl",
+          "task": {
+            "en": "Listen to your partner, then answer with the number.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর নম্বরটি বলে উত্তর দিন।"
+          },
+          "partner": {
+            "voice": "female",
+            "de": "Wie ist Ihre Postleitzahl?",
+            "en": "What is your postcode?",
+            "bn": "আপনার পোস্ট কোড কত?"
+          },
+          "model": [
+            {
+              "de": "Meine Postleitzahl ist zwei – acht – eins – neun – fünf.",
+              "en": "My postcode is two – eight – one – nine – five.",
+              "bn": "আমার পোস্ট কোড দুই – আট – এক – নয় – পাঁচ।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I said every digit clearly in German.",
+              "bn": "প্রতিটি সংখ্যা জার্মানে পরিষ্কার করে বলেছি।",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "speaking",
+      "number": 2,
+      "instruction": {
+        "en": "Ask for information and give information, with the topic and the word on each card.",
+        "bn": "কার্ডের বিষয় ও শব্দ দিয়ে তথ্য জিজ্ঞেস করুন এবং তথ্য দিন।"
+      },
+      "tasks": [
+        {
+          "id": "frage-urlaub",
+          "task": {
+            "en": "Topic: Reisen (travel). Ask your partner a question with this word.",
+            "bn": "বিষয়: Reisen (ভ্রমণ)। এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+          },
+          "cues": [
+            "Urlaub"
+          ],
+          "model": [
+            {
+              "de": "Wohin fahren Sie im Urlaub?",
+              "en": "Where do you go on holiday?",
+              "bn": "ছুটিতে আপনি কোথায় যান?"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I used the word on the card.",
+              "bn": "কার্ডের শব্দটি ব্যবহার করেছি।",
+              "points": 1
+            },
+            {
+              "en": "It is a real question: the W-word or the verb comes first.",
+              "bn": "এটি একটি সঠিক প্রশ্ন: শুরুতে W-শব্দ বা ক্রিয়া আছে।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "antwort-zug",
+          "task": {
+            "en": "Listen to your partner, then answer in a whole sentence.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর পূর্ণ বাক্যে উত্তর দিন।"
+          },
+          "partner": {
+            "voice": "male",
+            "de": "Fahren Sie gern mit dem Zug?",
+            "en": "Do you like travelling by train?",
+            "bn": "আপনি কি ট্রেনে যেতে পছন্দ করেন?"
+          },
+          "model": [
+            {
+              "de": "Ja, ich fahre gern mit dem Zug.",
+              "en": "Yes, I like going by train.",
+              "bn": "হ্যাঁ, আমি ট্রেনে যেতে পছন্দ করি।"
+            },
+            {
+              "de": "Im Zug kann ich lesen.",
+              "en": "I can read on the train.",
+              "bn": "ট্রেনে আমি পড়তে পারি।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "My answer fits the question, in a whole sentence.",
+              "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে এবং পূর্ণ বাক্যে বলেছি।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "frage-geburtstag",
+          "task": {
+            "en": "Topic: Familie (family). Ask your partner a question with this word.",
+            "bn": "বিষয়: Familie (পরিবার)। এই শব্দটি দিয়ে সঙ্গীকে একটি প্রশ্ন করুন।"
+          },
+          "cues": [
+            "Geburtstag"
+          ],
+          "model": [
+            {
+              "de": "Wann haben Sie Geburtstag?",
+              "en": "When is your birthday?",
+              "bn": "আপনার জন্মদিন কবে?"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I used the word on the card.",
+              "bn": "কার্ডের শব্দটি ব্যবহার করেছি।",
+              "points": 1
+            },
+            {
+              "en": "It is a real question: the W-word or the verb comes first.",
+              "bn": "এটি একটি সঠিক প্রশ্ন: শুরুতে W-শব্দ বা ক্রিয়া আছে।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "antwort-geschwister",
+          "task": {
+            "en": "Listen to your partner, then answer in a whole sentence.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর পূর্ণ বাক্যে উত্তর দিন।"
+          },
+          "partner": {
+            "voice": "male",
+            "de": "Haben Sie Geschwister?",
+            "en": "Do you have brothers or sisters?",
+            "bn": "আপনার কি ভাই-বোন আছে?"
+          },
+          "model": [
+            {
+              "de": "Ja, ich habe eine Schwester.",
+              "en": "Yes, I have one sister.",
+              "bn": "হ্যাঁ, আমার একটি বোন আছে।"
+            },
+            {
+              "de": "Sie heißt Nila und wohnt in Dhaka.",
+              "en": "Her name is Nila and she lives in Dhaka.",
+              "bn": "তার নাম নীলা, সে ঢাকায় থাকে।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "My answer fits the question, in a whole sentence.",
+              "bn": "উত্তরটি প্রশ্নের সঙ্গে মেলে এবং পূর্ণ বাক্যে বলেছি।",
+              "points": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "speaking",
+      "number": 3,
+      "instruction": {
+        "en": "Make requests, and react when your partner asks you for something.",
+        "bn": "অনুরোধ করুন, এবং সঙ্গী কিছু চাইলে তার উত্তর দিন।"
+      },
+      "tasks": [
+        {
+          "id": "bitte-salz",
+          "task": {
+            "en": "You are eating together. Ask your partner for this.",
+            "bn": "আপনারা একসঙ্গে খাচ্ছেন। সঙ্গীর কাছে এটি চান।"
+          },
+          "cues": [
+            "Salz"
+          ],
+          "model": [
+            {
+              "de": "Können Sie mir bitte das Salz geben?",
+              "en": "Could you please pass me the salt?",
+              "bn": "দয়া করে আমাকে লবণটা দেবেন?"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I was polite: bitte, or können Sie / kannst du.",
+              "bn": "ভদ্রভাবে বলেছি: bitte, অথবা können Sie / kannst du।",
+              "points": 1
+            },
+            {
+              "en": "It is clear what I want.",
+              "bn": "আমি কী চাই তা পরিষ্কার।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "reaktion-langsam",
+          "task": {
+            "en": "Listen to your partner, then react to the request.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর অনুরোধের উত্তর দিন।"
+          },
+          "partner": {
+            "voice": "female",
+            "de": "Können Sie bitte ein bisschen langsamer sprechen?",
+            "en": "Could you please speak a little more slowly?",
+            "bn": "একটু ধীরে কথা বলবেন, দয়া করে?"
+          },
+          "model": [
+            {
+              "de": "Oh, Entschuldigung! Ja, natürlich.",
+              "en": "Oh, sorry! Yes, of course.",
+              "bn": "ওহ, দুঃখিত! হ্যাঁ, অবশ্যই।"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I said clearly yes or no and stayed friendly.",
+              "bn": "হ্যাঁ বা না পরিষ্কার বলেছি এবং বন্ধুসুলভ ছিলাম।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "bitte-handy",
+          "task": {
+            "en": "You are at the cinema. Your neighbour's phone is on. Make a request.",
+            "bn": "আপনি সিনেমা হলে আছেন। পাশের জনের ফোন চালু। একটি অনুরোধ করুন।"
+          },
+          "cues": [
+            "Handy"
+          ],
+          "model": [
+            {
+              "de": "Entschuldigung, machen Sie bitte Ihr Handy aus!",
+              "en": "Excuse me, please switch off your phone!",
+              "bn": "মাফ করবেন, দয়া করে আপনার ফোনটি বন্ধ করুন!"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I was polite: bitte, or können Sie / kannst du.",
+              "bn": "ভদ্রভাবে বলেছি: bitte, অথবা können Sie / kannst du।",
+              "points": 1
+            },
+            {
+              "en": "It is clear what I want.",
+              "bn": "আমি কী চাই তা পরিষ্কার।",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "reaktion-tasche",
+          "task": {
+            "en": "Listen to your partner, then react to the request.",
+            "bn": "সঙ্গীর কথা শুনুন, তারপর অনুরোধের উত্তর দিন।"
+          },
+          "partner": {
+            "voice": "female",
+            "de": "Können Sie mir bitte helfen? Meine Tasche ist so schwer.",
+            "en": "Could you please help me? My bag is so heavy.",
+            "bn": "আমাকে একটু সাহায্য করবেন? আমার ব্যাগটা খুব ভারী।"
+          },
+          "model": [
+            {
+              "de": "Ja, gern. Wohin möchten Sie?",
+              "en": "Yes, gladly. Where would you like to go?",
+              "bn": "হ্যাঁ, অবশ্যই। আপনি কোথায় যাবেন?"
+            }
+          ],
+          "checks": [
+            {
+              "en": "I said clearly yes or no and stayed friendly.",
+              "bn": "হ্যাঁ বা না পরিষ্কার বলেছি এবং বন্ধুসুলভ ছিলাম।",
+              "points": 1
             }
           ]
         }
@@ -853,6 +1353,76 @@
       "explain": {
         "en": "On Sunday the shop is closed (geschlossen).",
         "bn": "রবিবার দোকান বন্ধ (geschlossen)।"
+      }
+    },
+    {
+      "task": "schwimmkurs",
+      "type": "fill",
+      "prompt": "Vorname: ___",
+      "answers": [
+        "Tanvir"
+      ],
+      "explain": {
+        "en": "The first name comes first: Tanvir. Hossain is the family name.",
+        "bn": "Vorname মানে নামের প্রথম অংশ: Tanvir। Hossain হলো পারিবারিক নাম।"
+      }
+    },
+    {
+      "task": "schwimmkurs",
+      "type": "fill",
+      "prompt": "Straße, Hausnummer: ___",
+      "answers": [
+        "Gartenstraße 8",
+        "Gartenstrasse 8",
+        "Gartenstr. 8",
+        "Gartenstr 8",
+        "Gartenstraße, 8"
+      ],
+      "explain": {
+        "en": "In German the house number comes after the street.",
+        "bn": "জার্মানে বাড়ির নম্বর রাস্তার নামের পরে লেখা হয়।"
+      }
+    },
+    {
+      "task": "schwimmkurs",
+      "type": "fill",
+      "prompt": "Beruf: ___",
+      "answers": [
+        "Koch"
+      ],
+      "explain": {
+        "en": "“Tanvir ist Koch.” Jobs have no article after sein.",
+        "bn": "“Tanvir ist Koch.” sein-এর পরে পেশার আগে আর্টিকেল বসে না।"
+      }
+    },
+    {
+      "task": "schwimmkurs",
+      "type": "fill",
+      "prompt": "Kurstag: ___",
+      "answers": [
+        "Samstag",
+        "Samstag, 10 Uhr",
+        "Samstag 10 Uhr",
+        "am Samstag",
+        "Sa",
+        "Sa."
+      ],
+      "explain": {
+        "en": "He works until 9 pm from Monday to Friday, so he only has time on Saturday.",
+        "bn": "সোম থেকে শুক্রবার রাত ৯টা পর্যন্ত কাজ, তাই শুধু শনিবার সময় আছে।"
+      }
+    },
+    {
+      "task": "schwimmkurs",
+      "type": "fill",
+      "prompt": "Zahlung: ___",
+      "answers": [
+        "bar",
+        "in bar"
+      ],
+      "explain": {
+        "en": "Without a bank card he has to pay in cash (bar).",
+        "bn": "ব্যাংক কার্ড নেই, তাই নগদে (bar) দিতে হবে।"
       }
     }
   ],

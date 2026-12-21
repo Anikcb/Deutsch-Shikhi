@@ -21,6 +21,7 @@ import { findLevel } from '../../data/levels';
 import { Recorder } from '../../data/recorder';
 import { Speech } from '../../data/speech';
 import { Icon } from '../../shared/icon';
+import { RecordAnswer } from '../../shared/record-answer';
 
 /**
  * One set of Sprechen tasks (/levels/A1/speaking/sich-vorstellen). For each card the learner
@@ -29,7 +30,7 @@ import { Icon } from '../../shared/icon';
  */
 @Component({
   selector: 'ds-speaking-set',
-  imports: [RouterLink, Icon],
+  imports: [RouterLink, Icon, RecordAnswer],
   providers: [Recorder],
   templateUrl: './speaking-set.html',
   styleUrl: './speaking-set.scss',
@@ -70,10 +71,6 @@ export class SpeakingSetPage {
         ?.model.map((m) => m.de)
         .join(' ') ?? '',
   );
-  protected readonly timer = computed(() => {
-    const s = this.recorder.seconds();
-    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-  });
   protected readonly checks = computed(() =>
     this.set.hasValue()
       ? this.set
@@ -106,11 +103,6 @@ export class SpeakingSetPage {
     this.show(this.step() + 1);
     if (!this.card()) this.finish();
     this.focusHeading();
-  }
-
-  protected record(): void {
-    this.speech.stop();
-    void this.recorder.start();
   }
 
   protected toggle(key: string): void {

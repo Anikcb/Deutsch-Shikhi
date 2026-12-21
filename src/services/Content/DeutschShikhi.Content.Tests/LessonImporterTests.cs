@@ -181,5 +181,51 @@ public sealed class LessonImporterTests(EmptyContentApiFactory factory) : IClass
         Assert.Contains(report.Problems, p => p.File.EndsWith("-essen-und-trinken.json", StringComparison.Ordinal));
     }
 
+    [Fact]
+    public async Task I_an_exam_task_checked_by_the_learner_has_no_question()
+    {
+        var tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam => exam["questions"]![0]!["task"] = "jacke-vergessen");
+
+        var report = await ImportAsync(LessonKinds.Tests, tests);
+
+        Assert.Equal(
+            [
+                ("/questions/0/task", "Task 'jacke-vergessen' is checked by the learner, so it cannot have a question."),
+                ("/parts", "Task 'kaufhaus' has no question."),
+            ],
+            report.Problems.Select(p => (p.Location, p.Message)));
+    }
+
+    [Fact]
+    public async Task J_every_exam_skill_has_its_minutes()
+    {
+        var tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam => exam["minutes"]!.AsObject().Remove("speaking"));
+
+        var report = await ImportAsync(LessonKinds.Tests, tests);
+
+        Assert.Equal(
+            [("/minutes", "'speaking' has parts but no minutes.")],
+            report.Problems.Select(p => (p.Location, p.Message)));
+    }
+
+    [Fact]
+    public async Task K_an_exam_message_needs_a_model_answer_and_a_gap_question_its_answers()
+    {
+        var tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam =>
+        {
+            var writing = exam["parts"]!.AsArray().Single(p => (string)p!["skill"]! == "writing" && (int)p["number"]! == 2)!;
+            writing["tasks"]![0]!["model"] = new JsonArray();
+        });
+        Assert.False((await ImportAsync(LessonKinds.Tests, tests)).Succeeded);
+
+        tests = CopyOf(LessonKinds.Tests);
+        Edit(tests, "modelltest-1", exam =>
+            exam["questions"]!.AsArray().First(q => (string)q!["type"]! == "fill")!["answers"] = new JsonArray());
+        Assert.False((await ImportAsync(LessonKinds.Tests, tests)).Succeeded);
+    }
+
     public void Dispose() => Directory.Delete(workDirectory, recursive: true);
 }

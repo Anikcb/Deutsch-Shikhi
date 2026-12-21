@@ -123,9 +123,9 @@ export const SECTIONS: readonly Section[] = [
     titleBn: 'মক পরীক্ষা',
     icon: 'clock',
     summary:
-      'Timed Hören and Lesen in the style of the Goethe, telc and ÖSD exams, graded at once.',
+      'A full timed exam in the style of Goethe, telc and ÖSD: Hören, Lesen, Schreiben and Sprechen.',
     features: [
-      'Hören and Lesen',
+      'All four parts of the exam',
       'A clock, as in the exam room',
       'Every answer explained',
     ],

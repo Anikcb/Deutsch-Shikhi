@@ -92,8 +92,27 @@ public sealed class LessonEndpointsTests(ContentApiFactory factory) : IClassFixt
 
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
         Assert.Equal(20, exam.GetProperty("minutes").GetProperty("listening").GetInt32());
-        Assert.Equal(6, exam.GetProperty("parts").GetArrayLength());
-        Assert.Equal(30, exam.GetProperty("questions").GetArrayLength());
+        Assert.Equal(11, exam.GetProperty("parts").GetArrayLength());
+        Assert.Equal(35, exam.GetProperty("questions").GetArrayLength());
+    }
+
+    [Fact]
+    public void Every_skill_of_the_full_A1_exam_is_worth_15_points()
+    {
+        foreach (var exam in Files("tests", "A1"))
+        {
+            var points = exam.GetProperty("parts").EnumerateArray()
+                .GroupBy(p => p.GetProperty("skill").GetString()!)
+                .ToDictionary(skill => skill.Key, skill => skill
+                    .SelectMany(p => p.GetProperty("tasks").EnumerateArray())
+                    .Sum(task => task.TryGetProperty("checks", out var checks)
+                        ? checks.EnumerateArray().Sum(c => c.GetProperty("points").GetInt32())
+                        : exam.GetProperty("questions").EnumerateArray().Count(
+                            q => q.GetProperty("task").GetString() == task.GetProperty("id").GetString())));
+
+            Assert.Equal(["listening", "reading", "writing", "speaking"], points.Keys);
+            Assert.All(points.Values, sum => Assert.Equal(15, sum));
+        }
     }
 
     [Fact]

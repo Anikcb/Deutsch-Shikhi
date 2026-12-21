@@ -172,6 +172,18 @@ legend {
   }
 }
 
+.gap {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 6px 14px;
+  font-weight: 700;
+
+  input {
+    scroll-margin-block: 110px;
+  }
+}
+
 .explain {
   display: grid;
   gap: 4px;
@@ -256,6 +268,10 @@ legend {
 }
 
 @media (max-width: 560px) {
+  .gap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .texts.two {
     grid-template-columns: minmax(0, 1fr);
   }

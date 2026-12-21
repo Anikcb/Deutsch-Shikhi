@@ -114,7 +114,7 @@ const PARTS = [
   {
     name: 'Mock exams',
     bn: 'মক পরীক্ষা',
-    text: 'Timed Hören and Lesen in the style of the exam, with every answer explained.',
+    text: 'All four parts of the exam against the clock, with explanations and model answers.',
     link: '/levels/A1/tests',
     live: true,
   },
