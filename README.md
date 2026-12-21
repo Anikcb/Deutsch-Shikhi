@@ -91,6 +91,9 @@ the mistakes and explains each one in Bengali and English.
 
 <img src="images/passport.webp" width="640" alt="The Reisepass page: a passport with five of ten city stamps collected">
 
+**Today's plan** (আজকের পরিকল্পনা) turns your level, daily time and exam date into a short list for the day. It ticks
+itself off as you learn and tells you whether you will finish the lessons before the exam.
+
 Your **mistake notebook** (ভুলের খাতা) collects what you answer wrong in lessons, dictation, der · die · das and mock
 exams, and asks it again until you get it right three times on different days.
 

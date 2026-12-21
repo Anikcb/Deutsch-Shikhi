@@ -66,7 +66,7 @@ describe('DashboardPage', () => {
     await fixture.whenStable();
 
     const root = fixture.nativeElement as HTMLElement;
-    expect(root.querySelector('h2')?.textContent).toContain('Log in');
+    expect(root.querySelector('.prompt h2')?.textContent).toContain('Log in');
     http.expectNone((r) => r.url.startsWith('/api/learning/dashboard'));
   });
 
@@ -77,7 +77,9 @@ describe('DashboardPage', () => {
     levels();
     await fixture.whenStable();
 
-    const heading = (fixture.nativeElement as HTMLElement).querySelector('h2');
+    const heading = (fixture.nativeElement as HTMLElement).querySelector(
+      '.prompt h2',
+    );
     expect(heading?.textContent).toContain('could not be reached');
   });
 

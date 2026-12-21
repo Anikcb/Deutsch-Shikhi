@@ -1,0 +1,139 @@
+<section class="card panel plan" aria-labelledby="plan-title">
+  <div class="head">
+    <h2 id="plan-title">
+      Today's plan · <span lang="bn">আজকের পরিকল্পনা</span>
+    </h2>
+    @if (settings() && !editing()) {
+    <button class="btn btn-ghost btn-sm" type="button" (click)="editing.set(true)">
+      Change
+    </button>
+    }
+  </div>
+
+  @if (!settings() || editing()) {
+  <p class="muted">
+    Choose your level and how much time you have. You get a short list every
+    day, and it ticks itself off as you learn.
+  </p>
+  <p class="muted" lang="bn">
+    আপনার লেভেল আর সময় বেছে নিন। প্রতিদিন একটি ছোট তালিকা পাবেন।
+  </p>
+  <form (submit)="save($event)">
+    <label class="field"
+      >Level
+      <select name="level">
+        @for (l of levels; track l.code) {
+        <option [value]="l.code" [selected]="l.code === form().level">
+          {{ l.code }}
+        </option>
+        }
+      </select>
+    </label>
+    <label class="field"
+      >Time a day
+      <select name="minutes">
+        @for (m of minuteOptions; track m) {
+        <option [value]="m" [selected]="m === form().minutes">
+          {{ m }} minutes
+        </option>
+        }
+      </select>
+    </label>
+    <label class="field"
+      >Exam date (optional)
+      <input
+        name="exam"
+        type="date"
+        [min]="today()"
+        [value]="form().examDate ?? ''"
+      />
+    </label>
+    <div class="actions">
+      <button class="btn btn-accent" type="submit">
+        {{ settings() ? 'Save' : 'Make my plan' }}
+      </button>
+      @if (settings()) {
+      <button class="btn btn-ghost" type="button" (click)="editing.set(false)">
+        Cancel
+      </button>
+      <button class="btn btn-ghost" type="button" (click)="remove()">
+        Remove the plan
+      </button>
+      }
+    </div>
+  </form>
+  } @else {
+  <p class="muted">
+    {{ settings()?.level }} · {{ settings()?.minutes }} minutes
+    @if (days(); as d) {
+    @if (d > 0) {
+    · <strong>{{ d }} {{ d === 1 ? 'day' : 'days' }} until your exam</strong>
+    } @else {
+    · Your exam date has passed. Choose “Change” to set a new one.
+    }
+    } @else if (days() === 0) {
+    · <strong>Your exam is today. Viel Erfolg!</strong>
+    }
+  </p>
+
+  @if (rows(); as list) {
+  <ul class="steps">
+    @for (row of list; track row.key) {
+    <li class="step" [class.done]="row.done">
+      <span class="mark">
+        @if (row.done) {
+        <ds-icon name="check" [size]="16" /><span class="sr-only">Done</span>
+        }
+      </span>
+      <a [routerLink]="row.link">
+        <span class="name">
+          @if (row.label) { {{ row.label }}: } {{ row.text?.en }}
+        </span>
+        <span class="muted small" lang="bn">{{ row.text?.bn }}</span>
+      </a>
+      <span class="muted small num">
+        @if (row.target > 1 && row.count > 0 && !row.done) {
+        {{ row.count }} of {{ row.target }}
+        } @else {
+        {{ row.minutes }} min
+        }
+      </span>
+    </li>
+    }
+  </ul>
+  <p role="status">
+    @if (finished()) {
+    <strong>Done for today · <span lang="bn">আজকের কাজ শেষ</span></strong>
+    } @else {
+    <span class="muted">{{ doneCount() }} of {{ list.length }} done</span>
+    }
+  </p>
+  } @else {
+  <p class="muted" role="status">Making your plan…</p>
+  }
+
+  @if (incomplete()) {
+  <p class="muted small">
+    Some lessons could not be loaded, so they are missing here. Reload the page
+    to try again.
+  </p>
+  }
+  @if (pace(); as p) {
+  <p class="muted small">
+    @if (p.left === 0) {
+    You have finished every {{ settings()?.level }} lesson. Keep practising
+    until the exam.
+    } @else {
+    {{ p.left }} {{ p.left === 1 ? 'lesson' : 'lessons' }} left.
+    @if (p.fits) {
+    You can finish them before the exam.
+    } @else if (p.enough) {
+    With {{ p.enough }} minutes a day you can finish them before the exam.
+    } @else {
+    There is not enough time for all of them, so every section gets its turn.
+    }
+    }
+  </p>
+  }
+  }
+</section>

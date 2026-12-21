@@ -13,6 +13,7 @@ import {
 import { RouterLink } from '@angular/router';
 import { Subject, takeUntil } from 'rxjs';
 import { AuthService, problemMessage } from '@deutsch-shikhi/shared/api';
+import { DailyPlan } from '../../data/daily-plan';
 import { findLevel } from '../../data/levels';
 import {
   Correction,
@@ -401,6 +402,7 @@ export class WritingTaskPage {
 
   private readonly api = inject(SchreibenApi);
   private readonly auth = inject(AuthService);
+  private readonly plan = inject(DailyPlan);
   protected readonly user = this.auth.user;
   protected readonly maxLength = 2000;
 
@@ -509,6 +511,8 @@ export class WritingTaskPage {
       next: (submission) => {
         this.sending.set(false);
         this.current.set(submission);
+        const level = this.level();
+        if (level) this.plan.count(`writing:${level.code}`);
         this.poll(submission.id);
       },
       error: (error: unknown) => {

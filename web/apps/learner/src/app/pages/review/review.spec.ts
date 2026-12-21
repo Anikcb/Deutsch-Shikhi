@@ -5,6 +5,7 @@ import {
 } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { DailyPlan } from '../../data/daily-plan';
 import { ReviewStore } from '../../data/review-store';
 import { VocabularyEntry } from '../../data/vocabulary';
 import { Review } from './review';
@@ -71,6 +72,7 @@ describe('Review', () => {
     expect(TestBed.inject(ReviewStore).states()['A1:noun:Haus'].interval).toBe(
       1,
     );
+    expect(TestBed.inject(DailyPlan).done('cards:A1')).toBe(1);
   });
 
   it('grades with the number keys, but not with browser shortcuts like Cmd+3', async () => {

@@ -1,5 +1,6 @@
 import { Injectable, PLATFORM_ID, inject, signal } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import { DailyPlan } from './daily-plan';
 import { DictationTask } from './dictation';
 import { Exercise, ExerciseAnswer, LessonText } from './lessons';
 import { ReviewStore } from './review-store';
@@ -83,6 +84,7 @@ function dayFrom(now: number, days: number): number {
 @Injectable({ providedIn: 'root' })
 export class Mistakes {
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
+  private readonly plan = inject(DailyPlan);
   /** Whose notebook is open: a user id, or null without an account. */
   readonly owner = signal(inject(ReviewStore).currentOwner);
   private readonly all = signal<Mistake[]>(this.read());
@@ -148,6 +150,7 @@ export class Mistakes {
   ): 'kept' | 'fixed' {
     const mistake = this.all().find((m) => m.id === id);
     if (!mistake) return 'fixed';
+    this.plan.count(`mistakes:${mistake.level}`, now);
     if (!right) {
       this.add({ ...mistake, yours }, now);
       return 'kept';

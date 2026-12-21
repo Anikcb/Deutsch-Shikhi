@@ -6,6 +6,7 @@ import {
   signal,
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import { DailyPlan } from './daily-plan';
 
 const STORAGE_KEY = 'ds.lessons.v1';
 
@@ -28,6 +29,7 @@ export const lessonKey = (kind: string, level: string, slug?: string) =>
 @Injectable({ providedIn: 'root' })
 export class LessonProgress {
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
+  private readonly plan = inject(DailyPlan);
   readonly results = signal<Record<string, LessonResult>>(this.read());
 
   /** Finished lessons per kind, e.g. { grammar: 3, listening: 1 }. */
@@ -59,6 +61,7 @@ export class LessonProgress {
     };
     this.results.update((all) => ({ ...all, [key]: result }));
     this.write();
+    this.plan.count(key, now.getTime());
     return result;
   }
 

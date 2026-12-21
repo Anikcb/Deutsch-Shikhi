@@ -13,6 +13,7 @@ import { CurrentLevel } from '../../data/current-level';
 import { Mistakes } from '../../data/mistakes';
 import { LEARNING_URL, ProgressSync } from '../../data/progress-sync';
 import { Icon } from '../../shared/icon';
+import { PlanCard } from './plan-card';
 
 /** Response of GET /api/learning/dashboard. */
 export interface DashboardData {
@@ -36,7 +37,7 @@ const WEEKDAY = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
 /** The signed-in learner's progress: words due, streak, this week's reviews and each level. */
 @Component({
   selector: 'ds-dashboard',
-  imports: [RouterLink, Icon],
+  imports: [RouterLink, Icon, PlanCard],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
