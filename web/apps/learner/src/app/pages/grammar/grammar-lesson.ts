@@ -184,8 +184,10 @@ import { RichText } from '../../shared/rich-text';
     }
   `,
   styles: `
+    /* minmax(0, …): a wide table scrolls in its own box instead of widening the page. */
     :host {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 18px;
     }
     .big {
@@ -200,6 +202,7 @@ import { RichText } from '../../shared/rich-text';
     }
     .body {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 20px;
       padding: clamp(18px, 3vw, 30px);
     }
@@ -297,6 +300,7 @@ import { RichText } from '../../shared/rich-text';
       font-size: 19px;
       font-weight: 600;
     }
+    .examples .de,
     .examples .bn,
     .examples .en {
       grid-column: 1;
@@ -305,6 +309,7 @@ import { RichText } from '../../shared/rich-text';
       font-family: var(--f-bn-text);
     }
     .listen {
+      grid-column: 2;
       grid-row: 1 / span 3;
       align-self: center;
       display: grid;
