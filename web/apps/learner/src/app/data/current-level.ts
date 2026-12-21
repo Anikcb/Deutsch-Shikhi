@@ -30,9 +30,23 @@ export class CurrentLevel {
       .subscribe((e) => this.follow(e.urlAfterRedirects));
   }
 
+  /** Switches to the level chosen at sign-up. */
+  choose(level: string): void {
+    const code = findLevel(level)?.code;
+    if (code) this.remember(code);
+  }
+
+  /** Uses the account's start level on a device where no level has been opened yet. */
+  startAt(level: string): void {
+    if (!this.stored()) this.choose(level);
+  }
+
   private follow(url: string): void {
     const code = levelInPath(url);
-    if (!code || code === this.code()) return;
+    if (code && code !== this.code()) this.remember(code);
+  }
+
+  private remember(code: LevelCode): void {
     this.code.set(code);
     if (!this.browser) return;
     try {
@@ -43,11 +57,15 @@ export class CurrentLevel {
   }
 
   private read(): LevelCode {
-    if (!this.browser) return 'A1';
+    return this.stored() ?? 'A1';
+  }
+
+  private stored(): LevelCode | undefined {
+    if (!this.browser) return undefined;
     try {
-      return findLevel(localStorage.getItem(STORAGE_KEY) ?? '')?.code ?? 'A1';
+      return findLevel(localStorage.getItem(STORAGE_KEY) ?? '')?.code;
     } catch {
-      return 'A1';
+      return undefined;
     }
   }
 }

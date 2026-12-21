@@ -19,6 +19,7 @@ import {
   UserProfile,
   problemMessage,
 } from '@deutsch-shikhi/shared/api';
+import { CurrentLevel } from '../../data/current-level';
 import { Icon } from '../../shared/icon';
 
 type Mode = 'signup' | 'login';
@@ -47,6 +48,7 @@ export const START_LEVELS = [
 export class Join {
   private readonly auth = inject(AuthService);
   private readonly router = inject(Router);
+  private readonly currentLevel = inject(CurrentLevel);
   private readonly fb = inject(NonNullableFormBuilder);
 
   /** Bound from the ?mode= query parameter; "login" opens the log-in tab. */
@@ -96,7 +98,15 @@ export class Join {
       return;
     }
 
-    this.send(this.tab() === 'signup' ? this.register() : this.login());
+    if (this.tab() === 'signup') {
+      this.send(this.register(), (user) =>
+        this.currentLevel.choose(user.startLevel),
+      );
+    } else {
+      this.send(this.login(), (user) =>
+        this.currentLevel.startAt(user.startLevel),
+      );
+    }
   }
 
   protected logout(): void {
@@ -123,11 +133,17 @@ export class Join {
     });
   }
 
-  private send(request: Observable<UserProfile>): void {
+  private send(
+    request: Observable<UserProfile>,
+    done: (user: UserProfile) => void,
+  ): void {
     this.pending.set(true);
     this.error.set(null);
     request.pipe(finalize(() => this.pending.set(false))).subscribe({
-      next: () => void this.router.navigate(['/dashboard']),
+      next: (user) => {
+        done(user);
+        void this.router.navigate(['/dashboard']);
+      },
       error: (error: unknown) => this.error.set(problemMessage(error)),
     });
   }
