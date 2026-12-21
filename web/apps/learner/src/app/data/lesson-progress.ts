@@ -9,7 +9,7 @@ import { isPlatformBrowser } from '@angular/common';
 
 const STORAGE_KEY = 'ds.lessons.v1';
 
-/** The best result of one exercise set: a grammar lesson, a listening lesson or a der/die/das round. */
+/** The best result of one exercise set: a grammar lesson, a listening lesson, or a der/die/das or dictation round. */
 export interface LessonResult {
   best: number;
   total: number;

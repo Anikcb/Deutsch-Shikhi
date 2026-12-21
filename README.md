@@ -63,7 +63,7 @@ progress is saved in your browser. Sign in, and your flashcard progress follows 
 </tr>
 <tr>
 <td><b>Tap a word to understand it</b><br>Save it to your flashcards. With read-aloud, translation and questions.</td>
-<td><b>Everyday conversations</b><br>At the station, in a café, at the doctor. Play them slower if you need to.</td>
+<td><b>Everyday conversations</b><br>At the station, in a café, at the doctor. Play them slower if you need to. In <b>dictation</b>, write what you hear and see which letters to fix.</td>
 </tr>
 </table>
 

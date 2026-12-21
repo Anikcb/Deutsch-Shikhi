@@ -7,7 +7,7 @@ import { AppShell, navGroups } from './app-shell';
 class Blank {}
 
 describe('navGroups', () => {
-  it("lists the current level's sections, flashcards and der/die/das under Vocabulary", () => {
+  it("lists the current level's sections, flashcards and der/die/das under Vocabulary, dictation under Listening", () => {
     const level = navGroups('A2')[1];
 
     expect(level.title).toBe('Level A2 · Grundstufe');
@@ -19,6 +19,7 @@ describe('navGroups', () => {
       '/levels/A2/grammar',
       '/levels/A2/reading',
       '/levels/A2/listening',
+      '/levels/A2/dictation',
       '/levels/A2/writing',
       '/levels/A2/tutorials',
       '/levels/A2/tests',

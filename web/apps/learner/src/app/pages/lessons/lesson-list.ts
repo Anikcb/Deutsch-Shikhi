@@ -37,6 +37,13 @@ import { Icon } from '../../shared/icon';
         </div>
       </div>
       <p class="intro muted">{{ intro() }}</p>
+      @if (kind() === 'listening' && lv.hasVocabulary) {
+        <a
+          class="btn btn-ghost practice"
+          [routerLink]="['/levels', lv.code, 'dictation']"
+          ><ds-icon name="pencil" [size]="18" />Dictation · শুনে লিখুন</a
+        >
+      }
 
       @if (lessons.isLoading()) {
         <p class="muted">Loading {{ lv.code }} lessons…</p>
@@ -109,6 +116,9 @@ import { Icon } from '../../shared/icon';
     .intro {
       max-width: 44em;
       margin-top: -6px;
+    }
+    .practice {
+      justify-self: start;
     }
     .empty {
       display: grid;

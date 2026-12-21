@@ -27,7 +27,7 @@ interface NavItem {
   path: string;
   icon: IconName;
   soon?: boolean;
-  /** Shown indented under the item before it (flashcards and articles under Vocabulary). */
+  /** Shown indented under the item before it (e.g. flashcards under Vocabulary). */
   sub?: boolean;
 }
 
@@ -63,6 +63,14 @@ export function navGroups(code: LevelCode): NavGroup[] {
           sub: true,
         },
       );
+    }
+    if (s.id === 'listening') {
+      sections.push({
+        label: 'Dictation',
+        path: `${base}/dictation`,
+        icon: 'pencil',
+        sub: true,
+      });
     }
   }
   return [

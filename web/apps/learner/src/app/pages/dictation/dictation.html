@@ -1,0 +1,192 @@
+@if (level(); as lv) {
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a routerLink="/levels">Levels</a> /
+  <a [routerLink]="['/levels', lv.code]">{{ lv.code }}</a> /
+  <a [routerLink]="['/levels', lv.code, 'listening']">Listening</a> / Dictation
+</nav>
+
+<div class="page-head">
+  <div>
+    <h1>{{ lv.code }} Dictation</h1>
+    <p class="bn-display">শুনে লিখুন · Diktat</p>
+  </div>
+  @if (best(); as b) {
+  <span class="chip c-green"
+    ><ds-icon name="check" [size]="16" />Best {{ b.best }}/{{ b.total }}</span
+  >
+  }
+</div>
+
+@if (!lv.hasVocabulary) {
+<section class="card sheet">
+  <span class="chip c-gold">Coming soon</span>
+  <h2>{{ lv.code }} dictation is being prepared</h2>
+  <p class="muted">
+    The sentences come from the level's own word list, which is not ready yet.
+  </p>
+  <a class="btn btn-accent" [routerLink]="['/levels', lv.code]"
+    >Back to {{ lv.code }}</a
+  >
+</section>
+} @else if (!speech.supported) {
+<section class="card sheet">
+  <h2>This browser cannot read German aloud</h2>
+  <p class="muted">
+    Dictation needs a browser with a built-in voice, such as Chrome, Edge or
+    Safari.
+  </p>
+  <p lang="bn">এই ব্রাউজার জার্মান পড়ে শোনাতে পারে না।</p>
+</section>
+} @else if (words.isLoading()) {
+<p class="muted">Loading {{ lv.code }} sentences…</p>
+} @else if (words.error()) {
+<section class="card sheet">
+  <h2>Sentences could not be loaded</h2>
+  <p class="muted">Check your connection and reload the page.</p>
+</section>
+} @else if (finished()) {
+<section class="card sheet">
+  <p class="score">{{ score() }} / {{ round()?.length }}</p>
+  <p class="bn-display">
+    {{ missed().length ? 'আরেকবার শুনলে সহজ হবে।' : 'দারুণ! সব ঠিক।' }}
+  </p>
+  @if (missed().length) {
+  <h2 class="again">Listen to these again</h2>
+  <ul class="missed">
+    @for (s of missed(); track s.text) {
+    <li>
+      <button
+        type="button"
+        class="say"
+        [attr.aria-label]="'Play: ' + s.text"
+        (click)="play(s)"
+      >
+        <ds-icon name="volume" [size]="16" />
+      </button>
+      <span lang="de">{{ s.text }}</span>
+    </li>
+    }
+  </ul>
+  }
+  <div class="actions">
+    <button type="button" class="btn btn-accent" (click)="startRound()">
+      Another round
+    </button>
+    <a class="btn btn-ghost" [routerLink]="['/levels', lv.code, 'listening']"
+      >{{ lv.code }} listening</a
+    >
+  </div>
+</section>
+} @else if (sentence(); as s) {
+<section class="card sheet">
+  <p class="muted counter">
+    <span>Sentence {{ index() + 1 }} of {{ round()?.length }}</span> · {{
+    wordCount() }} words
+  </p>
+  <div class="actions">
+    <button type="button" class="btn btn-brand" (click)="play(s)">
+      <ds-icon name="volume" [size]="18" />Play · শুনুন
+    </button>
+    <button type="button" class="btn btn-ghost" (click)="play(s, true)">
+      Slower · ধীরে
+    </button>
+  </div>
+
+  @if (result(); as r) {
+  <div class="outcome" role="status">
+    <p class="verdict" [class.right]="perfect()">
+      {{ perfect() ? 'Richtig! · একদম ঠিক!' : 'Not quite · পুরোপুরি ঠিক হয়নি' }}
+    </p>
+    <p class="correct" lang="de">{{ s.text }}</p>
+    @if (!perfect() && answer().trim()) {
+    <p class="label">Your answer, corrected · আপনার উত্তর</p>
+    <p class="words" lang="de">
+      @for (w of r; track $index) {
+      <span class="word {{ w.kind }}">
+        @if (w.typed.length) {
+        <span class="typed"
+          >@for (run of w.typed; track $index) {<span [class.bad]="!run.ok">{{ run.text }}</span>}</span
+        >
+        } @if (w.kind === 'extra') {
+        <span class="sr-only">(extra word)</span>
+        } @else if (w.kind !== 'right') {
+        <span class="sr-only"
+          >{{ w.kind === 'missing' ? '(missing word)' : 'should be' }}</span
+        >
+        <span class="fix"
+          >@for (run of w.expected; track $index) {<span [class.good]="!run.ok">{{ run.text }}</span>}</span
+        >
+        }
+      </span>
+      }
+    </p>
+    }
+    <p class="meaning">
+      <b lang="de">{{ spoken(s.entry) }}</b> =
+      <span lang="bn">{{ s.entry.meanings.bn }}</span>
+      @if (s.entry.meanings.en) { · {{ s.entry.meanings.en }} }
+    </p>
+    @if (s.entry.source; as source) {
+    <p class="muted small">
+      Sentence:
+      <a [href]="source.url" target="_blank" rel="noopener">{{ source.name }}</a
+      >, {{ source.license }}
+    </p>
+    }
+  </div>
+  <button #nextButton type="button" class="btn btn-accent" (click)="next()">
+    {{ last() ? 'See result' : 'Next sentence' }}
+  </button>
+  } @else {
+  <form (submit)="submit($event)">
+    <label for="answer">Write what you hear · যা শুনছেন তা লিখুন</label>
+    <input
+      #answerField
+      id="answer"
+      type="text"
+      lang="de"
+      autocomplete="off"
+      autocapitalize="off"
+      autocorrect="off"
+      spellcheck="false"
+      [value]="answer()"
+      (input)="answer.set(answerField.value)"
+    />
+    <div class="letters" role="group" aria-label="German letters">
+      @for (letter of letters; track letter) {
+      <button type="button" lang="de" (click)="insert(letter)">
+        {{ letter }}
+      </button>
+      }
+    </div>
+    <p class="muted small">
+      Capital letters count, punctuation does not. · বড় হাতের অক্ষর গোনা হয়,
+      যতিচিহ্ন নয়।
+    </p>
+    <div class="actions">
+      <button
+        type="submit"
+        class="btn btn-accent"
+        [disabled]="!answer().trim()"
+      >
+        Check · মিলিয়ে দেখুন
+      </button>
+      <button type="button" class="btn btn-ghost" (click)="check('')">
+        Show answer
+      </button>
+    </div>
+  </form>
+  }
+</section>
+} @else {
+<section class="card sheet">
+  <h2>No sentences yet</h2>
+  <p class="muted">This level's words have no example sentences to read out.</p>
+</section>
+} } @else {
+<section class="card sheet">
+  <h1>Level not found</h1>
+  <p class="muted">Choose one of the six levels from A1 to C2.</p>
+  <a routerLink="/levels" class="btn btn-accent">See all levels</a>
+</section>
+}

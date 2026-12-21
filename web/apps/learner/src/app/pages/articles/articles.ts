@@ -13,6 +13,7 @@ import { RouterLink } from '@angular/router';
 import { Article, articleRule } from '../../data/articles';
 import { LessonProgress, lessonKey } from '../../data/lesson-progress';
 import { findLevel } from '../../data/levels';
+import { shuffle } from '../../data/shuffle';
 import { VocabularyEntry, vocabularyUrl } from '../../data/vocabulary';
 
 const ROUND = 10;
@@ -26,12 +27,7 @@ export function pickNouns(
   const nouns = words.filter(
     (w) => w.partOfSpeech === 'noun' && w.article && !w.pluralOnly,
   );
-  const pool = [...nouns];
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-  return pool.slice(0, count);
+  return shuffle(nouns, random).slice(0, count);
 }
 
 /** der / die / das drill on one level's nouns, with the gender rule explained in Bengali. */

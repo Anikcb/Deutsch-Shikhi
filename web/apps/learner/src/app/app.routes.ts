@@ -103,6 +103,12 @@ export const appRoutes: Route[] = [
         loadComponent: () =>
           import('./pages/articles/articles').then((m) => m.Articles),
       },
+      {
+        path: 'levels/:code/dictation',
+        title: (route) => site(`${code(route)} Dictation`),
+        loadComponent: () =>
+          import('./pages/dictation/dictation').then((m) => m.Dictation),
+      },
       ...(['grammar', 'reading', 'listening'] as const).map((kind): Route => ({
         path: `levels/:code/${kind}`,
         title: (route) =>
