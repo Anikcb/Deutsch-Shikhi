@@ -94,61 +94,7 @@
   </div>
   }
 
-  <div class="answer">
-    @if (recorder.supported) { @if (recorder.state() === 'recording') {
-    <div class="actions">
-      <button type="button" class="btn btn-accent" (click)="recorder.stop()">
-        <span class="square" aria-hidden="true"></span>Stop · থামুন
-      </button>
-      <span class="timer num"
-        ><span class="dot" aria-hidden="true"></span>{{ timer() }}</span
-      >
-      <span class="sr-only" role="status">Recording</span>
-    </div>
-    } @else {
-    <button
-      type="button"
-      class="btn"
-      [class.btn-accent]="!recorder.url()"
-      [class.btn-ghost]="recorder.url()"
-      [disabled]="recorder.state() === 'asking'"
-      (click)="record()"
-    >
-      <ds-icon name="mic" [size]="18" />{{ recorder.url() ? 'Record again' :
-      'Record my answer' }} · রেকর্ড করুন
-    </button>
-    } @if (recorder.state() === 'asking') {
-    <p class="muted" role="status">
-      Waiting for the microphone. If your browser asks, please allow it.
-      <span lang="bn">ব্রাউজার অনুমতি চাইলে দয়া করে অনুমতি দিন।</span>
-    </p>
-    } @if (recorder.url(); as url) {
-    <audio controls [src]="url" aria-label="Your answer"></audio>
-    } @if (recorder.problem(); as problem) {
-    <p class="note" role="alert">
-      @switch (problem) { @case ('blocked') { The microphone is blocked. Allow
-      it in the browser's settings for this site, then try again.
-      <span lang="bn"
-        >মাইক্রোফোন বন্ধ আছে। ব্রাউজারের সেটিংসে অনুমতি দিয়ে আবার চেষ্টা করুন।</span
-      >
-      } @case ('missing') { No microphone was found. Connect one, or just say
-      your answer aloud.
-      <span lang="bn"
-        >কোনো মাইক্রোফোন পাওয়া যায়নি। চাইলে শুধু জোরে বলেও অনুশীলন করতে পারেন।</span
-      >
-      } @default { The recording did not work. Another app may be using the
-      microphone. Try again, or just say your answer aloud.
-      <span lang="bn">রেকর্ড করা যায়নি। আবার চেষ্টা করুন।</span>
-      } }
-    </p>
-    } } @else {
-    <p class="note">
-      Say your answer aloud. This browser cannot record here, but you can still
-      compare your answer.
-      <span lang="bn">জোরে জোরে উত্তর বলুন, তারপর মিলিয়ে দেখুন।</span>
-    </p>
-    }
-  </div>
+  <ds-record-answer [recorder]="recorder" />
 
   @if (!revealed()) {
   <div class="actions">

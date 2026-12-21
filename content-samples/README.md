@@ -54,13 +54,15 @@ Development (`Content:LessonsDirectory` points at this folder).
   sentence by sentence and the `checks` learners tick for their own answer.
 
 - **Mock exams:** `tests/<LEVEL>/<NN>-<slug>.json` against [`tests/tests.schema.json`](tests/tests.schema.json).
-  The `minutes` for each skill, the `parts` (Teil 1, 2, 3 of `listening` and `reading`) with their
-  `tasks` (`lines` to read aloud, or `texts`), and the multiple-choice `questions`, each naming the
-  `task` it is about.
+  The `minutes` for each skill, the `parts` (Teil 1, 2, 3 of `listening`, `reading`, `writing` and
+  `speaking`) with their `tasks`, and the `questions`, each naming the `task` it is about: `choice`,
+  or `fill` for a gap in a form. A task has `lines` to read aloud or `texts`. A message to write and
+  a speaking card have no question: they have a `model` answer and `checks` with `points`, and the
+  learner compares and ticks. In a full A1 exam every skill is worth 15 points.
 
 The import also checks what the schema cannot: an `answer` must point at an option, a line's
 `speaker` must be listed, every form of a reading word must be a word of its text and belong to
-one entry only, every exam question must name a known task and every task needs a question, slugs are unique per kind and a lesson sits in its level's folder.
+one entry only, every exam question must name a known task, every exam task needs a question or `checks` (not both), every exam skill needs its `minutes`, slugs are unique per kind and a lesson sits in its level's folder.
 
 All lessons here are written for Deutsch-Shikhi. Do not copy Goethe, telc, ÖSD or DW (Nicos
 Weg) material into them. Bengali text marked `"needsReview": ["bn"]` still needs a native

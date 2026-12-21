@@ -255,25 +255,39 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
 
     /// <summary>
     /// A mock exam's questions name the recording or text they are about, so task ids must be
-    /// unique and known, and a task without a question would only cost the learner time.
+    /// unique and known, and a task without a question would only cost the learner time. Tasks with
+    /// checks (a message, speaking) are compared with a model answer instead and have no question.
     /// </summary>
     private static void CheckTasks(JsonElement root, string name, List<ImportProblem> problems)
     {
         var withoutQuestion = new List<string>();
         var known = new HashSet<string>(StringComparer.Ordinal);
+        var selfChecked = new HashSet<string>(StringComparer.Ordinal);
+        var untimed = new HashSet<string>(StringComparer.Ordinal);
         var partIndex = 0;
         foreach (var part in root.GetProperty("parts").EnumerateArray())
         {
-            var taskIndex = 0;
-            foreach (var id in part.GetProperty("tasks").EnumerateArray().Select(t => t.GetProperty("id").GetString()!))
+            var skill = part.GetProperty("skill").GetString()!;
+            if (!root.GetProperty("minutes").TryGetProperty(skill, out _) && untimed.Add(skill))
             {
-                if (known.Add(id))
+                problems.Add(new ImportProblem(name, "/minutes", $"'{skill}' has parts but no minutes."));
+            }
+
+            var taskIndex = 0;
+            foreach (var task in part.GetProperty("tasks").EnumerateArray())
+            {
+                var id = task.GetProperty("id").GetString()!;
+                if (!known.Add(id))
                 {
-                    withoutQuestion.Add(id);
+                    problems.Add(new ImportProblem(name, $"/parts/{partIndex}/tasks/{taskIndex}/id", $"Task '{id}' is already used."));
+                }
+                else if (task.TryGetProperty("checks", out _))
+                {
+                    selfChecked.Add(id);
                 }
                 else
                 {
-                    problems.Add(new ImportProblem(name, $"/parts/{partIndex}/tasks/{taskIndex}/id", $"Task '{id}' is already used."));
+                    withoutQuestion.Add(id);
                 }
 
                 taskIndex++;
@@ -289,6 +303,10 @@ public sealed partial class LessonImporter(ContentDbContext db, TimeProvider tim
             if (!known.Contains(task))
             {
                 problems.Add(new ImportProblem(name, $"/questions/{index}/task", $"Task '{task}' is not in parts."));
+            }
+            else if (selfChecked.Contains(task))
+            {
+                problems.Add(new ImportProblem(name, $"/questions/{index}/task", $"Task '{task}' is checked by the learner, so it cannot have a question."));
             }
 
             index++;

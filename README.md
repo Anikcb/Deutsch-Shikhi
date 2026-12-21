@@ -112,12 +112,13 @@ or your first 25 words.
 
 | Level | Words | Grammar lessons | Reading texts | Listening | Writing tasks | Speaking tasks | Mock exams |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 | 34 | 1 (Hören, Lesen) |
+| **A1** Beginner | 1,259 | 10 | 10 | 5 | 15 | 34 | 1 (all four parts) |
 | **A2** Elementary | 1,102 | 5 | 20 | 3 | 25 | planned | planned |
 | **B1** Intermediate | 2,184 | planned | 50 | planned | planned | planned | planned |
 | **B2, C1, C2** | planned | planned | planned | planned | planned | planned | planned |
 
-Mock exams use our own questions in the style of the Goethe, telc and ÖSD exams. Video tutorials are planned as well. The project is in active development and
+Mock exams use our own questions in the style of the Goethe, telc and ÖSD exams. Hören, Lesen and the form in Schreiben are
+marked automatically; the message and Sprechen you compare with a model answer and score yourself. Video tutorials are planned as well. The project is in active development and
 is not hosted online yet, so for now you run it on your own computer.
 
 ## Try it

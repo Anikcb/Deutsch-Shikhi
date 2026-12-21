@@ -1,0 +1,113 @@
+@let t = task(); @if (t.task; as what) {
+<p>
+  {{ what.en }}
+  <span class="bn" lang="bn">{{ what.bn }}</span>
+</p>
+} @for (text of t.texts; track $index) {
+<p class="situation" lang="de">{{ text.de }}</p>
+} @if (t.points; as points) {
+<ul class="points" lang="de">
+  @for (point of points; track point) {
+  <li>{{ point }}</li>
+  }
+</ul>
+} @if (t.cues; as cues) {
+<ul class="cues" lang="de" aria-label="Words on the card">
+  @for (cue of cues; track cue) {
+  <li>{{ cue }}</li>
+  }
+</ul>
+} @if (t.partner; as partner) { @if (speech.supported) {
+<button
+  type="button"
+  class="btn btn-brand btn-sm"
+  [disabled]="speech.speaking() || recording()"
+  (click)="speech.speak(partner.de, partner.voice)"
+>
+  <ds-icon name="volume" [size]="16" />Play your partner · শুনুন
+</button>
+} @if (stage() !== 'answer' || !speech.supported) {
+<p class="sentence">
+  <strong lang="de">{{ partner.de }}</strong>
+  <span class="muted">{{ partner.en }}</span>
+  <span lang="bn">{{ partner.bn }}</span>
+</p>
+} } @if (stage() === 'answer') { @if (recorder(); as mic) {
+<ds-record-answer
+  [recorder]="mic"
+  [disabled]="recording() && mic.state() === 'idle'"
+/>
+} @else {
+<label class="write">
+  <span>Your message · আপনার বার্তা</span>
+  <textarea
+    class="input"
+    lang="de"
+    rows="9"
+    maxlength="2000"
+    spellcheck="false"
+    autocomplete="off"
+    [value]="text()"
+    (input)="textChange.emit($any($event.target).value)"
+  ></textarea>
+</label>
+<p class="muted">
+  {{ written() }} {{ written() === 1 ? 'word' : 'words' }} · about {{ t.words }}
+  asked for
+</p>
+} } @else {
+<h3>Your answer · আপনার উত্তর</h3>
+@if (recorder(); as mic) { @if (mic.url(); as url) {
+<audio controls [src]="url" aria-label="Your answer"></audio>
+} @else {
+<p class="muted">
+  There is no recording. Think of what you said, or say it again now.
+  <span class="bn" lang="bn"
+    >রেকর্ডিং নেই। কী বলেছিলেন মনে করুন, অথবা এখন আবার বলুন।</span
+  >
+</p>
+} } @else if (written()) {
+<p class="mine" lang="de">{{ text() }}</p>
+<p class="muted">{{ written() }} {{ written() === 1 ? 'word' : 'words' }}</p>
+} @else {
+<p class="muted">You did not write a message. · আপনি কিছু লেখেননি।</p>
+}
+<h3>One good answer · একটি ভালো উত্তর</h3>
+<ul class="model">
+  @for (m of t.model; track $index) {
+  <li class="sentence">
+    <strong lang="de">{{ m.de }}</strong>
+    <span class="muted">{{ m.en }}</span>
+    <span lang="bn">{{ m.bn }}</span>
+  </li>
+  }
+</ul>
+@if (speech.supported) {
+<button
+  type="button"
+  class="btn btn-ghost btn-sm"
+  [disabled]="speech.speaking()"
+  (click)="listen()"
+>
+  <ds-icon name="volume" [size]="16" />Listen · শুনুন
+</button>
+}
+<fieldset class="checks">
+  <legend>Check your own answer · নিজের উত্তর মিলিয়ে নিন</legend>
+  @for (check of checks(); track check.key) {
+  <label>
+    <input
+      type="checkbox"
+      [checked]="check.ticked"
+      [disabled]="stage() === 'review' || (!recorder() && !written())"
+      (change)="tick.emit(check.key)"
+    />
+    <span
+      >{{ check.en }}
+      <span class="muted">({{ check.points }} P.)</span>
+      <span class="bn" lang="bn">{{ check.bn }}</span></span
+    >
+  </label>
+  }
+</fieldset>
+}

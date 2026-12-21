@@ -1,0 +1,119 @@
+:host {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+p,
+h3 {
+  margin: 0;
+}
+
+h3 {
+  font-size: 17px;
+}
+
+.bn {
+  display: block;
+  color: var(--muted);
+}
+
+.situation,
+.mine {
+  font-size: 17px;
+  line-height: 1.6;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.mine {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.points {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: 17px;
+}
+
+.cues,
+.model {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cues {
+  display: flex;
+  flex-wrap: wrap;
+
+  li {
+    padding: 10px 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r);
+    background: var(--surface-2);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+}
+
+.sentence {
+  display: grid;
+  gap: 2px;
+}
+
+.write {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  font-weight: 600;
+}
+
+textarea {
+  /* Keeps the field clear of the clock bar when it is reached with the keyboard. */
+  scroll-margin-block: 110px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+audio {
+  width: min(100%, 420px);
+}
+
+.checks {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+
+  legend {
+    padding: 0 6px;
+    font-weight: 600;
+  }
+
+  label {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+  input {
+    width: 20px;
+    height: 20px;
+    margin: 2px 0 0;
+    accent-color: var(--accent);
+  }
+}
